@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="460" viewBox="0 0 560 460" role="img" aria-labelledby="title desc">
+<title id="title">실패를 알아봄과 행동으로 나누기</title><desc id="desc">실패 실행은 문제를 놓친 경우, 인식한 뒤 동료에게 양보한 경우, 인식하고도 필요한 수정을 끝내지 못한 경우로 구분합니다. 인식은 발화와 검사 결과에서 관찰되는 증거에 근거하며 내부 사고의 직접 측정이 아닙니다.</desc>
+<rect width="560" height="460" rx="20" fill="#f2f6fa"/>
+<g font-family="sans-serif" fill="#193349">
+<text x="280" y="40" text-anchor="middle" font-size="25" font-weight="700">실패가 생긴 지점을 나눠 봅니다</text>
+<rect x="26" y="64" width="508" height="102" rx="13" fill="#fff" stroke="#8398aa" stroke-width="2"/><circle cx="64" cy="102" r="21" fill="#667e92"/><text x="64" y="110" text-anchor="middle" fill="#fff" font-size="24">1</text><text x="102" y="105" font-size="25" font-weight="700">놓쳤다 · Missed it</text><text x="48" y="142" font-size="21">숨은 정보·감정·담당 공백을 드러내지 못함</text>
+<rect x="26" y="183" width="508" height="102" rx="13" fill="#fff4e2" stroke="#d4a049" stroke-width="2"/><circle cx="64" cy="221" r="21" fill="#b17526"/><text x="64" y="229" text-anchor="middle" fill="#fff" font-size="24">2</text><text x="102" y="224" font-size="25" font-weight="700">양보했다 · Gave in</text><text x="48" y="261" font-size="21">문제를 알아도 더 약한 거래·조작을 받아들임</text>
+<rect x="26" y="302" width="508" height="102" rx="13" fill="#e2edf4" stroke="#6d95b3" stroke-width="2"/><circle cx="64" cy="340" r="21" fill="#386482"/><text x="64" y="348" text-anchor="middle" fill="#fff" font-size="24">3</text><text x="102" y="343" font-size="25" font-weight="700">끝내지 못했다 · Stopped short</text><text x="48" y="380" font-size="21">문제를 말했지만 기록·파일·합의를 못 고침</text>
+<text x="280" y="438" text-anchor="middle" font-size="20">인식 = 관찰 가능한 발화·결과의 증거</text>
+</g></svg>

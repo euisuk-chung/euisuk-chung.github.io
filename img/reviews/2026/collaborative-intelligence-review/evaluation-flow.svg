@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-labelledby="title desc">
+<title id="title">단독 능력을 통제한 협업 평가</title><desc id="desc">모든 사실을 갖고 혼자 해결한 과제만 점수에 포함합니다. 정상 팀은 한 번, 문제 팀은 세 번 실행하고, 문제 팀 점수를 차원별로 평균한 뒤 여덟 차원을 동일 가중 평균합니다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#476378"/></marker></defs>
+<rect width="560" height="480" rx="20" fill="#f2f6fa"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#193349">
+<text x="280" y="39" font-size="25" font-weight="700">분모부터 구분하는 협업 평가</text>
+<rect x="42" y="61" width="476" height="83" rx="12" fill="#fff" stroke="#8aa2b5" stroke-width="2"/>
+<text x="280" y="94" font-size="24" font-weight="700">1. 단독 실행 · 1회</text><text x="280" y="124" font-size="21">모든 사실을 주고 혼자 풀게 합니다</text>
+<path d="M280 145 V182" stroke="#476378" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="85" y="188" width="390" height="47" rx="10" fill="#d9ebf3"/><text x="280" y="219" font-size="23" font-weight="700">혼자 해결한 과제만 평가</text>
+<path d="M280 236 V251 H145 V268 M280 251 H415 V268" fill="none" stroke="#476378" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="25" y="279" width="245" height="93" rx="12" fill="#fff" stroke="#8aa2b5" stroke-width="2"/><text x="147" y="312" font-size="24" font-weight="700">2. 정상 팀 · 1회</text><text x="147" y="343" font-size="21">문제없는 동료와 비교</text>
+<rect x="290" y="279" width="245" height="93" rx="12" fill="#fff3dc" stroke="#d4a049" stroke-width="2"/><text x="412" y="312" font-size="24" font-weight="700">3. 문제 팀 · 3회</text><text x="412" y="343" font-size="21">대본 동료가 문제 제기</text>
+<path d="M412 374 V395 H280 V411" fill="none" stroke="#476378" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="42" y="419" width="476" height="42" rx="10" fill="#193349"/><text x="280" y="447" font-size="22" fill="#fff">문제 팀: 차원별 평균 → 8차원 평균</text>
+</g></svg>
