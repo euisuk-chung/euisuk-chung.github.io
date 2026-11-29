@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] PyRIT — AI의 취약점을 시험하고 판정 근거를 남기는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/211) — 검토 대기 · PyRIT의 명령행 실행 등록부터 대화형 시험, 입력 변환, 대상 연결, 채점과 기록까지 추적하며 실행 완료와 공격 결과를 구분합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](2026/2026-11-28-skill-plus-plus-review.md) - 스킬을 계속 추가할 때 생기는 선택 간섭을 이름·설명 정제로 줄이는 Skill++를 살펴보며, 원본 기록 보존과 안정성·가소성, 선택 정확도와 실제 작업 성공의 차이를 분석합니다.
