@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="450" viewBox="0 0 640 450" role="img" aria-labelledby="title desc">
+<title id="title">PyRIT scanner의 실행 연결</title><desc id="desc">CLI가 백엔드에 실행을 등록하고 상태와 결과를 조회합니다. 백엔드는 시나리오와 공격 실행기를 통해 평가하며 기록을 저장합니다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#386787"/></marker></defs>
+<rect width="640" height="450" rx="18" fill="#f5f8fb"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#18354b">
+<text x="320" y="37" font-size="25" font-weight="700">실행 등록과 시험 수행을 분리</text>
+<g fill="#e1edf8" stroke="#7096b7" stroke-width="2"><rect x="65" y="57" width="510" height="68" rx="12"/><rect x="65" y="155" width="510" height="68" rx="12"/><rect x="65" y="253" width="510" height="68" rx="12"/><rect x="65" y="351" width="510" height="68" rx="12"/></g>
+<text x="320" y="86" font-size="24">pyrit_scan · API 클라이언트</text><text x="320" y="112" font-size="20">실행 등록 / 상태 조회 / 결과 출력</text>
+<text x="320" y="184" font-size="24">REST 백엔드 · ScenarioRunService</text><text x="320" y="210" font-size="20">설정 해석 / 준비 / 예약 / 상태 관리</text>
+<text x="320" y="282" font-size="24">Scenario → AttackExecutor</text><text x="320" y="308" font-size="20">시험 묶음 / 공유 동시성 / 개별 전략 실행</text>
+<text x="320" y="380" font-size="24">대상 호출 · 채점 · Memory</text><text x="320" y="406" font-size="20">대화와 판정을 저장 → 조회할 결과</text>
+</g><g stroke="#386787" stroke-width="3" marker-end="url(#arrow)"><path d="M320 127 V150"/><path d="M320 225 V248"/><path d="M320 323 V346"/></g>
+</svg>
