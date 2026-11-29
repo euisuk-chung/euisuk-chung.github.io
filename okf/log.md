@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-11-30 **Review**: [\[Repo Review\] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/213) — 검토 대기 · PR #213 · `dc7b6ff`
 * 2026-11-29 **Review**: [\[Paper Review\] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/212) — 병합 완료 · PR #212 · `47e24d1`
 * 2026-11-29 **Review**: [\[Repo Review\] PyRIT — AI의 취약점을 시험하고 판정 근거를 남기는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/211) — 병합 완료 · PR #211 · `21e7fa0`
 * 2026-11-28 **Review**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/210) — 병합 완료 · PR #210 · `fdafcc6`
