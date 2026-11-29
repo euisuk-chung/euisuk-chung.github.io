@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="480" viewBox="0 0 740 480" role="img" aria-labelledby="title desc">
+<title id="title">SkillSpector 입력에서 보고서까지</title><desc id="desc">로컬 또는 원격 입력을 문맥으로 정리하고 선택 의존성 검사를 거친 뒤 여러 분석기에 보냅니다. 분석 결과는 메타 검토, 검사 기록 확정, 보고서로 이어집니다.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#496174"/></marker></defs>
+<style>text{font-family:Arial,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;fill:#193143} .head{font-size:25px;font-weight:700} .label{font-size:21px;font-weight:700} .small{font-size:18px} .note{font-size:17px;fill:#496174} .line{stroke:#496174;stroke-width:2.5;fill:none;marker-end:url(#arrow)}</style>
+<rect width="740" height="480" rx="18" fill="#f4f7fa"/>
+<text x="28" y="39" class="head">입력 → 분석 → 검사 기록 → 보고서</text>
+<rect x="28" y="66" width="318" height="81" rx="12" fill="#dceef7" stroke="#90b5cb"/>
+<text x="48" y="99" class="label">1. 입력 해석 · 문맥 구성</text><text x="48" y="128" class="small">파일 / Git / ZIP → 목록·캐시·출처</text>
+<path d="M 346 107 H 388" class="line"/>
+<rect x="393" y="66" width="319" height="81" rx="12" fill="#fff0cc" stroke="#d8b768"/>
+<text x="412" y="99" class="label">2. 의존성 내용 검사</text><text x="412" y="128" class="small">요청한 경우만 · 미요청은 기록</text>
+<path d="M 552 148 V 175 H 370 V 192" class="line"/>
+<rect x="28" y="198" width="684" height="96" rx="12" fill="#e4f1e6" stroke="#94b79a"/>
+<text x="48" y="231" class="label">3. 등록된 분석기 실행</text>
+<text x="48" y="263" class="small">정적 패턴·코드 구조·OSV 조회  /  설정에 따른 LLM 의미 분석</text>
+<path d="M 370 294 V 323 H 188 V 341" class="line"/>
+<rect x="28" y="346" width="318" height="81" rx="12" fill="#ece7f8" stroke="#b6a5d8"/>
+<text x="48" y="379" class="label">4. 메타 검토</text><text x="48" y="408" class="small">발견 보전 · 설명과 근거 보강</text>
+<path d="M 346 386 H 388" class="line"/>
+<rect x="393" y="346" width="319" height="81" rx="12" fill="#dceef7" stroke="#90b5cb"/>
+<text x="412" y="379" class="label">5. 기록 확정 → 보고서</text><text x="412" y="408" class="small">완전성 · 억제 · 점수 · 추천</text>
+<text x="28" y="459" class="note">그래프의 핵심 연결을 축약했습니다. 코드 실행이나 탐지 성능 재현 결과가 아닙니다.</text>
+</svg>
