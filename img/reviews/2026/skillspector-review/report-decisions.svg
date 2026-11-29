@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="480" viewBox="0 0 740 480" role="img" aria-labelledby="title desc">
+<title id="title">점수와 검사 상태, 종료 코드를 구분해 읽기</title><desc id="desc">활성 발견으로 점수를 계산하고 검사 공백을 추천에 반영합니다. 실행 실패는 종료 코드 2이고, 점수 50 초과 또는 요청한 엄격 조건에 걸리면 1이며 그 밖은 0입니다. 기본 종료 코드 0에는 CAUTION도 포함됩니다.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#496174"/></marker></defs>
+<style>text{font-family:Arial,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;fill:#193143} .head{font-size:25px;font-weight:700} .label{font-size:21px;font-weight:700} .small{font-size:18px} .note{font-size:17px;fill:#496174} .line{stroke:#496174;stroke-width:2.5;fill:none;marker-end:url(#arrow)}</style>
+<rect width="740" height="480" rx="18" fill="#f4f7fa"/>
+<text x="28" y="39" class="head">낮은 점수 ≠ 검사 완료 ≠ 설치 승인</text>
+<rect x="28" y="66" width="330" height="79" rx="12" fill="#dceef7" stroke="#90b5cb"/>
+<text x="47" y="99" class="label">발견 → baseline 적용</text><text x="47" y="128" class="small">활성 발견으로 위험 점수 계산</text>
+<rect x="382" y="66" width="330" height="79" rx="12" fill="#fff0cc" stroke="#d8b768"/>
+<text x="401" y="99" class="label">검사 범위 · 단계 상태</text><text x="401" y="128" class="small">못 읽은 파일 · 실패·잘림 여부</text>
+<path d="M 193 145 V 167 H 370 V 187" class="line"/><path d="M 547 145 V 167 H 370" fill="none" stroke="#496174" stroke-width="2.5"/>
+<rect x="28" y="193" width="684" height="84" rx="12" fill="#e4f1e6" stroke="#94b79a"/>
+<text x="47" y="226" class="label">점수 구간의 추천 + 검사 공백 조정</text><text x="47" y="257" class="small">기본 SAFE라도 불완전·축소 분석이면 CAUTION이 될 수 있습니다.</text>
+<path d="M 370 277 V 305" class="line"/>
+<rect x="28" y="311" width="684" height="118" rx="12" fill="#ece7f8" stroke="#b6a5d8"/>
+<text x="47" y="344" class="label">CLI 종료 코드는 별도 정책입니다</text>
+<text x="47" y="374" class="small">작업 실패 → 2  /  점수 &gt; 50 또는 요청한 엄격 조건 위반 → 1</text>
+<text x="47" y="405" class="small">그 외 → 0  ·  기본 0에는 SAFE와 CAUTION이 함께 들어갑니다.</text>
+<text x="28" y="459" class="note">보고서의 recommendation·analysis_completeness·execution_successful을 함께 읽습니다.</text>
+</svg>
