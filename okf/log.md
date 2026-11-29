@@ -24,7 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-11-30 **Review**: [\[Repo Review\] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/213) — 검토 대기 · PR #213 · `dc7b6ff`
+* 2026-11-30 **Review**: [\[Paper Review\] EnvOpt — 모델을 바꾸기 전에 작업 환경을 정리한다면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/214) — 검토 대기 · PR #214 · `161bccf`
+* 2026-11-30 **Review**: [\[Repo Review\] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/213) — 병합 완료 · PR #213 · `dc7b6ff`
 * 2026-11-29 **Review**: [\[Paper Review\] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/212) — 병합 완료 · PR #212 · `47e24d1`
 * 2026-11-29 **Review**: [\[Repo Review\] PyRIT — AI의 취약점을 시험하고 판정 근거를 남기는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/211) — 병합 완료 · PR #211 · `21e7fa0`
 * 2026-11-28 **Review**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/210) — 병합 완료 · PR #210 · `fdafcc6`
@@ -230,6 +231,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-11-30 **Creation**: [\[Repo Review\] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](_posts/2026/2026-11-30-skillspector-review.md) — `2ebc04b`
 * 2026-11-29 **Creation**: [\[Paper Review\] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](_posts/2026/2026-11-29-collaborative-intelligence-review.md) — `6cac452`
 * 2026-11-29 **Creation**: [\[Repo Review\] PyRIT — AI의 취약점을 시험하고 판정 근거를 남기는 방법](_posts/2026/2026-11-29-pyrit-review.md) — `a1f250f`
 * 2026-11-28 **Creation**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](_posts/2026/2026-11-28-skill-plus-plus-review.md) — `7c7cddf`
