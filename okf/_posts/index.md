@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/212) — 검토 대기 · 단독으로 풀 수 있는 과제에서 AI의 협업 행동을 분리해 측정하는 벤치마크를 살펴보며, 정보 탐색·갈등·주도성·인계의 실패와 점수의 의미를 분석합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] PyRIT — AI의 취약점을 시험하고 판정 근거를 남기는 방법](2026/2026-11-29-pyrit-review.md) - PyRIT의 명령행 실행 등록부터 대화형 시험, 입력 변환, 대상 연결, 채점과 기록까지 추적하며 실행 완료와 공격 결과를 구분합니다.
+* [[Paper Review] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](2026/2026-11-29-collaborative-intelligence-review.md) - 단독으로 풀 수 있는 과제에서 AI의 협업 행동을 분리해 측정하는 벤치마크를 살펴보며, 정보 탐색·갈등·주도성·인계의 실패와 점수의 의미를 분석합니다.
 * [[Paper Review] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](2026/2026-11-28-skill-plus-plus-review.md) - 스킬을 계속 추가할 때 생기는 선택 간섭을 이름·설명 정제로 줄이는 Skill++를 살펴보며, 원본 기록 보존과 안정성·가소성, 선택 정확도와 실제 작업 성공의 차이를 분석합니다.
 * [[Repo Review] Git Ontology Agent — 대화 중 바뀐 조건을 어디까지 다시 계산할까](2026/2026-11-28-git-ontology-agent-review.md) - 요청을 Git 브랜치로 나누고 의존성에 따라 결과를 다시 계산하는 Git Ontology Agent의 상태 전이·병합·답변 출처를 코드로 살펴봅니다.
 * [[Paper Review] You don't need long context — 긴 작업을 짧은 문맥으로 이어가는 방법](2026/2026-11-27-short-context-compaction-review.md) - 긴 작업 이력과 긴 원문을 짧은 작업 문맥으로 다루는 압축·선택적 읽기 실험을 따라가며, 정확도 예외와 실제 API 비용·가상 최적화 가격의 차이를 분석합니다.
