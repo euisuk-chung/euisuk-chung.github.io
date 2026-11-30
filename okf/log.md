@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-01 **Review**: [\[Repo Review\] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/217) — 검토 대기 · PR #217 · `c41f506`
 * 2026-11-30 **Review**: [\[Paper Review\] EnvOpt — 모델을 바꾸기 전에 작업 환경을 정리한다면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/216) — 병합 완료 · PR #216 · `691685d`
 * 2026-11-30 **Review**: [\[Paper Review\] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/215) — 병합 완료 · PR #215 · `0045362`
 * 2026-11-30 **Review**: [\[Paper Review\] EnvOpt — 모델을 바꾸기 전에 작업 환경을 정리한다면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/214) — 병합 완료 · PR #214 · `161bccf`

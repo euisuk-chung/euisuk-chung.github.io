@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/217) — 검토 대기 · OpenCompass의 설정·작업 분할·추론·채점·요약 흐름을 GSM8K 데모 코드로 추적하고, 프롬프트와 후처리 및 결과 재사용이 평가 조건에 미치는 영향을 설명합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](2026/2026-11-30-skillspector-review.md) - SkillSpector의 입력 해석부터 정적·LLM 분석, 발견 보전과 억제, 점수·검사 완전성·종료 코드까지 추적하며 설치 판단의 경계를 살펴봅니다.
