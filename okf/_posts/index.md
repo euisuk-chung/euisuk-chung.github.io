@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/218) — 검토 대기 · AI 내부의 특징·회로·학습 과정을 분석하는 기계적 해석가능성의 방법을 살펴보고, 상관관계·인과 검증·실제 안전성 사이의 간극을 정리합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](2026/2026-12-01-opencompass-review.md) - OpenCompass의 설정·작업 분할·추론·채점·요약 흐름을 GSM8K 데모 코드로 추적하고, 프롬프트와 후처리 및 결과 재사용이 평가 조건에 미치는 영향을 설명합니다.
+* [[Paper Review] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](2026/2026-12-01-mechanistic-interpretability-safety-review.md) - AI 내부의 특징·회로·학습 과정을 분석하는 기계적 해석가능성의 방법을 살펴보고, 상관관계·인과 검증·실제 안전성 사이의 간극을 정리합니다.
 * [[Repo Review] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](2026/2026-11-30-skillspector-review.md) - SkillSpector의 입력 해석부터 정적·LLM 분석, 발견 보전과 억제, 점수·검사 완전성·종료 코드까지 추적하며 설치 판단의 경계를 살펴봅니다.
 * [[Paper Review] EnvOpt — 모델을 바꾸기 전에 작업 환경을 정리한다면](2026/2026-11-30-envopt-review.md) - 고정된 AI 에이전트의 작업 환경을 인덱스·변환기·보조 도구로 재구성하는 EnvOpt의 원리와 비용 절감, 전이 성능, 검증의 경계를 분석합니다.
 * [[Repo Review] PyRIT — AI의 취약점을 시험하고 판정 근거를 남기는 방법](2026/2026-11-29-pyrit-review.md) - PyRIT의 명령행 실행 등록부터 대화형 시험, 입력 변환, 대상 연결, 채점과 기록까지 추적하며 실행 완료와 공격 결과를 구분합니다.
