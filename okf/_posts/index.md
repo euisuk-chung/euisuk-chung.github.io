@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/218) — 검토 대기 · AI 내부의 특징·회로·학습 과정을 분석하는 기계적 해석가능성의 방법을 살펴보고, 상관관계·인과 검증·실제 안전성 사이의 간극을 정리합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](2026/2026-12-01-opencompass-review.md) - OpenCompass의 설정·작업 분할·추론·채점·요약 흐름을 GSM8K 데모 코드로 추적하고, 프롬프트와 후처리 및 결과 재사용이 평가 조건에 미치는 영향을 설명합니다.
