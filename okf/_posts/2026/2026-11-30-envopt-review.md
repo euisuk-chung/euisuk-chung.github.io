@@ -59,6 +59,16 @@ visual_sources:
     caption: "Bleve·Tenacity의 시간·단계 수와 정확도. PDF 8쪽 Figure 4 전체 그림 영역 크롭, 번역·수치 변경 없음. CC BY 4.0."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ZbKXO7F6fts"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=ZbKXO7F6fts">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 같은 문서를 찾을 때도, 폴더를 하나씩 열어보는 사람과 잘 정리된 목록에서 위치를 바로 찾는 사람의 작업량은 다릅니다. AI 에이전트도 마찬가지입니다. 모델이 같고 일하는 절차도 같아도, 정보가 어떤 형태로 놓여 있는지에 따라 검색·도구 호출·읽기에 쓰는 비용이 달라집니다. 「EnvOpt: Automated Optimization for Agent Environments」는 이 **작업 환경의 표현 자체를 자동으로 개선하는 방법**을 제안합니다.
