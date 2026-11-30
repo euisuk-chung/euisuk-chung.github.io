@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/215) — 검토 대기 · 단독으로 풀 수 있는 과제에서 AI의 협업 행동을 분리해 측정하는 벤치마크를 살펴보며, 정보 탐색·갈등·주도성·인계의 실패와 점수의 의미를 분석합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](2026/2026-11-30-skillspector-review.md) - SkillSpector의 입력 해석부터 정적·LLM 분석, 발견 보전과 억제, 점수·검사 완전성·종료 코드까지 추적하며 설치 판단의 경계를 살펴봅니다.
