@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450" role="img" aria-labelledby="title desc">
+<title id="title">GSM8K 예제에서 실제 점수까지</title><desc id="desc">64개 시험문제와 고정 예시 네 쌍으로 구성한 요청을 모델에 보내고 마지막 숫자를 추출하여 정답과 비교하는 경로</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#526579"/></marker></defs>
+<rect width="600" height="450" rx="18" fill="#f4f7fa"/>
+<g font-family="Arial, sans-serif" fill="#23384d">
+<text x="28" y="34" font-size="23" font-weight="700">질문 하나에서 정답률까지</text>
+<rect x="28" y="52" width="544" height="70" rx="10" fill="#dfeefa" stroke="#9ebbd1"/>
+<text x="48" y="80" font-size="21" font-weight="700">입력: test의 앞 64개 문제</text><text x="48" y="105" font-size="18">question → 고정 Q/A 4쌍 + 새로운 질문</text>
+<path d="M300 123V146" stroke="#526579" stroke-width="2" marker-end="url(#a)"/>
+<rect x="28" y="151" width="544" height="70" rx="10" fill="#e5f1e5" stroke="#aac4a8"/>
+<text x="48" y="180" font-size="21" font-weight="700">GenInferencer → Responses API</text><text x="48" y="205" font-size="18">모델 답변을 예측 파일로 저장</text>
+<path d="M300 222V245" stroke="#526579" stroke-width="2" marker-end="url(#a)"/>
+<rect x="28" y="250" width="544" height="70" rx="10" fill="#fff1d8" stroke="#d3bb88"/>
+<text x="48" y="279" font-size="21" font-weight="700">후처리: 답변의 마지막 숫자 추출</text><text x="48" y="304" font-size="18">정답은 #### 뒤의 값 · 숫자 없으면 NULL</text>
+<path d="M300 321V344" stroke="#526579" stroke-width="2" marker-end="url(#a)"/>
+<rect x="28" y="349" width="544" height="70" rx="10" fill="#ebe6f7" stroke="#b9aed2"/>
+<text x="48" y="377" font-size="21" font-weight="700">Gsm8kEvaluator: 숫자 정답 비교</text><text x="48" y="402" font-size="18">accuracy = 정답 수 ÷ 평가 수 × 100</text>
+<text x="29" y="441" font-size="15">리뷰어가 코드로 확인한 흐름입니다. 측정 결과를 만든 그림이 아닙니다.</text>
+</g></svg>
