@@ -46,6 +46,16 @@ visual_sources:
     caption: "문제 미발견, 인식 후 양보, 인식 후 미완결로 협업 실패를 구분한 리뷰어 도식."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Kx-8NZ4IPBU"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Kx-8NZ4IPBU">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 혼자서는 정답을 잘 찾는 AI가 동료와 일할 때도 믿을 만할까요? 동료가 중요한 정보를 말하지 않거나, 마감에 쫓겨 검사를 빼자고 하거나, 이미 잘못된 결과를 남긴 채 일을 넘길 때는 문제가 달라집니다. 「Measuring AI Agents as Teammates with Collaborative Intelligence」는 **문제를 푸는 능력과 팀의 문제를 바로잡는 능력을 구분해 측정**합니다.
