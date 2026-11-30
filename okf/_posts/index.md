@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] EnvOpt — 모델을 바꾸기 전에 작업 환경을 정리한다면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/216) — 검토 대기 · 고정된 AI 에이전트의 작업 환경을 인덱스·변환기·보조 도구로 재구성하는 EnvOpt의 원리와 비용 절감, 전이 성능, 검증의 경계를 분석합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] SkillSpector — 스킬을 설치하기 전, 무엇을 검사했는지까지 확인하기](2026/2026-11-30-skillspector-review.md) - SkillSpector의 입력 해석부터 정적·LLM 분석, 발견 보전과 억제, 점수·검사 완전성·종료 코드까지 추적하며 설치 판단의 경계를 살펴봅니다.
