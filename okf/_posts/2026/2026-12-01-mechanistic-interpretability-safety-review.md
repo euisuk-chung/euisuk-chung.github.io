@@ -102,6 +102,16 @@ visual_sources:
     caption: "대조 표본으로 조향 벡터를 만들고 활성값에 적용하는 과정. PDF 82쪽 Figure 15 그림 영역 크롭, 번역·내용 변경 없음. CC BY 4.0."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/xtJpaNZuEWo"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=xtJpaNZuEWo">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 AI가 어려운 질문에 답하고 위험한 요청을 거절했다고 해보겠습니다. 시험에서는 합격입니다. 그런데 내부에서는 정말 위험을 알아보고 거절한 것일까요? 특정 단어를 보자 외운 답을 내놓았거나, 지금이 평가 상황이라고 판단했을 수도 있습니다. **겉으로 같은 답을 하는 모델도 그 답을 만드는 과정은 다를 수 있습니다.** 기계적 해석가능성(mechanistic interpretability, 이하 MI)은 이 내부 과정에 설명을 붙이고, 실제로 계산을 바꿔보면서 설명이 맞는지 확인하려는 연구입니다.
