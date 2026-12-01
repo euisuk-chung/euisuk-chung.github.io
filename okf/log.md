@@ -24,7 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-02 **Review**: [\[Repo Review\] Codex Security: CLI 요청이 보안 보고서가 되는 경로](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/221) — 검토 대기 · PR #221 · `4d3a356`
+* 2026-12-02 **Review**: [\[Paper Review\] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/222) — 검토 대기 · PR #222 · `495c1af`
+* 2026-12-02 **Review**: [\[Repo Review\] Codex Security: CLI 요청이 보안 보고서가 되는 경로](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/221) — 병합 완료 · PR #221 · `4d3a356`
 * 2026-12-01 **Review**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/220) — 병합 완료 · PR #220 · `5c905ec`
 * 2026-12-01 **Review**: [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/219) — 병합 완료 · PR #219 · `9163f86`
 * 2026-12-01 **Review**: [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/218) — 병합 완료 · PR #218 · `19ac1e7`
@@ -238,6 +239,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-02 **Creation**: [\[Repo Review\] Codex Security: CLI 요청이 보안 보고서가 되는 경로](_posts/2026/2026-12-02-codex-security-review.md) — `061915b`
 * 2026-12-01 **Update**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](_posts/2026/2026-11-28-skill-plus-plus-review.md) — `5014fe9`
 * 2026-12-01 **Update**: [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](_posts/2026/2026-12-01-mechanistic-interpretability-safety-review.md) — `38991eb`
 * 2026-12-01 **Creation**: [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](_posts/2026/2026-12-01-mechanistic-interpretability-safety-review.md) — `5952da5`
