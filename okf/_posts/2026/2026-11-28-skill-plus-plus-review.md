@@ -50,6 +50,16 @@ visual_sources:
     caption: "Skill++의 세 정제 과정과 수정본·원본의 저장 경로를 정리한 리뷰어 도식."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Q-ibRAhueEo"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Q-ibRAhueEo">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 에이전트에 유용한 스킬을 하나 더 설치했는데, 전에 잘하던 요청에서 엉뚱한 스킬을 고른다면 무엇부터 의심해야 할까요? 「Skill++」는 모델이 배운 내용을 잊었는지보다 **필요한 스킬을 고르는 입구가 혼잡해졌는지**를 먼저 살펴봅니다. 스킬 본문과 모델이 그대로여도 비슷한 이름과 설명을 가진 새 스킬이 들어오면 선택 결과가 달라질 수 있다는 것입니다.
