@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-01 **Review**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/220) — 검토 대기 · PR #220 · `5c905ec`
 * 2026-12-01 **Review**: [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/219) — 병합 완료 · PR #219 · `9163f86`
 * 2026-12-01 **Review**: [\[Paper Review\] AI의 내부를 이해하면 더 안전해질까요 — 기계적 해석가능성의 방법과 검증](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/218) — 병합 완료 · PR #218 · `19ac1e7`
 * 2026-12-01 **Review**: [\[Repo Review\] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/217) — 병합 완료 · PR #217 · `c41f506`

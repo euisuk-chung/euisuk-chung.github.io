@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/220) — 검토 대기 · 스킬을 계속 추가할 때 생기는 선택 간섭을 이름·설명 정제로 줄이는 Skill++를 살펴보며, 원본 기록 보존과 안정성·가소성, 선택 정확도와 실제 작업 성공의 차이를 분석합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](2026/2026-12-01-opencompass-review.md) - OpenCompass의 설정·작업 분할·추론·채점·요약 흐름을 GSM8K 데모 코드로 추적하고, 프롬프트와 후처리 및 결과 재사용이 평가 조건에 미치는 영향을 설명합니다.
