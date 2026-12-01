@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440" role="img" aria-labelledby="title desc">
+<title id="title">Codex Security: 로컬 실행과 모델 제공자의 경계</title><desc id="desc">CLI와 SDK가 run API에 모입니다. Codex 런타임이 모델 제공자와 연결되며, 로컬 호스트가 결과 계약과 보고서를 관리합니다. Cloud 게시 경로는 별도입니다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#486078"/></marker></defs>
+<rect width="600" height="440" rx="16" fill="#f7f9fc"/>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:#162b42}.title{font-size:25px;font-weight:700}.label{font-size:23px;font-weight:650}.small{font-size:19px}.arrow{fill:none;stroke:#486078;stroke-width:2.5;marker-end:url(#arrow)}</style>
+<text x="300" y="35" text-anchor="middle" class="title">CLI 요청에서 로컬 결과까지</text>
+<rect x="32" y="60" width="250" height="58" rx="12" fill="#e7f0fa" stroke="#a9bfd5" stroke-width="1.5"/>
+<rect x="318" y="60" width="250" height="58" rx="12" fill="#e7f0fa" stroke="#a9bfd5" stroke-width="1.5"/>
+<text x="157" y="97" text-anchor="middle" class="label">cs / codex-security</text>
+<text x="443" y="97" text-anchor="middle" class="label">TypeScript SDK</text>
+<path d="M157 118 V139 H300 V151" class="arrow"/>
+<path d="M443 118 V139 H300" fill="none" stroke="#486078" stroke-width="2.5"/>
+<rect x="80" y="154" width="440" height="70" rx="12" fill="#e7f0fa" stroke="#a9bfd5" stroke-width="1.5"/>
+<text x="300" y="183" text-anchor="middle" class="label">CodexSecurity.run()</text>
+<text x="300" y="210" text-anchor="middle" class="small">범위 정규화 · 스캔 등록</text>
+<path d="M185 224 V250" class="arrow"/>
+<rect x="32" y="253" width="270" height="76" rx="12" fill="#e7f0fa" stroke="#a9bfd5" stroke-width="1.5"/>
+<text x="167" y="284" text-anchor="middle" class="label">Codex 런타임</text>
+<text x="167" y="312" text-anchor="middle" class="small">프롬프트 → 이벤트</text>
+<rect x="374" y="253" width="194" height="76" rx="12" fill="#fff1dc" stroke="#dfbd81" stroke-width="1.5"/>
+<text x="471" y="285" text-anchor="middle" class="label">모델 제공자</text>
+<text x="471" y="312" text-anchor="middle" class="small">외부 추론 경계</text>
+<path d="M302 278 H371" class="arrow"/>
+<path d="M374 308 H305" class="arrow"/>
+<path d="M340 240 V337" fill="none" stroke="#b58b4b" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M167 329 V356" class="arrow"/>
+<rect x="32" y="359" width="536" height="62" rx="12" fill="#e6f3ed" stroke="#9bbfae" stroke-width="1.5"/>
+<text x="300" y="386" text-anchor="middle" class="label">로컬 호스트: 결과 계약 확인</text>
+<text x="300" y="411" text-anchor="middle" class="small">JSON · report.md · SQLite 이력</text>
+</svg>
