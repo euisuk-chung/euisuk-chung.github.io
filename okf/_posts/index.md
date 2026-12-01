@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] Codex Security: CLI 요청이 보안 보고서가 되는 경로](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/221) — 검토 대기 · Codex Security의 CLI와 TypeScript SDK에서 범위 정규화, Codex 실행, 결과 계약 검증을 거쳐 보안 보고서와 로컬 이력을 남기는 흐름을 추적합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](2026/2026-12-01-opencompass-review.md) - OpenCompass의 설정·작업 분할·추론·채점·요약 흐름을 GSM8K 데모 코드로 추적하고, 프롬프트와 후처리 및 결과 재사용이 평가 조건에 미치는 영향을 설명합니다.
