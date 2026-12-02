@@ -53,6 +53,16 @@ visual_sources:
     caption: "v1 §7.1·7.4·7.5 식 (156)·(163)–(167), PDF 53·59–61쪽의 추론과 상각 관계에 근거한 리뷰어 도식. Figure 11·15 복제·크롭·번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/H_zns-r-LIY"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=H_zns-r-LIY">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 Bo Dai와 Yilun Du의 **An Energy-Based Perspective on Machine Learning**은 에너지 기반 모델(Energy-Based Model, EBM)을 머신러닝의 여러 모델군 중 하나로 소개하는 데서 출발하여, **무엇을 표현하고, 어떻게 추론하며, 무엇을 학습하는가**라는 공통 질문으로 분야 전체를 연결하는 튜토리얼입니다. 에너지는 물리적 에너지의 측정값일 필요가 없습니다. 데이터, 예측, 행동 같은 후보 구성이 서로 얼마나 잘 맞는지를 나타내는 스칼라 함수이며, 낮은 값이 더 적합한 구성을 뜻합니다. 학습은 이 함수의 지형을 바꾸고, 추론은 그 지형에서 표본이나 해를 찾습니다. [원문 §1, PDF 3–4쪽](https://arxiv.org/html/2611.14383v1#S1)
