@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/223) — 검토 대기 · 에너지 함수·추론·학습의 세 선택으로 생성·표현·강화학습과 언어모델의 추론 시점 계산을 연결하고, 정규화와 합성의 정확성 조건을 분석합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](2026/2026-12-02-energy-based-perspective-review.md) - 에너지 함수·추론·학습의 세 선택으로 생성·표현·강화학습과 언어모델의 추론 시점 계산을 연결하고, 정규화와 합성의 정확성 조건을 분석합니다.
