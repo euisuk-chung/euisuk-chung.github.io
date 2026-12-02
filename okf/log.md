@@ -240,6 +240,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-02 **Update**: [AWS re:Invent 2026 CEO 키노트 정리 — Nitro v7부터 Amazon Ergo, AWS Greenlight까지](_posts/2026/2026-12-02-aws-reinvent-2026-ceo-keynote.md) — `caf4567`
 * 2026-12-02 **Creation**: [AWS re:Invent 2026 CEO 키노트 정리 — Nitro v7부터 Amazon Ergo, AWS Greenlight까지](_posts/2026/2026-12-02-aws-reinvent-2026-ceo-keynote.md) — `aeb6f26`
 * 2026-12-02 **Update**: [\[Paper Review\] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](_posts/2026/2026-12-02-energy-based-perspective-review.md) — `ecb1caf`
 * 2026-12-02 **Creation**: [\[Paper Review\] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](_posts/2026/2026-12-02-energy-based-perspective-review.md) — `cd3cdb1`
