@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/226) — 검토 대기 · Nuclei의 YAML 템플릿이 선별·서명 검증·실행 조율을 거쳐 HTTP 응답 판정과 결과 출력으로 이어지는 경로를 고정 커밋의 코드로 추적합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](2026/2026-12-02-energy-based-perspective-review.md) - 에너지 함수·추론·학습의 세 선택으로 생성·표현·강화학습과 언어모델의 추론 시점 계산을 연결하고, 정규화와 합성의 정확성 조건을 분석합니다.
