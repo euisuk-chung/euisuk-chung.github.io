@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="460" viewBox="0 0 720 460" role="img">
+<title>템플릿을 읽는 것과 허용하는 것</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#586b85" stroke-width="1.5"/></marker></defs>
+<rect width="720" height="460" rx="18" fill="#f4f7fb"/>
+<text x="28" y="39" font-family="sans-serif" font-size="25" font-weight="700" fill="#172b45">템플릿을 읽는 것과 허용하는 것</text>
+<path d="M328 112 L386 112" fill="none" stroke="#586b85" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M542 156 L542 187" fill="none" stroke="#586b85" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M392 236 L334 236" fill="none" stroke="#586b85" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M178 280 L178 311" fill="none" stroke="#586b85" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M328 360 L386 360" fill="none" stroke="#586b85" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="28" y="68" width="300" height="88" rx="12" fill="#e5edf9" stroke="#cad5e2"/>
+<text x="178.0" y="102" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#172b45">메타데이터 필터</text>
+<text x="178.0" y="132" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#435874">태그 · ID · 프로토콜</text>
+<rect x="392" y="68" width="300" height="88" rx="12" fill="#e5edf9" stroke="#cad5e2"/>
+<text x="542.0" y="102" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#172b45">파싱 · 서명 확인</text>
+<text x="542.0" y="132" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#435874">본문에 대한 검증 결과</text>
+<rect x="392" y="192" width="300" height="88" rx="12" fill="#fff2d9" stroke="#cad5e2"/>
+<text x="542.0" y="226" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#172b45">서명 정책</text>
+<text x="542.0" y="256" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#435874">일반 / code / JavaScript</text>
+<rect x="28" y="192" width="300" height="88" rx="12" fill="#fff2d9" stroke="#cad5e2"/>
+<text x="178.0" y="226" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#172b45">기능 허용 옵션</text>
+<text x="178.0" y="256" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#435874">code · headless · file 등</text>
+<rect x="28" y="316" width="300" height="88" rx="12" fill="#e6f3ed" stroke="#cad5e2"/>
+<text x="178.0" y="350" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#172b45">최종 로딩 집합</text>
+<text x="178.0" y="380" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#435874">필요 조건을 통과한 항목</text>
+<rect x="392" y="316" width="300" height="88" rx="12" fill="#e6f3ed" stroke="#cad5e2"/>
+<text x="542.0" y="350" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#172b45">후속 실행</text>
+<text x="542.0" y="380" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#435874">대상별 처리로 전달</text>
+<text x="28" y="431" font-family="sans-serif" font-size="19" fill="#435874">검사 실패 · 미허용 항목은 로딩 집합에서 제외</text></svg>
