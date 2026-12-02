@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-02 **Review**: [\[Paper Review\] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/223) — 검토 대기 · PR #223 · `757acb4`
 * 2026-12-02 **Review**: [\[Paper Review\] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/222) — 병합 완료 · PR #222 · `495c1af`
 * 2026-12-02 **Review**: [\[Repo Review\] Codex Security: CLI 요청이 보안 보고서가 되는 경로](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/221) — 병합 완료 · PR #221 · `4d3a356`
 * 2026-12-01 **Review**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/220) — 병합 완료 · PR #220 · `5c905ec`
