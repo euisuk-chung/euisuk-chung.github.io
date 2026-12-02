@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/227) — 검토 대기 · 현재 상황과 비슷한 기억보다 행동에 도움이 되는 기억을 고르기 위해 반사실적 기여도를 학습하고, 고정된 에이전트의 문맥을 토큰 예산 안에서 구성하는 MemCredit을 분석합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](2026/2026-12-03-nuclei-review.md) - Nuclei의 YAML 템플릿이 선별·서명 검증·실행 조율을 거쳐 HTTP 응답 판정과 결과 출력으로 이어지는 경로를 고정 커밋의 코드로 추적합니다.
+* [[Paper Review] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](2026/2026-12-03-memcredit-review.md) - 현재 상황과 비슷한 기억보다 행동에 도움이 되는 기억을 고르기 위해 반사실적 기여도를 학습하고, 고정된 에이전트의 문맥을 토큰 예산 안에서 구성하는 MemCredit을 분석합니다.
 * [[Paper Review] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](2026/2026-12-02-energy-based-perspective-review.md) - 에너지 함수·추론·학습의 세 선택으로 생성·표현·강화학습과 언어모델의 추론 시점 계산을 연결하고, 정규화와 합성의 정확성 조건을 분석합니다.
 * [[Repo Review] Codex Security: CLI 요청이 보안 보고서가 되는 경로](2026/2026-12-02-codex-security-review.md) - Codex Security의 CLI와 TypeScript SDK에서 범위 정규화, Codex 실행, 결과 계약 검증을 거쳐 보안 보고서와 로컬 이력을 남기는 흐름을 추적합니다.
 * [AWS re:Invent 2026 CEO 키노트 정리 — Nitro v7부터 Amazon Ergo, AWS Greenlight까지](2026/2026-12-02-aws-reinvent-2026-ceo-keynote.md) - Matt Garman의 AWS re:Invent 2026 CEO 키노트를 따라가며 Nitro v7, DuckDB, AWS Context, Amazon Ergo와 에이전트 운영에 필요한 권한·정책·감사를 살펴봅니다.
