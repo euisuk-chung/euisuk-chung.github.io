@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+<title id="title">검증 결과를 읽을 때의 경계</title><desc id="desc">BLA verify는 구조 조건과 점수를 계산하지만 기능 동등성과 실제 분석 비용은 별도 실험이 필요합니다.</desc>
+<rect width="480" height="320" rx="16" fill="#f8fafc"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="240" y="32" font-size="23" font-weight="700" fill="#172554">verify의 성공은 어디까지일까요?</text>
+<rect x="25" y="50" width="430" height="107" rx="12" fill="#dbeafe" stroke="#93c5fd"/>
+<text x="240" y="81" font-size="22" font-weight="700" fill="#1e3a8a">이 함수가 보고하는 것</text>
+<text x="240" y="112" font-size="20" fill="#172554">정적 조건 통과 · 점수와 누락 범위</text>
+<text x="240" y="140" font-size="20" fill="#172554">내부 모델의 토큰·비용 추정</text>
+<rect x="25" y="179" width="430" height="113" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+<text x="240" y="211" font-size="22" font-weight="700" fill="#9a3412">별도 확인이 필요한 것</text>
+<text x="240" y="243" font-size="20" fill="#7c2d12">기능 동등성 · 배포 환경의 호환성</text>
+<text x="240" y="272" font-size="20" fill="#7c2d12">실제 분석 성공률과 소모 비용</text>
+</g></svg>

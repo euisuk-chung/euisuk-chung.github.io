@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="470" viewBox="0 0 480 470" role="img" aria-labelledby="title desc">
+<title id="title">BLA 단일 파일 처리 흐름</title><desc id="desc">CLI와 MCP에서 공유 방어 엔진으로 들어와 입력 점검, 형식별 변환, 구조 검증, 결과 기록으로 이어집니다. 앱 실행 테스트는 이 흐름에 포함되지 않습니다.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#475569" stroke-width="1.8"/></marker></defs>
+<rect width="480" height="470" rx="16" fill="#f8fafc"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#172554">
+<text x="240" y="29" font-size="23" font-weight="700">하나의 파일이 결과 기록이 되기까지</text>
+<g fill="#dbeafe" stroke="#93c5fd"><rect x="27" y="45" width="195" height="50" rx="10"/><rect x="258" y="45" width="195" height="50" rx="10"/></g>
+<text x="124" y="77" font-size="21">CLI defend</text><text x="356" y="77" font-size="21">MCP bla_defend</text>
+<g stroke="#475569" fill="none" stroke-width="2" marker-end="url(#arrow)"><path d="M124 95 V112 H240 V129"/><path d="M356 95 V112 H240"/></g>
+<rect x="37" y="132" width="406" height="58" rx="10" fill="#e0e7ff" stroke="#a5b4fc"/>
+<text x="240" y="157" font-size="21">defendTarget: 공통 흐름 조율</text><text x="240" y="180" font-size="18">노출 점검 · 입력 사전 감사</text>
+<path d="M240 190 V213" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="37" y="216" width="406" height="65" rx="10" fill="#d1fae5" stroke="#6ee7b7"/>
+<text x="240" y="242" font-size="21">protectTarget: 형식별 변환</text><text x="240" y="266" font-size="18">형식 판별 → 경로·입력 검사 → 출력</text>
+<path d="M240 281 V304" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="37" y="307" width="406" height="61" rx="10" fill="#fef3c7" stroke="#fcd34d"/>
+<text x="240" y="333" font-size="21">verifyTarget: 구조 검사</text><text x="240" y="356" font-size="18">출력 재감사 · 조건 판정 · 추정값</text>
+<path d="M240 368 V391" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="37" y="394" width="406" height="48" rx="10" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="240" y="425" font-size="21">결과 보고서 + 선택적 manifest</text>
+<text x="240" y="461" font-size="17" fill="#9a3412">원본과 변환본의 실행 비교는 별도입니다.</text>
+</g></svg>
