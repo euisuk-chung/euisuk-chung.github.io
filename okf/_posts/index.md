@@ -1,13 +1,8 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/231) — 검토 대기 · 모델과 과제가 바뀐 뒤에도 하네스 최적화를 이어 가기 위해 진단·수정·예측과 실제 결과를 넘기는 SIM을 분석하고, 전이 성능과 반복 실험의 근거를 구분합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Paper Review] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](2026/2026-12-04-self-improvement-memory-review.md) - 모델과 과제가 바뀐 뒤에도 하네스 최적화를 이어 가기 위해 진단·수정·예측과 실제 결과를 넘기는 SIM을 분석하고, 전이 성능과 반복 실험의 근거를 구분합니다.
 * [[Repo Review] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](2026/2026-12-04-bla-review.md) - BLA의 CLI·MCP 요청이 형식 판별과 JavaScript 변환을 거쳐 구조 검증·보고서로 이어지는 경로를 추적하고, 검증 성공과 실제 기능 보장의 경계를 설명합니다.
 * [[Repo Review] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](2026/2026-12-03-nuclei-review.md) - Nuclei의 YAML 템플릿이 선별·서명 검증·실행 조율을 거쳐 HTTP 응답 판정과 결과 출력으로 이어지는 경로를 고정 커밋의 코드로 추적합니다.
 * [[Paper Review] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](2026/2026-12-03-memcredit-review.md) - 현재 상황과 비슷한 기억보다 행동에 도움이 되는 기억을 고르기 위해 반사실적 기여도를 학습하고, 고정된 에이전트의 문맥을 토큰 예산 안에서 구성하는 MemCredit을 분석합니다.
