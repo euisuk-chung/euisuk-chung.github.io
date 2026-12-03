@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/229) — 검토 대기 · 현재 상황과 비슷한 기억보다 행동에 도움이 되는 기억을 고르기 위해 반사실적 기여도를 학습하고, 고정된 에이전트의 문맥을 토큰 예산 안에서 구성하는 MemCredit을 분석합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](2026/2026-12-03-nuclei-review.md) - Nuclei의 YAML 템플릿이 선별·서명 검증·실행 조율을 거쳐 HTTP 응답 판정과 결과 출력으로 이어지는 경로를 고정 커밋의 코드로 추적합니다.
