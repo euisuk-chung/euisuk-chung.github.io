@@ -24,7 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-04 **Review**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/230) — 검토 대기 · PR #230 · `a491797`
+* 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/231) — 검토 대기 · PR #231 · `67de4f4`
+* 2026-12-04 **Review**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/230) — 병합 완료 · PR #230 · `a491797`
 * 2026-12-03 **Review**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/229) — 병합 완료 · PR #229 · `4160f75`
 * 2026-12-03 **Review**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/227) — 병합 완료 · PR #227 · `ac6540d`
 * 2026-12-03 **Review**: [\[Repo Review\] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/226) — 병합 완료 · PR #226 · `5aa2661`
@@ -244,6 +245,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-04 **Creation**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](_posts/2026/2026-12-04-bla-review.md) — `002fdfb`
 * 2026-12-03 **Update**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](_posts/2026/2026-12-03-memcredit-review.md) — `acba5c0`
 * 2026-12-03 **Creation**: [AWS re:Invent 2026 Data & AI 키노트 — 에이전트가 프로덕션에서 쓸 데이터를 만드는 법](_posts/2026/2026-12-03-aws-reinvent-2026-data-ai-keynote.md) — `28cf6e3`
 * 2026-12-03 **Creation**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](_posts/2026/2026-12-03-memcredit-review.md) — `869ac53`
