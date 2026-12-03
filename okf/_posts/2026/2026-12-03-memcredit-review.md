@@ -56,6 +56,16 @@ visual_sources:
     caption: "v1 §3.4의 예산·임곗값 검사, 토큰당 효용 선택, 매 삽입 후 재평가를 새로 그린 리뷰어 도식. 원본 Figure 복제·크롭·번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Hu_s9NGTmcE"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Hu_s9NGTmcE">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 웹 에이전트가 쇼핑을 하다가 같은 검색을 반복하거나, 조금 전 실패한 행동을 다시 시도한다고 생각해 보겠습니다. 이때 필요한 것은 과거 대화를 더 많이 보여 주는 일일까요, 아니면 **지금의 선택을 바꿀 기억을 골라 주는 일**일까요? **MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents**는 후자에 집중합니다. 현재 상황과 단어가 비슷한 기억과, 실제로 더 나은 행동을 하게 만드는 기억을 구분하는 연구입니다. [원문 §1](https://arxiv.org/html/2611.15600v1#S1)
