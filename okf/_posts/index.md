@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/230) — 검토 대기 · BLA의 CLI·MCP 요청이 형식 판별과 JavaScript 변환을 거쳐 구조 검증·보고서로 이어지는 경로를 추적하고, 검증 성공과 실제 기능 보장의 경계를 설명합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](2026/2026-12-03-nuclei-review.md) - Nuclei의 YAML 템플릿이 선별·서명 검증·실행 조율을 거쳐 HTTP 응답 판정과 결과 출력으로 이어지는 경로를 고정 커밋의 코드로 추적합니다.

@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-04 **Review**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/230) — 검토 대기 · PR #230 · `a491797`
 * 2026-12-03 **Review**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/229) — 병합 완료 · PR #229 · `4160f75`
 * 2026-12-03 **Review**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/227) — 병합 완료 · PR #227 · `ac6540d`
 * 2026-12-03 **Review**: [\[Repo Review\] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/226) — 병합 완료 · PR #226 · `5aa2661`
