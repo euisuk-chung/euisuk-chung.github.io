@@ -242,6 +242,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-03 **Creation**: [AWS re:Invent 2026 Data & AI 키노트 — 에이전트가 프로덕션에서 쓸 데이터를 만드는 법](_posts/2026/2026-12-03-aws-reinvent-2026-data-ai-keynote.md) — `28cf6e3`
 * 2026-12-03 **Creation**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](_posts/2026/2026-12-03-memcredit-review.md) — `869ac53`
 * 2026-12-03 **Creation**: [\[Repo Review\] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](_posts/2026/2026-12-03-nuclei-review.md) — `cfd4e83`
 * 2026-12-02 **Update**: [AWS re:Invent 2026 CEO 키노트 정리 — Nitro v7부터 Amazon Ergo, AWS Greenlight까지](_posts/2026/2026-12-02-aws-reinvent-2026-ceo-keynote.md) — `caf4567`
