@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/232) — 검토 대기 · 모델과 과제가 바뀐 뒤에도 하네스 최적화를 이어 가기 위해 진단·수정·예측과 실제 결과를 넘기는 SIM을 분석하고, 전이 성능과 반복 실험의 근거를 구분합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](2026/2026-12-04-self-improvement-memory-review.md) - 모델과 과제가 바뀐 뒤에도 하네스 최적화를 이어 가기 위해 진단·수정·예측과 실제 결과를 넘기는 SIM을 분석하고, 전이 성능과 반복 실험의 근거를 구분합니다.

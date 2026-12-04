@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/232) — 검토 대기 · PR #232 · `052478d`
 * 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/231) — 병합 완료 · PR #231 · `67de4f4`
 * 2026-12-04 **Review**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/230) — 병합 완료 · PR #230 · `a491797`
 * 2026-12-03 **Review**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/229) — 병합 완료 · PR #229 · `4160f75`
