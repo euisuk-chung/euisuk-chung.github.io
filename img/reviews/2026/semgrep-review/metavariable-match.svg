@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img">
+<title>메타변수는 코드 조각을 기억합니다</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#64748b"/></marker></defs>
+<rect width="560" height="480" rx="16" fill="#f8fafc"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="280" y="34" font-size="23" font-weight="700" fill="#0f172a">메타변수는 코드 조각을 기억합니다</text>
+<text x="280" y="61" font-size="17" fill="#475569">단순 Search 경로 · 설명용 도식</text>
+<rect x="36" y="80" width="488" height="58" rx="10" fill="#e0e7ff" stroke="#cbd5e1"/>
+<text x="280" y="104" font-size="21" font-weight="600" fill="#0f172a">패턴과 대상 코드를 구조로 읽기</text>
+<text x="280" y="127" font-size="17" fill="#334155">예: $X == $X · Python 언어 패턴</text>
+<path d="M280,139 L280,154" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="156" width="488" height="58" rx="10" fill="#dbeafe" stroke="#cbd5e1"/>
+<text x="280" y="180" font-size="21" font-weight="600" fill="#0f172a">처음 만난 $X</text>
+<text x="280" y="203" font-size="17" fill="#334155">코드 조각을 바인딩 환경에 저장</text>
+<path d="M280,215 L280,230" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="232" width="488" height="58" rx="10" fill="#dcfce7" stroke="#cbd5e1"/>
+<text x="280" y="256" font-size="21" font-weight="600" fill="#0f172a">다시 만난 $X</text>
+<text x="280" y="279" font-size="17" fill="#334155">저장된 조각과 일관성 검사 · 다르면 실패</text>
+<path d="M280,291 L280,306" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="308" width="488" height="58" rx="10" fill="#fef3c7" stroke="#cbd5e1"/>
+<text x="280" y="332" font-size="21" font-weight="600" fill="#0f172a">성공한 매칭의 위치 만들기</text>
+<text x="280" y="355" font-size="17" fill="#334155">규칙 ID · 파일 경로 · 범위 · 바인딩</text>
+<path d="M280,367 L280,382" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="36" y="384" width="488" height="58" rx="10" fill="#ede9fe" stroke="#cbd5e1"/>
+<text x="280" y="408" font-size="21" font-weight="600" fill="#0f172a">최종 Search 결과</text>
+<text x="280" y="431" font-size="17" fill="#334155">범위를 매칭으로 변환 · 중복 제거</text>
+</g></svg>
