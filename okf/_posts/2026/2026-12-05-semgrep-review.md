@@ -97,7 +97,7 @@ Python의 `run_scan()`은 먼저 입력 방식에 따라 규칙을 만듭니다.
 
 OCaml의 `Core_CLI.run()`은 `Core_scan.scan`을 호출하고 결과를 출력합니다. 파일 처리에서는 적용할 규칙을 고른 뒤 `Xtarget.resolve()`에 파싱·이름 해석 함수를 연결하고 매칭을 진행합니다. 이름 해석은 코드에 등장한 이름을 분석에 사용할 정보와 연결하는 단계입니다. 다만 이것이 언어의 모든 실행 시 동작을 재현한다는 뜻은 아닙니다. [core 실행](https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/core_cli/Core_CLI.ml#L658-L660) · [파일별 분석](https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/core_scan/Core_scan.ml#L926-L981)
 
-## 작동 원리 3: `$X`를 기억하고, 다시 나온 `$X`와 비교합니다
+## 작동 원리 3: 메타변수의 첫 등장과 재등장을 비교합니다
 
 AST는 추상 구문 트리입니다. `left == right`를 한 줄 문자열로만 보는 대신, ‘비교 연산’ 아래 ‘왼쪽 표현식’과 ‘오른쪽 표현식’이 있는 구조로 읽는 방식입니다. 검색 모드의 언어 분기는 대상 AST를 가져와 `Match_patterns.check()`에 넘깁니다. `Match_rules`에서는 Search 모드와 Taint 모드가 나뉘므로, 이 단순 패턴 검색을 데이터 흐름 추적 전체와 같은 알고리즘으로 보면 안 됩니다. [모드 분기](https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/engine/Match_rules.ml#L290-L325) · [AST 검색 진입](https://github.com/semgrep/semgrep/blob/f769b01a94fbe8cb4f71bc71a6590f37c0596b0a/src/engine/Match_search_mode.ml#L254-L300)
 
