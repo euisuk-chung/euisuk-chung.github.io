@@ -62,6 +62,16 @@ visual_sources:
     caption: "P8 목표 2·4라운드의 채택과 미해결 결과, 구현 변경 뒤 이력 보존을 새 배치로 설명한 리뷰어 도식."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/UcqAYDko2Y0"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=UcqAYDko2Y0">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 에이전트의 작업 환경을 고쳐 성능을 높였다고 해 보겠습니다. 오류가 난 명령 뒤에는 종료하지 못하게 하고, 긴 명령이 잘리지 않도록 전송 방식을 바꿨습니다. 그런데 다음 달 모델을 교체하거나 다른 종류의 업무를 맡기면 어떻게 될까요? 코드에는 수정 결과가 남지만, **왜 고쳤고 무엇을 기대했으며 실제로 무엇이 해결됐는지**는 보이지 않을 수 있습니다. 새로 최적화하는 에이전트가 그 맥락을 모르면 필요한 장치를 지우거나, 이미 실패한 접근을 반복할 수 있습니다.
