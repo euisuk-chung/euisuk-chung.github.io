@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-05 **Review**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/234) — 검토 대기 · PR #234 · `c255508`
+* 2026-12-05 **Review**: [\[Repo Review\] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/233) — 검토 대기 · PR #233 · `43aa7c8`
 * 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/232) — 병합 완료 · PR #232 · `052478d`
 * 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/231) — 병합 완료 · PR #231 · `67de4f4`
 * 2026-12-04 **Review**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/230) — 병합 완료 · PR #230 · `a491797`

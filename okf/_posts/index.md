@@ -1,5 +1,12 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/234) — 검토 대기 · CompoundingKernel이 고정 모델과 외부 아카이브로 GPU 커널을 개선하는 과정을 따라가며, 느린 중간 설계의 가치와 처리량·정확성·측정 기준의 경계를 살펴봅니다.
+* [\[Repo Review\] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/233) — 검토 대기 · Semgrep의 기본 CLI 폴백, 규칙·대상 선택, OCaml core의 AST 패턴 매칭과 결과 필터링을 추적하며 코드 검색의 원리와 검사 범위의 경계를 설명합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](2026/2026-12-04-self-improvement-memory-review.md) - 모델과 과제가 바뀐 뒤에도 하네스 최적화를 이어 가기 위해 진단·수정·예측과 실제 결과를 넘기는 SIM을 분석하고, 전이 성능과 반복 실험의 근거를 구분합니다.
