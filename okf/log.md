@@ -24,8 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-05 **Review**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/234) — 검토 대기 · PR #234 · `c255508`
-* 2026-12-05 **Review**: [\[Repo Review\] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/233) — 검토 대기 · PR #233 · `43aa7c8`
+* 2026-12-05 **Review**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/234) — 병합 완료 · PR #234 · `c255508`
+* 2026-12-05 **Review**: [\[Repo Review\] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/233) — 병합 완료 · PR #233 · `7b9006f`
 * 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/232) — 병합 완료 · PR #232 · `052478d`
 * 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/231) — 병합 완료 · PR #231 · `67de4f4`
 * 2026-12-04 **Review**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/230) — 병합 완료 · PR #230 · `a491797`
@@ -248,6 +248,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-05 **Creation**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](_posts/2026/2026-12-05-compoundingkernel-review.md) — `39a67e9`
+* 2026-12-05 **Creation**: [\[Repo Review\] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](_posts/2026/2026-12-05-semgrep-review.md) — `c6bc6ed`
 * 2026-12-04 **Update**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](_posts/2026/2026-12-04-self-improvement-memory-review.md) — `52d5deb`
 * 2026-12-04 **Creation**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](_posts/2026/2026-12-04-self-improvement-memory-review.md) — `33a5e19`
 * 2026-12-04 **Creation**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](_posts/2026/2026-12-04-bla-review.md) — `002fdfb`
