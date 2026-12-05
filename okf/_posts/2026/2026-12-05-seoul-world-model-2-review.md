@@ -52,6 +52,16 @@ visual_sources:
     caption: "생성 품질·사건 구현과 현실 물리 타당성의 평가 경계. 리뷰어 작성, v1 §4·Appendix E·H."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/uMcy4nF8wtA"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=uMcy4nF8wtA">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “서울에 비가 많이 오면 어디가 잠길까요?”라는 질문을 영상으로 보여 주려면, 물을 그리는 능력만으로는 부족합니다. 어느 지역인지 찾고, 지형과 건물을 살피고, 물이 어디까지 차는 상황을 가정할지 정해야 합니다. 그 장면을 도로에서 볼지 하늘에서 내려다볼지도 골라야 합니다. **Seoul World Model 2(SWM2)**는 이 준비를 에이전트에게 맡기고, 실제 도시 자료를 조건으로 가상 시나리오의 영상을 만드는 연구입니다.
