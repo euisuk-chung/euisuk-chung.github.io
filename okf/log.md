@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-06 **Review**: [\[Repo Review\] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/239) — 병합 완료 · PR #239 · `139f668`
+* 2026-12-06 **Review**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/238) — 병합 완료 · PR #238 · `970fe2c`
 * 2026-12-05 **Review**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/237) — 병합 완료 · PR #237 · `2c10af3`
 * 2026-12-05 **Review**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/236) — 병합 완료 · PR #236 · `1c6a7d0`
 * 2026-12-05 **Review**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/235) — 병합 완료 · PR #235 · `d13ae77`
@@ -251,6 +253,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-06 **Creation**: [\[Repo Review\] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](_posts/2026/2026-12-06-trufflehog-review.md) — `eb31049`
+* 2026-12-06 **Creation**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](_posts/2026/2026-12-06-wikitrace-review.md) — `81bba60`
 * 2026-12-05 **Update**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](_posts/2026/2026-12-05-seoul-world-model-2-review.md) — `c9a732b`
 * 2026-12-05 **Update**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](_posts/2026/2026-12-05-compoundingkernel-review.md) — `dbf8b24`
 * 2026-12-05 **Creation**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](_posts/2026/2026-12-05-seoul-world-model-2-review.md) — `f3c2e8b`

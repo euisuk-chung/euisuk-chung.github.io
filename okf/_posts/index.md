@@ -2,6 +2,8 @@
 
 ## 2026
 
+* [[Paper Review] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](2026/2026-12-06-wikitrace-review.md) - WikiTrace가 교훈을 원본 실행과 연결해 기억의 오적용을 줄이는 과정을 따라가며, 5개 벤치마크의 성능·Gain·Regression과 근거 탐색의 해석 범위를 살펴봅니다.
+* [[Repo Review] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](2026/2026-12-06-trufflehog-review.md) - Git 이력에서 읽은 데이터가 디코딩·키워드 선별·탐지·선택적 검증·출력을 거치는 경로를 따라가며, 비밀 키 발견 결과의 의미와 경계를 설명합니다.
 * [[Paper Review] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](2026/2026-12-05-seoul-world-model-2-review.md) - Seoul World Model 2의 도시 근거 검색, 시뮬레이션 초안과 다중 고도 영상 생성을 따라가며 사건 구현·배경 보존과 실제 물리 예측의 검증 경계를 살펴봅니다.
 * [[Repo Review] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](2026/2026-12-05-semgrep-review.md) - Semgrep의 기본 CLI 폴백, 규칙·대상 선택, OCaml core의 AST 패턴 매칭과 결과 필터링을 추적하며 코드 검색의 원리와 검사 범위의 경계를 설명합니다.
 * [[Paper Review] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](2026/2026-12-05-compoundingkernel-review.md) - CompoundingKernel이 고정 모델과 외부 아카이브로 GPU 커널을 개선하는 과정을 따라가며, 느린 중간 설계의 가치와 처리량·정확성·측정 기준의 경계를 살펴봅니다.
