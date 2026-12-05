@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-05 **Review**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/235) — 검토 대기 · PR #235 · `d13ae77`
 * 2026-12-05 **Review**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/234) — 병합 완료 · PR #234 · `c255508`
 * 2026-12-05 **Review**: [\[Repo Review\] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/233) — 병합 완료 · PR #233 · `7b9006f`
 * 2026-12-04 **Review**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/232) — 병합 완료 · PR #232 · `052478d`

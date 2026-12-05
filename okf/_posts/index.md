@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/235) — 검토 대기 · Seoul World Model 2의 도시 근거 검색, 시뮬레이션 초안과 다중 고도 영상 생성을 따라가며 사건 구현·배경 보존과 실제 물리 예측의 검증 경계를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](2026/2026-12-05-semgrep-review.md) - Semgrep의 기본 CLI 폴백, 규칙·대상 선택, OCaml core의 AST 패턴 매칭과 결과 필터링을 추적하며 코드 검색의 원리와 검사 범위의 경계를 설명합니다.
