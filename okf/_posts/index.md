@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/236) — 검토 대기 · CompoundingKernel이 고정 모델과 외부 아카이브로 GPU 커널을 개선하는 과정을 따라가며, 느린 중간 설계의 가치와 처리량·정확성·측정 기준의 경계를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](2026/2026-12-05-seoul-world-model-2-review.md) - Seoul World Model 2의 도시 근거 검색, 시뮬레이션 초안과 다중 고도 영상 생성을 따라가며 사건 구현·배경 보존과 실제 물리 예측의 검증 경계를 살펴봅니다.
