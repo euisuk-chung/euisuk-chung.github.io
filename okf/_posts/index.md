@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/237) — 검토 대기 · Seoul World Model 2의 도시 근거 검색, 시뮬레이션 초안과 다중 고도 영상 생성을 따라가며 사건 구현·배경 보존과 실제 물리 예측의 검증 경계를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](2026/2026-12-05-seoul-world-model-2-review.md) - Seoul World Model 2의 도시 근거 검색, 시뮬레이션 초안과 다중 고도 영상 생성을 따라가며 사건 구현·배경 보존과 실제 물리 예측의 검증 경계를 살펴봅니다.
