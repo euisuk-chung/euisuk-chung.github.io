@@ -54,6 +54,16 @@ visual_sources:
     caption: "Quant/030의 느린 설계 수정과 접목. 리뷰어 작성, v1 §7·Table G1, 14–15·34–35쪽."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/QNrh7jJeSVY"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=QNrh7jJeSVY">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 GPU 커널을 고치는 에이전트에게 “더 빠르게 만들어 보라”고 시키면, 빨라진 코드만 남기고 나머지는 버리기 쉽습니다. 그런데 지금은 느린 새 설계가 다음 개선의 발판이라면 어떨까요? CompoundingKernel은 **이전에 시험한 올바른 커널과 측정 결과를 남겨, 다음 시도가 그 위에서 출발하도록 만드는 탐색 시스템**입니다. 모델의 가중치를 학습시키기보다, 고정된 모델이 설계·컴파일·검증·측정을 반복하는 환경을 만듭니다.
