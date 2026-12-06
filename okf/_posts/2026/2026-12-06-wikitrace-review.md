@@ -44,6 +44,16 @@ visual_sources:
     caption: "8개 묶음 평균 Gain·Regression과 95% 구간. 원문 그림 영역 크롭, 축·범례 유지. CC BY 4.0."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ul2SJaREudk"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=ul2SJaREudk">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 에이전트가 예전에 성공한 방법을 기억하면 다음 일도 더 잘할 것 같습니다. 그런데 성공한 실행을 보고 “이 행동 덕분에 성공했다”고 적는 순간, 관찰과 해석 사이에 틈이 생깁니다. 실제로는 물건을 집어야 끝나는 과제였는데 “조명을 켜기만 하면 된다”고 기억할 수도 있습니다. 요약만 받은 다음 에이전트는 그 설명이 어디서 나왔는지 확인하기 어렵습니다.
