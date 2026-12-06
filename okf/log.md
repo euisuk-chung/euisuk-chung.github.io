@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-06 **Review**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/240) — 검토 대기 · PR #240 · `9a4b4a9`
 * 2026-12-06 **Review**: [\[Repo Review\] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/239) — 병합 완료 · PR #239 · `139f668`
 * 2026-12-06 **Review**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/238) — 병합 완료 · PR #238 · `970fe2c`
 * 2026-12-05 **Review**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/237) — 병합 완료 · PR #237 · `2c10af3`
