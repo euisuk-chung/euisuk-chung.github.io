@@ -3,6 +3,7 @@
 ## 2026
 
 * [[Repo Review] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](2026/2026-12-07-strix-review.md) - Strix의 CLI 입력이 SDK 에이전트와 Docker 실행 환경을 거쳐 근거가 담긴 보고서로 저장되는 흐름과 각 검증의 경계를 추적합니다.
+* [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](2026/2026-12-07-langchain-personal-agent-hackathon.md) - 랭체인코리아 해커톤의 최소 구현 범위, 심사와 제출 요건, 타이리의 알림 판단 구조를 사전설명회 장면과 함께 정리합니다.
 * [기업 AI는 기대를 넘었는데, 왜 투자수익률 공개는 부담스러울까? Dataiku 2026 보고서 분석](2026/2026-12-07-dataiku-enterprise-ai-success-2026.md) - Dataiku와 The Harris Poll이 AI 의사결정자 3,151명에게 물은 투자 성과와 에이전트 운영 실태를 여섯 산업 및 한국 응답과 함께 살펴봅니다.
 * [[Paper Review] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](2026/2026-12-07-benchmark-factory-review.md) - Benchmark Factory의 벤치마크 생성·수정 과정을 따라가며, 모델 순서와 난도 앵커가 보장하는 범위와 인간 감사·별도 검증이 필요한 지점을 살펴봅니다.
 * [[Paper Review] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](2026/2026-12-06-wikitrace-review.md) - WikiTrace가 교훈을 원본 실행과 연결해 기억의 오적용을 줄이는 과정을 따라가며, 5개 벤치마크의 성능·Gain·Regression과 근거 탐색의 해석 범위를 살펴봅니다.
