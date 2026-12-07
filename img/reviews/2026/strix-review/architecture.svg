@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="440" viewBox="0 0 560 440" role="img" aria-labelledby="title desc">
+<title id="title">Strix 입력, 결정, 실행과 기록</title><desc id="desc">CLI가 runner에 설정을 전달하고 runner가 에이전트를 구성한다. 에이전트는 sandbox 도구를 호출하고 결과를 다시 읽으며 보고서 도구로 발견 내용을 저장한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#51637a"/></marker></defs>
+<rect width="560" height="440" rx="16" fill="#f6f8fc"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#152e4a">
+<text x="280" y="31" font-size="22" font-weight="700">입력 → 결정 → 실행·기록</text>
+<rect x="100" y="48" width="360" height="60" rx="10" fill="#e2ecfa" stroke="#819dbd"/>
+<text x="280" y="73" font-size="20" font-weight="700">CLI · scan_config</text><text x="280" y="96" font-size="17">대상 · 지시 · 모드 · 소스</text>
+<rect x="100" y="135" width="360" height="60" rx="10" fill="#e2ecfa" stroke="#819dbd"/>
+<text x="280" y="160" font-size="20" font-weight="700">runner · factory</text><text x="280" y="183" font-size="17">모델 · 세션 · 도구 조립</text>
+<rect x="100" y="222" width="360" height="65" rx="10" fill="#dcefe8" stroke="#6a9987"/>
+<text x="280" y="248" font-size="20" font-weight="700">SandboxAgent · coordinator</text><text x="280" y="273" font-size="17">루트 / 하위 작업 · 실행 상태</text>
+<rect x="20" y="336" width="245" height="76" rx="10" fill="#fbeed9" stroke="#bd9c66"/>
+<text x="142" y="362" font-size="20" font-weight="700">Sandbox 실행 도구</text><text x="142" y="387" font-size="17">파일 · 셸 · 네트워크 작업</text>
+<rect x="295" y="336" width="245" height="76" rx="10" fill="#e9e3f4" stroke="#9b85b8"/>
+<text x="417" y="362" font-size="20" font-weight="700">보고서 도구 · 상태</text><text x="417" y="387" font-size="17">검사 → MD · JSON · CSV</text>
+<text x="85" y="321" font-size="16">호출 ↔ 결과</text><text x="475" y="321" font-size="16">발견 제출</text>
+</g>
+<g fill="none" stroke="#51637a" stroke-width="2.2" marker-end="url(#arrow)"><path d="M280 108V132"/><path d="M280 195V219"/><path d="M190 287L148 333" marker-start="url(#arrow)"/><path d="M370 287L414 333"/></g>
+</svg>
