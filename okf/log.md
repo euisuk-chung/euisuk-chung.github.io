@@ -256,6 +256,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-07 **Update**: [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](_posts/2026/2026-12-07-langchain-personal-agent-hackathon.md) — `d0d826a`
 * 2026-12-07 **Creation**: [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](_posts/2026/2026-12-07-langchain-personal-agent-hackathon.md) — `67aa525`
 * 2026-12-07 **Creation**: [기업 AI는 기대를 넘었는데, 왜 투자수익률 공개는 부담스러울까? Dataiku 2026 보고서 분석](_posts/2026/2026-12-07-dataiku-enterprise-ai-success-2026.md) — `96b6ee9`
 * 2026-12-07 **Creation**: [\[Repo Review\] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](_posts/2026/2026-12-07-strix-review.md) — `59f38b6`
