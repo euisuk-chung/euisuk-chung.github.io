@@ -81,7 +81,7 @@ OCR 출력은 이미지의 글자와 구조에 강하게 제약되므로 열린 
 
 GravityOCR의 해결책은 **예측과 확정의 역할 분리**입니다. pretrained GLM-OCR를 AR와 block diffusion 목적함수로 공동 학습하고, diffusion이 제안한 블록에서 AR 예측과 연속으로 일치하는 가장 긴 접두부만 채택합니다. 초안 오류는 채택 길이를 줄일 수 있지만, exact arithmetic의 greedy decoding에서는 동일 checkpoint의 AR 출력을 바꾸지 않습니다. 실제 bf16 계산에서의 일치율은 별도의 실험 결과로 다룹니다.
 
-또 하나의 기여는 AR 경로에서 GRPO를 적용한다는 점입니다. 확산 과정 전체의 확률을 추정하는 문제를 풀기보다, 최종 출력의 기준인 AR 경로의 정확한 확률 분해를 이용합니다. 공유 파라미터를 업데이트하므로 drafter도 함께 바뀌며, 실험에서는 OmniDocBench Overall이 94.92에서 95.16으로 개선되면서 TPF가 9.61에서 9.68로 유지됩니다. 리뷰어 관점에서 이는 모델 전체를 완전히 새로운 생성 방식으로 바꾸지 않고, 병렬 제안·인과적 검증·기존 강화학습을 결합하는 설계 사례입니다. [원문 §1, §3, §4.5](https://arxiv.org/html/2609.26638v1)
+또 하나의 기여는 AR 경로에서 GRPO를 적용한다는 점입니다. 확산 과정 전체의 확률을 추정하는 문제를 풀기보다, 최종 출력의 기준인 AR 경로의 정확한 확률 분해를 이용합니다. 공유 파라미터를 업데이트하므로 drafter도 함께 바뀌며, 실험에서는 OmniDocBench Overall이 94.92에서 95.16으로 개선되면서 TPF가 9.61에서 9.68로 유지됩니다. 리뷰어 관점에서 이는 모델 전체를 완전히 새로운 생성 방식으로 바꾸지 않고, 병렬 제안·인과적 검증·기존 강화학습을 결합하는 설계 사례입니다. (출처: [원문 §1, §3, §4.5](https://arxiv.org/html/2609.26638v1))
 
 ## 기술적 세부사항
 
@@ -109,7 +109,7 @@ GravityOCR의 해결책은 **예측과 확정의 역할 분리**입니다. pretr
 
 이 문제에서 공유 AR–diffusion 모델로 논리가 이어집니다. diffusion은 제안하고 AR는 연속 일치 구간만 확정합니다. 두 경로가 vision encoder·decoder·LM head를 공유하므로 별도 drafter를 운영할 필요가 없습니다. 마지막으로 저자는 OCR reward를 AR 경로에 적용하는 GRPO와 SGLang 구현을 기여로 묶습니다.
 
-**챕터의 핵심 기여:** 병렬 예측의 확신도와 완성된 출력의 정합성을 구별하고, 검증을 도입할 이유를 구체적 OCR 오류로 설명합니다. **다음 챕터로의 연결:** 이를 수학적으로 기술하기 위해 AR likelihood, block diffusion, speculative decoding의 기본 개념을 정의합니다. [§1, PDF 1–3쪽](https://arxiv.org/pdf/2609.26638v1#page=1)
+**챕터의 핵심 기여:** 병렬 예측의 확신도와 완성된 출력의 정합성을 구별하고, 검증을 도입할 이유를 구체적 OCR 오류로 설명합니다. **다음 챕터로의 연결:** 이를 수학적으로 기술하기 위해 AR likelihood, block diffusion, speculative decoding의 기본 개념을 정의합니다. (출처: [§1, PDF 1–3쪽](https://arxiv.org/pdf/2609.26638v1#page=1))
 
 ### 📖 **Chapter 2: Preliminaries**
 
@@ -144,7 +144,7 @@ $`b`$는 블록 번호, $`t`$는 noise level, $`\mathcal M_t^{(b)}`$는 마스�
 
 **Speculative Decoding.** drafter가 미래 토큰들을 제안하고 AR 모델이 한 번에 평가합니다. greedy 방식에서는 AR top-1과 연속으로 일치한 토큰만 채택합니다. 원문은 stochastic 방식의 표준 acceptance–rejection도 소개하지만, 이 연구의 출력 동등성 논의는 top-1 검증을 기준으로 합니다.
 
-**챕터의 핵심 기여:** 병렬 복원과 인과적 검증을 함께 설명할 공통 표기를 제공합니다. **다음 챕터로의 연결:** 두 목적함수와 attention 패턴을 한 모델에서 어떻게 구현하는지로 넘어갑니다. [§2, PDF 3–4쪽](https://arxiv.org/pdf/2609.26638v1#page=3)
+**챕터의 핵심 기여:** 병렬 복원과 인과적 검증을 함께 설명할 공통 표기를 제공합니다. **다음 챕터로의 연결:** 두 목적함수와 attention 패턴을 한 모델에서 어떻게 구현하는지로 넘어갑니다. (출처: [§2, PDF 3–4쪽](https://arxiv.org/pdf/2609.26638v1#page=3))
 
 ### 📖 **Chapter 3: Method**
 
@@ -193,7 +193,7 @@ $`a_0`$와 마지막 $`a_{A+1}`$는 검증된 AR 예측이며, 가운데 $`A`$�
 
 여러 denoising trajectory를 갖는 diffusion에서 sequence likelihood를 구하려면 trajectory를 고려해야 합니다. GravityOCR에서는 최종 출력의 기준이 AR verifier이므로 AR factorization을 그대로 사용해 GRPO를 적용합니다. 같은 입력에 대한 출력 집단의 상대적 reward로 advantage를 계산하고 causal token log-probability로 모델 전체를 업데이트합니다. **diffusion-specific RL loss는 없으며**, drafter는 공유 파라미터를 통해 간접적으로 바뀝니다. 따라서 drafter–verifier 일치가 유지되는지는 후속 실험에서 확인해야 합니다.
 
-**챕터의 핵심 기여:** 공유 학습으로 두 모드를 만들고, 검증을 통해 출력 확정과 cache 정합성을 유지하며, AR likelihood를 이용해 OCR reward를 학습하는 닫힌 절차를 제시합니다. **다음 챕터로의 연결:** 이 조합의 인식 품질·실제 속도·각 구성 요소의 역할을 실험합니다. [§3, PDF 4–7쪽](https://arxiv.org/pdf/2609.26638v1#page=4)
+**챕터의 핵심 기여:** 공유 학습으로 두 모드를 만들고, 검증을 통해 출력 확정과 cache 정합성을 유지하며, AR likelihood를 이용해 OCR reward를 학습하는 닫힌 절차를 제시합니다. **다음 챕터로의 연결:** 이 조합의 인식 품질·실제 속도·각 구성 요소의 역할을 실험합니다. (출처: [§3, PDF 4–7쪽](https://arxiv.org/pdf/2609.26638v1#page=4))
 
 ### 📖 **Chapter 4: Experiments**
 
@@ -240,7 +240,7 @@ full-page 자료의 영역은 추론과 같은 detector로 자르고, 표·수�
 
 self-spec의 0.730/0.554는 같은 checkpoint AR 대비 약 1.32배입니다. base AR와 비교한 비율은 약 1.28배로 다릅니다. MTP는 TPF가 1보다 높아도 실제 페이지 처리에서는 base AR보다 느립니다. 저자는 이를 통해 forward 수 절감이 wall-clock 개선으로 자동 변환되지는 않음을 보여줍니다.
 
-**Table and Formula Recognition.** PubTabNet에서는 base 대비 TEDS 0.803→0.871, 구조만의 점수 0.858→0.916으로 개선됩니다. UniMER CDM은 0.963→0.962로 거의 유지됩니다. 따라서 OmniDocBench에서 약간의 손실이 있다는 사실과 별도 표 benchmark의 개선을 함께 읽어야 합니다. [Table 1–2, PDF 9–10쪽](https://arxiv.org/pdf/2609.26638v1#page=9)
+**Table and Formula Recognition.** PubTabNet에서는 base 대비 TEDS 0.803→0.871, 구조만의 점수 0.858→0.916으로 개선됩니다. UniMER CDM은 0.963→0.962로 거의 유지됩니다. 따라서 OmniDocBench에서 약간의 손실이 있다는 사실과 별도 표 benchmark의 개선을 함께 읽어야 합니다. (출처: [Table 1–2, PDF 9–10쪽](https://arxiv.org/pdf/2609.26638v1#page=9))
 
 #### 4.3 Decoding Efficiency
 
@@ -257,7 +257,7 @@ self-spec의 0.730/0.554는 같은 checkpoint AR 대비 약 1.32배입니다. ba
 
 **Throughput Scaling with Batch Size.** Figure 6은 RL 전 checkpoint, layout-detected crop, 다른 요청 스케줄로 측정합니다. batch 1에서 1.85배였던 이득은 batch 64에서 AR 1,642 tok/s, self-spec 1,857 tok/s로 1.13배까지 줄어듭니다. 이 1.85배가 최종 checkpoint의 Table 3 값 1.74배와 다른 것은 조건이 다르기 때문입니다. 동시 요청이 많으면 AR도 GPU를 더 잘 활용한다는 것이 저자의 해석입니다.
 
-**Decoding Efficiency by Output Type.** text 7,019개는 평균 73 token, accepted draft 15.0, TPF 8.5, 가속 1.54배입니다. formula 1,660개는 95 token, 18.9, 10.5, 1.82배이며, table 243개는 872 token, 25.0, 13.5, 3.36배입니다. 저자는 표의 구조적 제약과 긴 출력이 높은 acceptance 및 낮은 고정비 비중에 연결될 수 있다고 해석합니다. [§4.3, Table 3–4](https://arxiv.org/pdf/2609.26638v1#page=10)
+**Decoding Efficiency by Output Type.** text 7,019개는 평균 73 token, accepted draft 15.0, TPF 8.5, 가속 1.54배입니다. formula 1,660개는 95 token, 18.9, 10.5, 1.82배이며, table 243개는 872 token, 25.0, 13.5, 3.36배입니다. 저자는 표의 구조적 제약과 긴 출력이 높은 acceptance 및 낮은 고정비 비중에 연결될 수 있다고 해석합니다. (출처: [§4.3, Table 3–4](https://arxiv.org/pdf/2609.26638v1#page=10))
 
 #### 4.4 Effect of the AR Loss
 
@@ -267,7 +267,7 @@ Table 5는 최종 40k+GRPO가 아니라 **10k 학습 checkpoint끼리의 ablatio
 
 self-speculation의 Overall은 94.92→95.16, TPF는 9.61→9.68입니다. 이는 RL 후 품질 향상과 drafter 효율 유지가 동시에 관찰되었다는 결과입니다. direct diffusion은 threshold 0.7에서 −0.11점, 0.9에서 −0.01점, 0.95에서 +2.91점, 0.99에서 +0.34점으로, 모든 설정에서 동일하게 개선된 것은 아닙니다. 특히 0.95의 큰 변화는 부록 D에서 수식 실패 사례의 감소로 분석합니다.
 
-**챕터의 핵심 기여:** 같은 checkpoint 비교와 다른 모델 비교, 품질과 속도, AR loss와 GRPO 효과를 분리해 보고합니다. **다음 챕터로의 연결:** 이 설계가 기존 문서 모델과 hybrid 생성 연구의 어느 위치에 있는지 정리합니다. [§4.4–4.5, PDF 13쪽](https://arxiv.org/pdf/2609.26638v1#page=13)
+**챕터의 핵심 기여:** 같은 checkpoint 비교와 다른 모델 비교, 품질과 속도, AR loss와 GRPO 효과를 분리해 보고합니다. **다음 챕터로의 연결:** 이 설계가 기존 문서 모델과 hybrid 생성 연구의 어느 위치에 있는지 정리합니다. (출처: [§4.4–4.5, PDF 13쪽](https://arxiv.org/pdf/2609.26638v1#page=13))
 
 ### 📖 **Chapter 5: Related Work**
 
@@ -281,13 +281,13 @@ self-speculation의 Overall은 94.92→95.16, TPF는 9.61→9.68입니다. 이�
 
 **Reinforcement Learning for Diffusion Language Models.** trajectory likelihood를 근사하거나 step-level gradient를 구하는 연구와 달리 이 논문은 남아 있는 causal factorization을 사용합니다. 저자의 표현대로 확산 RL의 확률 추정 문제를 해결한 것이 아니라 해당 문제를 피하는 구성입니다.
 
-**챕터의 핵심 기여:** 새 요소를 독립적인 생성 패러다임보다 OCR에 맞춘 공유 모델·검증·RL의 결합으로 위치시킵니다. **다음 챕터로의 연결:** 이 범위에서 결론을 제시합니다. [§5, PDF 13–15쪽](https://arxiv.org/pdf/2609.26638v1#page=13)
+**챕터의 핵심 기여:** 새 요소를 독립적인 생성 패러다임보다 OCR에 맞춘 공유 모델·검증·RL의 결합으로 위치시킵니다. **다음 챕터로의 연결:** 이 범위에서 결론을 제시합니다. (출처: [§5, PDF 13–15쪽](https://arxiv.org/pdf/2609.26638v1#page=13))
 
 ### 📖 **Chapter 6: Conclusion**
 
 **챕터의 위치와 역할:** 공동 학습으로 만든 diffusion drafter와 AR verifier가 별도 모델 없이 OCR를 가속한다는 주장을 회수합니다. 저자는 AR-path GRPO의 94.92→95.16 개선, base 95.48에 가까운 품질, SGLang의 region decode-only 3.94배와 page end-to-end 1.32배를 다시 제시합니다.
 
-**챕터의 핵심 기여:** 품질을 대체로 유지하며 공유 파라미터로 병렬 제안과 검증을 수행할 수 있다는 결론입니다. 별도 미래 연구 목록은 제시하지 않습니다. **다음 내용으로의 연결:** References 뒤의 부록이 학습 설정·동등성·측정 범위·보상과 정성 사례를 구체화합니다. [§6, PDF 15쪽](https://arxiv.org/pdf/2609.26638v1#page=15)
+**챕터의 핵심 기여:** 품질을 대체로 유지하며 공유 파라미터로 병렬 제안과 검증을 수행할 수 있다는 결론입니다. 별도 미래 연구 목록은 제시하지 않습니다. **다음 내용으로의 연결:** References 뒤의 부록이 학습 설정·동등성·측정 범위·보상과 정성 사례를 구체화합니다. (출처: [§6, PDF 15쪽](https://arxiv.org/pdf/2609.26638v1#page=15))
 
 ### 📖 **Chapter References: References**
 
@@ -303,7 +303,7 @@ Table 7의 설정은 H100 16대·2개 node, 40,000 step, warmup 500 이후 선�
 
 **EOS block fill.** 정답 응답 끝에 정확히 $`B`$개의 EOS를 추가해 block 정렬이 길이 정보를 노출하지 않도록 합니다. diffusion은 EOS 모두에 supervision을 주지만 AR는 첫 EOS만 학습합니다. 저자는 이 제한이 없으면 AR가 EOS를 과도하게 예측하여 Overall이 4점 넘게 떨어진다고 보고합니다.
 
-**핵심 기여와 연결:** mask token 하나의 추가라는 작은 구조 변경에도, stream accounting과 EOS supervision이 중요함을 보여줍니다. 다음 부록은 inference cache와 출력 동등성을 다룹니다. [Appendix A, PDF 20쪽](https://arxiv.org/pdf/2609.26638v1#page=20)
+**핵심 기여와 연결:** mask token 하나의 추가라는 작은 구조 변경에도, stream accounting과 EOS supervision이 중요함을 보여줍니다. 다음 부록은 inference cache와 출력 동등성을 다룹니다. (출처: [Appendix A, PDF 20쪽](https://arxiv.org/pdf/2609.26638v1#page=20))
 
 ### 📖 **Chapter B: Decoding Details and Equality Testing**
 
@@ -319,7 +319,7 @@ Table 7의 설정은 H100 16대·2개 node, 40,000 step, warmup 500 이후 선�
 
 실측은 final GRPO checkpoint, SGLang, block 32, greedy, repetition penalty 1.0, output cap 없음, 영어 crop 8,922개입니다. 문자열이 완전히 같은 crop은 **96.6%**였습니다. 첫 분기 위치의 top-two logit margin 중앙값은 0.14 nats이고, 저자는 AR와 verify의 서로 다른 bf16 attention kernel에서 거의 같은 점수의 argmax가 뒤집히는 현상과 일관된 결과라고 설명합니다. 305개 첫 분기를 fp32로 다시 평가하면 AR token과 일치한 경우 228개, self-spec token과 일치한 경우 77개였으며 65개 위치의 margin은 0.05 nats보다 작았습니다. 이 검사로 bf16 출력이 항상 동일하다고 주장할 수는 없습니다.
 
-**핵심 기여와 연결:** 이론적 동등성, cache 정합성, 실제 문자열 일치율을 구분합니다. 다음 부록은 속도 측정에서 무엇을 포함하고 제외했는지 정의합니다. [Appendix B, PDF 20–21쪽](https://arxiv.org/pdf/2609.26638v1#page=20)
+**핵심 기여와 연결:** 이론적 동등성, cache 정합성, 실제 문자열 일치율을 구분합니다. 다음 부록은 속도 측정에서 무엇을 포함하고 제외했는지 정의합니다. (출처: [Appendix B, PDF 20–21쪽](https://arxiv.org/pdf/2609.26638v1#page=20))
 
 ### 📖 **Chapter C: Speed-Measurement Protocol and Profiles**
 
@@ -333,7 +333,7 @@ Table 3은 정답 annotation 경계 crop 8,922개를 하나씩 직접 입력하�
 
 **Forward-count accounting.** MTP·DFlash는 보조 drafter 계산을 TPF에서 빼고 base verification만 셉니다. GravityOCR는 두 full-model forward를 모두 셉니다. 직접 diffusion은 토큰을 확정한 forward만 세고 prefill·완성 블록 cache-write를 뺍니다. 같은 TPF 축의 그림도 이 accounting 차이를 함께 읽어야 합니다.
 
-**핵심 기여와 연결:** 속도는 decode·request·page 중 어느 경계를 측정했는지, backend와 concurrency가 무엇인지에 의존함을 명시합니다. 다음 부록은 길이와 draft schedule 등 변수를 더 세분합니다. [Appendix C, PDF 22쪽](https://arxiv.org/pdf/2609.26638v1#page=22)
+**핵심 기여와 연결:** 속도는 decode·request·page 중 어느 경계를 측정했는지, backend와 concurrency가 무엇인지에 의존함을 명시합니다. 다음 부록은 길이와 draft schedule 등 변수를 더 세분합니다. (출처: [Appendix C, PDF 22쪽](https://arxiv.org/pdf/2609.26638v1#page=22))
 
 ### 📖 **Chapter D: Additional Results**
 
@@ -349,7 +349,7 @@ Table 3은 정답 annotation 경계 crop 8,922개를 하나씩 직접 입력하�
 
 **The threshold 0.95 Gap After GRPO.** direct diffusion에서 +2.91점 개선이 유독 컸던 이유를 원문은 formula 결과로 추적합니다. 수식 2,352개 중 CDM 0인 출력이 GRPO 전 116개에서 이후 37개로 감소했습니다. 이 조건의 실패 감소가 pre-GRPO threshold 곡선의 비단조성에도 연결됩니다.
 
-**핵심 기여와 연결:** 평균 속도의 구성과 구체적인 실패 변화를 보여줍니다. 다음 부록은 이 RL 업데이트를 만든 reward와 sampling을 명시합니다. [Appendix D, PDF 22–24쪽](https://arxiv.org/pdf/2609.26638v1#page=22)
+**핵심 기여와 연결:** 평균 속도의 구성과 구체적인 실패 변화를 보여줍니다. 다음 부록은 이 RL 업데이트를 만든 reward와 sampling을 명시합니다. (출처: [Appendix D, PDF 22–24쪽](https://arxiv.org/pdf/2609.26638v1#page=22))
 
 ### 📖 **Chapter E: RL Details**
 
@@ -391,7 +391,7 @@ $`\rho_8`$은 distinct 8-gram 비율이며 공백 구분 token이 16개 이상�
 
 **Prompt pool.** 7,723개 crop 중 table 92%, text 6%, formula 2%입니다. table·formula의 정답은 원래 annotation이고 text는 teacher 전사입니다. benchmark 이미지는 없으며 PubTabNet은 train split만 사용합니다. prompt당 사전 rollout 8개로 reward variance가 0인 항목을 제거하고, 어렵고 긴 표 쪽으로 채굴했습니다. reference 길이 중앙값은 약 1,900자입니다. 따라서 이 RL 결과를 균등한 세 과제 데이터로 얻은 결과라고 설명하면 안 됩니다.
 
-**핵심 기여와 연결:** token likelihood 이후에 무엇을 개선하도록 학습했는지 구체화합니다. 마지막 부록은 실제 출력에서 초안의 채택과 거부가 어떻게 나타나는지 보여줍니다. [Appendix E, PDF 24–25쪽](https://arxiv.org/pdf/2609.26638v1#page=24)
+**핵심 기여와 연결:** token likelihood 이후에 무엇을 개선하도록 학습했는지 구체화합니다. 마지막 부록은 실제 출력에서 초안의 채택과 거부가 어떻게 나타나는지 보여줍니다. (출처: [Appendix E, PDF 24–25쪽](https://arxiv.org/pdf/2609.26638v1#page=24))
 
 ### 📖 **Chapter F: Qualitative Examples**
 
@@ -399,7 +399,7 @@ $`\rho_8`$은 distinct 8-gram 비율이며 공백 구분 token이 16개 이상�
 
 원문 Figure 8의 52 token text는 3 round, Figure 9의 105 token formula는 5 round, Figure 10의 214 token table은 8 round 사례입니다. round는 draft와 verify의 forward 두 번이므로 round 수를 forward 수라고 부르면 안 됩니다. EOS도 확정한 round의 색으로 표시합니다. 저자는 이 부록에 제시한 crop들의 self-spec 출력이 같은 가중치의 greedy AR와 byte-identical하다고 명시합니다. 선택된 사례의 일치는 부록 B의 전체 crop 일치율 96.6%를 대체하지 않습니다.
 
-**부록의 핵심 기여:** 병렬 제안과 부분 거부가 직렬화된 실제 출력에 어떻게 대응하는지 보여줍니다. 이 부록이 원문의 마지막 분석 자료입니다. [Appendix F, PDF 25–28쪽](https://arxiv.org/pdf/2609.26638v1#page=25)
+**부록의 핵심 기여:** 병렬 제안과 부분 거부가 직렬화된 실제 출력에 어떻게 대응하는지 보여줍니다. 이 부록이 원문의 마지막 분석 자료입니다. (출처: [Appendix F, PDF 25–28쪽](https://arxiv.org/pdf/2609.26638v1#page=25))
 
 ## 실험 결과 심층 분석
 

@@ -70,7 +70,7 @@ visual_sources:
 
 **TabPFN-3는 합성 표 데이터로 사전학습한 모델에 실제 학습 표를 문맥으로 제공하여 새로운 행을 예측하는 tabular foundation model입니다.** 이 기술 보고서의 중심 질문은 이 방식의 성능을 유지하면서 학습 행을 100만 개까지 늘리고, 반복 예측의 메모리와 지연 시간을 줄일 수 있는가입니다. 답은 행을 먼저 고정 차원으로 압축하는 아키텍처, 전체 데이터의 통계를 보존하는 chunking, 작은 KV cache, 더 다양한 합성 사전분포의 결합입니다.
 
-이 글은 Prior Labs Team의 **2026년 5월 28일 arXiv v2, 총 83쪽**을 분석합니다. PDF 표지의 보고서 날짜인 5월 12일과 버전 수정일을 구분합니다. 기존 TabPFN v2의 단순한 설정 변경을 설명하는 문서가 아니라, TabPFN-3 본체와 여러 확장 모델의 설계·평가·배포 범위를 함께 제시한 보고서입니다. [원문과 버전 이력](https://arxiv.org/abs/2605.13986v2)
+이 글은 Prior Labs Team의 **2026년 5월 28일 arXiv v2, 총 83쪽**을 분석합니다. PDF 표지의 보고서 날짜인 5월 12일과 버전 수정일을 구분합니다. 기존 TabPFN v2의 단순한 설정 변경을 설명하는 문서가 아니라, TabPFN-3 본체와 여러 확장 모델의 설계·평가·배포 범위를 함께 제시한 보고서입니다. (출처: [원문과 버전 이력](https://arxiv.org/abs/2605.13986v2))
 
 모델 이름부터 구분해야 결과를 올바르게 읽을 수 있습니다.
 
@@ -94,9 +94,9 @@ visual_sources:
 
 ## 핵심 기여와 혁신성
 
-기존 TabPFN-2 계열은 행 방향과 특징 방향 attention을 반복하면서 셀 수준의 관계를 표현했습니다. 그러나 행과 열이 동시에 증가하면 중간 활성값과 캐시가 커집니다. TabPFN-3는 **열의 분포를 이해한 뒤 각 행의 특징을 압축하고, 압축된 행들 사이에서 문맥 학습을 수행하는 세 단계**로 계산을 분리합니다. 이 전체 틀은 TabICL 계열의 설계를 계승하며, 보고서는 그 위에 many-class decoder, 직교 초기화 label embedding, chunking, test-side multi-query attention을 추가했다고 설명합니다. 모든 구조를 새로 발명했다고 읽어서는 안 됩니다. [§2.1, Figure 5](https://arxiv.org/pdf/2605.13986v2#page=4)
+기존 TabPFN-2 계열은 행 방향과 특징 방향 attention을 반복하면서 셀 수준의 관계를 표현했습니다. 그러나 행과 열이 동시에 증가하면 중간 활성값과 캐시가 커집니다. TabPFN-3는 **열의 분포를 이해한 뒤 각 행의 특징을 압축하고, 압축된 행들 사이에서 문맥 학습을 수행하는 세 단계**로 계산을 분리합니다. 이 전체 틀은 TabICL 계열의 설계를 계승하며, 보고서는 그 위에 many-class decoder, 직교 초기화 label embedding, chunking, test-side multi-query attention을 추가했다고 설명합니다. 모든 구조를 새로 발명했다고 읽어서는 안 됩니다. (출처: [§2.1, Figure 5](https://arxiv.org/pdf/2605.13986v2#page=4))
 
-두 번째 기여는 모델 정확도뿐 아니라 **동일한 학습 표로 여러 번 예측하는 비용**을 설계의 중심에 놓았다는 점입니다. 전체 학습 표를 요약하는 상태를 한 번 계산한 뒤 나누어 처리하고, 학습 측 key/value를 재사용합니다. 이로써 원문이 제시하는 100만 행의 단일 GPU 실행과 반복 예측 가속이 연결됩니다. 다만 100만 행·2만 특징을 동시에 검증한 결과는 아닙니다. 보고서의 성능 검증 범위는 **100만 행×200특징, 10만 행×2,000특징, 1,000행×2만 특징**이라는 서로 다른 영역입니다. [Figure 4](https://arxiv.org/pdf/2605.13986v2#page=4)
+두 번째 기여는 모델 정확도뿐 아니라 **동일한 학습 표로 여러 번 예측하는 비용**을 설계의 중심에 놓았다는 점입니다. 전체 학습 표를 요약하는 상태를 한 번 계산한 뒤 나누어 처리하고, 학습 측 key/value를 재사용합니다. 이로써 원문이 제시하는 100만 행의 단일 GPU 실행과 반복 예측 가속이 연결됩니다. 다만 100만 행·2만 특징을 동시에 검증한 결과는 아닙니다. 보고서의 성능 검증 범위는 **100만 행×200특징, 10만 행×2,000특징, 1,000행×2만 특징**이라는 서로 다른 영역입니다. (출처: [Figure 4](https://arxiv.org/pdf/2605.13986v2#page=4))
 
 세 번째 기여는 사전분포와 downstream 확장의 폭입니다. 다양한 인과 그래프와 함수, 범주형·공간·시간·분포 이동 구조를 합성 데이터에 포함하고 **8조 개 초과의 토큰**으로 사전학습했습니다. 이는 데이터셋 개수나 실제 관측 행 수가 아닙니다. Thinking은 추가 추론 계산을 통해 성능을 더 높이며, 시계열·관계형·텍스트 표에도 확장을 제시합니다. 리뷰어 관점에서 의미 있는 변화는 “작은 표의 빠른 분류기”가 반복 추론과 여러 구조화 데이터 업무를 지원하는 공통 기반으로 확장되었다는 점입니다. 이 해석은 각 실험의 성공 범위 안에서 이해해야 합니다.
 
@@ -106,7 +106,7 @@ visual_sources:
 
 입력 표를 $`X\in\mathbb{R}^{N\times F}`$라고 하겠습니다. 여기서 $`N`$은 행 수, $`F`$는 특징 수이며, 원문 그림의 열 수 기호 $`C`$와 클래스 수 기호를 혼동하지 않도록 이 글에서는 특징 수를 $`F`$로 표기합니다. 학습 행에는 관측 label이 있고, 테스트 행의 label은 예측 대상입니다.
 
-각 특징을 순환 이동한 이웃 특징들과 세 개씩 묶어 embedding하고 결측 신호를 함께 제공합니다. Stage 1은 특징별로 128개 inducing point를 사용해 열의 분포를 표현합니다. Stage 2는 행마다 네 개의 CLS token에 특징 정보를 모은 뒤 연결합니다. 기본 차원 128을 네 번 연결하므로 ICL 입력 행 벡터는 **512차원**입니다. Stage 3의 24개 Transformer block에서 학습 행은 서로 attention하고, 테스트 행은 학습 행을 참조합니다. [§2.1, Appendix C](https://arxiv.org/pdf/2605.13986v2#page=47)
+각 특징을 순환 이동한 이웃 특징들과 세 개씩 묶어 embedding하고 결측 신호를 함께 제공합니다. Stage 1은 특징별로 128개 inducing point를 사용해 열의 분포를 표현합니다. Stage 2는 행마다 네 개의 CLS token에 특징 정보를 모은 뒤 연결합니다. 기본 차원 128을 네 번 연결하므로 ICL 입력 행 벡터는 **512차원**입니다. Stage 3의 24개 Transformer block에서 학습 행은 서로 attention하고, 테스트 행은 학습 행을 참조합니다. (출처: [§2.1, Appendix C](https://arxiv.org/pdf/2605.13986v2#page=47))
 
 ### 분류를 label retrieval로 바꾸는 수식
 
@@ -120,7 +120,7 @@ p_m=\frac{1}{H}\sum_{h=1}^{H}\sum_{n=1}^{N_{\mathrm{train}}}
 \alpha_{m,n}^{(h)}y_n.
 ```
 
-$`m`$은 테스트 행, $`n`$은 학습 행, $`h`$는 attention head입니다. $`q_m^{(h)}`$와 $`k_n^{(h)}`$는 학습한 투영으로 만든 query와 key이고, $`D_h`$는 head 차원입니다. $`y_n`$은 학습 행의 one-hot label이며 $`p_m`$은 클래스 확률 벡터입니다. 클래스 이름 자체를 출력 뉴런의 고정 위치에 연결하는 대신, 비슷한 문맥의 학습 행이 가진 label을 모읍니다. 마지막에는 확률을 clipping한 뒤 로그를 취해 logit으로 변환합니다. 원문의 compact 식이며, 실제 attention에는 길이에 따른 QASSMax 조정도 적용된다는 설명이 함께 있습니다. [§2.2](https://arxiv.org/pdf/2605.13986v2#page=6)
+$`m`$은 테스트 행, $`n`$은 학습 행, $`h`$는 attention head입니다. $`q_m^{(h)}`$와 $`k_n^{(h)}`$는 학습한 투영으로 만든 query와 key이고, $`D_h`$는 head 차원입니다. $`y_n`$은 학습 행의 one-hot label이며 $`p_m`$은 클래스 확률 벡터입니다. 클래스 이름 자체를 출력 뉴런의 고정 위치에 연결하는 대신, 비슷한 문맥의 학습 행이 가진 label을 모읍니다. 마지막에는 확률을 clipping한 뒤 로그를 취해 logit으로 변환합니다. 원문의 compact 식이며, 실제 attention에는 길이에 따른 QASSMax 조정도 적용된다는 설명이 함께 있습니다. (출처: [§2.2](https://arxiv.org/pdf/2605.13986v2#page=6))
 
 이 식의 decoder parameter 수는 클래스 수와 독립적이지만 **공개 checkpoint는 최대 160개 클래스**를 지원합니다. 학습된 label embedding과 decoder에 공급되는 one-hot tensor에 상한이 있기 때문입니다. 수식 수준의 확장성과 현재 모델의 지원 범위를 분리해야 합니다.
 
@@ -132,7 +132,7 @@ Figure 9는 각 변수의 값을 부모 변수와 잡음으로 만드는 구조�
 X_i=f_i\bigl(\mathrm{pa}(X_i)\bigr)+\varepsilon_i.
 ```
 
-$`X_i`$는 합성 데이터의 한 변수, $`\mathrm{pa}(X_i)`$는 DAG에서 그 변수의 직접 부모들, $`f_i`$는 부모 값을 결합하는 함수, $`\varepsilon_i`$는 해당 노드의 잡음입니다. 그래프의 위상 순서에 따라 부모를 먼저 계산한 뒤 자식으로 값을 전파합니다. 마지막에 일부 변수를 특징과 target으로 선택하고 나머지는 관측되지 않는 변수로 남깁니다. 합성 데이터의 구조를 다양화하는 수식이지, 실제 사용자의 표에서 인과 그래프를 자동으로 식별했다는 뜻은 아닙니다. [§2.5, Figure 9](https://arxiv.org/pdf/2605.13986v2#page=11)
+$`X_i`$는 합성 데이터의 한 변수, $`\mathrm{pa}(X_i)`$는 DAG에서 그 변수의 직접 부모들, $`f_i`$는 부모 값을 결합하는 함수, $`\varepsilon_i`$는 해당 노드의 잡음입니다. 그래프의 위상 순서에 따라 부모를 먼저 계산한 뒤 자식으로 값을 전파합니다. 마지막에 일부 변수를 특징과 target으로 선택하고 나머지는 관측되지 않는 변수로 남깁니다. 합성 데이터의 구조를 다양화하는 수식이지, 실제 사용자의 표에서 인과 그래프를 자동으로 식별했다는 뜻은 아닙니다. (출처: [§2.5, Figure 9](https://arxiv.org/pdf/2605.13986v2#page=11))
 
 ### 서로 다른 실험 수치를 합산하는 방식
 
@@ -144,7 +144,7 @@ $`X_i`$는 합성 데이터의 한 변수, $`\mathrm{pa}(X_i)`$는 DAG에서 그
 {\max_{b'\in\mathcal B}s^{(b')}_m-\min_{b'\in\mathcal B}s^{(b')}_m}.
 ```
 
-$`s^{(b)}_m`$은 모델 $`b`$의 원래 지표 $`m`$ 값입니다. 손실처럼 작을수록 좋으면 계산 뒤 $`1-\widetilde{s}^{(b)}_m`$으로 뒤집습니다. 따라서 그림의 **Normalized ROC-AUC 1.00은 실제 ROC-AUC가 1.00이라는 뜻이 아니라, 비교 집합에서 최고 정규화 점수를 얻었다는 뜻**입니다. 비교 모델 집합이 바뀌면 정규화 기준도 달라질 수 있습니다. [Appendix F.1](https://arxiv.org/pdf/2605.13986v2#page=61)
+$`s^{(b)}_m`$은 모델 $`b`$의 원래 지표 $`m`$ 값입니다. 손실처럼 작을수록 좋으면 계산 뒤 $`1-\widetilde{s}^{(b)}_m`$으로 뒤집습니다. 따라서 그림의 **Normalized ROC-AUC 1.00은 실제 ROC-AUC가 1.00이라는 뜻이 아니라, 비교 집합에서 최고 정규화 점수를 얻었다는 뜻**입니다. 비교 모델 집합이 바뀌면 정규화 기준도 달라질 수 있습니다. (출처: [Appendix F.1](https://arxiv.org/pdf/2605.13986v2#page=61))
 
 ## 챕터별 상세 리뷰
 
@@ -160,7 +160,7 @@ $`s^{(b)}_m`$은 모델 $`b`$의 원래 지표 $`m`$ 값입니다. 손실처럼 
 
 ### 📖 **Chapter 2: TabPFN-3**
 
-**챕터의 위치와 역할:** 모델이 어떻게 표를 처리하고 어느 단계에서 계산량을 줄이는지 설명하는 기술적 중심부입니다. [원문 §2](https://arxiv.org/pdf/2605.13986v2#page=4)
+**챕터의 위치와 역할:** 모델이 어떻게 표를 처리하고 어느 단계에서 계산량을 줄이는지 설명하는 기술적 중심부입니다. (출처: [원문 §2](https://arxiv.org/pdf/2605.13986v2#page=4))
 
 #### 2.1 Architecture: 열 이해, 행 압축, 행 간 문맥 학습
 
@@ -230,7 +230,7 @@ $`s^{(b)}_m`$은 모델 $`b`$의 원래 지표 $`m`$ 값입니다. 손실처럼 
 
 ### 📖 **Chapter 3: Experimental Results**
 
-**챕터의 위치와 역할:** 공개 benchmark에서 시작해 내부 stress test, 시계열, 관계형 데이터, 인과 추정, embedding으로 평가 범위를 넓힙니다. [원문 §3](https://arxiv.org/pdf/2605.13986v2#page=12)
+**챕터의 위치와 역할:** 공개 benchmark에서 시작해 내부 stress test, 시계열, 관계형 데이터, 인과 추정, embedding으로 평가 범위를 넓힙니다. (출처: [원문 §3](https://arxiv.org/pdf/2605.13986v2#page=12))
 
 #### 3.1 Public Tabular Benchmarks
 
@@ -306,7 +306,7 @@ TabPFN-REL은 **분류 12개·회귀 9개 task에서 foundation model 중 선두
 
 ### 📖 **Chapter 4: Adoption**
 
-**챕터의 위치와 역할:** 성능 benchmark 이후 TabPFN 계열의 활용 생태계를 소개합니다. 여기의 도입 수치는 보고서 작성 시점의 저자 집계입니다. [원문 §4](https://arxiv.org/pdf/2605.13986v2#page=22)
+**챕터의 위치와 역할:** 성능 benchmark 이후 TabPFN 계열의 활용 생태계를 소개합니다. 여기의 도입 수치는 보고서 작성 시점의 저자 집계입니다. (출처: [원문 §4](https://arxiv.org/pdf/2605.13986v2#page=22))
 
 **4.1 Community and Open-Source Ecosystem.** 저자는 PyPI 다운로드 320만 회 초과, Nature 논문 인용 1,000건 초과, Discord 사용자 2,000명 초과를 제시합니다. 다운로드·인용 통계의 접근 시점은 2026년 5월 8일입니다. 이 수치를 리뷰 작성 시점의 실시간 통계로 갱신한 것은 아닙니다. `tabpfn-extensions`에는 설명, 합성 데이터 생성, 결측 대치, 특징 선택, 생존 분석, 조건부 무작위화 검정 같은 확장이 있다고 설명합니다.
 
@@ -320,7 +320,7 @@ TabPFN-REL은 **분류 12개·회귀 9개 task에서 foundation model 중 선두
 
 ### 📖 **Chapter 5: License and Availability**
 
-**챕터의 위치와 역할:** 공개 가중치, 연구·평가, 상업적 배포의 접근 범위를 구분합니다. [원문 §5](https://arxiv.org/pdf/2605.13986v2#page=23)
+**챕터의 위치와 역할:** 공개 가중치, 연구·평가, 상업적 배포의 접근 범위를 구분합니다. (출처: [원문 §5](https://arxiv.org/pdf/2605.13986v2#page=23))
 
 보고서가 기술하는 TABPFN-3.0 License v1.0은 학술 연구와 테스트, 내부 평가·benchmarking을 허용하지만 모델·파생물·출력의 상업적 또는 production 사용을 제한합니다. 원문에는 고객 산출물, 수익 제품, 내부 상업적 의사결정에 출력 사용, 조달 결정을 위한 competitive benchmarking 등이 제한 예시로 나옵니다. 따라서 저자가 사용하는 “open-source”라는 표현을 모든 상업적 사용이 자유로운 일반적인 허용 라이선스와 동일시하면 안 됩니다. 여기서는 보고서에 적힌 조건을 요약하며, 현재 라이선스의 법적 적용을 별도로 판정하지 않습니다.
 
@@ -352,7 +352,7 @@ Figure 26은 **out-of-distribution-compatible preprocessing**을 사용한 TabPF
 
 ### 📖 **Chapter Appendix E: Experimental results details**
 
-**역할:** 본문 실험의 지표·프로토콜·세부 분모를 설명합니다. [Appendix E](https://arxiv.org/pdf/2605.13986v2#page=50)
+**역할:** 본문 실험의 지표·프로토콜·세부 분모를 설명합니다. (출처: [Appendix E](https://arxiv.org/pdf/2605.13986v2#page=50))
 
 **E.1 Details on Causal Inference Results.** QINI는 무작위 대조 실험 데이터에서 개인을 treatment effect 순으로 정렬했을 때의 효용을 측정하는 관점입니다. 실제 개별 인과 효과의 정답 없이 treatment·outcome으로 평가한다는 장점을 설명합니다. S/T learner가 좋은 QINI를 보이지만 작은 표본 중심 RealCause에서는 악화된다는 본문의 예외를 다시 확인합니다.
 
@@ -379,7 +379,7 @@ E.2.2는 **공식 fit 시간 측정에 8-fold bagging으로 CV score를 만들�
 
 ### 📖 **Chapter Appendix F: Additional Details on Internal Benchmarks**
 
-**역할:** 내부 benchmark의 점수 변환, 데이터 생성, 통계적 비교를 설명합니다. [Appendix F](https://arxiv.org/pdf/2605.13986v2#page=61)
+**역할:** 내부 benchmark의 점수 변환, 데이터 생성, 통계적 비교를 설명합니다. (출처: [Appendix F](https://arxiv.org/pdf/2605.13986v2#page=61))
 
 **F.1 Methodology.** 앞서 제시한 min–max 정규화는 dataset·fold마다 적용하며 default와 tuned 모델을 별개 비교 대상으로 취급합니다. 유의성은 Friedman test 뒤 Conover post hoc 분석을 유의수준 0.05에서 수행하고 critical difference(CD) diagram으로 표시합니다. 가로선으로 연결된 방법은 해당 분석에서 유의한 차이를 확인하지 못한 집단입니다.
 
@@ -395,7 +395,7 @@ E.2.2는 **공식 fit 시간 측정에 8-fold bagging으로 CV score를 만들�
 
 ### 📖 **Chapter Appendix G: Supplementary Inference Time Details**
 
-**역할:** 속도 개선이 어떤 하드웨어와 크기에서 생기는지 분해합니다. [Appendix G](https://arxiv.org/pdf/2605.13986v2#page=64)
+**역할:** 속도 개선이 어떤 하드웨어와 크기에서 생기는지 분해합니다. (출처: [Appendix G](https://arxiv.org/pdf/2605.13986v2#page=64))
 
 **G.1 Compilation and FlashAttention-3.** `torch.compile(dynamic=True)`는 전처리·grouping, column chunk, row chunk의 세 hot path를 대상으로 합니다. 작은 특징 수에서는 dispatch 비용 감소가 작고 특징 수가 커질수록 이득이 커집니다. 반대로 충분히 큰 행 수에서 attention이 지배하면 compilation의 추가 효과가 작아집니다. FlashAttention-3도 항상 빠르지 않습니다. H100에서 학습 행 1,000개 이하의 작은 경우에는 SDPA가 약 10–15% 더 빠르고, 100만 행에서는 FA3가 약 1.49–1.73배 빠릅니다. 비Hopper GPU는 SDPA로 fallback한다는 조건을 명시합니다.
 
@@ -405,7 +405,7 @@ E.2.2는 **공식 fit 시간 측정에 8-fold bagging으로 CV score를 만들�
 
 ### 📖 **Chapter Appendix H: Detailed Time-Series Forecasting Results on fev-bench**
 
-**역할:** Table 1의 축약 leaderboard를 전체 비교군과 task별 근거로 확장합니다. 순서는 전체 SQL·MASE leaderboard(Table 17), 추가 정성 예측 사례, 모델 간 pairwise 비교(Figure 45), task별 SQL 결과(Table 18)입니다. [Appendix H](https://arxiv.org/pdf/2605.13986v2#page=66)
+**역할:** Table 1의 축약 leaderboard를 전체 비교군과 task별 근거로 확장합니다. 순서는 전체 SQL·MASE leaderboard(Table 17), 추가 정성 예측 사례, 모델 간 pairwise 비교(Figure 45), task별 SQL 결과(Table 18)입니다. (출처: [Appendix H](https://arxiv.org/pdf/2605.13986v2#page=66))
 
 전체 표에는 foundation model 외 통계·supervised baseline도 포함됩니다. TabICL-v2는 `tabicl[forecast]` 2.0.3과 fev-bench 0.7.0으로 저자들이 얻은 결과이며, 당시 공식 fev-bench 결과 저장소에는 없다는 각주가 붙습니다. 모든 행이 동일한 외부 leaderboard에서 그대로 복사된 결과는 아닙니다.
 
@@ -415,7 +415,7 @@ E.2.2는 **공식 fit 시간 측정에 8-fold bagging으로 CV score를 만들�
 
 ### 📖 **Chapter Appendix I: TabPFN Use Case Overview**
 
-**역할:** 저자들이 수집한 기존 TabPFN 응용 목록을 도메인별로 제시합니다. Highlights 이후 Healthcare and Life Sciences, Financial Services·Banking·Insurance, Energy and Utilities, Industrial and Manufacturing, Other Industries 순으로 이어집니다. 진단·예후·분자 특성·재료·금융·환경 예측 등 다양한 표 기반 문제를 포함합니다. [Appendix I](https://arxiv.org/pdf/2605.13986v2#page=72)
+**역할:** 저자들이 수집한 기존 TabPFN 응용 목록을 도메인별로 제시합니다. Highlights 이후 Healthcare and Life Sciences, Financial Services·Banking·Insurance, Energy and Utilities, Industrial and Manufacturing, Other Industries 순으로 이어집니다. 진단·예후·분자 특성·재료·금융·환경 예측 등 다양한 표 기반 문제를 포함합니다. (출처: [Appendix I](https://arxiv.org/pdf/2605.13986v2#page=72))
 
 이 목록은 **이전 TabPFN 모델을 사용한 연구**도 포함합니다. 따라서 모두가 TabPFN-3를 사용했다거나 v3가 이 각각의 응용에서 개선을 재검증했다는 뜻은 아닙니다. 또한 논문 내부의 응용 요약을 별도 원문까지 전수 검증한 것으로 취급하지 않습니다. 본문 도입 사례의 폭을 이해하는 자료로 읽는 것이 적절합니다.
 
@@ -427,7 +427,7 @@ E.2.2는 **공식 fit 시간 측정에 8-fold bagging으로 CV score를 만들�
 
 첫째, **기본 모델과 Thinking의 성능은 다릅니다.** 전체 TabArena Table 8에서 기본 모델 1,677 Elo는 AutoGluon 1,695보다 낮고, Thinking 1,800은 높습니다. Thinking의 Improvability 4.7%, AutoGluon 5.7%, 기본 모델 6.9%도 같은 방향입니다. 반면 기본 모델은 비교적 짧은 시간에 강한 성능을 제공합니다. 본문이 강조하는 최고 성능과 빠른 기본 실행을 한 모델의 한 설정처럼 합치면 안 됩니다.
 
-둘째, **속도의 분모를 확인해야 합니다.** Table 8의 1,000샘플당 train·predict 시간은 Thinking 37.69·3.26초, AutoGluon 289.07·4.03초, 기본 모델 2.31·0.74초입니다. 이 표를 단순 합산한 값만으로 본문의 “10배 이상 빠름”을 그대로 복원할 수는 없습니다. Figure 11은 총 시간의 중앙값을 사용하고 측정 하드웨어도 서로 다르기 때문입니다. 따라서 정확한 조건 없이 보편적인 10배 속도 향상으로 반복하지 않습니다. 또한 캐시된 22ms의 단일 forward와 benchmark 전체 fit·전처리·ensemble 시간은 비교 대상이 다릅니다. [Table 8, Appendix E.2](https://arxiv.org/pdf/2605.13986v2#page=53)
+둘째, **속도의 분모를 확인해야 합니다.** Table 8의 1,000샘플당 train·predict 시간은 Thinking 37.69·3.26초, AutoGluon 289.07·4.03초, 기본 모델 2.31·0.74초입니다. 이 표를 단순 합산한 값만으로 본문의 “10배 이상 빠름”을 그대로 복원할 수는 없습니다. Figure 11은 총 시간의 중앙값을 사용하고 측정 하드웨어도 서로 다르기 때문입니다. 따라서 정확한 조건 없이 보편적인 10배 속도 향상으로 반복하지 않습니다. 또한 캐시된 22ms의 단일 forward와 benchmark 전체 fit·전처리·ensemble 시간은 비교 대상이 다릅니다. (출처: [Table 8, Appendix E.2](https://arxiv.org/pdf/2605.13986v2#page=53))
 
 셋째, **좋은 rank와 통계적 유의성은 다릅니다.** 원문은 Figure 4에서 이전 모델과의 Wilcoxon 검정 $`p<0.0001`$, Elo·TALENT의 bootstrap 신뢰구간, 내부 실험의 Friedman–Conover 검정을 제시합니다. 따라서 통계 분석이 전혀 없다고 할 수 없습니다. 그러나 large-data의 tuned tree 비교 일부와 quantile의 TabICLv2 비교는 유의하지 않다고 명시합니다. 이 경우 “일관된 집계 우위”와 “모든 상대에 유의한 우위”를 구별합니다.
 

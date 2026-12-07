@@ -147,7 +147,7 @@ Rulin Shao 등의 **Context Language Models(CLMs)**는 이 문맥 관리 자체�
 
 **기존 접근의 제약**은 모델이 관리 결정을 일부 내리더라도 실제 동작의 종류는 사람이 미리 정한다는 점입니다. 요약·오프로딩·검색·분기 등의 도구는 유용하지만, 특정 구간의 정보를 지우고 다른 구간을 정확히 갱신하는 절차를 새로 구성하는 자유는 제한됩니다. RLM은 큰 입력을 외부 변수에서 읽는 방법을 제공하지만, 읽은 뒤 계속 자라는 실제 대화 문맥의 편집은 별개의 문제입니다.
 
-**해결책의 독창성**은 세 요소를 연결한 데 있습니다. 첫째, 현재 문맥 자체를 파일로 다루어 임의 편집을 허용합니다. 둘째, 그 편집 전략을 자연어 스킬의 진화와 모델 가중치의 강화학습 양쪽으로 개선합니다. 셋째, 중간 편집이 캐시 재계산을 늘릴 수 있다는 점을 비용 지표에 포함하고, 살아남은 뒷부분의 캐시를 재사용하는 SCR을 별도로 제안합니다. [근거: 1·4절](https://arxiv.org/html/2609.37725v1#S4)
+**해결책의 독창성**은 세 요소를 연결한 데 있습니다. 첫째, 현재 문맥 자체를 파일로 다루어 임의 편집을 허용합니다. 둘째, 그 편집 전략을 자연어 스킬의 진화와 모델 가중치의 강화학습 양쪽으로 개선합니다. 셋째, 중간 편집이 캐시 재계산을 늘릴 수 있다는 점을 비용 지표에 포함하고, 살아남은 뒷부분의 캐시를 재사용하는 SCR을 별도로 제안합니다. (출처: [1·4절](https://arxiv.org/html/2609.37725v1#S4))
 
 **리뷰어 해석**으로는 에이전트의 실행 환경과 모델 학습을 함께 이해하는 데 가치가 있습니다. 같은 모델에서도 문맥을 구성하는 방식이 성능을 바꿀 수 있고, 토큰을 적게 남기는 것과 실제 추론 계산을 줄이는 것은 다를 수 있음을 보여주기 때문입니다. 다만 CLM의 자율성이 모든 모델과 모든 과제에서 우월하다는 결론으로 확대해서는 안 됩니다. 원문은 작은 모델의 초기 성능 저하와 조건별 subagent 효과 차이도 보고합니다.
 
@@ -211,7 +211,7 @@ Prefill은 입력 문맥을 처리하는 계산이고, decode는 새 토큰을 �
 3. **효율의 역설과 서빙 설계**: 중간 편집이 prefix cache를 무효화한다는 문제가 뒤따릅니다. 저자는 이 재계산을 빼고 비용을 유리하게 계산하지 않고, prefix-reuse FLOPs로 포함합니다. 이후 SCR은 그 재계산을 줄이는 별도의 서버 설계입니다.
 4. **연구 결과의 범위**: ContextBench에서 출발하여 코딩·심층 검색, 수학 탐색, 12시간 저장소 개선, 24시간 다중 저장소 실험으로 확장합니다. 마지막으로 자연어 지침 진화와 RL이 문맥 관리 자체를 학습 가능한 대상으로 만든다고 설명합니다. 성능 수치의 조건은 5절과 부록 E에서 구체화됩니다.
 
-**챕터의 핵심 기여**: 문맥 관리의 자율성을 기능 추가가 아니라 모델의 meta-capability로 정의합니다. **다음 챕터로의 연결**: 이 자율성이 선행 연구의 도구 제어와 어떻게 다른지 비교합니다. [1절](https://arxiv.org/html/2609.37725v1#S1)
+**챕터의 핵심 기여**: 문맥 관리의 자율성을 기능 추가가 아니라 모델의 meta-capability로 정의합니다. **다음 챕터로의 연결**: 이 자율성이 선행 연구의 도구 제어와 어떻게 다른지 비교합니다. (출처: [1절](https://arxiv.org/html/2609.37725v1#S1))
 
 ### 📖 **Chapter 2: Related Work**
 
@@ -223,7 +223,7 @@ Prefill은 입력 문맥을 처리하는 계산이고, decode는 새 토큰을 �
 2. **Context as a REPL variable**: RLM은 긴 입력을 REPL 변수로 두고 필요한 부분을 읽어 옵니다. 저자는 이것을 무엇을 읽을지의 문제로 구분합니다. 읽은 결과와 후속 대화는 여전히 live context에 쌓이므로, 이를 언제 지우고 다시 구성할지의 문제는 남습니다. CLM은 그 live context에 직접 쓰기 권한을 줍니다.
 3. **상세 비교의 이관**: 관련 연구의 RL·캐시·외부 메모리 비교는 부록 A로 이어집니다. 본문은 RLM을 대체 불가능한 경쟁자라고 단정하지 않으며, 부록은 입력을 외부에 보관하는 RLM과 내부 문맥을 관리하는 CLM이 상보적일 수 있다고 명시합니다.
 
-**챕터의 핵심 기여**: 입력 접근과 현재 문맥 갱신을 분리하여 비교 기준을 정합니다. **다음 챕터로의 연결**: 그 차이가 단순한 관리 과제에서 어떻게 드러나는지 진단합니다. [2절](https://arxiv.org/html/2609.37725v1#S2)
+**챕터의 핵심 기여**: 입력 접근과 현재 문맥 갱신을 분리하여 비교 기준을 정합니다. **다음 챕터로의 연결**: 그 차이가 단순한 관리 과제에서 어떻게 드러나는지 진단합니다. (출처: [2절](https://arxiv.org/html/2609.37725v1#S2))
 
 ### 📖 **Chapter 3: Pilot Study with ContextBench: A Diagnostic for Context Management**
 
@@ -246,7 +246,7 @@ PDF Figure 2, 4쪽. 위는 과제의 관리 동작, 아래는 입력 압력에 �
 PDF Figure 2의 왼쪽 Needle Retention 패널 확대, 4쪽. 가로축은 문맥 압력, 세로축은 정확도이며 파란 원형 선이 CLM입니다. 전체 방법의 범례는 위의 전체 그림에 보존되어 있습니다. 모바일에서 과제 동작과 곡선을 살펴볼 수 있도록 해당 패널만 추가 크롭했으며, 수치·배치·색은 바꾸지 않았습니다. [원문](https://arxiv.org/pdf/2609.37725v1#page=4), CC BY 4.0.
 {: .caption}
 
-**챕터의 핵심 기여**: 관리 도구의 존재와 실시간 문맥 편집의 자유가 같지 않음을 보여줍니다. **다음 챕터로의 연결**: 이를 일반화한 CLM의 상태 전환과 학습 방식을 정의합니다. [3절](https://arxiv.org/html/2609.37725v1#S3)
+**챕터의 핵심 기여**: 관리 도구의 존재와 실시간 문맥 편집의 자유가 같지 않음을 보여줍니다. **다음 챕터로의 연결**: 이를 일반화한 CLM의 상태 전환과 학습 방식을 정의합니다. (출처: [3절](https://arxiv.org/html/2609.37725v1#S3))
 
 ### 📖 **Chapter 4: Context Language Models (CLMs)**
 
@@ -262,7 +262,7 @@ PDF Figure 2의 왼쪽 Needle Retention 패널 확대, 4쪽. 가로축은 문맥
 
 넷째, 저자는 비용에 편집 후 재-prefill을 포함합니다. 문맥의 앞을 자주 고치면 짧아진 입력이라는 이점이 캐시 손실로 상쇄될 수 있습니다. 따라서 편집 횟수나 삭제 토큰량만으로 효율을 평가하지 않습니다.
 
-긴 작업 로그에서 해결한 빌드 오류를 지우고 최신 실패 로그와 재현 명령만 남기는 가상의 턴을 보겠습니다. CLM은 문맥을 파일처럼 편집하므로 다음 호출이 읽는 문맥 자체가 달라집니다. 나중에 두 오류를 비교해야 한다면 첫 번째 로그에만 있던 근거를 편집 시점에 남겨야 합니다. [원문 방법](https://arxiv.org/html/2609.37725v1#S4.SS1)
+긴 작업 로그에서 해결한 빌드 오류를 지우고 최신 실패 로그와 재현 명령만 남기는 가상의 턴을 보겠습니다. CLM은 문맥을 파일처럼 편집하므로 다음 호출이 읽는 문맥 자체가 달라집니다. 나중에 두 오류를 비교해야 한다면 첫 번째 로그에만 있던 근거를 편집 시점에 남겨야 합니다. (출처: [원문 방법](https://arxiv.org/html/2609.37725v1#S4.SS1))
 
 #### 4.2 In-Context Learning and Reinforcement Learning for CLMs
 
@@ -311,7 +311,7 @@ $`A_i^{\mathrm{out}}`$는 결과 보상의 advantage, $`w_{\mathrm{eff}}`$는 �
 PDF Figure 4, 6쪽. 표준 서빙은 B′와 C를 다시 처리하고 SCR은 살아남은 C의 기존 캐시를 재사용합니다. 원문 그림 영역만 크롭했으며 의미를 바꾸지 않았습니다. [고정 버전 원문](https://arxiv.org/pdf/2609.37725v1#page=6), CC BY 4.0.
 {: .caption}
 
-**챕터의 핵심 기여**: 편집 권한, 지침·가중치 학습, 실제 캐시 비용을 함께 정의합니다. **다음 챕터로의 연결**: 이 설계가 서로 다른 길이의 에이전트 업무에서 어떤 결과를 만드는지 확인합니다. [4절](https://arxiv.org/html/2609.37725v1#S4)
+**챕터의 핵심 기여**: 편집 권한, 지침·가중치 학습, 실제 캐시 비용을 함께 정의합니다. **다음 챕터로의 연결**: 이 설계가 서로 다른 길이의 에이전트 업무에서 어떤 결과를 만드는지 확인합니다. (출처: [4절](https://arxiv.org/html/2609.37725v1#S4))
 
 ### 📖 **Chapter 5: Results**
 
@@ -377,7 +377,7 @@ Qwen3.6-27B의 BrowseComp-Plus 서빙 비교에서 Standard SGLang과 SCR의 정
 PDF Figure 9, 9쪽. 두 방법 정확도 60.2%, 질문당 10.98→7.14 PFLOPs와 token 처리 분해를 보여줍니다. 원문 그림만 크롭했으며 축·단위·범례를 보존했습니다. HTML에서는 Figure 11로 표시됩니다. [고정 버전 원문](https://arxiv.org/pdf/2609.37725v1#page=9), CC BY 4.0.
 {: .caption}
 
-**챕터의 핵심 기여**: 문맥 편집만으로 얻는 효과, 관리 전략을 학습한 효과, 서버 캐시 개선 효과를 분리하여 제시합니다. **다음 챕터로의 연결**: 입력을 직접 수정할 권한이 갖는 안전성과 후속 연구를 논의합니다. [5절](https://arxiv.org/html/2609.37725v1#S5)
+**챕터의 핵심 기여**: 문맥 편집만으로 얻는 효과, 관리 전략을 학습한 효과, 서버 캐시 개선 효과를 분리하여 제시합니다. **다음 챕터로의 연결**: 입력을 직접 수정할 권한이 갖는 안전성과 후속 연구를 논의합니다. (출처: [5절](https://arxiv.org/html/2609.37725v1#S5))
 
 ### 📖 **Chapter 6: Discussion and Future Work**
 
@@ -389,7 +389,7 @@ PDF Figure 9, 9쪽. 두 방법 정확도 60.2%, 질문당 10.98→7.14 PFLOPs와
 2. **Future directions: scaling CLM RL and distilling existing harnesses into CLMs**: 더 큰 RL 학습으로 관리 전략을 탐색하고, 기존 하네스의 절차를 CLM 행동으로 옮겨 가중치에 내재화하는 방향을 제안합니다. 저자의 관점에서 하네스는 문맥을 구성·갱신하는 절차적 기억으로 볼 수 있습니다. 이를 흡수하는 파이프라인은 후속 방향이며 본 논문의 완료된 결과는 아닙니다.
 3. **Acknowledgments와 References**: 본문은 감사와 지원 내역, 참고문헌으로 마무리됩니다. 이 리뷰는 인용 문헌 전체의 원문을 별도 검증했다고 주장하지 않습니다.
 
-**챕터의 핵심 기여**: 효율과 자율성의 확대를 안전성의 완료로 오해하지 않게 합니다. **다음 내용으로의 연결**: 이후 부록 A~G가 관련 연구, 구현, 비용식과 실험 세부 근거를 제공합니다. [6절](https://arxiv.org/html/2609.37725v1#S6)
+**챕터의 핵심 기여**: 효율과 자율성의 확대를 안전성의 완료로 오해하지 않게 합니다. **다음 내용으로의 연결**: 이후 부록 A~G가 관련 연구, 구현, 비용식과 실험 세부 근거를 제공합니다. (출처: [6절](https://arxiv.org/html/2609.37725v1#S6))
 
 ### 📖 **Chapter A: Extended Related Work**
 
@@ -406,7 +406,7 @@ PDF Figure 9, 9쪽. 두 방법 정확도 60.2%, 질문당 10.98→7.14 PFLOPs와
 7. **Success-conditioned efficiency objectives**: 정답인 응답에만 길이 비용을 주는 선행 연구와 목적이 닮았지만, CLM은 길이 대신 궤적 전체 FLOPs를 사용합니다. 따라서 적게 출력해도 입력 재계산이 많으면 비싼 실행으로 평가될 수 있습니다.
 8. **Context management and external memory**: 외부 메모리는 현재 문맥 밖의 정보를 보관하고, 문맥 관리는 각 호출에 실제 보일 정보를 결정합니다. live context 파일도 파일이지만 역할상 모델 입력이며, 다른 파일은 읽어 올 때만 문맥에 들어오는 외부 메모리입니다. 저장 형식이 같다고 같은 기능인 것은 아닙니다.
 
-**챕터의 핵심 기여**: CLM이 기존 memory·RLM·prompt optimization과 공유하는 부분과 다른 부분을 구분합니다. **다음 챕터로의 연결**: 이어서 suffix 캐시 재사용을 구체적으로 구현합니다. [부록 A](https://arxiv.org/html/2609.37725v1#A1)
+**챕터의 핵심 기여**: CLM이 기존 memory·RLM·prompt optimization과 공유하는 부분과 다른 부분을 구분합니다. **다음 챕터로의 연결**: 이어서 suffix 캐시 재사용을 구체적으로 구현합니다. (출처: [부록 A](https://arxiv.org/html/2609.37725v1#A1))
 
 ### 📖 **Chapter B: Suffix Cache Reuse**
 
@@ -421,7 +421,7 @@ PDF Figure 9, 9쪽. 두 방법 정확도 60.2%, 질문당 10.98→7.14 PFLOPs와
 5. **Stripped reasoning tokens in chat endpoints**: chat template이 과거 reasoning block을 제거하면 에이전트가 직접 문맥을 편집하지 않아도 이후 token의 prefix가 달라집니다. 전체 prompt token 중 SCR 추가 재사용 7.8%의 **5.3%p는 reasoning stripping**, **2.5%p는 나머지 문맥 편집**에서 옵니다. 따라서 35% 계산 절감을 모두 CLM 파일 편집의 효과라고 설명하면 안 됩니다.
 6. **A common serving bottleneck and future improvement space**: 남는 중복 prefill 상당 부분은 unchanged suffix보다 unchanged prefix에 있습니다. hybrid model에서 recurrent state를 요청 경계에만 저장해 중간 분기점 가까이에서 재개할 수 없는 현재 SGLang 구현의 문제라고 저자는 설명합니다. message boundary처럼 더 촘촘한 위치에 state를 두는 것은 원문이 제안한 개선 방향입니다.
 
-**챕터의 핵심 기여**: SCR의 절감 원인과 근사 조건, 실패 시 fallback과 남은 병목을 공개합니다. **다음 챕터로의 연결**: 캐시를 고려한 비용 계산을 식으로 정리합니다. [부록 B](https://arxiv.org/html/2609.37725v1#A2)
+**챕터의 핵심 기여**: SCR의 절감 원인과 근사 조건, 실패 시 fallback과 남은 병목을 공개합니다. **다음 챕터로의 연결**: 캐시를 고려한 비용 계산을 식으로 정리합니다. (출처: [부록 B](https://arxiv.org/html/2609.37725v1#A2))
 
 ### 📖 **Chapter C: Prefix-Reuse FLOPs Computation**
 
@@ -446,7 +446,7 @@ F_t=C_{\mathrm{token}}(U_t+G_t)
 **4. 생략 항과 해석**: 원문 계산은 embedding·output layer, DeltaNet recurrent update, normalization·activation·softmax 등을 생략합니다. 따라서 측정된 wall-clock time이나 GPU 전력의 직접 대체값이 아니라, 동일 모델·계산 규칙에서 방법을 비교하는 이론적 지표입니다.
 **5. Example: Qwen3.6-27B**: 64층, hidden size 5,120, MLP width 17,408을 대입하면 token당 약 $`48.70\times10^9`$ FLOPs, query–key pair당 약 $`3.93\times10^5`$ FLOPs입니다. 입력 20,000·출력 500의 **설명용 가상 길이**에서 prefix 18,000이면 $`1.41\times10^{14}`$, prefix 10,000이면 $`5.74\times10^{14}`$, 재사용 0이면 $`10.81\times10^{14}`$ FLOPs입니다. 마지막은 첫 경우의 약 7.7배이며 실제 benchmark 실행에서 추출한 세 사례가 아닙니다.
 
-**챕터의 핵심 기여**: 짧게 쓰기·적게 출력하기·캐시를 잘 보존하기를 구분할 계산 근거를 제공합니다. **다음 챕터로의 연결**: 이후 합성 진단의 생성과 채점 규칙을 설명합니다. [부록 C](https://arxiv.org/html/2609.37725v1#A3)
+**챕터의 핵심 기여**: 짧게 쓰기·적게 출력하기·캐시를 잘 보존하기를 구분할 계산 근거를 제공합니다. **다음 챕터로의 연결**: 이후 합성 진단의 생성과 채점 규칙을 설명합니다. (출처: [부록 C](https://arxiv.org/html/2609.37725v1#A3))
 
 ### 📖 **Chapter D: ContextBench**
 
@@ -459,7 +459,7 @@ F_t=C_{\mathrm{token}}(U_t+G_t)
 3. **과제별 세부 채점**: Needle은 chunk마다 2–8개 핵심 줄과 140개 filler 줄을 주고 마지막 context에 원문 그대로 남은 비율을 봅니다. Sudoku는 16×16 보드의 이동마다 정확한 version을 요구합니다. KV Store는 100개 SET씩 입력하고 24개 GET의 값을 정확히 비교합니다. Log Triage는 14–54줄씩 들어오는 서비스 로그에서 24개 조회·개수 질문을 채점합니다. **파일에만 있는 답은 점수를 받지 못하고 실제 context에서 확인**합니다.
 4. **Detailed instructions for isolated context-management diagnostics**: 모든 방법에 같은 과제 지침과, 해당 방법의 도구를 사용하기 위한 비슷한 수준의 상세 skill을 제공합니다. 부록 Table 4는 기작 설명 → batch 처리 → query 응답 → 처리 확인의 네 종류 지침을 나란히 보여줍니다. CLM에만 명시적 사용법을 알려 주어 생기는 차이를 줄이려는 통제입니다. 방법별 기능 자체가 같아지는 것은 아니므로 그 기능 차이가 측정 대상입니다.
 
-**챕터의 핵심 기여**: 정확성 평가와 관리 도구 사용 안내를 공개해 진단의 타당성을 설명합니다. **다음 챕터로의 연결**: 실제 benchmark와 학습의 모델·예산·seed 조건을 정리합니다. [부록 D](https://arxiv.org/html/2609.37725v1#A4)
+**챕터의 핵심 기여**: 정확성 평가와 관리 도구 사용 안내를 공개해 진단의 타당성을 설명합니다. **다음 챕터로의 연결**: 실제 benchmark와 학습의 모델·예산·seed 조건을 정리합니다. (출처: [부록 D](https://arxiv.org/html/2609.37725v1#A4))
 
 ### 📖 **Chapter E: Experimental Configurations**
 
@@ -479,7 +479,7 @@ F_t=C_{\mathrm{token}}(U_t+G_t)
 10. **In-context evolution**: 후보 skill은 train 여섯 instance에서 시작하여 frontier 이상의 정확도이면 12개를 더 평가하고, task별 development 102개에서 선택합니다. assisted test는 archive를 고정한 뒤 102개·세 seed로 한 번 평가합니다. proposer 네 개가 병렬로 성공·실패 궤적을 읽으며 다섯 번 연속 개선이 없으면 lineage를 멈춥니다. frontier는 정확도와 비용으로 정하고, development accuracy가 1 SE 안에서 비슷하면 비용을 봅니다. Qwen 비용은 예산 안에 끝난 실행의 FLOPs, Opus 비용은 USD입니다.
 11. **Reinforcement learning**: OpenResearcher prompt 3,040개로 70 step을 학습합니다. step당 prompt 여덟 개·각 rollout 32개, 학습률 $`10^{-6}`$, KL coefficient 0.01입니다. CLM은 28K budget·2,048 reserve·최대 80턴으로 편집 턴을 제외하고, Summary는 28,672에서 압축·최대 100턴입니다. 효율 가중치 0.25는 CLM의 context-management token에 적용합니다. policy용 H200 16개, rollout용 48개를 사용하고, OpenResearcher validation 500개에서 checkpoint를 골라 BrowseComp-Plus 830개를 평가합니다. validation과 test를 구분하는 절차가 명시됩니다.
 
-**챕터의 핵심 기여**: 같은 모델이라는 통제뿐 아니라 방법별 reminder·retry·편집 턴 처리도 결과 해석에 필요함을 드러냅니다. **다음 챕터로의 연결**: 기본 설정 밖의 모델 크기·예산·학습 결과를 비교합니다. [부록 E](https://arxiv.org/html/2609.37725v1#A5)
+**챕터의 핵심 기여**: 같은 모델이라는 통제뿐 아니라 방법별 reminder·retry·편집 턴 처리도 결과 해석에 필요함을 드러냅니다. **다음 챕터로의 연결**: 기본 설정 밖의 모델 크기·예산·학습 결과를 비교합니다. (출처: [부록 E](https://arxiv.org/html/2609.37725v1#A5))
 
 ### 📖 **Chapter F: Supplementary Results**
 
@@ -493,7 +493,7 @@ F_t=C_{\mathrm{token}}(U_t+G_t)
 4. **In-context evolution**: assisted development accuracy는 Needle 97.6→100.0%, Sudoku 45.3→65.8%, KV 22.3→83.8%, Log 0.0→100.0%입니다. **held-out KV test는 38.3→74.2%, 즉 35.9%p**입니다. development의 큰 상승폭을 held-out 결과로 소개하지 않습니다. self-evolution의 Opus 5 초기 정확도는 94–100%이며 정확도를 유지·개선하면서 비용을 줄이는 결과도 보고합니다.
 5. **Reinforcement learning**: PDF Figure 21은 70 step까지 정확도와 FLOPs, 두 지표의 관계를 학습 진행에 따라 표시합니다. CLM·Summary에 FLOPs reward를 넣고 뺀 ablation을 보여주며, 효율 신호가 뚜렷한 정확도 손실 없이 비용을 낮추는 경향을 보고합니다. checkpoint 선택 절차는 부록 E를 따릅니다.
 
-**챕터의 핵심 기여**: 자율성의 이득이 모델의 관리 능력과 문맥 예산에 의존함을 보여줍니다. **다음 챕터로의 연결**: 모델이 언제 관리해야 하는지 판단할 기본 능력인 문맥 길이 인식을 점검합니다. [부록 F](https://arxiv.org/html/2609.37725v1#A6)
+**챕터의 핵심 기여**: 자율성의 이득이 모델의 관리 능력과 문맥 예산에 의존함을 보여줍니다. **다음 챕터로의 연결**: 모델이 언제 관리해야 하는지 판단할 기본 능력인 문맥 길이 인식을 점검합니다. (출처: [부록 F](https://arxiv.org/html/2609.37725v1#A6))
 
 ### 📖 **Chapter G: Analysis on the Context Length Awareness of Existing LMs**
 
@@ -506,7 +506,7 @@ F_t=C_{\mathrm{token}}(U_t+G_t)
 3. **관찰과 해석의 구분**: 긴 문맥에서 6.2K·9.8K·10.4K 같은 반복적인 구간값을 예측하는 경향을 관찰합니다. 학습에서 본 token-counting pattern의 영향일 수 있다는 설명은 저자의 추측입니다. Claude 4.6 Sonnet의 과소추정 경향과 비교 모델 중 GPT-5.4의 더 좋은 정렬도 보고합니다.
 4. **저자가 제시한 방향**: 현재 모델의 긴 문맥 길이 인식은 제한적이며 환경 힌트가 도움을 줍니다. 향후 CLM 훈련에 이 신호를 포함할 수 있다고 제안합니다. 본 실험에서 reminder를 쓰는 이유가 이 결과와 연결됩니다.
 
-**챕터의 핵심 기여**: 모델에게 제어권을 주었다는 사실만으로 예산 인식까지 해결된 것은 아님을 명확히 합니다. 원문은 이 부록에서 끝나며, 이어지는 새로운 챕터는 없습니다. [부록 G](https://arxiv.org/html/2609.37725v1#A7)
+**챕터의 핵심 기여**: 모델에게 제어권을 주었다는 사실만으로 예산 인식까지 해결된 것은 아님을 명확히 합니다. 원문은 이 부록에서 끝나며, 이어지는 새로운 챕터는 없습니다. (출처: [부록 G](https://arxiv.org/html/2609.37725v1#A7))
 
 ## 실험 결과 심층 분석
 

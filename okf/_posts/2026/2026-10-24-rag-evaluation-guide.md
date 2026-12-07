@@ -100,7 +100,7 @@ visual_sources:
 
 **RAG 평가는 답변이 그럴듯한지를 넘어, 필요한 자료를 찾았는지와 그 자료를 제대로 사용했는지를 나누어 확인하는 과정**입니다. 이 구분을 익히면 모델을 바꾸어야 할지, 검색기를 고쳐야 할지, 원본 문서를 정리해야 할지 판단하기 쉬워집니다.
 
-RAG는 Retrieval-Augmented Generation, 우리말로 **검색 증강 생성**입니다. 사용자의 질문에 맞는 자료를 검색한 뒤, 찾은 내용을 언어 모델에 함께 주어 답변하게 하는 방식입니다. 대규모 언어 모델(LLM)은 문장을 이해하고 생성하는 모델이고, 검색기는 답변에 필요한 자료를 찾아오는 구성 요소입니다. RAG 연구의 출발점 중 하나인 Lewis 등의 논문도 언어 모델의 지식과 외부 검색 메모리를 결합합니다. 여기서는 현대적인 문서 기반 RAG를 입문용으로 단순화해 설명합니다. [RAG 원 논문 개요](https://arxiv.org/abs/2005.11401v4)
+RAG는 Retrieval-Augmented Generation, 우리말로 **검색 증강 생성**입니다. 사용자의 질문에 맞는 자료를 검색한 뒤, 찾은 내용을 언어 모델에 함께 주어 답변하게 하는 방식입니다. 대규모 언어 모델(LLM)은 문장을 이해하고 생성하는 모델이고, 검색기는 답변에 필요한 자료를 찾아오는 구성 요소입니다. RAG 연구의 출발점 중 하나인 Lewis 등의 논문도 언어 모델의 지식과 외부 검색 메모리를 결합합니다. 여기서는 현대적인 문서 기반 RAG를 입문용으로 단순화해 설명합니다. (출처: [RAG 원 논문 개요](https://arxiv.org/abs/2005.11401v4))
 
 긴 문서는 보통 작은 조각인 **청크**(chunk)로 나누어 검색합니다. 검색한 청크 중 실제로 답변 모델에 전달한 내용이 **문맥**(context)입니다. 검색 결과 화면에 정답 문서가 있었다는 사실과, 그 내용이 모델의 최종 입력에 들어갔다는 사실은 다릅니다.
 
@@ -120,7 +120,7 @@ Faithfulness는 “근거를 벗어나지 않았는가”라는 평가 항목입
 | **TruLens의 RAG Triad** | 세 관계로 RAG를 진단하는 평가 틀과 이를 구현하는 도구 | 질문→문맥, 문맥→답변, 질문→답변을 나누어 살핍니다. |
 | **DeepEval** | LLM 애플리케이션 평가·테스트 프레임워크 | 반복 가능한 테스트 사례와 통과 기준으로 품질 저하를 확인합니다. |
 
-이는 인기 순위나 성능 우열표가 아닙니다. 각 도구는 다른 방식의 평가도 지원합니다. 여기서는 초보자가 각각을 이해하기 좋은 관점에 초점을 맞춥니다. [Ragas 지표 목록](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/), [TruLens RAG Triad](https://www.trulens.org/getting_started/core_concepts/rag_triad/), [DeepEval의 CI/CD 평가](https://deepeval.com/docs/evaluation-unit-testing-in-ci-cd)
+이는 인기 순위나 성능 우열표가 아닙니다. 각 도구는 다른 방식의 평가도 지원합니다. 여기서는 초보자가 각각을 이해하기 좋은 관점에 초점을 맞춥니다. (출처: [Ragas 지표 목록](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/), [TruLens RAG Triad](https://www.trulens.org/getting_started/core_concepts/rag_triad/), [DeepEval의 CI/CD 평가](https://deepeval.com/docs/evaluation-unit-testing-in-ci-cd))
 
 ## 한 가지 예제로 평가 기준 세우기
 
@@ -148,7 +148,7 @@ Faithfulness는 “근거를 벗어나지 않았는가”라는 평가 항목입
 | 기준 답변 | 사람이 검토한 필수 사실·조건 | 한도 100만 원 + 팀장 사전 승인 |
 | 기준 근거 | 그 사실을 뒷받침하는 문서 ID·버전 | D1과 D2의 고정 버전 |
 
-문맥 칸을 나중에 사람이 찾아 넣은 정답 문서로 덮어쓰면 검색 실패가 감춰집니다. **실행 당시의 문맥과 평가용 기준 근거를 별도로 보관**해야 합니다. DeepEval에서도 실제 검색 결과인 retrieval_context와 참고 자료인 context를 구분합니다. [테스트 사례의 문맥 정의](https://deepeval.com/docs/evaluation-test-cases)
+문맥 칸을 나중에 사람이 찾아 넣은 정답 문서로 덮어쓰면 검색 실패가 감춰집니다. **실행 당시의 문맥과 평가용 기준 근거를 별도로 보관**해야 합니다. DeepEval에서도 실제 검색 결과인 retrieval_context와 참고 자료인 context를 구분합니다. (출처: [테스트 사례의 문맥 정의](https://deepeval.com/docs/evaluation-test-cases))
 
 ## 1. RAGAS: 검색과 답변을 여러 지표로 분해하기
 
@@ -161,7 +161,7 @@ RAGAS는 RAG를 하나의 총점으로만 보지 않고 여러 평가 항목으�
 | Context Precision · 기준 답변 사용 | 답변에 유용한 청크가 앞에 있나요? | 순서 있는 문맥 + 기준 답변, 질문 |
 | Context Recall · LLM 기반 | 필요한 기준 사실을 문맥에서 확보했나요? | 기준 답변 + 전달 문맥 |
 
-Ragas는 같은 이름 아래 LLM 기반·문자열 비교·ID 기반 변형도 제공합니다. **어떤 변형을 썼는지까지 기록해야 점수의 의미가 정해집니다.** RAGAS 전체가 언제나 기준 답변 없이 작동한다고 이해하면 안 됩니다. [지표 목록](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/), [Context Precision의 변형](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_precision/), [Context Recall의 변형](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_recall/)
+Ragas는 같은 이름 아래 LLM 기반·문자열 비교·ID 기반 변형도 제공합니다. **어떤 변형을 썼는지까지 기록해야 점수의 의미가 정해집니다.** RAGAS 전체가 언제나 기준 답변 없이 작동한다고 이해하면 안 됩니다. (출처: [지표 목록](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/), [Context Precision의 변형](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_precision/), [Context Recall의 변형](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_recall/))
 
 ### Faithfulness: 문맥을 벗어난 주장이 섞였는가
 
@@ -175,7 +175,7 @@ Ragas는 같은 이름 아래 LLM 기반·문자열 비교·ID 기반 변형도 
 F=\frac{N_{\mathrm{supported}}}{N_{\mathrm{claims}}}=\frac{2}{3}\approx0.67.
 ```
 
-F는 근거 충실도 점수, 분자는 문맥이 뒷받침하는 주장 수, 분모는 답변의 전체 주장 수입니다. 실제 자동 평가에서는 **주장을 어떻게 나누는지와 문맥이 그 주장을 함의하는지**를 평가 모델이 판단하므로, 이 수작업 예시와 정확히 같은 값이 나온다는 보장은 없습니다. [Ragas Faithfulness 정의와 계산](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/faithfulness/)
+F는 근거 충실도 점수, 분자는 문맥이 뒷받침하는 주장 수, 분모는 답변의 전체 주장 수입니다. 실제 자동 평가에서는 **주장을 어떻게 나누는지와 문맥이 그 주장을 함의하는지**를 평가 모델이 판단하므로, 이 수작업 예시와 정확히 같은 값이 나온다는 보장은 없습니다. (출처: [Ragas Faithfulness 정의와 계산](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/faithfulness/))
 
 ![답변의 세 주장 중 두 개는 근거가 있고 영수증 주장은 근거가 없는 예]({{ '/img/reviews/2026/rag-evaluation-guide/claim-support-example.svg' | relative_url }})
 
@@ -187,7 +187,7 @@ F는 근거 충실도 점수, 분자는 문맥이 뒷받침하는 주장 수, �
 
 질문은 교육비 한도와 승인 절차인데, “교육은 직원 성장에 중요합니다”라고만 답하면 질문과 관련된 단어는 있어도 필요한 답을 주지 못합니다.
 
-Ragas의 해당 지표는 생성 답변에서 질문을 역으로 만들고, 원래 질문과 생성된 질문들의 임베딩 유사도를 비교하는 방식을 설명합니다. 임베딩은 문장의 의미를 수치 벡터로 표현한 것입니다. 답변만 보고도 원래 질문을 복원하기 쉬운지 보는 셈입니다. 이는 사실 정확도를 직접 재는 방식은 아닙니다. [Response Relevancy](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/answer_relevance/)
+Ragas의 해당 지표는 생성 답변에서 질문을 역으로 만들고, 원래 질문과 생성된 질문들의 임베딩 유사도를 비교하는 방식을 설명합니다. 임베딩은 문장의 의미를 수치 벡터로 표현한 것입니다. 답변만 보고도 원래 질문을 복원하기 쉬운지 보는 셈입니다. 이는 사실 정확도를 직접 재는 방식은 아닙니다. (출처: [Response Relevancy](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/answer_relevance/))
 
 따라서 “연간 한도는 300만 원이고 팀장 승인이 필요합니다”는 질문을 잘 다루면서도 한도는 틀릴 수 있습니다. 관련성이 높다는 판정으로 Faithfulness 검사를 대신할 수 없습니다. 이 지표는 코사인 유사도를 사용하므로 값이 대개 0과 1 사이에 있더라도 **수학적으로 항상 그 범위에 제한된다는 가정은 피해야 합니다.**
 
@@ -206,7 +206,7 @@ A는 D1 → D2 → D3, B는 D3 → D1 → D2입니다. 일반적인 Precision@3,
 \mathrm{CP}_B=\frac{1/2+2/3}{2}=\frac{7}{12}\approx0.58.
 ```
 
-CP는 이 예제의 Context Precision입니다. A에서는 관련 결과가 첫 번째와 두 번째라 그 지점의 정밀도가 각각 1, 1입니다. B에서는 두 번째와 세 번째에 나타나 각각 1/2, 2/3입니다. **분모 2는 검색한 전체 개수가 아니라 상위 결과 안에서 관련하다고 판단된 청크 수**입니다. 이 계산은 그 판정을 고정한 설명용 예시입니다. [Context Precision의 공식 정의](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_precision/)
+CP는 이 예제의 Context Precision입니다. A에서는 관련 결과가 첫 번째와 두 번째라 그 지점의 정밀도가 각각 1, 1입니다. B에서는 두 번째와 세 번째에 나타나 각각 1/2, 2/3입니다. **분모 2는 검색한 전체 개수가 아니라 상위 결과 안에서 관련하다고 판단된 청크 수**입니다. 이 계산은 그 판정을 고정한 설명용 예시입니다. (출처: [Context Precision의 공식 정의](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_precision/))
 
 A의 점수가 1이라고 뒤의 D3가 사라졌다는 뜻도 아닙니다. 이 지표는 순서에 민감하며, 전체 문맥에 섞인 불필요한 정보의 양과도 구분해야 합니다. 또한 문서 ID 집합의 교집합 비율을 계산하는 ID 기반 Context Precision은 이 순위 계산과 다른 변형입니다.
 
@@ -218,11 +218,11 @@ A의 점수가 1이라고 뒤의 D3가 사라졌다는 뜻도 아닙니다. 이 
 \mathrm{CR}=\frac{N_{\mathrm{reference\ supported}}}{N_{\mathrm{reference\ claims}}}=\frac{1}{2}=0.5.
 ```
 
-CR은 이 예제의 LLM 기반 Context Recall입니다. 분자는 **기준 답변**의 주장 중 검색 문맥이 뒷받침하는 수, 분모는 기준 답변의 전체 주장 수입니다. Faithfulness가 **생성 답변**의 주장을 분모로 삼는 것과 다릅니다. [Ragas Context Recall](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_recall/)
+CR은 이 예제의 LLM 기반 Context Recall입니다. 분자는 **기준 답변**의 주장 중 검색 문맥이 뒷받침하는 수, 분모는 기준 답변의 전체 주장 수입니다. Faithfulness가 **생성 답변**의 주장을 분모로 삼는 것과 다릅니다. (출처: [Ragas Context Recall](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_recall/))
 
 이 차이가 중요합니다. 모델이 승인 절차를 통째로 빠뜨리고 한도만 답하면 생성 답변의 충실도는 좋아 보일 수 있습니다. 그러나 기준 답변과 대조하는 검색 재현율은 누락을 드러냅니다. 찾은 문서가 모두 관련 있어도, 필요한 문서를 다 찾았다는 뜻은 아닙니다.
 
-Ragas 문서에는 기준 답변 대신 생성 답변과 문맥을 비교하는 Context Utilization도 있습니다. 기준 답변이 없을 때 사용할 수 있지만, 그 점수만으로 **답변에도 문맥에도 함께 빠진 사실**까지 확인했다고 할 수는 없습니다. [Context Utilization](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_precision/)
+Ragas 문서에는 기준 답변 대신 생성 답변과 문맥을 비교하는 Context Utilization도 있습니다. 기준 답변이 없을 때 사용할 수 있지만, 그 점수만으로 **답변에도 문맥에도 함께 빠진 사실**까지 확인했다고 할 수는 없습니다. (출처: [Context Utilization](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/context_precision/))
 
 ### RAGAS를 처음 적용하는 순서
 
@@ -246,7 +246,7 @@ TruLens의 **RAG Triad**는 질문, 검색 문맥, 답변 사이의 세 관계�
 | 문맥 → 답변 | Groundedness | 영수증이 필요 없다는 주장을 문맥이 뒷받침하나요? |
 | 질문 → 답변 | Answer Relevance | 한도와 승인 절차에 실제로 답했나요? |
 
-Groundedness는 답변을 주장으로 나누어 문맥에서 근거를 찾는 관점입니다. 이 세 축의 기본 설명에는 사람이 쓴 기준 답변이 필요하지 않습니다. 다만 **TruLens 전체가 기준 답변 평가를 지원하지 않는다는 뜻은 아닙니다.** [RAG Triad 설명](https://www.trulens.org/getting_started/core_concepts/rag_triad/), [Ground Truth 평가](https://www.trulens.org/getting_started/quickstarts/groundtruth_evals_for_retrieval_systems/)
+Groundedness는 답변을 주장으로 나누어 문맥에서 근거를 찾는 관점입니다. 이 세 축의 기본 설명에는 사람이 쓴 기준 답변이 필요하지 않습니다. 다만 **TruLens 전체가 기준 답변 평가를 지원하지 않는다는 뜻은 아닙니다.** (출처: [RAG Triad 설명](https://www.trulens.org/getting_started/core_concepts/rag_triad/), [Ground Truth 평가](https://www.trulens.org/getting_started/quickstarts/groundtruth_evals_for_retrieval_systems/))
 
 ### 같은 낮은 점수라도 원인은 다릅니다
 
@@ -261,19 +261,19 @@ Groundedness는 답변을 주장으로 나누어 문맥에서 근거를 찾는 �
 
 여기서 Context Relevance가 높다고 Context Recall이 높다는 뜻은 아닙니다. D1만 검색해도 D1 자체는 질문에 관련됩니다. 그러나 승인 절차인 D2의 누락은 기준 답변이나 기준 근거가 있어야 더 직접적으로 확인할 수 있습니다.
 
-TruLens Quickstart는 앱의 검색·생성 과정을 기록하고 feedback 함수를 연결해 결과를 살펴보는 흐름을 보여 줍니다. **실행 추적**(trace)은 한 요청에서 어떤 입력·검색·출력이 오갔는지 연결한 기록입니다. 총점만 남기는 대신 문제 답변에서 실제 청크와 평가 이유까지 돌아갈 수 있게 하는 데 의미가 있습니다. [TruLens Quickstart](https://www.trulens.org/getting_started/quickstarts/quickstart/)
+TruLens Quickstart는 앱의 검색·생성 과정을 기록하고 feedback 함수를 연결해 결과를 살펴보는 흐름을 보여 줍니다. **실행 추적**(trace)은 한 요청에서 어떤 입력·검색·출력이 오갔는지 연결한 기록입니다. 총점만 남기는 대신 문제 답변에서 실제 청크와 평가 이유까지 돌아갈 수 있게 하는 데 의미가 있습니다. (출처: [TruLens Quickstart](https://www.trulens.org/getting_started/quickstarts/quickstart/))
 
 ### “세 점수가 좋다”는 신호의 한계
 
 관련성·근거 충실도는 반드시 필요한 점검이지만, 자동 평가 세 개의 통과가 모든 오답의 부재를 증명하지는 않습니다. 원본 문서가 틀렸거나 판정 모델이 근거를 잘못 읽는 경우도 별도로 봐야 합니다. 이 글에서는 Triad를 **환각이 절대로 없다는 인증서보다 오류를 나누어 찾는 틀**로 사용합니다.
 
-이 해석에 맞추려면 사람 판정과 자동 평가의 일치 여부를 확인해야 합니다. TruLens의 Judge Alignment 문서도 대표 평가 집합, 평가 설정 고정, 같은 사례끼리의 비교, 별도 보류 데이터에서의 확인을 다룹니다. [LLM Judge Alignment](https://www.trulens.org/component_guides/evaluation/llm_judge_alignment/)
+이 해석에 맞추려면 사람 판정과 자동 평가의 일치 여부를 확인해야 합니다. TruLens의 Judge Alignment 문서도 대표 평가 집합, 평가 설정 고정, 같은 사례끼리의 비교, 별도 보류 데이터에서의 확인을 다룹니다. (출처: [LLM Judge Alignment](https://www.trulens.org/component_guides/evaluation/llm_judge_alignment/))
 
 ## 3. DeepEval: 평가를 반복 가능한 테스트로 만들기
 
 첫 실험의 점수가 좋더라도 프롬프트나 검색 설정을 바꾼 뒤 품질이 떨어질 수 있습니다. **회귀**(regression)는 이런 변경으로 기존에 잘 풀던 사례를 더 이상 잘 풀지 못하는 현상입니다.
 
-DeepEval은 입력과 출력을 테스트 사례로 만들고, 선택한 지표와 통과 기준을 반복 적용할 수 있게 합니다. 공식 문서는 pytest 연동과 CI/CD 실행을 설명합니다. CI/CD는 코드 변경 때 검사·배포 절차를 자동 실행하는 개발 과정입니다. 처음부터 자동 배포를 붙일 필요는 없고, 같은 테스트 사례를 재실행하는 용도로 이해해도 됩니다. [DeepEval CI/CD 평가](https://deepeval.com/docs/evaluation-unit-testing-in-ci-cd)
+DeepEval은 입력과 출력을 테스트 사례로 만들고, 선택한 지표와 통과 기준을 반복 적용할 수 있게 합니다. 공식 문서는 pytest 연동과 CI/CD 실행을 설명합니다. CI/CD는 코드 변경 때 검사·배포 절차를 자동 실행하는 개발 과정입니다. 처음부터 자동 배포를 붙일 필요는 없고, 같은 테스트 사례를 재실행하는 용도로 이해해도 됩니다. (출처: [DeepEval CI/CD 평가](https://deepeval.com/docs/evaluation-unit-testing-in-ci-cd))
 
 ### 테스트 사례에서 어떤 칸을 채우는가
 
@@ -284,17 +284,17 @@ DeepEval은 입력과 출력을 테스트 사례로 만들고, 선택한 지표�
 | retrieval_context | 실제 검색·전달 자료 | D1·D2·D3의 내용과 순서 |
 | expected_output | 평가용 기준 답변 | 100만 원 + 팀장 사전 승인 |
 
-생성 모델의 답변을 expected_output에 넣어 스스로 정답을 만들면 평가 기준도 같이 흔들립니다. 기준 답변은 도메인 담당자가 근거를 확인해 작성해야 합니다. [LLMTestCase 정의](https://deepeval.com/docs/evaluation-test-cases)
+생성 모델의 답변을 expected_output에 넣어 스스로 정답을 만들면 평가 기준도 같이 흔들립니다. 기준 답변은 도메인 담당자가 근거를 확인해 작성해야 합니다. (출처: [LLMTestCase 정의](https://deepeval.com/docs/evaluation-test-cases))
 
 여기서 actual_output과 expected_output을 문자 그대로 일치시키려는 것은 아닙니다. 같은 사실을 다른 말로 표현해도 허용하되, “사전”을 “사후”로 바꾸는 중요한 조건 차이는 잡도록 평가 기준을 세워야 합니다.
 
 ### 대표 지표를 테스트에 연결하기
 
-DeepEval도 Answer Relevancy, Faithfulness, Contextual Precision, Contextual Recall 등의 지표를 제공합니다. 기본적인 단일 턴 사례에서 Faithfulness는 input·actual_output·retrieval_context를, Contextual Precision과 Recall은 여기에 expected_output까지 요구합니다. 기준 답변이 없어도 쓸 수 있는 지표와 필요한 지표가 함께 있습니다. [Faithfulness 입력](https://deepeval.com/docs/metrics-faithfulness), [Contextual Precision 입력](https://deepeval.com/docs/metrics-contextual-precision), [Contextual Recall 입력](https://deepeval.com/docs/metrics-contextual-recall)
+DeepEval도 Answer Relevancy, Faithfulness, Contextual Precision, Contextual Recall 등의 지표를 제공합니다. 기본적인 단일 턴 사례에서 Faithfulness는 input·actual_output·retrieval_context를, Contextual Precision과 Recall은 여기에 expected_output까지 요구합니다. 기준 답변이 없어도 쓸 수 있는 지표와 필요한 지표가 함께 있습니다. (출처: [Faithfulness 입력](https://deepeval.com/docs/metrics-faithfulness), [Contextual Precision 입력](https://deepeval.com/docs/metrics-contextual-precision), [Contextual Recall 입력](https://deepeval.com/docs/metrics-contextual-recall))
 
-중요한 차이는 **이름이 비슷해도 계산이 완전히 같지는 않다**는 점입니다. 예를 들어 Ragas의 Answer Relevancy는 답변에서 역생성한 질문과 원 질문의 임베딩 유사도를 쓰지만, DeepEval의 LLM 평가 모드 Answer Relevancy는 답변에서 추출한 진술 중 질문과 관련 있는 진술의 비율을 설명합니다. 같은 데이터에서 둘 다 0.8이 나와도 같은 확률이나 같은 수준의 정확도를 뜻하지 않습니다. [Ragas 계산](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/answer_relevance/), [DeepEval 계산](https://deepeval.com/docs/metrics-answer-relevancy)
+중요한 차이는 **이름이 비슷해도 계산이 완전히 같지는 않다**는 점입니다. 예를 들어 Ragas의 Answer Relevancy는 답변에서 역생성한 질문과 원 질문의 임베딩 유사도를 쓰지만, DeepEval의 LLM 평가 모드 Answer Relevancy는 답변에서 추출한 진술 중 질문과 관련 있는 진술의 비율을 설명합니다. 같은 데이터에서 둘 다 0.8이 나와도 같은 확률이나 같은 수준의 정확도를 뜻하지 않습니다. (출처: [Ragas 계산](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/answer_relevance/), [DeepEval 계산](https://deepeval.com/docs/metrics-answer-relevancy))
 
-또한 DeepEval의 Faithfulness 문서는 LLM 평가 모드에서 문맥과의 **모순 여부**를 중심으로 진술을 판정한다고 설명합니다. Ragas의 “문맥에서 주장을 뒷받침할 수 있는가”와 표현·판정 규칙이 같다고 가정하지 않습니다. 근거에 없는 추가 정보를 어떻게 처리하는지는 실제 평가 이유를 확인해야 합니다. [DeepEval Faithfulness 계산과 모드](https://deepeval.com/docs/metrics-faithfulness)
+또한 DeepEval의 Faithfulness 문서는 LLM 평가 모드에서 문맥과의 **모순 여부**를 중심으로 진술을 판정한다고 설명합니다. Ragas의 “문맥에서 주장을 뒷받침할 수 있는가”와 표현·판정 규칙이 같다고 가정하지 않습니다. 근거에 없는 추가 정보를 어떻게 처리하는지는 실제 평가 이유를 확인해야 합니다. (출처: [DeepEval Faithfulness 계산과 모드](https://deepeval.com/docs/metrics-faithfulness))
 
 ### 합격선은 도구가 대신 정해 주지 않습니다
 
@@ -302,7 +302,7 @@ DeepEval도 Answer Relevancy, Faithfulness, Contextual Precision, Contextual Rec
 
 문서 예제에 있는 threshold 값을 그대로 서비스의 정답 기준으로 옮기기보다, 사람이 좋다고 판정한 답변과 문제가 있다고 판정한 답변을 모아 점수 분포를 확인해야 합니다. 작은 표현 차이를 과도하게 실패 처리하지 않는지, 중요한 숫자 오류는 통과시키지 않는지 함께 확인합니다.
 
-현재 DeepEval 문서는 LLM·hybrid·system_one 등의 평가 모드를 구분합니다. 이 글의 계산 비교는 **LLM 평가 모드**를 기준으로 합니다. 모드가 바뀌면 점수 산출 과정도 달라질 수 있으므로, 버전·모드·평가 모델·평가 지침·임계값을 묶어 기록합니다. [평가 모드별 계산 차이](https://deepeval.com/docs/metrics-faithfulness)
+현재 DeepEval 문서는 LLM·hybrid·system_one 등의 평가 모드를 구분합니다. 이 글의 계산 비교는 **LLM 평가 모드**를 기준으로 합니다. 모드가 바뀌면 점수 산출 과정도 달라질 수 있으므로, 버전·모드·평가 모델·평가 지침·임계값을 묶어 기록합니다. (출처: [평가 모드별 계산 차이](https://deepeval.com/docs/metrics-faithfulness))
 
 ## 세 접근 중 무엇부터 쓰면 좋을까
 
@@ -347,7 +347,7 @@ DeepEval도 Answer Relevancy, Faithfulness, Contextual Precision, Contextual Rec
 
 ### 5. 자동 평가를 사람 판정에 맞추어 점검합니다
 
-LLM-as-a-judge는 별도의 언어 모델이 답변을 채점하는 방식입니다. 더 많은 사례를 살피는 데 도움이 되지만, 그 채점자도 판단을 잘못하거나 같은 입력에 다른 판정을 내릴 수 있습니다. 사람 판정과 어긋나는 사례, 합격선 근처 사례를 읽고 평가 지침을 조정한 뒤, 조정에 쓰지 않은 별도 사례에서 다시 확인합니다. 평가 설정과 대표 데이터, 보류 집합을 구분하는 방법은 TruLens의 Judge Alignment 문서에서도 다룹니다. [Judge Alignment](https://www.trulens.org/component_guides/evaluation/llm_judge_alignment/)
+LLM-as-a-judge는 별도의 언어 모델이 답변을 채점하는 방식입니다. 더 많은 사례를 살피는 데 도움이 되지만, 그 채점자도 판단을 잘못하거나 같은 입력에 다른 판정을 내릴 수 있습니다. 사람 판정과 어긋나는 사례, 합격선 근처 사례를 읽고 평가 지침을 조정한 뒤, 조정에 쓰지 않은 별도 사례에서 다시 확인합니다. 평가 설정과 대표 데이터, 보류 집합을 구분하는 방법은 TruLens의 Judge Alignment 문서에서도 다룹니다. (출처: [Judge Alignment](https://www.trulens.org/component_guides/evaluation/llm_judge_alignment/))
 
 도구를 로컬에서 실행한다는 사실과 평가 모델도 로컬에서 실행한다는 사실은 다릅니다. API 기반 채점자를 선택하면 평가 호출과 비용이 생길 수 있습니다. 이 글의 가상 예제는 그런 API 호출 없이 손으로 계산했으며, 실제 서비스 평가를 실행한 결과가 아닙니다.
 

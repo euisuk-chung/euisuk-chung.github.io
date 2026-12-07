@@ -44,7 +44,7 @@ Claude Opus 5.5로 만든 영상이 인상적일 때, 바로 같은 프롬프트
 
 ## 1. 먼저 구분할 것: 모델, 렌더러, 제작 환경
 
-Anthropic의 공식 Opus 5.5 사양은 입력을 텍스트·이미지, 출력을 텍스트로 설명합니다. 따라서 이 저장소에서 말하는 “Opus 영상”은 모델의 응답이 곧바로 영상 파일이라는 뜻이 아닙니다. 모델이 코드나 제작 지시를 작성하고, 도구가 프레임과 음성을 만들며, 렌더링·인코딩 과정을 거쳐 MP4가 나오는 구조로 이해해야 합니다. [공식 모델 사양](https://platform.claude.com/docs/en/models/opus-5-5/overview)
+Anthropic의 공식 Opus 5.5 사양은 입력을 텍스트·이미지, 출력을 텍스트로 설명합니다. 따라서 이 저장소에서 말하는 “Opus 영상”은 모델의 응답이 곧바로 영상 파일이라는 뜻이 아닙니다. 모델이 코드나 제작 지시를 작성하고, 도구가 프레임과 음성을 만들며, 렌더링·인코딩 과정을 거쳐 MP4가 나오는 구조로 이해해야 합니다. (출처: [공식 모델 사양](https://platform.claude.com/docs/en/models/opus-5-5/overview))
 
 여기서 **렌더러(renderer)**는 장면·도형·시간 정보를 실제 화면으로 계산하는 프로그램입니다. Canvas는 브라우저에서 그림을 그리는 인터페이스이고, Manim은 수학·설명용 애니메이션, Remotion은 코드로 영상 장면을 구성하는 경로에 등장합니다. Blender는 3D 장면을 구성하고 렌더링하는 도구입니다. 이들은 Opus 자체의 기능 이름이 아니라, Opus가 코드를 작성하거나 조작할 수 있는 별도 도구입니다. 저장소의 [제작 경로 가이드](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/visual-effects-fit.md#L7)는 작업별로 이러한 역할을 구분합니다.
 
@@ -62,11 +62,11 @@ API 호출만으로 완성 MP4가 반환되는 저장소도 아닙니다. Claude
 
 ### 2.1 숫자의 단위부터 다릅니다
 
-README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시물 1,419개, 첨부 MP4 1,449개, SHA-256 기준 서로 다른 파일 1,401개, 선별해 검토한 사례 168개가 기록되어 있습니다. 이 수들은 같은 것을 세지 않습니다. 한 게시물에 여러 영상이 있을 수 있고, 여러 게시물이 동일한 영상 파일을 재게시할 수도 있습니다. [스냅샷 데이터](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/data/corpus-snapshot.json)
+README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시물 1,419개, 첨부 MP4 1,449개, SHA-256 기준 서로 다른 파일 1,401개, 선별해 검토한 사례 168개가 기록되어 있습니다. 이 수들은 같은 것을 세지 않습니다. 한 게시물에 여러 영상이 있을 수 있고, 여러 게시물이 동일한 영상 파일을 재게시할 수도 있습니다. (출처: [스냅샷 데이터](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/data/corpus-snapshot.json))
 
 또한 1,401개 파일 중 `yes` 980개와 `likely` 139개를 합한 1,119개는 분류기가 Opus 관여 가능성을 부여한 표본입니다. **1,119개의 독립 제작 사례가 검증되었다는 뜻이 아닙니다.** 168개 사례는 별도로 선정한 검토 집합입니다. 전체 X 게시물의 빈도나 특정 모델의 성공률을 추정하는 무작위 표본도 아닙니다.
 
-수집 마감은 2026년 9월 26일 중국 표준시 21:05, 한국 시간 22:05입니다. 이후 추가된 일곱 사례는 별도 문서에 있고, 기존 1,401파일·168사례의 분모에는 합산되지 않습니다. 관심도 수치도 관측 시점이 있는 좋아요·조회수이며 품질 점수가 아닙니다. [README의 수집 범위와 추가 사례 구분](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/README.md)
+수집 마감은 2026년 9월 26일 중국 표준시 21:05, 한국 시간 22:05입니다. 이후 추가된 일곱 사례는 별도 문서에 있고, 기존 1,401파일·168사례의 분모에는 합산되지 않습니다. 관심도 수치도 관측 시점이 있는 좋아요·조회수이며 품질 점수가 아닙니다. (출처: [README의 수집 범위와 추가 사례 구분](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/README.md))
 
 ### 2.2 입력에서 출력까지의 실제 흐름
 
@@ -76,19 +76,19 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 첫 번째 진입점은 `scripts/generate_cases.py`입니다. 이 스크립트는 `data/cases.csv`를 읽고 사례별 제작 경로, 제작자의 설명, 저장소 측 관찰, 검토 메모, 길이, 원본 게시물 주소를 사용합니다. 특히 `creator_disclosure`와 `hypit_observation`, `review_note`가 분리되어 있어 “제작자가 말한 것”과 “조사자가 본 것”을 한 문장으로 합치지 않을 수 있습니다.
 
-`read_cases()`는 CSV 열의 이름과 순서까지 검사합니다. 필수 값이 비어 있거나, X 원문 URL 형식이 다르거나, 같은 게시물 ID가 반복되거나, 미정의 제작 경로가 나오면 오류를 냅니다. `hypit_status`가 `tile_ok`인지, 대응 썸네일이 있는지, 길이가 양의 유한 수인지도 확인합니다. 이 검사는 데이터 입력의 일관성을 보호합니다. **`tile_ok`라는 문자열이나 썸네일의 존재를 검사하는 것이 영상의 품질·제작자 주장을 다시 검증하는 것은 아닙니다.** [입력 검증 구현](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_cases.py#L56)
+`read_cases()`는 CSV 열의 이름과 순서까지 검사합니다. 필수 값이 비어 있거나, X 원문 URL 형식이 다르거나, 같은 게시물 ID가 반복되거나, 미정의 제작 경로가 나오면 오류를 냅니다. `hypit_status`가 `tile_ok`인지, 대응 썸네일이 있는지, 길이가 양의 유한 수인지도 확인합니다. 이 검사는 데이터 입력의 일관성을 보호합니다. **`tile_ok`라는 문자열이나 썸네일의 존재를 검사하는 것이 영상의 품질·제작자 주장을 다시 검증하는 것은 아닙니다.** (출처: [입력 검증 구현](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_cases.py#L56))
 
-이후 `render()`가 제작 경로별 사례 수와 표를 만들고 `docs/cases-index.zh-CN.md`에 대응하는 문자열을 구성합니다. 각 행에는 원문 링크, 미리보기 길이, 아홉 프레임 관찰 메모가 들어갑니다. 관찰 문장의 오래된 길이 표기가 `duration_s`와 다를 수 있다는 문제도 코드에 반영되어 있습니다. 다만 앞부분의 독립된 길이 표현을 제거하는 정리일 뿐, 왜 두 값이 달랐는지를 자동으로 규명하는 기능은 아닙니다. [문장 정리와 페이지 구성](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_cases.py#L97)
+이후 `render()`가 제작 경로별 사례 수와 표를 만들고 `docs/cases-index.zh-CN.md`에 대응하는 문자열을 구성합니다. 각 행에는 원문 링크, 미리보기 길이, 아홉 프레임 관찰 메모가 들어갑니다. 관찰 문장의 오래된 길이 표기가 `duration_s`와 다를 수 있다는 문제도 코드에 반영되어 있습니다. 다만 앞부분의 독립된 길이 표현을 제거하는 정리일 뿐, 왜 두 값이 달랐는지를 자동으로 규명하는 기능은 아닙니다. (출처: [문장 정리와 페이지 구성](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_cases.py#L97))
 
-`--check`를 받으면 디스크에 문서를 쓰지 않고, CSV로부터 만든 예상 문자열과 커밋된 문서의 문자열을 비교합니다. 차이가 있으면 diff와 실패 코드를 반환합니다. 입력을 바꿨는데 생성 문서를 갱신하지 않은 상황을 잡는 장치입니다. 이 옵션 없이 실행하면 생성된 문서를 기록합니다. [진입점과 분기](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_cases.py#L192)
+`--check`를 받으면 디스크에 문서를 쓰지 않고, CSV로부터 만든 예상 문자열과 커밋된 문서의 문자열을 비교합니다. 차이가 있으면 diff와 실패 코드를 반환합니다. 입력을 바꿨는데 생성 문서를 갱신하지 않은 상황을 잡는 장치입니다. 이 옵션 없이 실행하면 생성된 문서를 기록합니다. (출처: [진입점과 분기](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_cases.py#L192))
 
-두 번째 경로인 `generate_statistics.py`는 사례 CSV에 `corpus-snapshot.json`과 `domain-style.csv`를 더합니다. 후보·첨부·중복 파일 수 사이의 등식, 사례 수, 분류 결과의 개수가 맞는지 먼저 검사합니다. 사례와 분류 파일을 연결할 때는 게시물 ID와 길이 차이 0.05초 이내라는 조건을 사용하고, 대응 행이 정확히 하나인지 확인합니다. 공개 데이터끼리의 일관성을 강하게 요구하는 구조이지만, 이 조건도 원본 미디어의 SHA를 다시 계산하는 절차는 아닙니다. [집계와 연결 조건](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_statistics.py#L164)
+두 번째 경로인 `generate_statistics.py`는 사례 CSV에 `corpus-snapshot.json`과 `domain-style.csv`를 더합니다. 후보·첨부·중복 파일 수 사이의 등식, 사례 수, 분류 결과의 개수가 맞는지 먼저 검사합니다. 사례와 분류 파일을 연결할 때는 게시물 ID와 길이 차이 0.05초 이내라는 조건을 사용하고, 대응 행이 정확히 하나인지 확인합니다. 공개 데이터끼리의 일관성을 강하게 요구하는 구조이지만, 이 조건도 원본 미디어의 SHA를 다시 계산하는 절차는 아닙니다. (출처: [집계와 연결 조건](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_statistics.py#L164))
 
-그다음 `yes`만 포함한 집합과 `yes`·`likely`를 포함한 집합을 나누고, 도메인·스타일별 개수와 교차표를 만듭니다. 이렇게 하면 “가능성이 있다”는 판단을 포함했을 때 결과가 달라지는지 비교할 수 있습니다. `generate_stat_charts.py`는 별도의 독립 집계를 만들지 않고 이 `summary()`를 가져와 스타일 도표, 미리보기 길이 도표, 도메인×스타일 히트맵을 SVG로 출력합니다. **문서와 도표가 같은 검증 함수를 공유하는 점**이 유지보수상 장점입니다. [집합 분리](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_statistics.py#L255) · [SVG 생성 진입점](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_stat_charts.py#L235)
+그다음 `yes`만 포함한 집합과 `yes`·`likely`를 포함한 집합을 나누고, 도메인·스타일별 개수와 교차표를 만듭니다. 이렇게 하면 “가능성이 있다”는 판단을 포함했을 때 결과가 달라지는지 비교할 수 있습니다. `generate_stat_charts.py`는 별도의 독립 집계를 만들지 않고 이 `summary()`를 가져와 스타일 도표, 미리보기 길이 도표, 도메인×스타일 히트맵을 SVG로 출력합니다. **문서와 도표가 같은 검증 함수를 공유하는 점**이 유지보수상 장점입니다. (출처: [집합 분리](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_statistics.py#L255) · [SVG 생성 진입점](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_stat_charts.py#L235))
 
 ### 2.3 이 구현이 재현하는 것과 재현하지 못하는 것
 
-공개 CSV를 기준으로 사례 목록과 통계를 다시 계산하는 경로는 확인할 수 있습니다. 반면 원본 MP4, 원시 검색 응답, 전체 아홉 프레임 접촉 시트는 배포하지 않습니다. 따라서 공개 clone만으로 수집 결과, 원본 바이트 중복 제거, 각 모델의 실제 호출 기록까지 재현할 수는 없습니다. 통계 스크립트 자체도 이 경계를 명시합니다. [스크립트의 재현 범위](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_statistics.py#L1)
+공개 CSV를 기준으로 사례 목록과 통계를 다시 계산하는 경로는 확인할 수 있습니다. 반면 원본 MP4, 원시 검색 응답, 전체 아홉 프레임 접촉 시트는 배포하지 않습니다. 따라서 공개 clone만으로 수집 결과, 원본 바이트 중복 제거, 각 모델의 실제 호출 기록까지 재현할 수는 없습니다. 통계 스크립트 자체도 이 경계를 명시합니다. (출처: [스크립트의 재현 범위](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/scripts/generate_statistics.py#L1))
 
 초보 독자에게는 스크립트를 실행하는 것보다, 먼저 [사례 목록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/cases-index.zh-CN.md)에서 원하는 결과를 고르고 [근거 비교 문서](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md)를 읽는 사용법이 적합합니다. 생성 스크립트는 자료집을 유지하는 도구이며, 영상을 제작하기 위한 필수 준비 단계가 아닙니다.
 
@@ -102,7 +102,7 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 **제작자 설명:** Node Canvas 애니메이션에 개미의 관절·표현 규칙, 장면 규칙, 소리 스크립트와 FFmpeg 렌더링을 사용했습니다. 저장소는 완성 작품에 대응하는 파일과 프레임 점검 규칙이 있는 공개 프로젝트를 근거로 연결합니다.
 
-**저장소 관찰:** 샘플 프레임은 개미 스케치에서 색이 있는 개미, 잎 운반, 지하 군집과 코드 테마의 끝 장면으로 이어집니다. 프로젝트와 영상의 시간·장면이 대응한다고 기록되어 있습니다. 그러나 전체 Claude 대화나 코드 각 줄의 작성 주체, 음성 품질은 입증하지 못합니다. [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L11)
+**저장소 관찰:** 샘플 프레임은 개미 스케치에서 색이 있는 개미, 잎 운반, 지하 군집과 코드 테마의 끝 장면으로 이어집니다. 프로젝트와 영상의 시간·장면이 대응한다고 기록되어 있습니다. 그러나 전체 Claude 대화나 코드 각 줄의 작성 주체, 음성 품질은 입증하지 못합니다. (출처: [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L11))
 
 **배울 점:** 캐릭터 모양과 동작 규칙을 재사용할 수 있으면 다음 요청은 짧아집니다. 그때 짧은 프롬프트의 성과에는 기존 엔진이 포함됩니다. 처음 시도하는 사람에게 필요한 것은 문장 하나의 복사보다, 캐릭터·장면·소리·출력 규칙이 어디에 준비되어 있는지 파악하는 일입니다.
 
@@ -112,7 +112,7 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 **제작자 설명:** JavaScript로 프레임을 그렸으며 이런 데모의 상당수가 한 번의 요청으로 만들어졌다고 설명합니다. 검토 기록에는 이 영상과 대응하는 소스 저장소가 없습니다.
 
-**저장소 관찰:** DNS/HTTP, DOM, 페이지 그리기와 레이아웃을 나타내는 도식들이 보입니다. 모든 기술 설명의 정확성, 해당 영상의 실제 요청 횟수, 샘플 사이 움직임의 품질은 검증 범위 밖입니다. [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L45)
+**저장소 관찰:** DNS/HTTP, DOM, 페이지 그리기와 레이아웃을 나타내는 도식들이 보입니다. 모든 기술 설명의 정확성, 해당 영상의 실제 요청 횟수, 샘플 사이 움직임의 품질은 검증 범위 밖입니다. (출처: [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L45))
 
 **배울 점:** 논문이나 기술 문서를 영상으로 바꿀 때 핵심 입력은 검증된 사실 목록과 설명 순서입니다. 화살표가 자연스럽게 움직여도 원인과 결과가 뒤바뀔 수 있습니다. 장면마다 “무엇이 입력되고 무엇이 바뀌는가”를 원문과 대조해야 합니다.
 
@@ -122,7 +122,7 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 **제작자 설명:** 참고 영상을 제공해 Opus가 WebGL2 얕은 물 데모를 만들었다고 설명합니다. 저장소는 셰이더, FFT 파도, 물결과 페이지에 포함된 생성 자갈 텍스처를 설명하는 공개 프로젝트를 근거로 듭니다.
 
-**저장소 관찰:** 샘플에는 얕은 물 주변을 이동하는 카메라와 물결 변화가 있습니다. 이 화면만으로 물리 정확성이나 한 번에 제작했다는 주장을 입증할 수는 없습니다. 특히 실행 중 외부 파일을 받지 않는다는 것과 텍스처·시각 자산이 없다는 것은 다릅니다. [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L59)
+**저장소 관찰:** 샘플에는 얕은 물 주변을 이동하는 카메라와 물결 변화가 있습니다. 이 화면만으로 물리 정확성이나 한 번에 제작했다는 주장을 입증할 수는 없습니다. 특히 실행 중 외부 파일을 받지 않는다는 것과 텍스처·시각 자산이 없다는 것은 다릅니다. (출처: [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L59))
 
 **배울 점:** 데이터과학 설명 영상에서도 시각 효과와 과학적 주장에 서로 다른 검수가 필요합니다. 물결·입자·확산을 멋있게 표현하는 작업과 방정식·단위·경계조건을 만족하는 시뮬레이션은 다른 납품물입니다. 후자를 요구한다면 참고 데이터와 허용 오차를 함께 지정해야 합니다.
 
@@ -132,7 +132,7 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 **제작자 설명:** 후속 설명에는 제품 코드, 애니메이션 컴포넌트, 랜딩 페이지, 브랜드 디자인과 장면 연출이 입력으로 있었다고 나옵니다. 주로 Opus를 사용하되 어려운 부분에는 Fable 5.1을 사용했고, Remotion에서 HyperFrames로 바꾸며 반복 수정했다는 설명도 있습니다.
 
-**저장소 관찰:** 채팅, 문서, 앱 화면과 Social SDK 브랜드가 샘플에 등장합니다. 영상의 첫 게시물만 읽으면 드러나지 않는 제작 과정이며, 어느 모델·렌더러가 어떤 장면을 만들었는지는 전체 로그 없이는 확정할 수 없습니다. [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L93)
+**저장소 관찰:** 채팅, 문서, 앱 화면과 Social SDK 브랜드가 샘플에 등장합니다. 영상의 첫 게시물만 읽으면 드러나지 않는 제작 과정이며, 어느 모델·렌더러가 어떤 장면을 만들었는지는 전체 로그 없이는 확정할 수 없습니다. (출처: [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L93))
 
 **배울 점:** 제품 홍보 프롬프트에는 실제 화면과 브랜드 규칙을 넣는 편이 구체적인 검수에 유리합니다. “혁신적인 서비스를 보여줘”보다 실제 기능 세 가지와 해당 화면을 연결하는 요청이 납품 기준을 명확하게 만듭니다. 매력적인 문구와 실제 지원 기능이 다르지 않은지도 사람이 확인해야 합니다.
 
@@ -142,7 +142,7 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 **제작자 설명:** Opus가 곡과 영상의 작성·연출을 맡고, 음악은 Suno v6, 영상 클립은 Seedance 2.5, 편집은 Tesseract가 담당했다고 밝힙니다. 서비스 호출 기록이나 편집 가능한 프로젝트는 검토 자료에 없습니다.
 
-**저장소 관찰:** 복고풍 TV·콜라주, 공연자, 타이포그래피와 반복되는 “SLOP-TV” 오버레이가 나타납니다. 개별 서비스 호출이나 픽셀의 생성 주체를 샘플 프레임만으로 확인할 수는 없습니다. [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L107)
+**저장소 관찰:** 복고풍 TV·콜라주, 공연자, 타이포그래피와 반복되는 “SLOP-TV” 오버레이가 나타납니다. 개별 서비스 호출이나 픽셀의 생성 주체를 샘플 프레임만으로 확인할 수는 없습니다. (출처: [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L107))
 
 **배울 점:** Opus의 기여를 연출과 조율로 설명해도 충분히 의미가 있습니다. 작업 요청에는 장면별 참고 이미지, 생성 모델, 시도 횟수, 선택 이유를 남기도록 해야 이후 수정할 장면과 비용의 원인을 추적할 수 있습니다.
 
@@ -152,7 +152,7 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 **제작자 설명:** 기존 83초 발화 영상을 제공하고 원래 오디오·자막·길이를 유지하면서, 원형 화자 화면과 설명용 선화 장면을 넣도록 요청했습니다.
 
-**저장소 관찰:** 반복되는 화자 화면, 손으로 그린 듯한 도식과 자막을 기록합니다. 편집 가능한 프로젝트는 제공되지 않았고, 모든 구간의 동기화나 사람의 개입이 없었다는 주장은 확인되지 않았습니다. [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L83)
+**저장소 관찰:** 반복되는 화자 화면, 손으로 그린 듯한 도식과 자막을 기록합니다. 편집 가능한 프로젝트는 제공되지 않았고, 모든 구간의 동기화나 사람의 개입이 없었다는 주장은 확인되지 않았습니다. (출처: [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L83))
 
 **배울 점:** 프롬프트에는 원하는 스타일만큼 **바꾸지 않을 요소**가 중요합니다. 기존 강의에 도식을 더한다면 음성·정보 순서·정확한 용어를 고정하고 화면만 수정하는 편집 계약을 먼저 정의할 수 있습니다. 원래 사람의 설명과 음성을 생성 모델의 성과로 다시 표시해서는 안 됩니다.
 
@@ -162,13 +162,13 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 
 **제작자 설명:** 조작, 문, 전투와 조명을 포함하는 단일 HTML/JavaScript Canvas 게임을 요청했습니다. 상세 프롬프트는 공개되어 있으나 한 번의 요청과 35분이라는 제작 설명을 확인할 실행 로그는 검토 자료에 없습니다.
 
-**저장소 관찰:** 횡스크롤 게임, HUD, 전투, 문 퍼즐과 메뉴가 보입니다. 녹화만으로 모든 레벨·적 동작·플레이 가능성을 검증할 수는 없습니다. [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L131)
+**저장소 관찰:** 횡스크롤 게임, HUD, 전투, 문 퍼즐과 메뉴가 보입니다. 녹화만으로 모든 레벨·적 동작·플레이 가능성을 검증할 수는 없습니다. (출처: [사례 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/evidence-examples.md#L131))
 
 **배울 점:** 모델이 만든 앱을 녹화한 영상과 고정 타임라인의 영상은 검수 대상이 다릅니다. 전자는 실제 입력에 반응하는 프로그램을 테스트해야 합니다. 논문 인터랙티브 데모를 만들더라도 보기 좋은 녹화 한 번만으로 전체 동작을 확인했다고 판단할 수 없습니다.
 
 ## 4. 처음 시도한다면 무엇부터 정해야 하나요?
 
-이 레포의 가이드는 “가능한 최고 효과”보다 **지정하고 검사할 수 있는 결과**에서 시작합니다. 아래는 그 제작 경로 구분을 초보자의 선택 순서로 재구성한 것입니다. 성공률 순위나 이 리뷰에서 실험해 얻은 비교 결과는 아닙니다. [제작 가이드](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/visual-effects-fit.md#L7)
+이 레포의 가이드는 “가능한 최고 효과”보다 **지정하고 검사할 수 있는 결과**에서 시작합니다. 아래는 그 제작 경로 구분을 초보자의 선택 순서로 재구성한 것입니다. 성공률 순위나 이 리뷰에서 실험해 얻은 비교 결과는 아닙니다. (출처: [제작 가이드](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/visual-effects-fit.md#L7))
 
 | 만들고 싶은 것 | 먼저 준비할 입력 | 출발점으로 검토할 경로 |
 |---|---|---|
@@ -189,7 +189,7 @@ README와 고정 스냅샷에는 후보 게시물 1,511개, MP4가 있는 게시
 4. 전체 렌더링 전에 장면 계획과 가장 어려운 짧은 구간을 확인합니다. 오류가 있다면 “더 좋게”가 아니라 해당 시간·객체·문구·허용 상태로 피드백합니다.
 5. 최종 MP4와 함께 소스, 실행 방법, 자막, 자산·비용 목록을 받습니다. 이후 같은 내용을 수정할 수 있어야 일회성 시연을 작업 흐름으로 재사용할 수 있습니다.
 
-공식 Opus 5.5 프롬프팅 가이드도 effort를 무조건 최대로 올리기보다 기본 `medium`에서 자기 작업으로 측정하는 접근을 설명합니다. 장시간 작업에서는 모델의 종료 메시지만으로 완료를 판정하지 말고 요구한 산출물이 실제로 존재하는지 확인해야 합니다. 영상 작업에 적용하면 “완료했습니다”보다 파일·렌더 기록·검수 결과가 완료 조건이 됩니다. [공식 프롬프팅 가이드](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5)
+공식 Opus 5.5 프롬프팅 가이드도 effort를 무조건 최대로 올리기보다 기본 `medium`에서 자기 작업으로 측정하는 접근을 설명합니다. 장시간 작업에서는 모델의 종료 메시지만으로 완료를 판정하지 말고 요구한 산출물이 실제로 존재하는지 확인해야 합니다. 영상 작업에 적용하면 “완료했습니다”보다 파일·렌더 기록·검수 결과가 완료 조건이 됩니다. (출처: [공식 프롬프팅 가이드](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5))
 
 ## 5. 한국어 프롬프트 샘플 세 가지
 
@@ -267,29 +267,29 @@ MP4, 소스, 대본, 자막, 출처 목록과 미검증 항목을 제출하세�
 
 ### 6.1 “한 번의 요청”을 네 가지 질문으로 나눕니다
 
-플레이북의 마지막 주의사항은 특히 유용합니다. **처음 사람의 요청이 한 번이었는지, 프레임을 코드로 그렸는지, 외부 자산이 없었는지, 사람이 수정하지 않았는지는 서로 다른 주장**입니다. 하나가 참이어도 나머지가 자동으로 따라오지 않습니다. [플레이북의 공개 설명 원칙](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/prompt-playbook.zh-CN.md#L75)
+플레이북의 마지막 주의사항은 특히 유용합니다. **처음 사람의 요청이 한 번이었는지, 프레임을 코드로 그렸는지, 외부 자산이 없었는지, 사람이 수정하지 않았는지는 서로 다른 주장**입니다. 하나가 참이어도 나머지가 자동으로 따라오지 않습니다. (출처: [플레이북의 공개 설명 원칙](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/prompt-playbook.zh-CN.md#L75))
 
 가령 짧은 요청이 제작 skill을 호출했다면 긴 지침은 이미 skill 안에 있을 수 있습니다. 코드를 통해 화면을 그렸더라도 텍스처는 생성 이미지일 수 있고, 결과 MP4가 있다고 해도 사람이 여러 번 장면을 수정했을 수 있습니다. 사례를 공유할 때는 이 네 항목을 각각 설명하는 편이 학습 가치가 높습니다.
 
 ### 6.2 스타일보다 상태 변화와 보존 조건을 구체화합니다
 
-“영화처럼”, “고급스럽게” 같은 표현은 방향을 알려주지만 성공 여부를 판단하기 어렵습니다. 제작 브리프는 장면마다 시작 상태, 눈에 보이는 변화, 끝 상태, 정확히 유지할 글자·사실·자산을 쓰도록 합니다. 이 정보를 주면 어떤 장면에서 무엇이 잘못됐는지 지적할 수 있습니다. [장면 상태 브리프](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/production-brief.md#L27)
+“영화처럼”, “고급스럽게” 같은 표현은 방향을 알려주지만 성공 여부를 판단하기 어렵습니다. 제작 브리프는 장면마다 시작 상태, 눈에 보이는 변화, 끝 상태, 정확히 유지할 글자·사실·자산을 쓰도록 합니다. 이 정보를 주면 어떤 장면에서 무엇이 잘못됐는지 지적할 수 있습니다. (출처: [장면 상태 브리프](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/production-brief.md#L27))
 
 예컨대 차트에서 점이 이동해야 한다면 시작 값과 끝 값, 이동 시간, 축의 고정 여부를 정합니다. 제품 로고가 바뀌면 안 된다면 변형 금지 대상으로 둡니다. 이것은 표현력을 없애는 제약이 아니라, 모델이 자유롭게 결정할 부분과 사실을 보존해야 할 부분을 나누는 과정입니다.
 
 ### 6.3 가장 어려운 구간을 먼저 확인합니다
 
-저장소 가이드는 장면 계획·키프레임, 어려운 2~4초 구간, 전체 영상이라는 세 단계의 검수를 제안합니다. 짧은 샘플에서는 인접한 12~24개 프레임을 보며 가림, 접촉, 속도, 반복 경계와 자막 영역을 확인합니다. 다수 장면을 듬성듬성 보는 아홉 프레임 방식과 목적이 다릅니다. [세 단계 검수](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/visual-effects-fit.md#L23)
+저장소 가이드는 장면 계획·키프레임, 어려운 2~4초 구간, 전체 영상이라는 세 단계의 검수를 제안합니다. 짧은 샘플에서는 인접한 12~24개 프레임을 보며 가림, 접촉, 속도, 반복 경계와 자막 영역을 확인합니다. 다수 장면을 듬성듬성 보는 아홉 프레임 방식과 목적이 다릅니다. (출처: [세 단계 검수](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/visual-effects-fit.md#L23))
 
 최종 단계에서는 처음부터 끝까지 보고 들어야 합니다. 정지 화면에서 손과 물체가 잘 맞아도 움직이는 동안 관통할 수 있고, 자막 파일이 존재해도 발화와 어긋날 수 있습니다. 소리의 파일 존재·레벨 검사와 언어 내용·발음의 청취 검수도 별도입니다. 모델이나 도구가 하지 못한 검사를 했다고 기재하지 않는 것이 중요합니다.
 
 ### 6.4 비용은 동일한 납품물을 기준으로 비교합니다
 
-같은 길이·해상도·내용·품질 조건에서 모델 호출, 영상·음성 서비스, 렌더링 컴퓨팅, 자산 구입, 사람의 검수와 재작업을 나누어 기록해야 합니다. “토큰이 저렴하다”, “구독 안에서 했다”, “한 번 요청했다”는 말만으로 완성품 비용을 비교할 수 없습니다. 최초 시안까지의 시간과 사람이 승인한 결과까지의 시간도 다릅니다. 이는 저장소가 제안한 비교 원칙이며, 이 글에서 측정한 비용 결과는 없습니다. [비용 기록 기준](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/visual-effects-fit.md#L31)
+같은 길이·해상도·내용·품질 조건에서 모델 호출, 영상·음성 서비스, 렌더링 컴퓨팅, 자산 구입, 사람의 검수와 재작업을 나누어 기록해야 합니다. “토큰이 저렴하다”, “구독 안에서 했다”, “한 번 요청했다”는 말만으로 완성품 비용을 비교할 수 없습니다. 최초 시안까지의 시간과 사람이 승인한 결과까지의 시간도 다릅니다. 이는 저장소가 제안한 비교 원칙이며, 이 글에서 측정한 비용 결과는 없습니다. (출처: [비용 기록 기준](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/visual-effects-fit.md#L31))
 
 ### 6.5 전달할 파일을 처음부터 정합니다
 
-MP4만 받으면 제목이나 숫자 하나를 수정할 때 제작 경로부터 다시 찾아야 할 수 있습니다. 브리프의 납품 항목에는 편집 가능한 프로젝트, 렌더 명령, 자막·오디오, 자산·비용 기록이 함께 들어갑니다. 재사용이 목적이라면 이 항목들은 부록이 아니라 결과물의 일부입니다. [납품물과 실제 작업 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/production-brief.md#L8)
+MP4만 받으면 제목이나 숫자 하나를 수정할 때 제작 경로부터 다시 찾아야 할 수 있습니다. 브리프의 납품 항목에는 편집 가능한 프로젝트, 렌더 명령, 자막·오디오, 자산·비용 기록이 함께 들어갑니다. 재사용이 목적이라면 이 항목들은 부록이 아니라 결과물의 일부입니다. (출처: [납품물과 실제 작업 기록](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/docs/production-brief.md#L8))
 
 ## 7. 한계, 권리, 이번 리뷰의 범위
 
@@ -297,7 +297,7 @@ MP4만 받으면 제목이나 숫자 하나를 수정할 때 제작 경로부터
 
 공개 CSV와 생성 문서는 일관성을 확인할 수 있는 형태지만, 원본 MP4가 없으므로 clone만으로 상류의 미디어 관찰을 처음부터 재현하기는 어렵습니다. 사례 생성기의 `tile_ok` 검사와 통계의 분모 검사는 유용한 데이터 품질 장치이고, 모델의 영상 제작 능력이나 완성품 품질에 대한 테스트를 대신하지는 않습니다.
 
-라이선스도 층위가 나뉩니다. 저장소가 직접 작성한 해설·표·도식은 CC BY 4.0이지만, 링크된 영상·음악·제작자 프롬프트·제품 화면·외부 코드에는 각각의 권리가 적용됩니다. 이 글의 사례 해설과 템플릿은 **athemeroy 및 저장소 기여자의 문서를 번역·요약·재구성**했으며 원문 링크와 변경 사실을 표시했습니다. 외부 영상·썸네일은 복사하지 않고 제작자 게시물로 연결했습니다. [라이선스](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/LICENSE) · [제3자 자료 범위](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/THIRD_PARTY.md)
+라이선스도 층위가 나뉩니다. 저장소가 직접 작성한 해설·표·도식은 CC BY 4.0이지만, 링크된 영상·음악·제작자 프롬프트·제품 화면·외부 코드에는 각각의 권리가 적용됩니다. 이 글의 사례 해설과 템플릿은 **athemeroy 및 저장소 기여자의 문서를 번역·요약·재구성**했으며 원문 링크와 변경 사실을 표시했습니다. 외부 영상·썸네일은 복사하지 않고 제작자 게시물로 연결했습니다. (출처: [라이선스](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/LICENSE) · [제3자 자료 범위](https://github.com/athemeroy/awesome-opus-5-5-videos/blob/f0728e6fd1e5ec496815c1c7ba115bc70e3a31f9/THIRD_PARTY.md))
 
 **이번에 다루지 못한 부분:** 색상 모드 분석과 각종 관심도 갱신기의 전체 알고리즘, 썸네일 추출의 실제 실행, 168개 전체 사례의 독립 재검증, 연결된 제작 엔진들의 코드 감사는 수행하지 않았습니다. 대상 저장소의 설치·빌드·테스트·영상 제작도 실행하지 않았으므로, 본문의 사용 방향과 템플릿을 실제 성공 결과로 해석해서는 안 됩니다.
 
