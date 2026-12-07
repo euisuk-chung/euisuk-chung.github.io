@@ -256,6 +256,148 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-07 **Update**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](_posts/2026/2026-09-10-llmfit-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](_posts/2026/2026-09-10-show-harness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Hermes Agent: 도구 실행과 기억을 연결하는 에이전트 런타임](_posts/2026/2026-09-11-hermes-agent-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] OpenClaw — 메시지 한 건이 에이전트 실행과 응답으로 이어지는 구조](_posts/2026/2026-09-11-openclaw-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Programmable World Model: 실행 가능한 상태와 영상 생성을 분리한 세계 모델](_posts/2026/2026-09-11-programmable-world-model-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](_posts/2026/2026-09-11-superpowers-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] SenseNova-U1.5: 공간 복원과 전문가 증류로 통합하는 시각 지능](_posts/2026/2026-09-12-sensenova-u15-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] GPU-CFR: 게임을 정적 데이터 흐름으로 컴파일하는 균형 계산](_posts/2026/2026-09-13-gpu-cfr-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Is Bash All You Need? 기업 업무 에이전트의 다섯 도구 인터페이스 비교](_posts/2026/2026-09-16-is-bash-all-you-need-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] GroupKV: 장문맥 확산 언어 모델의 계층적 KV 캐시 관리](_posts/2026/2026-09-18-groupkv-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] TabPFN: 작은 정형 데이터의 학습을 Transformer 추론으로 바꾸다](_posts/2026/2026-09-22-tabpfn-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] TabPFN v2: Accurate predictions on small data with a tabular foundation model](_posts/2026/2026-09-22-tabpfn-v2-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] A Closer Look at TabPFN v2: 강점의 원리와 추론 시 확장 전략](_posts/2026/2026-09-22-tabpfn-v2-study-closer-look-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] TabPFN-3: Technical Report — 대규모 표 데이터와 추론 시 확장](_posts/2026/2026-09-22-tabpfn-v3-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding](_posts/2026/2026-09-24-gravityocr-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] CAST: Context- and Anomaly Structure-Conditioned Time Series Anomaly Generation](_posts/2026/2026-09-25-cast-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] CORDIAL: Calibrating Ordinal LLM Outputs from Few Labels](_posts/2026/2026-09-26-cordial-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Return or Revise? — 검색 근거로 답을 고칠 때와 지킬 때](_posts/2026/2026-09-27-return-or-revise-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[가이드\] Claude Agent SDK 입문: Claude Code 연동부터 첫 실행과 서비스 배포까지](_posts/2026/2026-09-28-claude-agent-sdk-guide.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Downside-Controlled Online Forecast Combination under Delayed and Revised Outcomes](_posts/2026/2026-09-28-downside-controlled-forecast-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Opus 5.5 영상 프롬프팅: 사례에서 배우는 제작 경로와 검수 방법](_posts/2026/2026-09-28-opus-55-video-prompting.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] SkillGym: 사람의 스킬을 LLM의 실행 능력으로 학습시키기](_posts/2026/2026-09-28-skillgym-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Coding Agents are Strong Prompt Optimizers — 실행 기록 전체를 분석하는 프롬프트 최적화](_posts/2026/2026-09-29-casd-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] GenRec: Netflix의 LLM 기반 추천 순위 모델](_posts/2026/2026-09-29-genrec-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] OpenResearch: Git 스냅샷으로 연구 에이전트의 실험을 추적하는 작업 공간](_posts/2026/2026-09-29-openresearch-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] CLM: 상태와 행동을 따로 읽고, 대조학습으로 후보를 고르는 언어 모델](_posts/2026/2026-09-30-clm-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] The Tasteful Agent — 장기 과제의 좋은 선택을 측정하고 증류하기](_posts/2026/2026-09-30-tasteful-agent-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] AutoHarness: Claude Code의 경험을 스킬로 저장하고 관리하는 구조](_posts/2026/2026-10-01-autoharness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] AutoTailor — 웹 에이전트의 도구를 사용자 수요에 맞게 고르고 다시 구성하기](_posts/2026/2026-10-01-autotailor-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] JEV-as-a-Judge: 확신할 때 판정하고 불확실할 때 추론 판정기로 넘기기](_posts/2026/2026-10-02-jev-as-a-judge-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Laya: 텍스트 생성 없이 선택·점수·확률을 반환하는 의사결정 엔진](_posts/2026/2026-10-02-laya-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Memory Attention: 토큰 메모리로 value projection을 대체하는 방법](_posts/2026/2026-10-02-memory-attention-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] TypeLLM: 타입별 디코딩과 의존성 그래프로 구성하는 LLM 출력](_posts/2026/2026-10-02-typellm-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Agensh: 1,024개 에이전트의 자기 조직화와 협업 확장](_posts/2026/2026-10-03-agensh-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Understand Anything: 코드를 설명 가능한 지식 그래프로 바꾸는 분석 파이프라인](_posts/2026/2026-10-03-understand-anything-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Learn Harness Engineering — 에이전트의 작업 환경을 만들고 검증하는 코드 읽기](_posts/2026/2026-10-04-learn-harness-engineering-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] VQQA: 질문과 답변으로 영상을 평가하고 프롬프트를 개선하는 에이전트](_posts/2026/2026-10-04-vqqa-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] CANVAS: 이야기의 인물·장소·소품을 기억하는 시각 에이전트](_posts/2026/2026-10-05-canvas-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] OpenDots: 지속 대화와 문서·도구 실행을 연결하는 AI 작업 공간](_posts/2026/2026-10-05-opendots-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Co-Director: 다중 에이전트와 밴딧 탐색으로 영상의 창작 방향을 조율하기](_posts/2026/2026-10-06-co-director-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] FinanceHarness — 검색·계산·인용을 잇는 금융 리서치 에이전트의 내부 구조](_posts/2026/2026-10-06-financeharness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] A²RD: 기억하고 검수하며 만드는 긴 영상](_posts/2026/2026-10-07-a2rd-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Raven: 여러 에이전트의 하네스를 조합하고 실행 근거를 남기는 방법](_posts/2026/2026-10-07-raven-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] FinanceHarness — 금융 조사 에이전트의 시간 제약과 평가 계약](_posts/2026/2026-10-08-financeharness-paper-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Context Language Models — 컨텍스트를 직접 편집하는 장기 실행 에이전트](_posts/2026/2026-10-09-context-language-models-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Mixture of Self-Improving Branches — 개발 목표와 제안 지침을 함께 진화시키는 하네스 탐색](_posts/2026/2026-10-10-msib-harness-optimization-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Thinking Before Thinking — 에이전트가 다음 계산을 고르는 방법](_posts/2026/2026-10-11-agentic-meta-reasoning-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Harness Learning Enables Generalizable Test-Time Adaptation — 실행 피드백으로 하네스 적응을 학습하기](_posts/2026/2026-10-12-harness-learning-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[TREND\] State of AI Report 2026 — 하네스·추론 경제·안전으로 읽는 AI의 변화](_posts/2026/2026-10-12-state-of-ai-2026-report.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] MIMESIS: 사용자 시뮬레이터 학습에서 GRPO와 CSD까지 코드로 따라가기](_posts/2026/2026-10-13-mimesis-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] ScholarEvolve: 연구 문헌으로 고정 모델의 에이전트 하네스를 진화시키기](_posts/2026/2026-10-13-scholarevolve-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] VeriHarness: 같은 모델로 불일치를 해결하고 합의를 의심하는 검증 하네스](_posts/2026/2026-10-14-veriharness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] SelfSearch: 정답 보상 없이 자기 수정 경험으로 에이전트 하네스 개선하기](_posts/2026/2026-10-15-selfsearch-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Mid-Harness: 실행 전 행동 검증으로 터미널 에이전트 개선하기](_posts/2026/2026-10-16-mid-harness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] AKV — 에이전트가 KV 캐시를 직접 관리하는 구조와 SGLang 실행 경로](_posts/2026/2026-10-23-akv-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Harness-Aware Distillation — 작은 에이전트에게 하네스를 읽고 행동하는 법을 가르치기](_posts/2026/2026-10-23-harness-aware-distillation-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] LLM Council — 여러 모델의 답변과 상호 평가를 함께 읽는 방법](_posts/2026/2026-10-23-llm-council-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] MIMESIS: 사람 같은 사용자를 학습해 에이전트의 훈련 환경으로 만들기](_posts/2026/2026-10-24-mimesis-paper-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[가이드\] RAG 평가지표 입문: RAGAS·TruLens·DeepEval로 검색과 답변 나누어 보기](_posts/2026/2026-10-24-rag-evaluation-guide.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Harness² — 실행 하네스를 고치고 개선 경험을 축적하는 두 수준의 재귀](_posts/2026/2026-10-25-harness2-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] MASS — 협업의 실행 기록으로 같은 모델을 다시 학습하는 자기 개선](_posts/2026/2026-10-25-mass-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] HarnessSQL — SQL 에이전트는 실행 환경 안에서 어떻게 배워야 할까요?](_posts/2026/2026-10-26-harnesssql-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Memento — LLM 가중치 대신 경험을 축적하는 에이전트](_posts/2026/2026-10-26-memento-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] FDE Gym — 코드를 넘어 고객 문제의 해결을 평가하는 실행 환경](_posts/2026/2026-10-27-fde-gym-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Self-Instructed CoT — 추론 모델은 자기 지시로 생각의 표현을 얼마나 제어할까요?](_posts/2026/2026-10-27-self-instructed-cot-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] GitMCP — 저장소 문서를 AI 도구로 제공하는 서버의 실제 흐름](_posts/2026/2026-10-28-git-mcp-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] OO-Harness — 상속으로 특화하고 실행 근거로 선택하는 에이전트 하네스](_posts/2026/2026-10-28-oo-harness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Cache Engineering for Agents — 대화는 보존하고 KV 캐시는 직접 제어합니다](_posts/2026/2026-10-29-cache-engineering-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] JevAgentHarness — 작은 결정 모델이 코딩 에이전트의 다음 LLM을 고르는 방법](_posts/2026/2026-10-29-jevagentharness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Are Self-Evolving Agents Continual Learners? — 자기진화 에이전트의 학습과 망각](_posts/2026/2026-10-30-continual-learners-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] RSI-Anything — world model의 예측을 행동 선택과 자기개선으로 연결하기](_posts/2026/2026-10-30-rsi-anything-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Building a Coding Agent From Scratch — decode로 배우는 하네스의 실행 경계](_posts/2026/2026-10-31-coding-agent-course-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] MemoryTax: 강한 모델에서도 에이전트 메모리가 필요할까요?](_posts/2026/2026-10-31-memorytax-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Memento: Fine-tuning LLM Agents without Fine-tuning LLMs](_posts/2026/2026-11-01-memento-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Open Ontologies — 온톨로지 변경 계획과 검증 가능한 증거의 경계](_posts/2026/2026-11-01-open-ontologies-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Hybrid Reasoning Agents: 잠재 추론과 텍스트 행동을 잇는 에이전트](_posts/2026/2026-11-02-hybrid-reasoning-agents-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] MemoryTax: 에이전트 기억 평가의 데이터·프롬프트·판정 경계 읽기](_posts/2026/2026-11-02-memorytax-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Data World: 생성 메커니즘으로 데이터 에이전트의 환경과 평가 기준을 함께 만들기](_posts/2026/2026-11-03-data-world-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] rTaste: 연구 에이전트의 실험 선택을 등록·예측·재실행으로 평가하기](_posts/2026/2026-11-03-rtaste-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Terminal-RSI: 재작성과 가치 전달로 터미널 에이전트를 재귀적으로 개선하기](_posts/2026/2026-11-04-terminal-rsi-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Weight-Space Programming — LLM이 신경망 가중치를 읽고 고치는 실험 기록](_posts/2026/2026-11-04-weight-space-programming-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Self-Evolving Coding Agents via Harness-Policy Optimization — 하니스와 정책의 교대 자기 개선](_posts/2026/2026-11-05-self-hpo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] OpenLIT: SDK·코딩 에이전트의 실행을 관측·평가·가드로 연결하는 구조](_posts/2026/2026-11-06-openlit-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Comparing Sparsified MLPs and Transcoders — 뉴런과 학습된 특징은 얼마나 다른가요?](_posts/2026/2026-11-06-sparsified-mlps-transcoders-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] NVIDIA Auto Ontology — 기업 메타데이터에서 질의 근거까지 이어지는 의미 계층](_posts/2026/2026-11-07-auto-ontology-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Can LLMs Improve Their Own Harness? A Controlled Study on ARC-AGI-3](_posts/2026/2026-11-07-autonomous-harness-adaptation-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Is Complex Agentic Memory Always Needed? Naive RAG Is Stronger Than We Thought](_posts/2026/2026-11-08-raw-rag-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[개념\] HTML5란 무엇인가 — HTML 4.01에서 오늘날의 웹 표준까지](_posts/2026/2026-11-09-html5-living-standard.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] PhoneHarness — GUI·CLI·MCP로 실행하고 결과를 검증하는 폰 에이전트](_posts/2026/2026-11-09-phoneharness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Pixelfx — 코드로 그린 픽셀 효과에 동작과 타격감을 붙이는 방법](_posts/2026/2026-11-09-pixelfx-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] rea-video — 영상의 제작 흔적을 근거와 재제작 계획으로 바꾸는 구조](_posts/2026/2026-11-09-rea-video-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] RelayVSR — 키프레임을 공유하는 스트리밍 영상 초해상도](_posts/2026/2026-11-09-relayvsr-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Training Small Language Models for Transferable Tool Selection](_posts/2026/2026-11-09-transferable-tool-selection-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [AI 에이전트로 영상과 3D 만들기, 스킬과 도구 12가지](_posts/2026/2026-11-09-video-3d-agent-skills.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Weight-Space Programming 감사 — 가중치 통계 읽기와 의미 추론의 경계](_posts/2026/2026-11-09-weight-reading-audit-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] AgentScope — 모델·도구 호출과 사용자 승인으로 보는 ReAct 루프](_posts/2026/2026-11-10-agentscope-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Evo²: Evolving the Evolver through Weight-Harness Co-Evolution](_posts/2026/2026-11-10-evo2-weight-harness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] AI-Newton: 실험마다 다른 식에서 공통 물리 법칙을 찾는 법](_posts/2026/2026-11-11-ai-newton-paper-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] AI-Newton, 실험 데이터에서 보존식을 찾고 법칙으로 남기는 코드](_posts/2026/2026-11-11-ai-newton-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] JevAgentHarness: 에이전트의 어떤 결정을 작은 모델에 맡길 수 있을까요?](_posts/2026/2026-11-12-jevagentharness-paper-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Single Agent Loop Kit, 서브에이전트의 역할을 옮기고 회귀를 확인하는 법](_posts/2026/2026-11-12-single-agent-loop-kit-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Collaborative Intelligence, 혼자 풀 수 있는 문제에서 팀워크를 어떻게 채점할까?](_posts/2026/2026-11-13-collaborative-intelligence-repo-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] FDE-Gym: 고객의 요청을 구현한 뒤 무엇을 평가해야 할까요?](_posts/2026/2026-11-13-fde-gym-paper-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [잠깐 옥상 갈래요? 직장인을 위한 온라인 쉼터 한숨두숨](_posts/2026/2026-11-13-rooftop-chill-intro.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Épi: 세션을 이어가며 검증 가능한 연구 결과를 만드는 에이전트](_posts/2026/2026-11-14-epi-research-agent-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] How Depth Growth and Looping Shape In-Context Learning in Language Models](_posts/2026/2026-11-15-depth-growth-looping-icl-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Flash ALOHA — 사람 손으로 가르친 속도를 로봇이 따라가는 법](_posts/2026/2026-11-15-flash-aloha-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [관심 있는 기업인의 사주를 찾아보는 서비스, 사주 오빗](_posts/2026/2026-11-15-saju-orbit-intro.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Universal Manipulation Interface — 손에 든 그리퍼의 시연을 로봇에게 옮기는 법](_posts/2026/2026-11-15-universal-manipulation-interface-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] 확신이 커질 때 사라지는 기울기 — Softmax와 Cross-Entropy의 수치 오류](_posts/2026/2026-11-16-softmax-cross-entropy-fix-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Unbundling Multimodal Vision Encoding — 시각 전용 연산은 어디에 둘까](_posts/2026/2026-11-16-unbundling-multimodal-vision-encoding-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] GitSwarm — Git으로 에이전트의 추론을 누적하는 방법](_posts/2026/2026-11-17-gitswarm-compounding-inference-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] MMAudio — 영상에서 어떤 소리가 언제 나야 하는지 배우기](_posts/2026/2026-11-17-mmaudio-video-to-audio-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Awesome Agent Harness, YAML 한 파일에서 만드는 두 언어의 기술 목록](_posts/2026/2026-11-18-awesome-agent-harness-catalog-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] ECC — 스킬과 훅, 기억을 연결하는 코딩 에이전트의 작업 환경](_posts/2026/2026-11-20-ecc-agent-harness-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] MemoProAgent — 기억을 찾는 AI가 언제 말을 걸어야 할까요](_posts/2026/2026-11-23-memoproagent-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] System One 모델은 더 좋은 리랭커일까요 — 순위와 확률을 나눠 본 비교](_posts/2026/2026-11-24-system-one-rerankers-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Routed Continual Learning — 경험을 누구와 어떤 형태로 나눌지 고르는 기억](_posts/2026/2026-11-25-routed-continual-learning-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] JevAct — 실행 직전의 판단을 검사하는 에이전트 게이트](_posts/2026/2026-11-26-jevact-decision-gate-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] 2DSD — 루프형 언어모델의 두 방향 추측 디코딩](_posts/2026/2026-11-27-2dsd-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] You don't need long context — 긴 작업을 짧은 문맥으로 이어가는 방법](_posts/2026/2026-11-27-short-context-compaction-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Skill++ — 스킬이 늘어날수록 이름과 설명을 다듬어야 하는 이유](_posts/2026/2026-11-28-skill-plus-plus-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Collaborative Intelligence — 혼자 잘하는 AI는 좋은 동료일까요?](_posts/2026/2026-11-29-collaborative-intelligence-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] EnvOpt — 모델을 바꾸기 전에 작업 환경을 정리한다면](_posts/2026/2026-11-30-envopt-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] OpenCompass — 점수 한 줄 뒤에 있는 평가 파이프라인](_posts/2026/2026-12-01-opencompass-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [AWS re:Invent 2026 CEO 키노트 정리 — Nitro v7부터 Amazon Ergo, AWS Greenlight까지](_posts/2026/2026-12-02-aws-reinvent-2026-ceo-keynote.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Codex Security: CLI 요청이 보안 보고서가 되는 경로](_posts/2026/2026-12-02-codex-security-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] 머신러닝을 에너지로 읽기: 학습·추론·합성을 잇는 관점](_posts/2026/2026-12-02-energy-based-perspective-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [AWS re:Invent 2026 Data & AI 키노트 — 에이전트가 프로덕션에서 쓸 데이터를 만드는 법](_posts/2026/2026-12-03-aws-reinvent-2026-data-ai-keynote.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] MemCredit — 지금 행동을 바꿀 기억을 고르는 법](_posts/2026/2026-12-03-memcredit-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Nuclei: YAML 점검 규칙이 결과 기록이 되는 과정](_posts/2026/2026-12-03-nuclei-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] BLA: 배포 파일을 바꾸는 과정과 ‘검증 성공’의 경계](_posts/2026/2026-12-04-bla-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Self-Improvement Memory — 하네스를 고친 이유까지 다음 환경으로 넘기기](_posts/2026/2026-12-04-self-improvement-memory-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] CompoundingKernel — 느린 시도까지 쌓아 GPU 커널을 개선하는 방법](_posts/2026/2026-12-05-compoundingkernel-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Semgrep: 코드 모양을 찾는 패턴과 검사 범위의 경계](_posts/2026/2026-12-05-semgrep-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](_posts/2026/2026-12-05-seoul-world-model-2-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](_posts/2026/2026-12-06-trufflehog-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](_posts/2026/2026-12-06-wikitrace-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](_posts/2026/2026-12-07-benchmark-factory-review.md) — `72e4abb`
+* 2026-12-07 **Update**: [기업 AI는 기대를 넘었는데, 왜 투자수익률 공개는 부담스러울까? Dataiku 2026 보고서 분석](_posts/2026/2026-12-07-dataiku-enterprise-ai-success-2026.md) — `72e4abb`
+* 2026-12-07 **Update**: [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](_posts/2026/2026-12-07-langchain-personal-agent-hackathon.md) — `72e4abb`
+* 2026-12-07 **Update**: [\[Repo Review\] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](_posts/2026/2026-12-07-strix-review.md) — `72e4abb`
 * 2026-12-07 **Update**: [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](_posts/2026/2026-12-07-langchain-personal-agent-hackathon.md) — `c673328`
 * 2026-12-07 **Update**: [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](_posts/2026/2026-12-07-langchain-personal-agent-hackathon.md) — `d0d826a`
 * 2026-12-07 **Creation**: [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](_posts/2026/2026-12-07-langchain-personal-agent-hackathon.md) — `67aa525`
