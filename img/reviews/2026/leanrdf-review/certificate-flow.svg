@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="450" viewBox="0 0 660 450" role="img" aria-labelledby="title desc">
+  <title id="title">LeanRDF의 탐색과 검사</title>
+  <desc id="desc">데모는 RDF 데이터와 질의를 읽고 답 후보를 찾습니다. 증명서가 있으면 검사를 거쳐 함의를 보고하며, 버전 2 증명서를 내보내 별도로 다시 검사할 수도 있습니다. 답이 유도되지 않을 때, 승인된 반례만 비함의를 보장합니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5a6b82"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="658" height="448" rx="22" fill="#f7f9fc" stroke="#d7e0ec" stroke-width="2"/>
+
+  <g fill="none" stroke="#5a6b82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M 330 71 V 94"/>
+    <path d="M 330 153 V 174 H 177 V 195"/>
+    <path d="M 330 153 V 174 H 485 V 195"/>
+    <path d="M 177 271 V 299"/>
+    <path d="M 177 356 V 382" stroke-dasharray="5 4"/>
+    <path d="M 485 271 V 287 H 407 V 305"/>
+    <path d="M 485 271 V 287 H 563 V 305"/>
+  </g>
+
+  <g stroke-width="1.5">
+    <rect x="105" y="20" width="450" height="51" rx="10" fill="#ffffff" stroke="#b8c7d9"/>
+    <rect x="105" y="95" width="450" height="58" rx="10" fill="#eaf1fd" stroke="#86a7d6"/>
+    <rect x="29" y="196" width="296" height="75" rx="10" fill="#ffffff" stroke="#86a7d6"/>
+    <rect x="337" y="196" width="296" height="75" rx="10" fill="#ffffff" stroke="#b8c7d9"/>
+    <rect x="29" y="300" width="296" height="56" rx="10" fill="#e6f5ec" stroke="#78aa8c"/>
+    <rect x="29" y="383" width="296" height="46" rx="10" fill="#ffffff" stroke="#b8c7d9" stroke-dasharray="5 4"/>
+    <rect x="337" y="306" width="140" height="58" rx="10" fill="#fff4dd" stroke="#c8a95f"/>
+    <rect x="493" y="306" width="140" height="58" rx="10" fill="#f4ecfa" stroke="#ad91bf"/>
+  </g>
+
+  <g fill="#25374d" text-anchor="middle" font-family="system-ui, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+    <text x="330" y="53" font-size="21" font-weight="700">RDF 데이터 그래프 + 질의 그래프</text>
+    <text x="330" y="122" font-size="21" font-weight="700">Elpi 기반 규칙 탐색</text>
+    <text x="330" y="143" font-size="16">유도 경로와 질의의 빈 노드 매핑 탐색</text>
+    <text x="177" y="225" font-size="20" font-weight="700">질의 증명서</text>
+    <text x="177" y="250" font-size="16">원래 사실과 규칙 유도 재검사</text>
+    <text x="485" y="225" font-size="20" font-weight="700">질의가 유도되지 않음</text>
+    <text x="485" y="249" font-size="16">탐색 중단 또는 RDFS 반례 검사</text>
+    <text x="177" y="324" font-size="18" font-weight="700">ENTAILED</text>
+    <text x="177" y="345" font-size="16">증명서 승인 → 함의</text>
+    <text x="177" y="403" font-size="16" font-weight="700">선택 사항 · 버전 2로 내보내기</text>
+    <text x="177" y="421" font-size="15">다른 검사기에서 해시·추론 재검사</text>
+    <text x="407" y="331" font-size="14" font-weight="700">NOT DERIVED</text>
+    <text x="407" y="352" font-size="15">비함의 미확정</text>
+    <text x="563" y="331" font-size="16" font-weight="700">REFUTED</text>
+    <text x="563" y="352" font-size="15">반례 승인 → 비함의</text>
+  </g>
+</svg>
