@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-08 **Review**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/249) — 병합 완료 · PR #249 · `1da5ec0`
+* 2026-12-08 **Review**: [\[Repo Review\] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/248) — 병합 완료 · PR #248 · `5295b2f`
 * 2026-12-07 **Review**: [\[Repo Review\] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/242) — 병합 완료 · PR #242 · `76a181e`
 * 2026-12-07 **Review**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/241) — 병합 완료 · PR #241 · `3bf65ff`
 * 2026-12-06 **Review**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/240) — 병합 완료 · PR #240 · `9a4b4a9`
@@ -256,6 +258,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-08 **Creation**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](_posts/2026/2026-12-08-grepmem-review.md) — `5598b5a`
+* 2026-12-08 **Creation**: [\[Repo Review\] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](_posts/2026/2026-12-08-leanrdf-review.md) — `921516b`
 * 2026-12-07 **Update**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](_posts/2026/2026-09-10-llmfit-review.md) — `72e4abb`
 * 2026-12-07 **Update**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](_posts/2026/2026-09-10-show-harness-review.md) — `72e4abb`
 * 2026-12-07 **Update**: [\[Repo Review\] Hermes Agent: 도구 실행과 기억을 연결하는 에이전트 런타임](_posts/2026/2026-09-11-hermes-agent-review.md) — `72e4abb`

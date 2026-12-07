@@ -2,6 +2,8 @@
 
 ## 2026
 
+* [[Repo Review] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](2026/2026-12-08-leanrdf-review.md) - LeanRDF가 그래프에서 증명서를 만들고 Lean으로 함의와 반례를 검사하는 흐름을 반려동물 예제로 따라갑니다.
+* [[Paper Review] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](2026/2026-12-08-grepmem-review.md) - GrepMem이 작업 맥락은 요약하고 원본 로그는 정규식으로 검색하는 과정과, 정확한 회수와 상태 추론에서 달라지는 비용과 성능을 살펴봅니다.
 * [[Repo Review] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](2026/2026-12-07-strix-review.md) - Strix의 CLI 입력이 SDK 에이전트와 Docker 실행 환경을 거쳐 근거가 담긴 보고서로 저장되는 흐름과 각 검증의 경계를 추적합니다.
 * [2026 LangChain Personal Agent Hackathon 사전설명회 — 언제 먼저 움직이는 에이전트를 만들까](2026/2026-12-07-langchain-personal-agent-hackathon.md) - 랭체인코리아 해커톤의 최소 구현 범위, 심사와 제출 요건, 타이리의 알림 판단 구조를 사전설명회 장면과 함께 정리합니다.
 * [기업 AI는 기대를 넘었는데, 왜 투자수익률 공개는 부담스러울까? Dataiku 2026 보고서 분석](2026/2026-12-07-dataiku-enterprise-ai-success-2026.md) - Dataiku와 The Harris Poll이 AI 의사결정자 3,151명에게 물은 투자 성과와 에이전트 운영 실태를 여섯 산업 및 한국 응답과 함께 살펴봅니다.
