@@ -24,7 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-06 **Review**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/240) — 검토 대기 · PR #240 · `9a4b4a9`
+* 2026-12-07 **Review**: [\[Repo Review\] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/242) — 병합 완료 · PR #242 · `76a181e`
+* 2026-12-07 **Review**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/241) — 병합 완료 · PR #241 · `3bf65ff`
+* 2026-12-06 **Review**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/240) — 병합 완료 · PR #240 · `9a4b4a9`
 * 2026-12-06 **Review**: [\[Repo Review\] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/239) — 병합 완료 · PR #239 · `139f668`
 * 2026-12-06 **Review**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/238) — 병합 완료 · PR #238 · `970fe2c`
 * 2026-12-05 **Review**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/237) — 병합 완료 · PR #237 · `2c10af3`
@@ -254,6 +256,9 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-07 **Creation**: [\[Repo Review\] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](_posts/2026/2026-12-07-strix-review.md) — `59f38b6`
+* 2026-12-07 **Creation**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](_posts/2026/2026-12-07-benchmark-factory-review.md) — `baf57e8`
+* 2026-12-06 **Update**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](_posts/2026/2026-12-06-wikitrace-review.md) — `0d24a90`
 * 2026-12-06 **Creation**: [\[Repo Review\] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](_posts/2026/2026-12-06-trufflehog-review.md) — `eb31049`
 * 2026-12-06 **Creation**: [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](_posts/2026/2026-12-06-wikitrace-review.md) — `81bba60`
 * 2026-12-05 **Update**: [\[Paper Review\] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](_posts/2026/2026-12-05-seoul-world-model-2-review.md) — `c9a732b`

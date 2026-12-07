@@ -1,13 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/240) — 검토 대기 · WikiTrace가 교훈을 원본 실행과 연결해 기억의 오적용을 줄이는 과정을 따라가며, 5개 벤치마크의 성능·Gain·Regression과 근거 탐색의 해석 범위를 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Repo Review] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](2026/2026-12-07-strix-review.md) - Strix의 CLI 입력이 SDK 에이전트와 Docker 실행 환경을 거쳐 근거가 담긴 보고서로 저장되는 흐름과 각 검증의 경계를 추적합니다.
+* [[Paper Review] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](2026/2026-12-07-benchmark-factory-review.md) - Benchmark Factory의 벤치마크 생성·수정 과정을 따라가며, 모델 순서와 난도 앵커가 보장하는 범위와 인간 감사·별도 검증이 필요한 지점을 살펴봅니다.
 * [[Paper Review] WikiTrace — 기억을 믿기 전에 근거로 내려가는 에이전트](2026/2026-12-06-wikitrace-review.md) - WikiTrace가 교훈을 원본 실행과 연결해 기억의 오적용을 줄이는 과정을 따라가며, 5개 벤치마크의 성능·Gain·Regression과 근거 탐색의 해석 범위를 살펴봅니다.
 * [[Repo Review] TruffleHog: 비밀 키를 찾은 다음에는 무엇을 확인할까](2026/2026-12-06-trufflehog-review.md) - Git 이력에서 읽은 데이터가 디코딩·키워드 선별·탐지·선택적 검증·출력을 거치는 경로를 따라가며, 비밀 키 발견 결과의 의미와 경계를 설명합니다.
 * [[Paper Review] Seoul World Model 2 — 서울의 가상 시나리오를 지상에서 하늘까지](2026/2026-12-05-seoul-world-model-2-review.md) - Seoul World Model 2의 도시 근거 검색, 시뮬레이션 초안과 다중 고도 영상 생성을 따라가며 사건 구현·배경 보존과 실제 물리 예측의 검증 경계를 살펴봅니다.
