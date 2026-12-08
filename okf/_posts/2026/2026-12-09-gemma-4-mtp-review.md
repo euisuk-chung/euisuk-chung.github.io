@@ -227,8 +227,8 @@ Galgani 외의 그림 3에서 왼쪽은 블록 효율, 오른쪽은 초당 출�
 ```math
 \mathcal{L}_{\text{TVD},k} =
 \frac{1}{2}\sum_{v\in\mathcal{V}}
-\left|P_{\text{drafter},k}(v\mid h_t^{(L)},x_{\le t},x_{t+1:t+k})
--P_{\text{target}}(v\mid x_{<t+k+1})\right|
+\left\lvert P_{\text{drafter},k}(v\mid h_t^{(L)},x_{\le t},x_{t+1:t+k})
+-P_{\text{target}}(v\mid x_{\lt t+k+1})\right\rvert
 ```
 
 **A.3.3 분모가 다른 세 지표.** $`P_s`$는 검증 호출 $`s`$에서 제안한 토큰 개수, $`M_s`$는 그중 수락한 토큰 개수, $`S_{\text{total}}`$은 전체 테스트 세트를 디코딩할 때의 타깃 호출 횟수입니다. 수락률 $`\alpha`$는 전체 제안 대비 수락의 비율이고, 블록 효율 $`\beta`$는 검증 한 번에 추가로 수락한 평균에 타깃이 낸 한 토큰을 더한 값입니다. NTP 정확도는 정답 접두사가 주어졌을 때 타깃의 최상위 다음 토큰이 정답과 일치하는 빈도입니다. (출처: [부록 A.3.3](https://arxiv.org/html/2611.25813v1#A1.SS3.SSS3))
