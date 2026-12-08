@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-09 **Review**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/253) — 병합 완료 · PR #253 · `c10ef9d`
+* 2026-12-09 **Review**: [\[Repo Review\] mobile-agent-testers — 기기별 앱 탐색이 회귀 테스트가 되기까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/252) — 병합 완료 · PR #252 · `37b0b1e`
 * 2026-12-08 **Review**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/251) — 병합 완료 · PR #251 · `da72ba8`
 * 2026-12-08 **Review**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/250) — 병합 완료 · PR #250 · `b93ab2e`
 * 2026-12-08 **Review**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/249) — 병합 완료 · PR #249 · `1da5ec0`
@@ -260,6 +262,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-09 **Creation**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](_posts/2026/2026-12-09-gemma-4-mtp-review.md) — `fa041b1`
+* 2026-12-09 **Creation**: [\[Repo Review\] mobile-agent-testers — 기기별 앱 탐색이 회귀 테스트가 되기까지](_posts/2026/2026-12-09-mobile-agent-testers-review.md) — `8a1b8f2`
 * 2026-12-08 **Update**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](_posts/2026/2026-12-07-benchmark-factory-review.md) — `d962325`
 * 2026-12-08 **Update**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](_posts/2026/2026-12-08-grepmem-review.md) — `21ee0e9`
 * 2026-12-08 **Creation**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](_posts/2026/2026-12-08-grepmem-review.md) — `5598b5a`

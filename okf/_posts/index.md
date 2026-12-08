@@ -2,6 +2,8 @@
 
 ## 2026
 
+* [[Repo Review] mobile-agent-testers — 기기별 앱 탐색이 회귀 테스트가 되기까지](2026/2026-12-09-mobile-agent-testers-review.md) - 모바일 QA 에이전트의 페르소나가 CI 작업으로 나뉘고 화면 증거와 보고서를 거쳐 Android 회귀 테스트로 이어지는 과정을 살펴봅니다.
+* [[Paper Review] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](2026/2026-12-09-gemma-4-mtp-review.md) - Gemma 4의 G-MTP가 타깃 모델의 캐시를 재사용해 여러 토큰을 예측하고, 초안 길이와 미세조정이 수락률과 실제 생성 속도에 미치는 영향을 살펴봅니다.
 * [[Repo Review] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](2026/2026-12-08-leanrdf-review.md) - LeanRDF가 그래프에서 증명서를 만들고 Lean으로 함의와 반례를 검사하는 흐름을 반려동물 예제로 따라갑니다.
 * [[Paper Review] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](2026/2026-12-08-grepmem-review.md) - GrepMem이 작업 맥락은 요약하고 원본 로그는 정규식으로 검색하는 과정과, 정확한 회수와 상태 추론에서 달라지는 비용과 성능을 살펴봅니다.
 * [[Repo Review] Strix — 보안 에이전트의 실행 경계와 보고서가 만들어지는 과정](2026/2026-12-07-strix-review.md) - Strix의 CLI 입력이 SDK 에이전트와 Docker 실행 환경을 거쳐 근거가 담긴 보고서로 저장되는 흐름과 각 검증의 경계를 추적합니다.
