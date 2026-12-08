@@ -40,6 +40,16 @@ visual_sources:
     caption: "과제 구성·모델 실행·품질 확인·수정과 인간 체크포인트. 원문 II절을 바탕으로 독립 작성한 리뷰어 도식."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ZAM3z7xLT6s"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=ZAM3z7xLT6s">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 코딩 에이전트를 회사 업무에 도입하려면 “공개 벤치마크에서 몇 점인가”만으로는 부족합니다. 회사의 코드와 내부 프레임워크에서도 일을 제대로 하는지 알아야 합니다. 이미 병합된 코드 변경을 과제로 바꾸면 실제 업무에 가까운 시험지를 만들 수 있지만, 그 시험지가 너무 쉽거나 설명이 빠져 있거나 채점이 틀렸다면 모델 비교도 함께 어긋납니다.
