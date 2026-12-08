@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-08 **Review**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/251) — 검토 대기 · PR #251 · `da72ba8`
 * 2026-12-08 **Review**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/250) — 병합 완료 · PR #250 · `b93ab2e`
 * 2026-12-08 **Review**: [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/249) — 병합 완료 · PR #249 · `1da5ec0`
 * 2026-12-08 **Review**: [\[Repo Review\] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/248) — 병합 완료 · PR #248 · `5295b2f`
