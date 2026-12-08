@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/251) — 검토 대기 · Benchmark Factory의 벤치마크 생성·수정 과정을 따라가며, 모델 순서와 난도 앵커가 보장하는 범위와 인간 감사·별도 검증이 필요한 지점을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](2026/2026-12-08-leanrdf-review.md) - LeanRDF가 그래프에서 증명서를 만들고 Lean으로 함의와 반례를 검사하는 흐름을 반려동물 예제로 따라갑니다.
