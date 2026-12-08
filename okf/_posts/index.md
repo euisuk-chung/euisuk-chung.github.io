@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] GrepMem — 요약에서 빠진 단서를 원본 로그에서 다시 찾기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/250) — 검토 대기 · GrepMem이 작업 맥락은 요약하고 원본 로그는 정규식으로 검색하는 과정과, 정확한 회수와 상태 추론에서 달라지는 비용과 성능을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](2026/2026-12-08-leanrdf-review.md) - LeanRDF가 그래프에서 증명서를 만들고 Lean으로 함의와 반례를 검사하는 흐름을 반려동물 예제로 따라갑니다.
