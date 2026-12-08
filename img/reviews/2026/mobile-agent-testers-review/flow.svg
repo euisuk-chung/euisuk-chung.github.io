@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="705" viewBox="0 0 560 705" role="img" aria-labelledby="title desc">
+  <title id="title">기기별 탐색에서 회귀 검사까지</title>
+  <desc id="desc">페르소나와 브리프가 CI 계획과 독립 기기 탐색으로 이어집니다. 결과는 로컬 보고서와 화면 지도로 정리됩니다. Android 경로는 선택적으로 Maestro에서 재생합니다.</desc>
+  <defs>
+    <marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3.5">
+      <path d="M0 0L7 3.5L0 7Z" fill="#405b70"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="558" height="703" rx="22" fill="#f1f5f8" stroke="#c4d6e3" stroke-width="2"/>
+  <g fill="none" stroke="#405b70" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M280 104V136"/>
+    <path d="M280 218V250"/>
+    <path d="M280 346V378"/>
+    <path d="M280 474V492H151V517"/>
+    <path d="M280 474V492H409V517"/>
+    <path d="M409 608V632"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="44" y="24" width="472" height="80" rx="12" fill="#fff" stroke="#adc6d7"/>
+    <rect x="44" y="138" width="472" height="80" rx="12" fill="#e2f1ff" stroke="#6394bb"/>
+    <rect x="44" y="252" width="472" height="94" rx="12" fill="#e2f1ff" stroke="#6394bb"/>
+    <rect x="44" y="380" width="472" height="94" rx="12" fill="#fff" stroke="#adc6d7"/>
+    <rect x="32" y="519" width="238" height="89" rx="12" fill="#e2f7ee" stroke="#518e7b"/>
+    <rect x="290" y="519" width="238" height="89" rx="12" fill="#e2f7ee" stroke="#518e7b"/>
+    <rect x="290" y="634" width="238" height="52" rx="12" fill="#fff3d7" stroke="#a77b27"/>
+  </g>
+  <g text-anchor="middle" fill="#18334a" font-family="system-ui, sans-serif" font-weight="700">
+    <text x="280" y="57" font-size="23">페르소나와 브리프</text>
+    <text x="280" y="171" font-size="23">CI 계획 작업</text>
+    <text x="280" y="287" font-size="23">기기마다 독립 탐색</text>
+    <text x="280" y="415" font-size="23">작업별 기록</text>
+    <text x="151" y="553" font-size="22">로컬 집계</text>
+    <text x="409" y="553" font-size="22">Android 화면 지도</text>
+    <text x="409" y="667" font-size="21">Maestro 재생</text>
+  </g>
+  <g text-anchor="middle" fill="#2d475c" font-family="system-ui, sans-serif" font-size="18">
+    <text x="280" y="84">테스트 목표 · 언어 · 화면 조건</text>
+    <text x="280" y="198">플랫폼별 매트릭스 → 페르소나별 작업</text>
+    <text x="280" y="315">Android · iOS · 모바일 웹</text>
+    <text x="280" y="444">화면 증거 · 발견 목록 · Android 행동 경로</text>
+    <text x="151" y="581">이슈 요약과 화면 번호</text>
+    <text x="409" y="581">경로 확인 · 검사 추가</text>
+  </g>
+</svg>
