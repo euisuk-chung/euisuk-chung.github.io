@@ -47,6 +47,16 @@ visual_sources:
     license: "CC BY 4.0"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/eksDNPQQKDg"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=eksDNPQQKDg">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 장애 원인을 찾는 에이전트가 긴 로그를 읽고 “결제 요청이 여러 번 실패했다”고 요약했다고 해보겠습니다. 다음 질문은 “실패한 요청 중 특정 오류 코드가 나온 건은 몇 개인가?”입니다. 요약은 조사 방향을 기억하는 데 충분하지만, 빠진 오류 코드와 횟수를 되살리려면 원본 로그가 필요합니다. 다음 질문이 무엇인지 모르는 상태에서 요약할수록 이런 일이 생기기 쉽습니다.
