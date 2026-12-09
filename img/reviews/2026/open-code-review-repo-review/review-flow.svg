@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="676" viewBox="0 0 720 676" role="img" aria-labelledby="title desc">
+  <title id="title">OpenCodeReview의 변경 파일 선택부터 결과 보고서까지 이어지는 흐름</title>
+  <desc id="desc">Git diff를 읽고 규칙으로 파일 대상을 고른다. 선택한 파일을 묶어 문맥과 함께 모델에 보내 의견을 받은 다음 코드 위치를 대조한다. 리뷰 의견과 검토 범위를 함께 출력한다.</desc>
+  <rect x="0" y="0" width="720" height="676" rx="30" fill="#edf4f4"/>
+  <g stroke="#466968" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 111v21m-6-6 6 6 6-6M360 220v21m-6-6 6 6 6-6M360 329v21m-6-6 6 6 6-6M360 438v21m-6-6 6 6 6-6M360 547v21m-6-6 6 6 6-6"/>
+  </g>
+  <g stroke="#adc5c4" stroke-width="2">
+    <rect x="45" y="27" width="630" height="84" rx="18" fill="#fff"/>
+    <rect x="45" y="136" width="630" height="84" rx="18" fill="#fff"/>
+    <rect x="45" y="245" width="630" height="84" rx="18" fill="#fff"/>
+    <rect x="45" y="354" width="630" height="84" rx="18" fill="#fff6e7" stroke="#dcc39f"/>
+    <rect x="45" y="463" width="630" height="84" rx="18" fill="#fff"/>
+    <rect x="45" y="572" width="630" height="78" rx="18" fill="#dcebea"/>
+  </g>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" text-anchor="middle" fill="#153938">
+    <g font-size="29" font-weight="bold">
+      <text x="360" y="65">Git diff 불러오기</text>
+      <text x="360" y="174">리뷰 대상 고르기</text>
+      <text x="360" y="283">변경 파일 묶기</text>
+      <text x="360" y="392">LLM이 의견 작성</text>
+      <text x="360" y="501">코드 위치 대조</text>
+      <text x="360" y="605">의견과 검토 범위 출력</text>
+    </g>
+    <g font-size="23" fill="#355656">
+      <text x="360" y="94">작업 트리, ref 범위, 개별 커밋</text>
+      <text x="360" y="203">파일 규칙과 diff 크기, 제외 사유</text>
+      <text x="360" y="312">설정 또는 모델 제안, 누락 파일 보완</text>
+      <text x="360" y="421">그룹별 diff와 규칙, 추가 문맥</text>
+      <text x="360" y="530">인용한 코드와 실제 줄 번호 연결</text>
+      <text x="360" y="634">코멘트, 경고, 실행 매니페스트</text>
+    </g>
+  </g>
+</svg>
