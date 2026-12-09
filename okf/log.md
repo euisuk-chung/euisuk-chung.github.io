@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-10 **Review**: [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/256) — 검토 대기 · PR #256 · `22000e0`
+* 2026-12-10 **Review**: [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/256) — 병합 완료 · PR #256 · `92a6bb3`
 * 2026-12-10 **Review**: [\[Repo Review\] OpenCodeReview — 코멘트가 0개라면 리뷰가 끝난 걸까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/255) — 병합 완료 · PR #255 · `64147e5`
 * 2026-12-09 **Review**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/254) — 병합 완료 · PR #254 · `78757c2`
 * 2026-12-09 **Review**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/253) — 병합 완료 · PR #253 · `c10ef9d`
@@ -265,6 +265,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-10 **Creation**: [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](_posts/2026/2026-12-10-buggymle-review.md) — `bfeaa95`
 * 2026-12-10 **Creation**: [\[Repo Review\] OpenCodeReview — 코멘트가 0개라면 리뷰가 끝난 걸까요?](_posts/2026/2026-12-10-open-code-review-repo-review.md) — `db6d2b5`
 * 2026-12-09 **Update**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](_posts/2026/2026-12-09-gemma-4-mtp-review.md) — `151999a`
 * 2026-12-09 **Creation**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](_posts/2026/2026-12-09-gemma-4-mtp-review.md) — `fa041b1`

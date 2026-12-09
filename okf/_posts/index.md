@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/256) — 검토 대기 · BuggyMLE가 코드 복잡도로 머신러닝 수리 과제의 난이도를 조정하고, 점수 회복과 결함 제거를 나누어 9B 에이전트의 수리 능력을 평가하는 방법을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] OpenCodeReview — 코멘트가 0개라면 리뷰가 끝난 걸까요?](2026/2026-12-10-open-code-review-repo-review.md) - OpenCodeReview가 Git diff에서 대상 파일을 고르고 LLM 의견을 실제 코드 위치에 연결한 뒤, 검토 범위와 함께 결과를 보고하는 과정을 따라갑니다.
+* [[Paper Review] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](2026/2026-12-10-buggymle-review.md) - BuggyMLE가 코드 복잡도로 머신러닝 수리 과제의 난이도를 조정하고, 점수 회복과 결함 제거를 나누어 9B 에이전트의 수리 능력을 평가하는 방법을 살펴봅니다.
 * [[Repo Review] mobile-agent-testers — 기기별 앱 탐색이 회귀 테스트가 되기까지](2026/2026-12-09-mobile-agent-testers-review.md) - 모바일 QA 에이전트의 페르소나가 CI 작업으로 나뉘고 화면 증거와 보고서를 거쳐 Android 회귀 테스트로 이어지는 과정을 살펴봅니다.
 * [[Paper Review] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](2026/2026-12-09-gemma-4-mtp-review.md) - Gemma 4의 G-MTP가 타깃 모델의 캐시를 재사용해 여러 토큰을 예측하고, 초안 길이와 미세조정이 수락률과 실제 생성 속도에 미치는 영향을 살펴봅니다.
 * [[Repo Review] LeanRDF — 그래프가 답을 찾은 뒤, Lean은 무엇을 증명할까요?](2026/2026-12-08-leanrdf-review.md) - LeanRDF가 그래프에서 증명서를 만들고 Lean으로 함의와 반례를 검사하는 흐름을 반려동물 예제로 따라갑니다.
