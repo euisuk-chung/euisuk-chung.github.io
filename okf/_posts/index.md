@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/254) — 검토 대기 · Gemma 4의 G-MTP가 타깃 모델의 캐시를 재사용해 여러 토큰을 예측하고, 초안 길이와 미세조정이 수락률과 실제 생성 속도에 미치는 영향을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] mobile-agent-testers — 기기별 앱 탐색이 회귀 테스트가 되기까지](2026/2026-12-09-mobile-agent-testers-review.md) - 모바일 QA 에이전트의 페르소나가 CI 작업으로 나뉘고 화면 증거와 보고서를 거쳐 Android 회귀 테스트로 이어지는 과정을 살펴봅니다.

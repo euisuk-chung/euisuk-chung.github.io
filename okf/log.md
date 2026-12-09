@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-09 **Review**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/254) — 검토 대기 · PR #254 · `78757c2`
 * 2026-12-09 **Review**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/253) — 병합 완료 · PR #253 · `c10ef9d`
 * 2026-12-09 **Review**: [\[Repo Review\] mobile-agent-testers — 기기별 앱 탐색이 회귀 테스트가 되기까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/252) — 병합 완료 · PR #252 · `37b0b1e`
 * 2026-12-08 **Review**: [\[Paper Review\] Benchmark Factory — 코딩 에이전트의 시험지도 검증하며 만들기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/251) — 병합 완료 · PR #251 · `da72ba8`
