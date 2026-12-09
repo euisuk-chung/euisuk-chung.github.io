@@ -138,7 +138,7 @@ z_i = \frac{\log(1+f_i)-\mu_i}{\sigma_i},
 
 그림 2(a)에서 0.951은 8개 기준 벤치마크를 전부 사용해 CCI와 **평균 해결률**에 맞춘 선형 회귀의 설명력입니다. 그림 2(b)의 0.048은 벤치마크를 하나씩 제외하고 남은 7개로 다시 적합했을 때의 평균 절대 오차로, 해결률 약 4.8%p에 해당합니다. 그래프의 점 하나는 벤치마크 하나이므로, 이 결과만으로 개별 결함 하나의 해결 확률을 읽을 수는 없습니다. (출처: [그림 2 CCI 적합과 교차 검증](https://arxiv.org/html/2611.25088v1#S3.F2) · [부록 A.2 LOBO 절차](https://arxiv.org/html/2611.25088v1#A1.SS2))
 
-![왼쪽은 8개 벤치마크의 CCI와 평균 해결률을, 오른쪽은 벤치마크를 하나씩 제외해 예측한 해결률과 실제 해결률을 비교합니다.](/img/reviews/2026/buggymle-review/figure-2-cci-calibration.png)
+![왼쪽은 8개 벤치마크의 CCI와 평균 해결률을, 오른쪽은 벤치마크를 하나씩 제외해 예측한 해결률과 실제 해결률을 비교합니다.]({{ '/img/reviews/2026/buggymle-review/figure-2-cci-calibration.png' | relative_url }})
 
 (a) 8개 벤치마크에서 CCI와 평균 해결률의 관계. (b) 한 벤치마크씩 제외해 적합한 뒤 나온 예측과 실제 평균 해결률. (출처: [John Wu 외, BuggyMLE 그림 2, PDF 6쪽, 여백 재단](https://arxiv.org/html/2611.25088v1#S3.F2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 {: .caption}
@@ -153,7 +153,7 @@ z_i = \frac{\log(1+f_i)-\mu_i}{\sigma_i},
 
 **수리 평가.** 에이전트는 오류가 있는 저장소를 받고 패치를 제출합니다. 평가자가 새로 실행해 지표를 채점한 뒤, 실행 경로가 유지됐는지와 검증된 결함마다 원인이 고쳐졌는지를 확인합니다. 정답 diff와 똑같이 수정할 필요는 없어서, 오류의 기제를 해결하는 리팩터링도 인정합니다. (출처: [§3.2 수리 평가](https://arxiv.org/html/2611.25088v1#S3.SS2.SSS0.Px3) · [부록 E.3 채점자](https://arxiv.org/html/2611.25088v1#A5.SS3))
 
-![정상 ML 저장소 선별, 오류 주입, 오라클의 결함 귀속, 수리 평가를 왼쪽에서 오른쪽으로 보여 줍니다.](/img/reviews/2026/buggymle-review/figure-3-benchmark-pipeline.png)
+![정상 ML 저장소 선별, 오류 주입, 오라클의 결함 귀속, 수리 평가를 왼쪽에서 오른쪽으로 보여 줍니다.]({{ '/img/reviews/2026/buggymle-review/figure-3-benchmark-pipeline.png' | relative_url }})
 
 (a) 정상 저장소 선별. (b) 오류 주입. (c) 거꾸로 되돌리기와 오류별 단독 적용. (d) 지표와 결함 수정 확인. (출처: [John Wu 외, BuggyMLE 그림 3, PDF 8쪽, 여백 재단](https://arxiv.org/html/2611.25088v1#S3.F3) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 {: .caption}
@@ -212,7 +212,7 @@ All Difficulties의 단일 결함 완전 수리율은 72.7%로, SFT Only와 Easy
 
 Easy Only는 5 Bugs와 10 Bugs에서 완전 수리가 없었습니다. 10 Bugs를 기준으로 Hard Only가 9.1%, All Difficulties가 18.2%였습니다. 그림 7(b)에서는 가장 어려운 훈련 구간에서 에피소드가 짧아지는 변화가 두드러집니다. 부록 D.2는 이 구간 초반 턴 한도를 80에서 60으로 낮춘 뒤 일시적인 보상 하락이 있었고, 평가에 사용한 체크포인트 전에는 보상이 회복됐다고 설명합니다. 그림 7은 80턴으로 진행한 처음 20단계를 제외합니다. (출처: [§5 RQ3](https://arxiv.org/html/2611.25088v1#S5.SS0.SSS0.Px3) · [그림 7](https://arxiv.org/html/2611.25088v1#S5.F7) · [부록 D.2 턴 제한](https://arxiv.org/html/2611.25088v1#A4.SS2))
 
-![위쪽은 쉬움, 중간, 어려움 순으로 훈련한 보상과 검증 점수이고, 아래쪽은 단계별 평균 사용 턴과 턴 한도입니다.](/img/reviews/2026/buggymle-review/figure-7-curriculum-training.png)
+![위쪽은 쉬움, 중간, 어려움 순으로 훈련한 보상과 검증 점수이고, 아래쪽은 단계별 평균 사용 턴과 턴 한도입니다.]({{ '/img/reviews/2026/buggymle-review/figure-7-curriculum-training.png' | relative_url }})
 
 (a) 구간별 보상과 검증 점수. (b) 같은 구간에서의 에피소드당 평균 턴. (출처: [John Wu 외, BuggyMLE 그림 7, PDF 14쪽, 여백 재단](https://arxiv.org/html/2611.25088v1#S5.F7) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 {: .caption}
