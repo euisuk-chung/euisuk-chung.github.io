@@ -60,6 +60,16 @@ visual_sources:
     figure: 3
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/0mvlpF2cqE8"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=0mvlpF2cqE8">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 언어 모델이 문장을 생성할 때는 직전에 고른 토큰이 다음 계산의 입력이 됩니다. 매번 큰 모델을 호출하는 비용을 줄이기 위해 **추측 디코딩(speculative decoding)**은 작은 모델에 앞으로 나올 토큰 여러 개를 먼저 예상하게 하고, 큰 모델에 한 번에 검증을 맡깁니다. 초안이 잘 맞으면 큰 모델을 덜 부릅니다. 다만 초안을 만드는 시간도 내고, 틀린 부분은 버려야 합니다. Filippo Galgani 외 연구진은 이 두 비용을 Gemma 4의 구조 안에서 줄이는 방법을 제안합니다. (출처: [arXiv 2611.25813v1](https://arxiv.org/abs/2611.25813v1) · [1절](https://arxiv.org/html/2611.25813v1#S1))
