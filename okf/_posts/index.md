@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/258) — 검토 대기 · BuggyMLE가 코드 복잡도로 머신러닝 수리 과제의 난이도를 조정하고, 점수 회복과 결함 제거를 나누어 9B 에이전트의 수리 능력을 평가하는 방법을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] OpenCodeReview — 코멘트가 0개라면 리뷰가 끝난 걸까요?](2026/2026-12-10-open-code-review-repo-review.md) - OpenCodeReview가 Git diff에서 대상 파일을 고르고 LLM 의견을 실제 코드 위치에 연결한 뒤, 검토 범위와 함께 결과를 보고하는 과정을 따라갑니다.
