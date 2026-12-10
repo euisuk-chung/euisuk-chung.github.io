@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-10 **Review**: [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/258) — 검토 대기 · PR #258 · `1bea4fc`
 * 2026-12-10 **Review**: [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/256) — 병합 완료 · PR #256 · `92a6bb3`
 * 2026-12-10 **Review**: [\[Repo Review\] OpenCodeReview — 코멘트가 0개라면 리뷰가 끝난 걸까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/255) — 병합 완료 · PR #255 · `64147e5`
 * 2026-12-09 **Review**: [\[Paper Review\] Gemma 4의 G-MTP — 초안 토큰을 더 많이 맞혀도 느려지는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/254) — 병합 완료 · PR #254 · `78757c2`
