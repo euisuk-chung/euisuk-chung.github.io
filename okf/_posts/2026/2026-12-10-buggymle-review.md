@@ -61,6 +61,16 @@ visual_sources:
     figure: 7
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/99x1HGxP3ew"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=99x1HGxP3ew">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 이미지 분류 모델로 Kaggle 제출 파일을 만든다고 생각해 보겠습니다. 검증 점수는 좋은데 제출 결과가 바닥이라면, 모델을 새로 학습해야 할까요? 논문에는 라벨 인덱스가 어긋나 검증 점수는 그대로인데 테스트 점수만 떨어진 사례가 나옵니다. 이 경우에는 제출 파일을 만드는 경로까지 확인해야 원인을 찾을 수 있습니다. BuggyMLE는 이런 기능 오류를 통제된 환경에서 만들고, 코드 에이전트의 수정이 점수를 얼마나 회복했는지와 결함을 실제로 고쳤는지를 함께 평가합니다. (출처: [§5 RQ7 관찰 가능성](https://arxiv.org/html/2611.25088v1#S5.SS0.SSS0.Px7) · [부록 C.5 오류 사례](https://arxiv.org/html/2611.25088v1#A3.SS5))
