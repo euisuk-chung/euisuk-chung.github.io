@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="434" viewBox="0 0 760 434" role="img" aria-labelledby="title desc">
+  <title id="title">MegaMemory 개념 저장과 검색 흐름</title>
+  <desc id="desc">에이전트가 쓴 이름, 종류, 요약을 벡터로 변환해 개념 및 관계와 함께 저장합니다. 다음 세션의 질문은 저장 벡터와 비교되고, 상위 개념에 주변 관계를 붙여 반환됩니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5L0 7Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif; fill: #0f172a; }
+    .row { font-size: 22px; font-weight: 700; }
+    .label { font-size: 23px; font-weight: 700; text-anchor: middle; }
+    .detail { font-size: 19px; fill: #334155; text-anchor: middle; }
+    .cross { font-size: 20px; fill: #1f5652; text-anchor: middle; }
+  </style>
+  <rect width="760" height="434" rx="20" fill="#f8fafc"/>
+  <text x="38" y="47" class="row">작업을 마치고 기록할 때</text>
+  <rect x="38" y="65" width="200" height="88" rx="14" fill="#eff6ff" stroke="#93b5db" stroke-width="2"/>
+  <text x="138" y="101" class="label">개념 작성</text>
+  <text x="138" y="130" class="detail">이름 · 종류 · 요약</text>
+  <rect x="280" y="65" width="200" height="88" rx="14" fill="#eff6ff" stroke="#93b5db" stroke-width="2"/>
+  <text x="380" y="101" class="label">설명을 벡터로</text>
+  <text x="380" y="130" class="detail">임베딩 모델</text>
+  <rect x="522" y="65" width="200" height="88" rx="14" fill="#e7f5f2" stroke="#7fafaa" stroke-width="2"/>
+  <text x="622" y="101" class="label">SQLite 저장</text>
+  <text x="622" y="130" class="detail">개념 · 벡터 · 관계</text>
+  <path d="M238 109H281 M479 109H522" fill="none" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M622 153V217H380V296" fill="none" stroke="#39776e" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+  <text x="500" y="201" class="cross">저장된 벡터</text>
+  <text x="38" y="278" class="row">다음 세션이 검색할 때</text>
+  <rect x="38" y="300" width="200" height="88" rx="14" fill="#fff7ed" stroke="#cfaa73" stroke-width="2"/>
+  <text x="138" y="336" class="label">질문을 벡터로</text>
+  <text x="138" y="365" class="detail">같은 임베딩 모델</text>
+  <rect x="280" y="300" width="200" height="88" rx="14" fill="#fff7ed" stroke="#cfaa73" stroke-width="2"/>
+  <text x="380" y="336" class="label">상위 개념 선택</text>
+  <text x="380" y="365" class="detail">코사인 유사도</text>
+  <rect x="522" y="300" width="200" height="88" rx="14" fill="#e7f5f2" stroke="#7fafaa" stroke-width="2"/>
+  <text x="622" y="336" class="label">맥락을 더해 반환</text>
+  <text x="622" y="365" class="detail">부모 · 자식 · 관계</text>
+  <path d="M238 344H281 M479 344H522" fill="none" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>
