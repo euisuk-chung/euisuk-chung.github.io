@@ -2,6 +2,7 @@
 
 ## 2026
 
+* [[Repo Review] MegaMemory — 다음 코딩 세션에 설계 결정을 남기는 법](2026/2026-12-12-megamemory-repo-review.md) - MegaMemory가 코딩 에이전트의 설계 기록을 SQLite에 저장하고, 벡터 검색으로 찾은 개념에 주변 관계를 붙여 돌려주는 과정을 코드로 살펴봅니다.
 * [[Repo Review] TimeTravelContainer — 실행 중인 리눅스 환경을 같은 지점에서 나누기](2026/2026-12-11-timetravelcontainer-review.md) - TimeTravelContainer가 실행 중인 샌드박스를 여러 브랜치로 나누고, 메모리·파일의 쓰기를 분리하며 실행 상태를 보존하는 방식을 코드로 따라갑니다.
 * [[Paper Review] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](2026/2026-12-11-autoresearch-harness-review.md) - 같은 모델과 실험 루프에서 시도별 기록을 펼쳐 보는 폴딩과 한동안 쓰지 않은 스킬을 삭제하는 정책이 연구 에이전트의 성능에 미치는 영향을 살펴봅니다.
 * [[Repo Review] OpenCodeReview — 코멘트가 0개라면 리뷰가 끝난 걸까요?](2026/2026-12-10-open-code-review-repo-review.md) - OpenCodeReview가 Git diff에서 대상 파일을 고르고 LLM 의견을 실제 코드 위치에 연결한 뒤, 검토 범위와 함께 결과를 보고하는 과정을 따라갑니다.
