@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/262) — 검토 대기 · 같은 모델과 실험 루프에서 시도별 기록을 펼쳐 보는 폴딩과 한동안 쓰지 않은 스킬을 삭제하는 정책이 연구 에이전트의 성능에 미치는 영향을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] TimeTravelContainer — 실행 중인 리눅스 환경을 같은 지점에서 나누기](2026/2026-12-11-timetravelcontainer-review.md) - TimeTravelContainer가 실행 중인 샌드박스를 여러 브랜치로 나누고, 메모리·파일의 쓰기를 분리하며 실행 상태를 보존하는 방식을 코드로 따라갑니다.

@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-11 **Review**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/262) — 검토 대기 · PR #262 · `c8911c9`
+* 2026-12-11 **Review**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/262) — 병합 완료 · PR #262 · `c8911c9`
 * 2026-12-11 **Review**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/261) — 병합 완료 · PR #261 · `78fe745`
 * 2026-12-11 **Review**: [\[Repo Review\] TimeTravelContainer — 실행 중인 리눅스 환경을 같은 지점에서 나누기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/260) — 병합 완료 · PR #260 · `7297886`
 * 2026-12-10 **Review**: [\[Paper Review\] BuggyMLE — 점수가 돌아온 코드에서 버그가 정말 고쳐졌는지 보는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/258) — 병합 완료 · PR #258 · `1bea4fc`
@@ -269,6 +269,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-11 **Update**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](_posts/2026/2026-12-11-autoresearch-harness-review.md) — `71f7d19`
 * 2026-12-11 **Creation**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](_posts/2026/2026-12-11-autoresearch-harness-review.md) — `020dbee`
 * 2026-12-11 **Creation**: [\[Repo Review\] TimeTravelContainer — 실행 중인 리눅스 환경을 같은 지점에서 나누기](_posts/2026/2026-12-11-timetravelcontainer-review.md) — `311ea95`
 * 2026-12-10 **Update**: [\[가이드\] HNSW로 벡터 검색하기: 그래프 탐색부터 Recall 튜닝까지](_posts/2026/2026-12-10-hnsw-vector-search.md) — `8097caf`
