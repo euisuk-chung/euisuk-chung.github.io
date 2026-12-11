@@ -64,6 +64,16 @@ visual_sources:
     figure: 5
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/w_AUgLtbTV8"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=w_AUgLtbTV8">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 GPU 코드를 고치다가 성능이 멈췄다고 가정해 보겠습니다. 훨씬 앞선 실험에서 비슷한 병목을 만났다면 당시 코드와 측정값을 확인해 다음 시도를 고를 수 있습니다. 언어 모델이 코드를 쓰고 평가 결과를 받아 다시 시도하는 **자동 연구 에이전트**도 같은 문제를 겪습니다. 시도 수가 늘수록 모든 기록을 한 프롬프트에 넣기 어렵습니다. 이 논문은 에이전트가 과거 실험을 얼마나 넓게 보고, 필요할 때 얼마나 자세히 다시 읽을 수 있는지 비교합니다. (출처: [§1 서론](https://arxiv.org/html/2611.28244v1#S1))
