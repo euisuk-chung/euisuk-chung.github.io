@@ -29,6 +29,16 @@ source_type: "model"
 source_url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-3-Model-Card.pdf"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/LeEYddI4rpE"
+    title="모델 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=LeEYddI4rpE">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 모델 카드 개요와 전체 구조
 
 포스터를 만드는 모델에 같은 브랜드 색과 글꼴을 지정하거나, 이미 만든 그림에서 한 부분만 바꾸려 하면 전체 이미지의 인상만으로 결과를 평가하기 어렵습니다. Google DeepMind는 Nano Banana 3의 이미지 생성과 편집을 글자, 색, 개체 일관성, 투명 배경 같은 항목으로 나눠 측정했습니다. 공식 목록에는 12월 8일 업데이트로 표시됩니다. (출처: [Google DeepMind 모델 카드 목록](https://deepmind.google/models/model-cards/#gemini))
