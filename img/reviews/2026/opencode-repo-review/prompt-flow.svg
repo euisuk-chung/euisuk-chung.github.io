@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="480" viewBox="0 0 620 480" role="img" aria-labelledby="title desc">
+  <title id="title">OpenCode에서 입력이 응답으로 돌아오는 과정</title>
+  <desc id="desc">터미널 입력이 세션의 대기열에 들어갑니다. 실행기가 모델을 호출하고 로컬 도구가 요청되면 권한을 판정해 실행합니다. 도구 결과는 다음 요청의 대화 기록에 반영됩니다. 서버 이벤트를 구독하는 화면은 진행 중인 응답을 갱신합니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path fill="#4c6482" d="M0 0L8 4 0 8Z"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="618" height="478" rx="22" fill="#f6f8fc" stroke="#c7d5e3" stroke-width="2"/>
+  <g fill="none" stroke="#4c6482" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M289 84H331"/>
+    <path d="M463 132V181"/>
+    <path d="M331 238H289"/>
+    <path d="M162 284V325Q162 342 180 342H445Q463 342 463 325V290"/>
+    <path d="M463 343V374"/>
+    <path d="M338 418H290"/>
+  </g>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" text-anchor="middle">
+    <g fill="#ecf4ff" stroke="#9fbaec" stroke-width="2">
+      <rect x="37" y="36" width="250" height="96" rx="14"/>
+      <rect x="338" y="379" width="246" height="70" rx="14"/>
+      <rect x="37" y="379" width="250" height="70" rx="14"/>
+    </g>
+    <g fill="#e9f7f3" stroke="#88c3b4" stroke-width="2">
+      <rect x="338" y="36" width="246" height="96" rx="14"/>
+      <rect x="338" y="188" width="246" height="96" rx="14"/>
+    </g>
+    <rect x="37" y="188" width="250" height="96" rx="14" fill="#fff3de" stroke="#d9b572" stroke-width="2"/>
+    <g fill="#163149" font-size="29" font-weight="700">
+      <text x="162" y="78">터미널 입력</text>
+      <text x="461" y="78">세션 접수</text>
+      <text x="162" y="229">로컬 도구</text>
+      <text x="461" y="229">모델 스트림</text>
+      <text x="162" y="426">화면 갱신</text>
+      <text x="461" y="426">서버 이벤트</text>
+    </g>
+    <g fill="#274964" font-size="23">
+      <text x="162" y="109">입력 ID 생성</text>
+      <text x="461" y="109">대기열에 저장</text>
+      <text x="162" y="260">권한 확인 · 실행</text>
+      <text x="461" y="260">호출 또는 답변</text>
+      <text x="287" y="331">도구 결과를 다음 요청에</text>
+    </g>
+  </g>
+</svg>
