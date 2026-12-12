@@ -276,6 +276,16 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.10.27 AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까](_posts/2026/2026-12-12-anthropic-research-agents-judgment-calls.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.11.13 AI 안전성 평가를 어떻게 설계하고 검증할까](_posts/2026/2026-12-12-anthropic-research-building-strong-safety-evaluations.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.11.09 Claude가 설계한 전자 기기 세 가지는 어떻게 만들어졌나](_posts/2026/2026-12-12-anthropic-research-claude-electronics-design.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.11.06 에이전트의 메모리에서 무엇을 남기고 무엇을 고칠까](_posts/2026/2026-12-12-anthropic-research-components-of-agent-memory.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.11.16 취약점 공개 기한을 줄인 앤스로픽의 새 기준](_posts/2026/2026-12-12-anthropic-research-coordinated-vulnerability-disclosure-timelines.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.10.27 신약 개발의 어떤 과정에 Claude가 쓰였나](_posts/2026/2026-12-12-anthropic-research-early-progress-drug-development.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.11.05 과학자들은 Claude를 연구의 어느 단계에 쓰나](_posts/2026/2026-12-12-anthropic-research-how-researchers-use-claude.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.11.04 원핵세포에서 발견된 볼트 입자의 구조](_posts/2026/2026-12-12-anthropic-research-investigating-vault-particles-with-claude.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.11.02 응답이 약속한 AI 모델에서 나왔음을 증명할 수 있을까](_posts/2026/2026-12-12-anthropic-research-provable-inference.md) — `ea61494`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.11.06 데이터를 설명하는 과학 모형을 AI와 어떻게 만들까](_posts/2026/2026-12-12-anthropic-research-teaching-ai-to-build-scientific-models.md) — `ea61494`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Uncategorized\] 26.12.03 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까](_posts/2026/2026-12-12-anthropic-research-2026-midterms.md) — `fc85c2f`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.11.17 Claude가 푼 블랙홀 물리학의 두 문제](_posts/2026/2026-12-12-anthropic-research-claude-black-hole-physics.md) — `fc85c2f`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Uncategorized\] 26.12.04 사전학습 손실로 AI 개발 속도를 조절할 수 있을까](_posts/2026/2026-12-12-anthropic-research-measuring-capabilities-pacing-frontier.md) — `fc85c2f`
