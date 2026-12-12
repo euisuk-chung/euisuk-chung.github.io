@@ -17,7 +17,13 @@ sources:
     last_modified: "2026-12-09T18:26:33.003Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-multi-agent-governance/cover.jpg"
 ---
+
+![같은 요청 창구를 공유하는 AI 에이전트를 그린 표지](/img/reviews/2026/anthropic-research-multi-agent-governance/cover.jpg)
+
+같은 요청 창구를 공유하는 AI 에이전트를 그린 표지입니다.
+{: .caption}
 
 ## 개인에게 합리적인 행동이 팀을 멈추게 할 때
 

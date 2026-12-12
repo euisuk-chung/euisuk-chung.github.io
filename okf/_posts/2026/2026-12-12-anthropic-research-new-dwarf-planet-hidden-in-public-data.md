@@ -16,7 +16,13 @@ sources:
     last_modified: "2026-12-09T16:08:25.566Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-new-dwarf-planet-hidden-in-public-data/cover.jpg"
 ---
+
+![여러 장의 망원경 영상과 왜행성 후보를 그린 표지](/img/reviews/2026/anthropic-research-new-dwarf-planet-hidden-in-public-data/cover.jpg)
+
+여러 장의 망원경 영상과 왜행성 후보를 그린 표지입니다.
+{: .caption}
 
 ## 별은 그대로이고, 후보는 움직입니다
 
