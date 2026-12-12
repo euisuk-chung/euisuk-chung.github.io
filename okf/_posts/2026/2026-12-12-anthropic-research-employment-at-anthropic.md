@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.10.16 앤스로픽 안에서 일과 채용은 어떻게 바뀌었나"
+title: "[Anthropic Research][Economics] 26.10.16 앤스로픽 안에서 일과 채용은 어떻게 바뀌었나"
 description: "앤스로픽 내부의 에이전트 사용 확대와 산출량, 초급 기술직 채용 비중의 변화를 살펴봅니다."
 date: "2026-12-12"
 tags:

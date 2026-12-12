@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.04.23 4월 Claude Code 품질 문제를 일으킨 세 가지 변경"
+title: "[Anthropic Research][Engineering] 26.04.23 4월 Claude Code 품질 문제를 일으킨 세 가지 변경"
 description: "Claude Code 품질 보고를 계기로 기본 추론 설정, 캐시 처리, 시스템 지시를 조사한 앤스로픽의 회고를 정리합니다."
 date: "2026-12-12"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.04.29 실제 생명과학 자료에서 정답을 검증하는 벤치마크"
+title: "[Anthropic Research][Science] 26.04.29 실제 생명과학 자료에서 정답을 검증하는 벤치마크"
 description: "BioMysteryBench가 복잡한 자료에서 객관적으로 확인할 수 있는 질문을 만들고 평가하는 방식을 살펴봅니다."
 date: "2026-12-12"
 tags:

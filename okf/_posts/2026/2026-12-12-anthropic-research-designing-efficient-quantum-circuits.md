@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.10.16 Claude는 양자 회로의 비용을 어떻게 줄였나"
+title: "[Anthropic Research][Science] 26.10.16 Claude는 양자 회로의 비용을 어떻게 줄였나"
 description: "정답을 검사할 수 있는 양자 회로 과제에서 설계를 비교한 방법과 결과의 범위를 설명합니다."
 date: "2026-12-12"
 tags:

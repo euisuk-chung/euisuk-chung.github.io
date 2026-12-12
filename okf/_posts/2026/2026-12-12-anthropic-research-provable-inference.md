@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.11.02 응답이 약속한 AI 모델에서 나왔음을 증명할 수 있을까"
+title: "[Anthropic Research][Frontier Red Team] 26.11.02 응답이 약속한 AI 모델에서 나왔음을 증명할 수 있을까"
 description: "FlashProve가 모델의 추론 실행을 증명하는 방식과 성능 실험에서 드러난 비용을 살펴봅니다."
 date: "2026-12-12"
 tags:

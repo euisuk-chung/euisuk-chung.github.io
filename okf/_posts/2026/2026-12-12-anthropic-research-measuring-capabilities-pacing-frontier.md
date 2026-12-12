@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Uncategorized] 26.12.04 사전학습 손실로 AI 개발 속도를 조절할 수 있을까"
+title: "[Anthropic Research][Uncategorized] 26.12.04 사전학습 손실로 AI 개발 속도를 조절할 수 있을까"
 description: "사전학습 손실과 종합 역량 지표가 각각 무엇을 측정하며, 개발 속도 기준으로 쓸 때 어디에서 한계가 생기는지 살펴봅니다."
 date: "2026-12-12"
 tags:

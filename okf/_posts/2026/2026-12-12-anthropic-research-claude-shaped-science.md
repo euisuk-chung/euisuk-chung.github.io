@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.10.01 AI가 잘 풀 수 있는 과학 문제를 고르는 법"
+title: "[Anthropic Research][Science] 26.10.01 AI가 잘 풀 수 있는 과학 문제를 고르는 법"
 description: "물리학자 매슈 슈워츠가 계산을 확인할 수 있는 연구 문제를 찾고 분야 전문가와 검증한 사례를 살펴봅니다."
 date: "2026-12-12"
 tags:

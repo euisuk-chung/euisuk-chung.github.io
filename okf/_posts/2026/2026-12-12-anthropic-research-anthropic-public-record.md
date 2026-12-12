@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Uncategorized] 26.06.12 미국 응답자들은 AI에 무엇을 기대하고 걱정했나"
+title: "[Anthropic Research][Uncategorized] 26.06.12 미국 응답자들은 AI에 무엇을 기대하고 걱정했나"
 description: "Anthropic Public Record 첫 설문의 기대, 우려, 공적 감독에 관한 응답을 정리합니다."
 date: "2026-12-12"
 tags:

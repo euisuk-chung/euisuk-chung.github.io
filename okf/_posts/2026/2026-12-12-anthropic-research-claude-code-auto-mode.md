@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.03.25 Claude Code 자동 모드에서 실행 전 검사는 어떻게 작동하나"
+title: "[Anthropic Research][Engineering] 26.03.25 Claude Code 자동 모드에서 실행 전 검사는 어떻게 작동하나"
 description: "실행 전 행동을 심사하는 Claude Code 자동 모드의 구조와 정상 행동 차단·위험 행동 통과 비율을 비교합니다."
 date: "2026-12-12"
 tags:

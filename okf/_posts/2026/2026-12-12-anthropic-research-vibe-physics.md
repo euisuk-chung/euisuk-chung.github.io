@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.03.23 이론물리학자가 Claude를 지도하며 확인한 계산의 가능성과 비용"
+title: "[Anthropic Research][Science] 26.03.23 이론물리학자가 Claude를 지도하며 확인한 계산의 가능성과 비용"
 description: "매슈 슈워츠가 Claude와 실제 이론물리 계산을 진행하며 빠른 초안과 긴 오류 검증을 경험한 사례를 살펴봅니다."
 date: "2026-12-12"
 tags:

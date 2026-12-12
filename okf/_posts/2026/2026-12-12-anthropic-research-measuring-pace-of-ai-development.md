@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.09.17 AI 개발 속도를 살피는 세 가지 내부 지표"
+title: "[Anthropic Research][Alignment] 26.09.17 AI 개발 속도를 살피는 세 가지 내부 지표"
 description: "AI 연구 자동화, 에이전트 감독, 연산 자원 배분을 공개 지표로 제안한 앤스로픽의 접근을 살펴봅니다."
 date: "2026-12-12"
 tags:

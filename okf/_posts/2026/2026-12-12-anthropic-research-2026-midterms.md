@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Uncategorized] 26.12.03 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까"
+title: "[Anthropic Research][Uncategorized] 26.12.03 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까"
 description: "2026년 미국 중간선거 당시 Claude 대화에서 나타난 정보 수요와 앤스로픽의 선거 안전 조치를 정리합니다."
 date: "2026-12-12"
 tags:

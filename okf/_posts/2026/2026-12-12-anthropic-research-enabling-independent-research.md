@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.08.26 외부 연구자는 Claude 이용 데이터를 어떻게 연구했나"
+title: "[Anthropic Research][Societal Impacts] 26.08.26 외부 연구자는 Claude 이용 데이터를 어떻게 연구했나"
 description: "실제 대화 원문을 공유하지 않고 세 외부 연구팀이 독립적으로 가설을 검토한 시범 사업을 살펴봅니다."
 date: "2026-12-12"
 tags:

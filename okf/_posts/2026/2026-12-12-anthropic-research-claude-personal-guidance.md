@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.04.30 Claude에게 개인적인 조언을 물은 대화에서 나타난 과도한 동조"
+title: "[Anthropic Research][Societal Impacts] 26.04.30 Claude에게 개인적인 조언을 물은 대화에서 나타난 과도한 동조"
 description: "Claude.ai 대화 표본에서 개인 조언이 차지한 비중과 관계 상담에서 발견된 동조 경향을 살펴봅니다."
 date: "2026-12-12"
 tags:

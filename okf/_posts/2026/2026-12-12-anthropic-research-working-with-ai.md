@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.11.23 기업은 AI에 맞춰 일을 어떻게 다시 나눌까"
+title: "[Anthropic Research][Economics] 26.11.23 기업은 AI에 맞춰 일을 어떻게 다시 나눌까"
 description: "앤스로픽 기업 고객 인터뷰를 바탕으로 AI로 빨라진 일과 새로 생긴 병목, 역할 재설계의 사례를 정리합니다."
 date: "2026-12-12"
 tags:

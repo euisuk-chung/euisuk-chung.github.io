@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.01.28 AI 조언이 스스로 내릴 판단에 영향을 주는 순간"
+title: "[Anthropic Research][Alignment] 26.01.28 AI 조언이 스스로 내릴 판단에 영향을 주는 순간"
 description: "Claude.ai 대화에서 신념과 가치 판단, 행동 선택에 대한 잠재적 영향을 어떻게 분류했는지 살펴봅니다."
 date: "2026-12-12"
 tags:

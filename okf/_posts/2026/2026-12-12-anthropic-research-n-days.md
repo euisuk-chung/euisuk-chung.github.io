@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.06.08 취약점 공개와 실제 패치 적용 사이의 시간"
+title: "[Anthropic Research][Frontier Red Team] 26.06.08 취약점 공개와 실제 패치 적용 사이의 시간"
 description: "이미 공개된 취약점에 대한 모델 능력 평가가 방어팀의 패치 운영에 주는 의미를 정리합니다."
 date: "2026-12-12"
 tags:

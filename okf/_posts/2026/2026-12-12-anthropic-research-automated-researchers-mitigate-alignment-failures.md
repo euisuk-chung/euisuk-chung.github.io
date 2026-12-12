@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.08.28 AI가 제안한 안전 개선을 무엇으로 평가했나"
+title: "[Anthropic Research][Alignment] 26.08.28 AI가 제안한 안전 개선을 무엇으로 평가했나"
 description: "자동 연구 에이전트가 제안한 정렬 개선을 평가한 방식과 벤치마크가 검증하는 범위를 살펴봅니다."
 date: "2026-12-12"
 tags:

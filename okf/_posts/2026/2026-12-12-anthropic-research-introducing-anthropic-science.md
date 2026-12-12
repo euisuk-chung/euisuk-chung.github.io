@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.03.23 앤스로픽 과학 블로그는 무엇을 공개하려 했나"
+title: "[Anthropic Research][Science] 26.03.23 앤스로픽 과학 블로그는 무엇을 공개하려 했나"
 description: "2026년 3월 Science Blog 개설 소개에서 공동 연구와 실제 활용 방식, 검증이 필요한 장면을 정리합니다."
 date: "2026-12-12"
 tags:

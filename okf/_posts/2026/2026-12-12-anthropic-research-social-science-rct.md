@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.12.07 코딩 에이전트가 사회과학 연구를 앞당길까"
+title: "[Anthropic Research][Economics] 26.12.07 코딩 에이전트가 사회과학 연구를 앞당길까"
 description: "사회과학자 대상 무작위 실험에서 코딩 에이전트 접근권이 연구 착수와 논문 제출에 미친 결과를 구분해 살펴봅니다."
 date: "2026-12-12"
 tags:

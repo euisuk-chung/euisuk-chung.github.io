@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.07.13 Claude 답변의 가치 표현을 모델과 언어별로 비교하다"
+title: "[Anthropic Research][Societal Impacts] 26.07.13 Claude 답변의 가치 표현을 모델과 언어별로 비교하다"
 description: "대화에 나타난 수천 개 가치 표현을 여러 축으로 정리해 모델과 언어별 차이를 탐색한 연구를 설명합니다."
 date: "2026-12-12"
 tags:

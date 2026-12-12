@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.05.25 Claude가 접근하고 바꿀 수 있는 범위를 어떻게 제한하나"
+title: "[Anthropic Research][Engineering] 26.05.25 Claude가 접근하고 바꿀 수 있는 범위를 어떻게 제한하나"
 description: "앤스로픽이 공개한 에이전트 격리 사례에서 실행 환경과 모델, 외부 콘텐츠에 각각 방어를 두는 이유를 정리합니다."
 date: "2026-12-12"
 tags:

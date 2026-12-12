@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.01.16 모의 네트워크 보안 평가에서 왜 반복 시험이 중요할까"
+title: "[Anthropic Research][Frontier Red Team] 26.01.16 모의 네트워크 보안 평가에서 왜 반복 시험이 중요할까"
 description: "현실을 모사한 네트워크에서 모델별 성과와 시험 간 편차를 방어 관점으로 읽습니다."
 date: "2026-12-12"
 tags:

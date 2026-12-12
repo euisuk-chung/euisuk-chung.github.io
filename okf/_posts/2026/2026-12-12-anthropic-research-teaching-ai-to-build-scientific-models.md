@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.11.06 데이터를 설명하는 과학 모형을 AI와 어떻게 만들까"
+title: "[Anthropic Research][Science] 26.11.06 데이터를 설명하는 과학 모형을 AI와 어떻게 만들까"
 description: "신경세포 모형을 예로 과학 모형의 구조 선택, 매개변수 추정, 결과 해석에 AI를 쓰는 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

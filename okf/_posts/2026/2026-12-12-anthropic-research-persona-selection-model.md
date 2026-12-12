@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.02.23 AI 비서가 사람 같은 인물로 답하는 이유에 관한 가설"
+title: "[Anthropic Research][Alignment] 26.02.23 AI 비서가 사람 같은 인물로 답하는 이유에 관한 가설"
 description: "앤스로픽이 제안한 페르소나 선택 관점으로 사전학습과 후속 훈련, 문맥에 따른 답변 행동을 살펴봅니다."
 date: "2026-12-12"
 tags:

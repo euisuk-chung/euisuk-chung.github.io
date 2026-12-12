@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.10.27 AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까"
+title: "[Anthropic Research][Alignment] 26.10.27 AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까"
 description: "분석가 50명 실험에서 무작위로 정한 에이전트의 의견이 분석 선택과 최종 권고에 미친 차이를 정리합니다."
 date: "2026-12-12"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.11.25 Messages API를 Rust로 옮길 때 무엇으로 동작을 검증했나"
+title: "[Anthropic Research][Engineering] 26.11.25 Messages API를 Rust로 옮길 때 무엇으로 동작을 검증했나"
 description: "Messages API의 Rust 전환에서 운영 시스템을 기준으로 동작 차이를 찾고 수정한 과정을 정리합니다."
 date: "2026-12-12"
 tags:

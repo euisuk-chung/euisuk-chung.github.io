@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Interpretability] 26.05.07 모델 내부 활성값을 자연어로 설명하는 방법"
+title: "[Anthropic Research][Interpretability] 26.05.07 모델 내부 활성값을 자연어로 설명하는 방법"
 description: "자연어 오토인코더가 활성값을 읽을 수 있는 설명으로 옮기고 그 설명을 검증하는 발상을 정리합니다."
 date: "2026-12-12"
 tags:

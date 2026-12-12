@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.10.13 하루 3만 건의 변경을 처리한 소스 관리 설계"
+title: "[Anthropic Research][Engineering] 26.10.13 하루 3만 건의 변경을 처리한 소스 관리 설계"
 description: "앤스로픽이 대규모 모노레포에서 Scion을 만든 이유와 필요한 객체만 가져오는 방식의 효과를 살펴봅니다."
 date: "2026-12-12"
 tags:

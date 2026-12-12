@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.09.17 생체분자 모형에서 계산 시간과 메모리를 어떻게 읽을까"
+title: "[Anthropic Research][Science] 26.09.17 생체분자 모형에서 계산 시간과 메모리를 어떻게 읽을까"
 description: "앤스로픽이 공개한 생체분자 모델 실행 성능의 개선과 측정 범위를 설명합니다."
 date: "2026-12-12"
 tags:

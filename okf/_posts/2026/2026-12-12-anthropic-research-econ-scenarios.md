@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.09.09 AI가 만드는 경제 시나리오에서 무엇을 바꿔 볼까"
+title: "[Anthropic Research][Economics] 26.09.09 AI가 만드는 경제 시나리오에서 무엇을 바꿔 볼까"
 description: "앤스로픽의 경제 시나리오 탐색기가 AI 역량과 도입 속도 가정에 따라 노동과 성장의 변화를 그리는 방식을 살펴봅니다."
 date: "2026-12-12"
 tags:

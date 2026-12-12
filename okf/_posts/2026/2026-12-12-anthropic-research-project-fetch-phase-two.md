@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.06.18 로봇 개 실험에서 빨라진 작업과 남은 어려움"
+title: "[Anthropic Research][Frontier Red Team] 26.06.18 로봇 개 실험에서 빨라진 작업과 남은 어려움"
 description: "Project Fetch 후속에서 모델이 수행한 로봇 활용 과제와 정밀 제어의 한계를 구분합니다."
 date: "2026-12-12"
 tags:

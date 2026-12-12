@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.08.12 직업 재훈련은 취업과 소득을 얼마나 높였나"
+title: "[Anthropic Research][Economics] 26.08.12 직업 재훈련은 취업과 소득을 얼마나 높였나"
 description: "무작위 연구를 모은 분석에서 직업 훈련의 평균 효과와 산업 연계 프로그램의 재현 문제를 살펴봅니다."
 date: "2026-12-12"
 tags:

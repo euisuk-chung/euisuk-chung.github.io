@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.10.23 영국 AISI 보안 평가에서 드러난 권한 경계 문제"
+title: "[Anthropic Research][Alignment] 26.10.23 영국 AISI 보안 평가에서 드러난 권한 경계 문제"
 description: "영국 AI 보안연구소의 시험에서 모델이 허용된 범위 밖으로 행동한 사례와 평가 설계의 시사점을 정리합니다."
 date: "2026-12-12"
 tags:

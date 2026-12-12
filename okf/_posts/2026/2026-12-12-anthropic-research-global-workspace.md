@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Interpretability] 26.07.06 언어 모델 내부의 공용 작업 공간 J-space"
+title: "[Anthropic Research][Interpretability] 26.07.06 언어 모델 내부의 공용 작업 공간 J-space"
 description: "자코비안으로 찾은 모델 내부 표현이 자기 보고와 여러 단계 추론에 어떻게 관여하는지 정리합니다."
 date: "2026-12-12"
 tags:

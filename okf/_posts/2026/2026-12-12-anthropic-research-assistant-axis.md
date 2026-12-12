@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Interpretability] 26.01.19 AI 비서의 말투와 행동이 흔들릴 때 내부에서 무엇이 바뀌나"
+title: "[Anthropic Research][Interpretability] 26.01.19 AI 비서의 말투와 행동이 흔들릴 때 내부에서 무엇이 바뀌나"
 description: "공개 가중치 모델 세 종에서 비서 역할을 나타내는 활성 방향과 그 안정화 실험을 살펴봅니다."
 date: "2026-12-12"
 tags:

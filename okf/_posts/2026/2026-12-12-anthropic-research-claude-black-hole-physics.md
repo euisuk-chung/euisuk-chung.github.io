@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.11.17 Claude가 푼 블랙홀 물리학의 두 문제"
+title: "[Anthropic Research][Science] 26.11.17 Claude가 푼 블랙홀 물리학의 두 문제"
 description: "호킹–페이지 전이의 약한 결합 계산과 3차원 중력 모듈러 부트스트랩에서 보고된 두 결과를 설명합니다."
 date: "2026-12-12"
 tags:

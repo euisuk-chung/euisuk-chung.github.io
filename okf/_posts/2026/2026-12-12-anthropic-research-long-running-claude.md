@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.03.23 여러 세션에 걸친 과학 계산을 무엇으로 검증할까"
+title: "[Anthropic Research][Science] 26.03.23 여러 세션에 걸친 과학 계산을 무엇으로 검증할까"
 description: "과학 계산 코드에서 기준 구현과 비교하고 작업 기록을 보존하는 장시간 에이전트 방법을 살펴봅니다."
 date: "2026-12-12"
 tags:

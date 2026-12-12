@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.04.07 Mythos Preview 보안 평가가 배포 판단에 반영된 이유"
+title: "[Anthropic Research][Frontier Red Team] 26.04.07 Mythos Preview 보안 평가가 배포 판단에 반영된 이유"
 description: "모델의 강화된 보안 역량을 관찰한 앤스로픽이 제한적 배포와 방어 협력을 선택한 배경을 정리합니다."
 date: "2026-12-12"
 tags:

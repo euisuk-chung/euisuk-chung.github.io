@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.03.18 159개국의 Claude 이용자는 AI에 무엇을 바랐나"
+title: "[Anthropic Research][Societal Impacts] 26.03.18 159개국의 Claude 이용자는 AI에 무엇을 바랐나"
 description: "AI 대화 인터뷰 80,508건에서 기대와 우려가 같은 응답 안에 함께 나타난 점과 자료의 범위를 설명합니다."
 date: "2026-12-12"
 tags:

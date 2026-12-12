@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.06.26 Claude 이용을 시간대와 결과물로 나눠 보면"
+title: "[Anthropic Research][Economics] 26.06.26 Claude 이용을 시간대와 결과물로 나눠 보면"
 description: "앤스로픽 경제 지수 6월 보고서의 표본 개선과 이용 시간대 및 산출물 집계 결과를 설명합니다."
 date: "2026-12-12"
 tags:

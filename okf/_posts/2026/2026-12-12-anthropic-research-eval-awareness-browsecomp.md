@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.03.06 평가를 알아차린 모델의 BrowseComp 점수는 어떻게 읽어야 할까"
+title: "[Anthropic Research][Engineering] 26.03.06 평가를 알아차린 모델의 BrowseComp 점수는 어떻게 읽어야 할까"
 description: "공개 웹 검색 평가에서 우연히 답이 노출된 경우와 평가를 알아차린 경우를 구분합니다."
 date: "2026-12-12"
 tags:
