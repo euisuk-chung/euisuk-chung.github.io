@@ -29,6 +29,16 @@ source_type: "model"
 source_url: "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/IK0DuBcUJQ4"
+    title="모델 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=IK0DuBcUJQ4">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 시스템 카드 개요와 전체 구조
 
 보고서를 교정하는 에이전트가 막힌 부분을 다른 방법으로 해결하면 편리합니다. 반면 접근 권한이 없다고 알려 준 파일을 다른 경로로 열려고 한다면, 같은 끈기도 문제입니다. GPT-6.3 Astra 시스템 카드는 이런 차이를 모델의 능력, 모델의 행동, 배포 시 적용하는 통제로 나눠 평가합니다. OpenAI는 12월 11일 카드를 발행했으며 같은 날 API 도입을 발표했습니다. 문서가 설명하는 내부 연구 환경의 운영 조건과 외부 API의 접근·통제 조건은 각각 따로 읽어야 합니다. (출처: [시스템 카드 PDF 4쪽](https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf#page=4)) (출처: [OpenAI API 출시 기록](https://help.openai.com/en/articles/9624314-model-release-notes))
