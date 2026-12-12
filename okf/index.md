@@ -51,6 +51,7 @@ Blog posts (concepts of kind Blog Post, Paper Review, …) and the tag vocabular
 * [수학](_concepts/math.md) - 머신러닝에 필요한 수학(선형대수, 확률, 최적화) 정리.
 * [MCP](_concepts/mcp.md) - LLM과 외부 도구·데이터를 표준 방식으로 연결하는 Model Context Protocol의 개념과 서버 구현, 활용 사례.
 * [Midjourney](_concepts/midjourney.md) - 이미지 생성 도구 Midjourney의 사용법과 프롬프트 가이드.
+* [Model Review](_concepts/model-review.md) - 공식 모델 카드와 시스템 카드를 읽고 모델의 설계, 평가 조건, 배포 범위와 한계를 정리한 리뷰.
 * [Naver](_concepts/naver.md) - 네이버의 AI 모델과 서비스, 행사 발표를 다룬 글.
 * [Network](_concepts/network.md) - 네트워크 기초와 통신 프로토콜 정리.
 * [NLP](_concepts/nlp.md) - 자연어 처리와 언어 모델의 원리와 응용.
