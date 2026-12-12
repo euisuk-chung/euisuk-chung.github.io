@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-12 **Review**: [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/265) — 검토 대기 · PR #265 · `b12e282`
 * 2026-12-12 **Review**: [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/264) — 병합 완료 · PR #264 · `4916e3e`
 * 2026-12-12 **Review**: [\[Repo Review\] MegaMemory — 다음 코딩 세션에 설계 결정을 남기는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/263) — 병합 완료 · PR #263 · `1dbe496`
 * 2026-12-11 **Review**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/262) — 병합 완료 · PR #262 · `c8911c9`
