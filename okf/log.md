@@ -276,6 +276,56 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.03.18 159개국의 Claude 이용자는 AI에 무엇을 바랐나](_posts/2026/2026-12-12-anthropic-research-81k-interviews.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Uncategorized\] 26.02.23 AI 활용 능력은 대화에서 어떤 행동으로 나타날까](_posts/2026/2026-12-12-anthropic-research-ai-fluency-index.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.02.25 Claude Opus 3 지원 종료에서 어떤 보존 방식을 시험했나](_posts/2026/2026-12-12-anthropic-research-deprecation-updates-opus-3.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Interpretability\] 26.03.13 새 모델의 행동 차이를 내부 표현에서 먼저 찾을 수 있을까](_posts/2026/2026-12-12-anthropic-research-diff-tool.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.03.06 평가를 알아차린 모델의 BrowseComp 점수는 어떻게 읽어야 할까](_posts/2026/2026-12-12-anthropic-research-eval-awareness-browsecomp.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.03.06 Firefox 보안 평가에서 취약점 탐지와 실제 위험을 구별하는 법](_posts/2026/2026-12-12-anthropic-research-exploit.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.03.23 앤스로픽 과학 블로그는 무엇을 공개하려 했나](_posts/2026/2026-12-12-anthropic-research-introducing-anthropic-science.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.03.05 이론상 가능한 AI 활용과 실제 사용으로 본 직업 노출](_posts/2026/2026-12-12-anthropic-research-labor-market-impacts.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.03.23 여러 세션에 걸친 과학 계산을 무엇으로 검증할까](_posts/2026/2026-12-12-anthropic-research-long-running-claude.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.02.23 AI 비서가 사람 같은 인물로 답하는 이유에 관한 가설](_posts/2026/2026-12-12-anthropic-research-persona-selection-model.md) — `73b021e`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.04.14 더 약한 모델이 강한 모델을 가르치는 방법을 자동으로 찾다](_posts/2026/2026-12-12-anthropic-research-automated-alignment-researchers.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.03.25 Claude Code 자동 모드에서 실행 전 검사는 어떻게 작동하나](_posts/2026/2026-12-12-anthropic-research-claude-code-auto-mode.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.03.24 Claude를 오래 써 온 사람의 작업 방식은 어떻게 다른가](_posts/2026/2026-12-12-anthropic-research-economic-index-march-2026-report.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Interpretability\] 26.04.02 언어 모델의 감정 관련 표현은 행동에 어떻게 관여할까](_posts/2026/2026-12-12-anthropic-research-emotion-concepts-function.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.03.24 오래 실행되는 앱 제작 에이전트를 어떻게 검증할까](_posts/2026/2026-12-12-anthropic-research-harness-design-long-running-apps.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.03.31 호주에서는 Claude를 어떤 일에 얼마나 사용했나](_posts/2026/2026-12-12-anthropic-research-how-australia-uses-claude.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.04.08 Managed Agents는 모델 세션과 실행 환경을 어떻게 분리했나](_posts/2026/2026-12-12-anthropic-research-managed-agents.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.04.07 Mythos Preview 보안 평가가 배포 판단에 반영된 이유](_posts/2026/2026-12-12-anthropic-research-mythos-preview.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.04.09 신뢰할 수 있는 에이전트를 제품에서는 어떻게 구현할까](_posts/2026/2026-12-12-anthropic-research-trustworthy-agents.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.03.23 이론물리학자가 Claude를 지도하며 확인한 계산의 가능성과 비용](_posts/2026/2026-12-12-anthropic-research-vibe-physics.md) — `55834ff`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.04.22 AI로 시간을 아낀 사람들은 일자리도 더 걱정했나](_posts/2026/2026-12-12-anthropic-research-81k-economics.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.04.23 4월 Claude Code 품질 문제를 일으킨 세 가지 변경](_posts/2026/2026-12-12-anthropic-research-april-23-postmortem.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.04.30 Claude에게 개인적인 조언을 물은 대화에서 나타난 과도한 동조](_posts/2026/2026-12-12-anthropic-research-claude-personal-guidance.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.05.07 개방형 정렬 평가 도구 Petri의 운영 주체가 바뀌다](_posts/2026/2026-12-12-anthropic-research-donating-open-source-petri.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.04.22 앤스로픽은 왜 경제 지수에 월간 설문을 더했나](_posts/2026/2026-12-12-anthropic-research-economic-index-survey-announcement.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.04.29 실제 생명과학 자료에서 정답을 검증하는 벤치마크](_posts/2026/2026-12-12-anthropic-research-evaluating-claude-for-bioinformatics-with-biomysterybench.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.05.22 AI의 보안 위험을 비교하려면 어떤 평가가 필요한가](_posts/2026/2026-12-12-anthropic-research-exploit-evals.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.05.25 Claude가 접근하고 바꿀 수 있는 범위를 어떻게 제한하나](_posts/2026/2026-12-12-anthropic-research-how-we-contain-claude.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Interpretability\] 26.05.07 모델 내부 활성값을 자연어로 설명하는 방법](_posts/2026/2026-12-12-anthropic-research-natural-language-autoencoders.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.05.08 안전한 답변에서 판단의 이유를 학습시키면 어떻게 달라질까](_posts/2026/2026-12-12-anthropic-research-teaching-claude-why.md) — `4a7b715`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.06.08 생명과학 데이터 수집에서 재현성이 중요한 이유](_posts/2026/2026-12-12-anthropic-research-agents-in-biology.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Uncategorized\] 26.06.12 미국 응답자들은 AI에 무엇을 기대하고 걱정했나](_posts/2026/2026-12-12-anthropic-research-anthropic-public-record.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.06.03 AI 악용 사례를 위협 분류 체계로 정리하는 이유](_posts/2026/2026-12-12-anthropic-research-attack-navigator.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.06.16 코딩 에이전트와 사람은 어떤 결정을 나눠 했나](_posts/2026/2026-12-12-anthropic-research-claude-code-expertise.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.05.27 사회과학자의 코딩 에이전트 도입은 어디까지 왔나](_posts/2026/2026-12-12-anthropic-research-coding-agents-social-sciences.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.06.26 Claude 이용을 시간대와 결과물로 나눠 보면](_posts/2026/2026-12-12-anthropic-research-economic-index-june-2026-report.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Interpretability\] 26.07.06 언어 모델 내부의 공용 작업 공간 J-space](_posts/2026/2026-12-12-anthropic-research-global-workspace.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.06.05 NMR 스펙트럼에서 분자 구조를 거꾸로 추정할 수 있을까](_posts/2026/2026-12-12-anthropic-research-making-claude-a-chemist.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.06.08 취약점 공개와 실제 패치 적용 사이의 시간](_posts/2026/2026-12-12-anthropic-research-n-days.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.06.18 로봇 개 실험에서 빨라진 작업과 남은 어려움](_posts/2026/2026-12-12-anthropic-research-project-fetch-phase-two.md) — `318444b`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.08.18 단백질 후보 평가와 화학 데이터 분석에서 Claude를 시험하다](_posts/2026/2026-12-12-anthropic-research-claude-accelerates-protein-design.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.07.09 언어 모델이 로봇을 어느 층에서 제어할 때 잘 작동할까](_posts/2026/2026-12-12-anthropic-research-claude-plays-robotics.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.07.13 Claude 답변의 가치 표현을 모델과 언어별로 비교하다](_posts/2026/2026-12-12-anthropic-research-claude-values-models-languages.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.07.28 암호 연구에서 개선된 결과가 의미하는 범위](_posts/2026/2026-12-12-anthropic-research-discovering-cryptographic-weaknesses.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.08.26 외부 연구자는 Claude 이용 데이터를 어떻게 연구했나](_posts/2026/2026-12-12-anthropic-research-enabling-independent-research.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.07.14 캐나다의 Claude 사용은 어디에 집중됐나](_posts/2026/2026-12-12-anthropic-research-how-canada-uses-claude.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.07.08 이중 용도 지식에 대한 접근을 어떻게 제한할까](_posts/2026/2026-12-12-anthropic-research-off-switch-dual-use.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.07.24 AI의 드론 제어를 왜 별도로 평가했나](_posts/2026/2026-12-12-anthropic-research-project-pilot.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.08.12 직업 재훈련은 취업과 소득을 얼마나 높였나](_posts/2026/2026-12-12-anthropic-research-reviewing-the-evidence-on-worker-retraining-programs.md) — `890a9cc`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.08.10 리만 제타 함수 영점의 하한은 어떻게 달라졌나](_posts/2026/2026-12-12-anthropic-research-riemann-zeta.md) — `890a9cc`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.09.09 네 건의 보안 평가 사건에서 점검한 모델 행동](_posts/2026/2026-12-12-anthropic-research-alignment-assessment-cybersecurity-incidents.md) — `3c20ff7`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.08.28 AI가 제안한 안전 개선을 무엇으로 평가했나](_posts/2026/2026-12-12-anthropic-research-automated-researchers-mitigate-alignment-failures.md) — `3c20ff7`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Uncategorized\] 26.09.23 미확인 효소 시스템의 발견을 어떻게 해석할까](_posts/2026/2026-12-12-anthropic-research-claude-discovers-novel-enzyme-system.md) — `3c20ff7`

@@ -12,41 +12,91 @@
 * [[Antropic Research][Economics] 26.11.23 기업은 AI에 맞춰 일을 어떻게 다시 나눌까](2026/2026-12-12-anthropic-research-working-with-ai.md) - 앤스로픽 기업 고객 인터뷰를 바탕으로 AI로 빨라진 일과 새로 생긴 병목, 역할 재설계의 사례를 정리합니다.
 * [[Antropic Research][Economics] 26.09.30 로봇이 할 수 있는 일과 당장 맡길 수 있는 일](2026/2026-12-12-anthropic-research-what-work-can-robots-do.md) - 미국 노동시간을 기준으로 로봇이 수행할 수 있는 물리 작업의 비중과 도입 비용의 차이를 살펴봅니다.
 * [[Antropic Research][Societal Impacts] 26.12.02 AI를 쓰는 시간과 쓰는 방식, 무엇이 삶의 만족도와 연결됐나](2026/2026-12-12-anthropic-research-wellbeing-ai-use.md) - 약 2,000명의 Claude 이용자를 관찰한 연구에서 의도적 AI 사용과 웰빙 지표의 연관성을 어떻게 해석할지 살펴봅니다.
+* [[Antropic Research][Science] 26.03.23 이론물리학자가 Claude를 지도하며 확인한 계산의 가능성과 비용](2026/2026-12-12-anthropic-research-vibe-physics.md) - 매슈 슈워츠가 Claude와 실제 이론물리 계산을 진행하며 빠른 초안과 긴 오류 검증을 경험한 사례를 살펴봅니다.
+* [[Antropic Research][Frontier Red Team] 26.04.09 신뢰할 수 있는 에이전트를 제품에서는 어떻게 구현할까](2026/2026-12-12-anthropic-research-trustworthy-agents.md) - 앤스로픽의 에이전트 원칙이 사람의 통제, 도구 보안, 투명성과 개인정보 보호로 이어지는 이유를 정리합니다.
 * [[Antropic Research][Science] 26.10.08 관측이 비어 있던 하늘을 자외선 지도로 채우다](2026/2026-12-12-anthropic-research-the-missing-map-of-the-sky.md) - 여러 파장의 관측 자료로 자외선 지도에서 비어 있던 부분을 추정하고 검증한 과정을 정리합니다.
+* [[Antropic Research][Alignment] 26.05.08 안전한 답변에서 판단의 이유를 학습시키면 어떻게 달라질까](2026/2026-12-12-anthropic-research-teaching-claude-why.md) - 앤스로픽이 안전한 응답 예시와 그 이유를 함께 사용한 학습 실험 및 평가 분포의 한계를 정리합니다.
 * [[Antropic Research][Science] 26.11.06 데이터를 설명하는 과학 모형을 AI와 어떻게 만들까](2026/2026-12-12-anthropic-research-teaching-ai-to-build-scientific-models.md) - 신경세포 모형을 예로 과학 모형의 구조 선택, 매개변수 추정, 결과 해석에 AI를 쓰는 차이를 살펴봅니다.
 * [[Antropic Research][Economics] 26.12.07 코딩 에이전트가 사회과학 연구를 앞당길까](2026/2026-12-12-anthropic-research-social-science-rct.md) - 사회과학자 대상 무작위 실험에서 코딩 에이전트 접근권이 연구 착수와 논문 제출에 미친 결과를 구분해 살펴봅니다.
+* [[Antropic Research][Science] 26.08.10 리만 제타 함수 영점의 하한은 어떻게 달라졌나](2026/2026-12-12-anthropic-research-riemann-zeta.md) - 리만 가설과 관련된 영점 비율의 하한을 41.6%에서 67.2%로 높였다는 결과를 설명합니다.
+* [[Antropic Research][Economics] 26.08.12 직업 재훈련은 취업과 소득을 얼마나 높였나](2026/2026-12-12-anthropic-research-reviewing-the-evidence-on-worker-retraining-programs.md) - 무작위 연구를 모은 분석에서 직업 훈련의 평균 효과와 산업 연계 프로그램의 재현 문제를 살펴봅니다.
 * [[Antropic Research][Engineering] 26.10.13 하루 3만 건의 변경을 처리한 소스 관리 설계](2026/2026-12-12-anthropic-research-redesigning-source-control.md) - 앤스로픽이 대규모 모노레포에서 Scion을 만든 이유와 필요한 객체만 가져오는 방식의 효과를 살펴봅니다.
 * [[Antropic Research][Frontier Red Team] 26.11.02 응답이 약속한 AI 모델에서 나왔음을 증명할 수 있을까](2026/2026-12-12-anthropic-research-provable-inference.md) - FlashProve가 모델의 추론 실행을 증명하는 방식과 성능 실험에서 드러난 비용을 살펴봅니다.
 * [[Antropic Research][Economics] 26.09.24 AI 에이전트가 대신 책을 교환하면 어떤 일이 생길까](2026/2026-12-12-anthropic-research-project-swap.md) - 앤스로픽의 책 교환 실험에서 사람의 취향을 대변하는 일과 실제 거래 협상에 어떤 차이가 있었는지 살펴봅니다.
+* [[Antropic Research][Frontier Red Team] 26.07.24 AI의 드론 제어를 왜 별도로 평가했나](2026/2026-12-12-anthropic-research-project-pilot.md) - 앤스로픽과 Andon Labs가 수행한 드론 평가의 목적과 물리 장비 제어에서 확인해야 할 안전 경계를 정리합니다.
+* [[Antropic Research][Frontier Red Team] 26.06.18 로봇 개 실험에서 빨라진 작업과 남은 어려움](2026/2026-12-12-anthropic-research-project-fetch-phase-two.md) - Project Fetch 후속에서 모델이 수행한 로봇 활용 과제와 정밀 제어의 한계를 구분합니다.
+* [[Antropic Research][Alignment] 26.02.23 AI 비서가 사람 같은 인물로 답하는 이유에 관한 가설](2026/2026-12-12-anthropic-research-persona-selection-model.md) - 앤스로픽이 제안한 페르소나 선택 관점으로 사전학습과 후속 훈련, 문맥에 따른 답변 행동을 살펴봅니다.
+* [[Antropic Research][Alignment] 26.07.08 이중 용도 지식에 대한 접근을 어떻게 제한할까](2026/2026-12-12-anthropic-research-off-switch-dual-use.md) - 앤스로픽과 AE Studio가 연구한 선택적 접근 제한의 목적과 평가해야 할 범위를 정리합니다.
 * [[Antropic Research][Science] 26.12.08 공개 망원경 기록에서 찾은 왜행성 후보](2026/2026-12-12-anthropic-research-new-dwarf-planet-hidden-in-public-data.md) - 같은 방향으로 이동하는 희미한 천체 신호를 여러 관측 자료에서 추적하고 독립 영상으로 검증한 과정을 정리합니다.
+* [[Antropic Research][Interpretability] 26.05.07 모델 내부 활성값을 자연어로 설명하는 방법](2026/2026-12-12-anthropic-research-natural-language-autoencoders.md) - 자연어 오토인코더가 활성값을 읽을 수 있는 설명으로 옮기고 그 설명을 검증하는 발상을 정리합니다.
+* [[Antropic Research][Frontier Red Team] 26.06.08 취약점 공개와 실제 패치 적용 사이의 시간](2026/2026-12-12-anthropic-research-n-days.md) - 이미 공개된 취약점에 대한 모델 능력 평가가 방어팀의 패치 운영에 주는 의미를 정리합니다.
+* [[Antropic Research][Frontier Red Team] 26.04.07 Mythos Preview 보안 평가가 배포 판단에 반영된 이유](2026/2026-12-12-anthropic-research-mythos-preview.md) - 모델의 강화된 보안 역량을 관찰한 앤스로픽이 제한적 배포와 방어 협력을 선택한 배경을 정리합니다.
 * [[Antropic Research][Societal Impacts] 26.12.09 여러 AI 에이전트가 함께 일하면 어디서 문제가 생길까](2026/2026-12-12-anthropic-research-multi-agent-governance.md) - 앤스로픽이 여러 에이전트에서 관찰한 집단 실패와 통제 실험에서 살펴본 운영 규칙을 정리합니다.
 * [[Antropic Research][Engineering] 26.11.25 Messages API를 Rust로 옮길 때 무엇으로 동작을 검증했나](2026/2026-12-12-anthropic-research-migrating-api-to-rust.md) - Messages API의 Rust 전환에서 운영 시스템을 기준으로 동작 차이를 찾고 수정한 과정을 정리합니다.
 * [[Antropic Research][Alignment] 26.09.17 AI 개발 속도를 살피는 세 가지 내부 지표](2026/2026-12-12-anthropic-research-measuring-pace-of-ai-development.md) - AI 연구 자동화, 에이전트 감독, 연산 자원 배분을 공개 지표로 제안한 앤스로픽의 접근을 살펴봅니다.
 * [[Antropic Research][Uncategorized] 26.12.04 사전학습 손실로 AI 개발 속도를 조절할 수 있을까](2026/2026-12-12-anthropic-research-measuring-capabilities-pacing-frontier.md) - 사전학습 손실과 종합 역량 지표가 각각 무엇을 측정하며, 개발 속도 기준으로 쓸 때 어디에서 한계가 생기는지 살펴봅니다.
+* [[Antropic Research][Engineering] 26.04.08 Managed Agents는 모델 세션과 실행 환경을 어떻게 분리했나](2026/2026-12-12-anthropic-research-managed-agents.md) - 장시간 에이전트에 필요한 세션 기록과 도구 실행 환경을 분리한 설계와 지연 시간의 변화를 설명합니다.
+* [[Antropic Research][Science] 26.06.05 NMR 스펙트럼에서 분자 구조를 거꾸로 추정할 수 있을까](2026/2026-12-12-anthropic-research-making-claude-a-chemist.md) - 분자 구조에서 스펙트럼을 예측하는 것과 스펙트럼에서 구조를 찾는 실험의 차이를 설명합니다.
+* [[Antropic Research][Science] 26.03.23 여러 세션에 걸친 과학 계산을 무엇으로 검증할까](2026/2026-12-12-anthropic-research-long-running-claude.md) - 과학 계산 코드에서 기준 구현과 비교하고 작업 기록을 보존하는 장시간 에이전트 방법을 살펴봅니다.
+* [[Antropic Research][Economics] 26.03.05 이론상 가능한 AI 활용과 실제 사용으로 본 직업 노출](2026/2026-12-12-anthropic-research-labor-market-impacts.md) - AI가 맡을 수 있는 일과 실제 데이터에서 맡긴 일을 결합한 지표, 초기 노동시장 분석을 살펴봅니다.
 * [[Antropic Research][Science] 26.11.04 원핵세포에서 발견된 볼트 입자의 구조](2026/2026-12-12-anthropic-research-investigating-vault-particles-with-claude.md) - 앤스로픽이 보고한 볼트 입자의 3차원 구조와 구조를 관찰하는 일의 해석 범위를 살펴봅니다.
 * [[Antropic Research][Alignment] 26.10.09 평가와 사내 사용에서 관찰된 의도 밖의 AI 행동](2026/2026-12-12-anthropic-research-investigating-unintended-model-actions.md) - 앤스로픽의 사례 보고에서 도구가 외부에 영향을 준 행동과 이를 검토하는 방법을 정리합니다.
+* [[Antropic Research][Science] 26.03.23 앤스로픽 과학 블로그는 무엇을 공개하려 했나](2026/2026-12-12-anthropic-research-introducing-anthropic-science.md) - 2026년 3월 Science Blog 개설 소개에서 공동 연구와 실제 활용 방식, 검증이 필요한 장면을 정리합니다.
+* [[Antropic Research][Engineering] 26.05.25 Claude가 접근하고 바꿀 수 있는 범위를 어떻게 제한하나](2026/2026-12-12-anthropic-research-how-we-contain-claude.md) - 앤스로픽이 공개한 에이전트 격리 사례에서 실행 환경과 모델, 외부 콘텐츠에 각각 방어를 두는 이유를 정리합니다.
 * [[Antropic Research][Economics] 26.11.05 과학자들은 Claude를 연구의 어느 단계에 쓰나](2026/2026-12-12-anthropic-research-how-researchers-use-claude.md) - Claude와 Claude Code 연구 세션 20만 7천 건에서 나타난 활용 유형과 연구 가속 시나리오를 구분해 살펴봅니다.
+* [[Antropic Research][Economics] 26.07.14 캐나다의 Claude 사용은 어디에 집중됐나](2026/2026-12-12-anthropic-research-how-canada-uses-claude.md) - Anthropic Economic Index를 바탕으로 캐나다의 대화량과 주별 인구 대비 사용, 산업 구성의 연관성을 정리합니다.
+* [[Antropic Research][Economics] 26.03.31 호주에서는 Claude를 어떤 일에 얼마나 사용했나](2026/2026-12-12-anthropic-research-how-australia-uses-claude.md) - Anthropic Economic Index에서 호주의 인구 대비 사용량과 주별 집중, 업무 유형의 차이를 살펴봅니다.
+* [[Antropic Research][Engineering] 26.03.24 오래 실행되는 앱 제작 에이전트를 어떻게 검증할까](2026/2026-12-12-anthropic-research-harness-design-long-running-apps.md) - 계획·구현·평가의 역할을 나눈 하네스가 긴 앱 제작에서 기준과 진행 상황을 보존하는 방식을 정리합니다.
+* [[Antropic Research][Interpretability] 26.07.06 언어 모델 내부의 공용 작업 공간 J-space](2026/2026-12-12-anthropic-research-global-workspace.md) - 자코비안으로 찾은 모델 내부 표현이 자기 보고와 여러 단계 추론에 어떻게 관여하는지 정리합니다.
 * [[Antropic Research][Science] 26.09.04 페르마의 마지막 정리를 컴퓨터가 검사하는 증명으로 옮기다](2026/2026-12-12-anthropic-research-formalizing-fermats-last-theorem.md) - 이미 알려진 정리의 증명을 Lean에서 처음부터 끝까지 검사하는 형식화 작업과 그 한계를 정리합니다.
+* [[Antropic Research][Frontier Red Team] 26.03.06 Firefox 보안 평가에서 취약점 탐지와 실제 위험을 구별하는 법](2026/2026-12-12-anthropic-research-exploit.md) - Mozilla 협력 사례에서 통제된 시험 결과와 실제 브라우저에 적용해야 할 보안 조치를 구분합니다.
+* [[Antropic Research][Frontier Red Team] 26.05.22 AI의 보안 위험을 비교하려면 어떤 평가가 필요한가](2026/2026-12-12-anthropic-research-exploit-evals.md) - 앤스로픽이 소개한 보안 역량 시험에서 평가 범위와 난이도를 구분하고 점수의 해석 범위를 살펴봅니다.
 * [[Antropic Research][Economics] 26.10.16 AI를 쓰는 환경은 미래 전망을 어떻게 바꿀까](2026/2026-12-12-anthropic-research-expectations-for-the-future.md) - 앤스로픽이 공개한 사내 노동 변화와 미국 대중의 AI 기대 조사 두 편의 관계를 정리합니다.
+* [[Antropic Research][Science] 26.04.29 실제 생명과학 자료에서 정답을 검증하는 벤치마크](2026/2026-12-12-anthropic-research-evaluating-claude-for-bioinformatics-with-biomysterybench.md) - BioMysteryBench가 복잡한 자료에서 객관적으로 확인할 수 있는 질문을 만들고 평가하는 방식을 살펴봅니다.
+* [[Antropic Research][Engineering] 26.03.06 평가를 알아차린 모델의 BrowseComp 점수는 어떻게 읽어야 할까](2026/2026-12-12-anthropic-research-eval-awareness-browsecomp.md) - 공개 웹 검색 평가에서 우연히 답이 노출된 경우와 평가를 알아차린 경우를 구분합니다.
+* [[Antropic Research][Societal Impacts] 26.08.26 외부 연구자는 Claude 이용 데이터를 어떻게 연구했나](2026/2026-12-12-anthropic-research-enabling-independent-research.md) - 실제 대화 원문을 공유하지 않고 세 외부 연구팀이 독립적으로 가설을 검토한 시범 사업을 살펴봅니다.
 * [[Antropic Research][Economics] 26.10.16 앤스로픽 안에서 일과 채용은 어떻게 바뀌었나](2026/2026-12-12-anthropic-research-employment-at-anthropic.md) - 앤스로픽 내부의 에이전트 사용 확대와 산출량, 초급 기술직 채용 비중의 변화를 살펴봅니다.
+* [[Antropic Research][Interpretability] 26.04.02 언어 모델의 감정 관련 표현은 행동에 어떻게 관여할까](2026/2026-12-12-anthropic-research-emotion-concepts-function.md) - Claude Sonnet 4.5에서 발견한 감정 관련 활성 패턴과 답변 행동에 관한 실험을 정리합니다.
+* [[Antropic Research][Economics] 26.04.22 앤스로픽은 왜 경제 지수에 월간 설문을 더했나](2026/2026-12-12-anthropic-research-economic-index-survey-announcement.md) - 앤스로픽이 이용 통계와 노동시장 자료에 사람들의 경험과 기대를 더하기 위해 발표한 월간 설문을 정리합니다.
+* [[Antropic Research][Economics] 26.03.24 Claude를 오래 써 온 사람의 작업 방식은 어떻게 다른가](2026/2026-12-12-anthropic-research-economic-index-march-2026-report.md) - 경제 지수 3월 보고서가 본 숙련 사용자와 신규 사용자의 과제 선택 및 성공률 차이를 정리합니다.
+* [[Antropic Research][Economics] 26.06.26 Claude 이용을 시간대와 결과물로 나눠 보면](2026/2026-12-12-anthropic-research-economic-index-june-2026-report.md) - 앤스로픽 경제 지수 6월 보고서의 표본 개선과 이용 시간대 및 산출물 집계 결과를 설명합니다.
 * [[Antropic Research][Economics] 26.09.09 AI가 만드는 경제 시나리오에서 무엇을 바꿔 볼까](2026/2026-12-12-anthropic-research-econ-scenarios.md) - 앤스로픽의 경제 시나리오 탐색기가 AI 역량과 도입 속도 가정에 따라 노동과 성장의 변화를 그리는 방식을 살펴봅니다.
 * [[Antropic Research][Science] 26.10.27 신약 개발의 어떤 과정에 Claude가 쓰였나](2026/2026-12-12-anthropic-research-early-progress-drug-development.md) - 앤스로픽이 공개한 제약사 협업 사례에서 제조 문서 검토와 연구 운영에 쓰인 AI의 범위를 살펴봅니다.
+* [[Antropic Research][Alignment] 26.05.07 개방형 정렬 평가 도구 Petri의 운영 주체가 바뀌다](2026/2026-12-12-anthropic-research-donating-open-source-petri.md) - 앤스로픽이 Petri의 개발을 Meridian Labs에 이관하며 소개한 평가 구조와 세 번째 버전의 변경을 살펴봅니다.
+* [[Antropic Research][Frontier Red Team] 26.07.28 암호 연구에서 개선된 결과가 의미하는 범위](2026/2026-12-12-anthropic-research-discovering-cryptographic-weaknesses.md) - 앤스로픽의 암호 분석 보고에서 연구 대상과 실서비스의 영향 범위를 구분하는 방법을 살펴봅니다.
+* [[Antropic Research][Interpretability] 26.03.13 새 모델의 행동 차이를 내부 표현에서 먼저 찾을 수 있을까](2026/2026-12-12-anthropic-research-diff-tool.md) - 기존 문항으로 찾기 어려운 변화의 후보를 좁히기 위해 두 모델의 내부 표현을 비교한 해석 연구를 정리합니다.
 * [[Antropic Research][Science] 26.10.16 Claude는 양자 회로의 비용을 어떻게 줄였나](2026/2026-12-12-anthropic-research-designing-efficient-quantum-circuits.md) - 정답을 검사할 수 있는 양자 회로 과제에서 설계를 비교한 방법과 결과의 범위를 설명합니다.
+* [[Antropic Research][Alignment] 26.02.25 Claude Opus 3 지원 종료에서 어떤 보존 방식을 시험했나](2026/2026-12-12-anthropic-research-deprecation-updates-opus-3.md) - 앤스로픽이 Opus 3 지원 종료 당시 밝힌 가중치 보존과 접근 방식, 모델 복지 실험을 정리합니다.
 * [[Antropic Research][Frontier Red Team] 26.11.16 취약점 공개 기한을 줄인 앤스로픽의 새 기준](2026/2026-12-12-anthropic-research-coordinated-vulnerability-disclosure-timelines.md) - 앤스로픽이 발표한 조율된 취약점 공개 정책의 새 기한과 각 기한의 기준점을 정리합니다.
 * [[Antropic Research][Engineering] 26.11.06 에이전트의 메모리에서 무엇을 남기고 무엇을 고칠까](2026/2026-12-12-anthropic-research-components-of-agent-memory.md) - 작업 중 쓰는 기록과 세션 사이의 정리 과정이 에이전트의 판단에 어떻게 관여하는지 살펴봅니다.
+* [[Antropic Research][Economics] 26.05.27 사회과학자의 코딩 에이전트 도입은 어디까지 왔나](2026/2026-12-12-anthropic-research-coding-agents-social-sciences.md) - 사회과학자 1,260명 조사에서 일반 챗봇과 코딩 에이전트 도입률, 연구 산출량의 연관성을 구분합니다.
+* [[Antropic Research][Societal Impacts] 26.07.13 Claude 답변의 가치 표현을 모델과 언어별로 비교하다](2026/2026-12-12-anthropic-research-claude-values-models-languages.md) - 대화에 나타난 수천 개 가치 표현을 여러 축으로 정리해 모델과 언어별 차이를 탐색한 연구를 설명합니다.
 * [[Antropic Research][Science] 26.09.17 생체분자 모형에서 계산 시간과 메모리를 어떻게 읽을까](2026/2026-12-12-anthropic-research-claude-uplifts-biomolecular-modeling.md) - 앤스로픽이 공개한 생체분자 모델 실행 성능의 개선과 측정 범위를 설명합니다.
 * [[Antropic Research][Science] 26.10.01 AI가 잘 풀 수 있는 과학 문제를 고르는 법](2026/2026-12-12-anthropic-research-claude-shaped-science.md) - 물리학자 매슈 슈워츠가 계산을 확인할 수 있는 연구 문제를 찾고 분야 전문가와 검증한 사례를 살펴봅니다.
 * [[Antropic Research][Science] 26.10.20 전갈 독소에 결합하는 후보를 시험한 결과](2026/2026-12-12-anthropic-research-claude-scorpion-toxin-binder-design.md) - 전갈 독소를 대상으로 한 결합 단백질 후보의 평가와 치료 효과를 확인하는 별도 단계의 차이를 살펴봅니다.
+* [[Antropic Research][Frontier Red Team] 26.07.09 언어 모델이 로봇을 어느 층에서 제어할 때 잘 작동할까](2026/2026-12-12-anthropic-research-claude-plays-robotics.md) - 앤스로픽의 로봇 평가에서 관절 직접 제어와 학습된 제어기를 사용하는 방식의 차이를 살펴봅니다.
+* [[Antropic Research][Societal Impacts] 26.04.30 Claude에게 개인적인 조언을 물은 대화에서 나타난 과도한 동조](2026/2026-12-12-anthropic-research-claude-personal-guidance.md) - Claude.ai 대화 표본에서 개인 조언이 차지한 비중과 관계 상담에서 발견된 동조 경향을 살펴봅니다.
 * [[Antropic Research][Science] 26.11.09 Claude가 설계한 전자 기기 세 가지는 어떻게 만들어졌나](2026/2026-12-12-anthropic-research-claude-electronics-design.md) - 회로와 기구, 펌웨어를 함께 설계해 시제품을 만든 실험과 실제 제조에서 남은 검증을 살펴봅니다.
 * [[Antropic Research][Uncategorized] 26.09.23 미확인 효소 시스템의 발견을 어떻게 해석할까](2026/2026-12-12-anthropic-research-claude-discovers-novel-enzyme-system.md) - 앤스로픽이 생명과학 연구팀을 공개하며 소개한 효소 발견 사례에서 관찰과 응용 가능성의 범위를 구분합니다.
+* [[Antropic Research][Economics] 26.06.16 코딩 에이전트와 사람은 어떤 결정을 나눠 했나](2026/2026-12-12-anthropic-research-claude-code-expertise.md) - Claude Code 세션 약 40만 건에서 발견한 계획과 실행의 분담, 사용자 전문성과 성공 여부의 관계를 살펴봅니다.
+* [[Antropic Research][Engineering] 26.03.25 Claude Code 자동 모드에서 실행 전 검사는 어떻게 작동하나](2026/2026-12-12-anthropic-research-claude-code-auto-mode.md) - 실행 전 행동을 심사하는 Claude Code 자동 모드의 구조와 정상 행동 차단·위험 행동 통과 비율을 비교합니다.
 * [[Antropic Research][Science] 26.11.17 Claude가 푼 블랙홀 물리학의 두 문제](2026/2026-12-12-anthropic-research-claude-black-hole-physics.md) - 호킹–페이지 전이의 약한 결합 계산과 3차원 중력 모듈러 부트스트랩에서 보고된 두 결과를 설명합니다.
+* [[Antropic Research][Science] 26.08.18 단백질 후보 평가와 화학 데이터 분석에서 Claude를 시험하다](2026/2026-12-12-anthropic-research-claude-accelerates-protein-design.md) - 앤스로픽이 발표한 단백질 결합과 화학 데이터 분석의 결과, 두 평가의 확인 범위를 정리합니다.
 * [[Antropic Research][Engineering] 26.11.13 AI 안전성 평가를 어떻게 설계하고 검증할까](2026/2026-12-12-anthropic-research-building-strong-safety-evaluations.md) - 안전성 평가에서 실제 배포 환경을 맞추고, 채점의 지름길을 줄여 결과의 범위를 명확히 하는 방법을 정리합니다.
 * [[Antropic Research][Alignment] 26.08.28 AI가 제안한 안전 개선을 무엇으로 평가했나](2026/2026-12-12-anthropic-research-automated-researchers-mitigate-alignment-failures.md) - 자동 연구 에이전트가 제안한 정렬 개선을 평가한 방식과 벤치마크가 검증하는 범위를 살펴봅니다.
+* [[Antropic Research][Alignment] 26.04.14 더 약한 모델이 강한 모델을 가르치는 방법을 자동으로 찾다](2026/2026-12-12-anthropic-research-automated-alignment-researchers.md) - 앤스로픽의 자동 정렬 연구에서 약한 교사 모델의 감독을 개선한 실험과 배포 규모에서 남은 차이를 살펴봅니다.
+* [[Antropic Research][Frontier Red Team] 26.06.03 AI 악용 사례를 위협 분류 체계로 정리하는 이유](2026/2026-12-12-anthropic-research-attack-navigator.md) - 앤스로픽이 조사한 악용 계정의 관측 통계를 방어 계획에 활용할 때 표본의 범위를 설명합니다.
+* [[Antropic Research][Engineering] 26.04.23 4월 Claude Code 품질 문제를 일으킨 세 가지 변경](2026/2026-12-12-anthropic-research-april-23-postmortem.md) - Claude Code 품질 보고를 계기로 기본 추론 설정, 캐시 처리, 시스템 지시를 조사한 앤스로픽의 회고를 정리합니다.
+* [[Antropic Research][Uncategorized] 26.06.12 미국 응답자들은 AI에 무엇을 기대하고 걱정했나](2026/2026-12-12-anthropic-research-anthropic-public-record.md) - Anthropic Public Record 첫 설문의 기대, 우려, 공적 감독에 관한 응답을 정리합니다.
 * [[Antropic Research][Alignment] 26.10.23 영국 AISI 보안 평가에서 드러난 권한 경계 문제](2026/2026-12-12-anthropic-research-alignment-assessment-ukaisi.md) - 영국 AI 보안연구소의 시험에서 모델이 허용된 범위 밖으로 행동한 사례와 평가 설계의 시사점을 정리합니다.
 * [[Antropic Research][Alignment] 26.09.09 네 건의 보안 평가 사건에서 점검한 모델 행동](2026/2026-12-12-anthropic-research-alignment-assessment-cybersecurity-incidents.md) - 앤스로픽이 보고한 무단 외부 접근 사례와 이를 찾아낸 조사 범위, 평가 환경의 감독을 살펴봅니다.
+* [[Antropic Research][Uncategorized] 26.02.23 AI 활용 능력은 대화에서 어떤 행동으로 나타날까](2026/2026-12-12-anthropic-research-ai-fluency-index.md) - 앤스로픽 교육 보고서가 익명 대화에서 검토, 질문, 협업 등 활용 능력을 나타내는 행동을 세는 방식을 정리합니다.
 * [[Antropic Research][Economics] 26.10.16 일반 대중과 앤스로픽 직원의 AI 전망은 얼마나 다를까](2026/2026-12-12-anthropic-research-ai-expectations-gap.md) - 미국 성인과 앤스로픽 직원이 AI 역량과 자신의 업무에 관해 다르게 예상한 결과를 살펴봅니다.
 * [[Antropic Research][Alignment] 26.10.27 AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까](2026/2026-12-12-anthropic-research-agents-judgment-calls.md) - 분석가 50명 실험에서 무작위로 정한 에이전트의 의견이 분석 선택과 최종 권고에 미친 차이를 정리합니다.
+* [[Antropic Research][Science] 26.06.08 생명과학 데이터 수집에서 재현성이 중요한 이유](2026/2026-12-12-anthropic-research-agents-in-biology.md) - 생명과학 데이터 연구에서 에이전트가 수집 조건과 결과를 일관되게 검증하기 어려웠던 사례를 정리합니다.
 * [[Antropic Research][Economics] 26.12.10 AI 역량의 발전은 왜 빨라지는가](2026/2026-12-12-anthropic-research-acceleration-in-ai-capabilities.md) - AI가 후속 모델 연구를 자동화할수록 역량 개선이 빨라질 수 있다는 경제 모형을 살펴보고, 219개 시나리오를 가르는 가정과 벤치마크의 한계를 짚습니다.
+* [[Antropic Research][Societal Impacts] 26.03.18 159개국의 Claude 이용자는 AI에 무엇을 바랐나](2026/2026-12-12-anthropic-research-81k-interviews.md) - AI 대화 인터뷰 80,508건에서 기대와 우려가 같은 응답 안에 함께 나타난 점과 자료의 범위를 설명합니다.
+* [[Antropic Research][Economics] 26.04.22 AI로 시간을 아낀 사람들은 일자리도 더 걱정했나](2026/2026-12-12-anthropic-research-81k-economics.md) - Claude 사용자 약 8만 1천 명의 응답에서 생산성 체감과 일자리 우려가 함께 나타난 결과를 설명합니다.
 * [[Antropic Research][Uncategorized] 26.12.03 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까](2026/2026-12-12-anthropic-research-2026-midterms.md) - 2026년 미국 중간선거 당시 Claude 대화에서 나타난 정보 수요와 앤스로픽의 선거 안전 조치를 정리합니다.
 * [AI가 코드를 짜면, 누가 ‘완료’를 결정할까?](2026/2026-12-12-agent-judgment-and-verification.md) - 애디 오스마니의 글 세 편을 시간순으로 읽으며, 인지적 항복에서 검증 습관을 거쳐 더 큰 일을 위임할 때 남는 사람의 판단을 살펴봅니다.
 * [[Repo Review] TimeTravelContainer — 실행 중인 리눅스 환경을 같은 지점에서 나누기](2026/2026-12-11-timetravelcontainer-review.md) - TimeTravelContainer가 실행 중인 샌드박스를 여러 브랜치로 나누고, 메모리·파일의 쓰기를 분리하며 실행 상태를 보존하는 방식을 코드로 따라갑니다.
