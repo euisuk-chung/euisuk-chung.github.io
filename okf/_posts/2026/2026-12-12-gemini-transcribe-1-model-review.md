@@ -33,6 +33,16 @@ source_type: "model"
 source_url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Transcribe-1-Model-Card.pdf"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/h1Voi-uaH-4"
+    title="모델 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=h1Voi-uaH-4">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 모델 카드 개요와 전체 구조
 
 녹음을 전부 받은 다음 자막을 만드는 일과 통화 도중 상대가 말한 이름을 알아듣는 일은 모두 전사에 해당합니다. 하지만 앞의 경우에는 파일 길이와 자막의 시간 정렬이 중요하고, 뒤의 경우에는 늦지 않게 인식하는 것과 이름·숫자를 틀리지 않는 것이 중요합니다. Google은 이 두 작업에 Gemini Transcribe 1과 Gemini Transcribe Live 1을 각각 배치했습니다. 공식 목록의 카드 업데이트 날짜는 12월 10일입니다. (출처: [Google DeepMind 모델 카드 목록](https://deepmind.google/models/model-cards/#gemini))
