@@ -7,6 +7,7 @@
 * [[Model Review] GPT-6.3 Astra — 오래 일하는 모델을 어떻게 검증하고 배포할까요?](2026/2026-12-12-gpt-6-3-astra-model-review.md) - GPT-6.3 Astra 시스템 카드의 위험 등급, 안전 응답, 정렬과 모니터링 평가를 원문 순서대로 읽고 배포 판단의 근거를 짚습니다.
 * [[Model Review] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](2026/2026-12-12-gemini-transcribe-1-model-review.md) - Gemini Transcribe 1과 Live 1의 입력·출력 제약을 대조하고, 공식 평가 자료에서 단어 오류율과 이름·숫자 인식이 어떻게 달라지는지 읽습니다.
 * [[Paper Review] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](2026/2026-12-12-compositional-harnesses-review.md) - 재귀 언어 모델 하네스가 긴 문맥을 나누어 읽는 방식과, 합성 환경에서 배운 분해 전략이 긴 실제 과제의 점수와 토큰 사용량을 어떻게 바꾸는지 살펴봅니다.
+* [에이전트에게 더 큰 일을 맡길수록, 무엇을 직접 판단해야 할까](2026/2026-12-12-agent-judgment-and-verification.md) - 애디 오스마니의 글 세 편을 시간순으로 읽으며, 인지적 항복에서 검증 습관을 거쳐 더 큰 일을 위임할 때 남는 사람의 판단을 살펴봅니다.
 * [[Repo Review] TimeTravelContainer — 실행 중인 리눅스 환경을 같은 지점에서 나누기](2026/2026-12-11-timetravelcontainer-review.md) - TimeTravelContainer가 실행 중인 샌드박스를 여러 브랜치로 나누고, 메모리·파일의 쓰기를 분리하며 실행 상태를 보존하는 방식을 코드로 따라갑니다.
 * [[Paper Review] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](2026/2026-12-11-autoresearch-harness-review.md) - 같은 모델과 실험 루프에서 시도별 기록을 펼쳐 보는 폴딩과 한동안 쓰지 않은 스킬을 삭제하는 정책이 연구 에이전트의 성능에 미치는 영향을 살펴봅니다.
 * [[Repo Review] OpenCodeReview — 코멘트가 0개라면 리뷰가 끝난 걸까요?](2026/2026-12-10-open-code-review-repo-review.md) - OpenCodeReview가 Git diff에서 대상 파일을 고르고 LLM 의견을 실제 코드 위치에 연결한 뒤, 검토 범위와 함께 결과를 보고하는 과정을 따라갑니다.
