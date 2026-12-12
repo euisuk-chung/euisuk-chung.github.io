@@ -1,0 +1,17 @@
+name: PR Review Update
+
+on:
+  pull_request:
+    branches: [master]
+    types: [opened, synchronize, reopened, closed, edited]
+
+permissions: {}
+
+jobs:
+  signal:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      # The trusted workflow reconciles PR state via GitHub; this run passes no data.
+      - run: 'true'

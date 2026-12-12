@@ -3,16 +3,11 @@ name: Build site and review previews
 on:
   push:
     branches: [master]
-  pull_request_target:
-    types: [opened, synchronize, reopened, closed]
-    branches: [master]
   workflow_dispatch:
   # GITHUB_TOKEN metadata commits do not trigger push workflows.
   workflow_run:
     workflows: [OKF Metadata]
     types: [completed]
-    # PR-triggered metadata also writes trusted master with GITHUB_TOKEN.
-    # Its workflow_run head_branch is the PR branch, not master.
 
 concurrency:
   # A cancelled metadata run still emits workflow_run. Its skipped build must
@@ -30,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      # Never check out or execute PR code, including for pull_request_target.
+      # Fetch only trusted master code. PR content is collected separately.
       - uses: actions/checkout@v4
         with:
           ref: master

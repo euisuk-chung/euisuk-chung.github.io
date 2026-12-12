@@ -33,8 +33,7 @@ def test_pr_metadata_success_redeploys_only_trusted_master():
     assert trigger['workflows'] == ['OKF Metadata']
     assert trigger['types'] == ['completed']
     assert 'branches' not in trigger
-    # Metadata PR-close runs are attributed to the PR branch, but both
-    # workflows must read code from master and never from workflow_run heads.
+    # Both privileged workflows must fetch master regardless of the event.
     for name, job in [('pages.yml', 'build'), ('okf-metadata.yml', 'sync')]:
         steps = workflow(name)['jobs'][job]['steps']
         checkouts = [step for step in steps if step.get('uses', '').startswith('actions/checkout@')]
@@ -42,3 +41,26 @@ def test_pr_metadata_success_redeploys_only_trusted_master():
         assert checkouts[0]['with']['ref'] == 'master'
     assert pages['jobs']['build']['steps'][0]['with']['persist-credentials'] == 'false'
     assert pages['permissions']['contents'] == 'read'
+
+
+def test_pr_updates_signal_trusted_metadata_without_reading_pr_code():
+    signal = workflow('pr-review-update.yml')
+    assert signal['on']['pull_request'] == {
+        'branches': ['master'],
+        'types': ['opened', 'synchronize', 'reopened', 'closed', 'edited'],
+    }
+    assert signal['permissions'] == {}
+    assert signal['jobs']['signal']['steps'] == [{'run': 'true'}]
+
+    metadata = workflow('okf-metadata.yml')
+    assert metadata['on']['workflow_run'] == {
+        'workflows': [signal['name']],
+        'types': ['completed'],
+    }
+    assert 'pull_request_target' not in metadata['on']
+    assert 'pull_request_target' not in workflow('pages.yml')['on']
+    sync = metadata['jobs']['sync']
+    assert "github.ref == 'refs/heads/master'" in sync['if']
+    assert "github.event.workflow_run.conclusion == 'success'" in sync['if']
+    assert "github.event.workflow_run.event == 'pull_request'" in sync['if']
+    assert 'github.event.workflow_run.head_repository.full_name == github.repository' in sync['if']
