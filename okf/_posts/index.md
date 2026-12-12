@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Model Review\] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/271) — 검토 대기 · Nano Banana 3 모델 카드의 이미지 생성·편집 점수를 평가 방식별로 나누고, 전작과 비교해 좋아진 항목과 남은 제약을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Model Review] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](2026/2026-12-12-nano-banana-3-model-review.md) - Nano Banana 3 모델 카드의 이미지 생성·편집 점수를 평가 방식별로 나누고, 전작과 비교해 좋아진 항목과 남은 제약을 살펴봅니다.
