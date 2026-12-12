@@ -44,7 +44,7 @@ def review_records() -> list[dict]:
     for pr in gh_pages(f"repos/{REPO}/pulls?state=all&per_page=100"):
         if (pr['head'].get('repo') or {}).get('full_name') != REPO:
             continue
-        if not re.match(r"codex/(paper|repo)-", pr['head']['ref']) and not re.match(r"\w+\((paper|repo)\):", pr['title']):
+        if not re.match(r"codex/(paper|repo|model)-", pr['head']['ref']) and not re.match(r"\w+\((paper|repo|model)\):", pr['title']):
             continue
         files = gh_pages(f"repos/{REPO}/pulls/{pr['number']}/files?per_page=100")
         for file in files:
@@ -56,7 +56,7 @@ def review_records() -> list[dict]:
             if blob.get('encoding') != 'base64' or blob.get('size', 0) > 2_000_000:
                 raise ValueError(f"Unexpected review blob for PR {pr['number']}")
             fm = oc.parse_document(base64.b64decode(blob['content']).decode('utf-8')).front_matter
-            if fm.get('type') not in ('Paper Review', 'Repo Review') and fm.get('source_type') not in ('paper', 'repo'):
+            if fm.get('type') not in ('Paper Review', 'Repo Review', 'Model Review') and fm.get('source_type') not in ('paper', 'repo', 'model'):
                 continue
             records.append(dict(number=pr['number'], state='merged' if pr['merged_at'] else pr['state'],
                                 title=label(fm.get('title', pr['title'])), description=label(fm.get('description', fm.get('summary', ''))),
