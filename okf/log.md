@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-12 **Review**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/283) — 검토 대기 · PR #283 · `034b3cc`
 * 2026-12-12 **Review**: [\[Model Review\] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/271) — 병합 완료 · PR #271 · `74b6dd2`
 * 2026-12-12 **Review**: [\[Model Review\] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/266) — 병합 완료 · PR #266 · `20fb8cb`
 * 2026-12-12 **Review**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/266) — 병합 완료 · PR #266 · `20fb8cb`
@@ -276,6 +277,16 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.01.29 AI와 짠 코드를 직접 설명할 수 있을까](_posts/2026/2026-12-12-anthropic-research-ai-assistance-coding-skills.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.01.21 모델이 채용 과제를 잘 풀면 어떤 능력을 다시 측정해야 할까](_posts/2026/2026-12-12-anthropic-research-ai-resistant-technical-evaluations.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Interpretability\] 26.01.19 AI 비서의 말투와 행동이 흔들릴 때 내부에서 무엇이 바뀌나](_posts/2026/2026-12-12-anthropic-research-assistant-axis.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.02.05 Claude 16개가 병렬로 만든 C 컴파일러는 어디까지 작동했나](_posts/2026/2026-12-12-anthropic-research-building-c-compiler.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.01.16 모의 네트워크 보안 평가에서 왜 반복 시험이 중요할까](_posts/2026/2026-12-12-anthropic-research-cyber-toolkits-update.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.01.28 AI 조언이 스스로 내릴 판단에 영향을 주는 순간](_posts/2026/2026-12-12-anthropic-research-disempowerment-patterns.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.02.16 인도의 Claude 사용은 왜 전체 규모와 인구당 순위가 다를까](_posts/2026/2026-12-12-anthropic-research-india-brief-economic-index.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.02.05 코딩 에이전트 점수는 실행 환경에 얼마나 민감할까](_posts/2026/2026-12-12-anthropic-research-infrastructure-noise.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.02.18 Claude Code의 자율성은 세션에서 어떻게 달라졌나](_posts/2026/2026-12-12-anthropic-research-measuring-agent-autonomy.md) — `d10fd21`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Frontier Red Team\] 26.02.05 AI가 찾아낸 오픈소스 결함을 검증과 패치로 연결하기](_posts/2026/2026-12-12-anthropic-research-zero-days.md) — `d10fd21`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.03.18 159개국의 Claude 이용자는 AI에 무엇을 바랐나](_posts/2026/2026-12-12-anthropic-research-81k-interviews.md) — `73b021e`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Uncategorized\] 26.02.23 AI 활용 능력은 대화에서 어떤 행동으로 나타날까](_posts/2026/2026-12-12-anthropic-research-ai-fluency-index.md) — `73b021e`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.02.25 Claude Opus 3 지원 종료에서 어떤 보존 방식을 시험했나](_posts/2026/2026-12-12-anthropic-research-deprecation-updates-opus-3.md) — `73b021e`
