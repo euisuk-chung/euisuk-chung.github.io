@@ -63,3 +63,48 @@ def test_pending_reviews_link_to_pr_and_survive_local_index_generation(tmp_path)
     records[0]['state'] = 'closed'
     block, log = om.review_sections(records)
     assert block == '' and '병합 없이 종료' in log[0]
+
+
+def test_closed_pr_cache_keeps_history_and_refreshes_open_prs(tmp_path, monkeypatch):
+    def pull(number, state):
+        return {
+            'number': number,
+            'head': {'repo': {'full_name': om.REPO}, 'sha': 'head', 'ref': 'codex/paper-example'},
+            'base': {'sha': 'base'},
+            'title': 'Review',
+            'state': state,
+            'updated_at': '2026-12-12T00:00:00Z',
+            'merged_at': None,
+        }
+
+    prs = [pull(3, 'open'), pull(2, 'closed'), pull(1, 'closed')]
+    scanned = []
+
+    def scan(pr):
+        scanned.append(pr['number'])
+        if pr['number'] == 1:
+            return []
+        return [{'number': pr['number'], 'title': pr['title'], 'state': pr['state']}]
+
+    monkeypatch.setattr(om, 'gh_pages', lambda endpoint: prs)
+    monkeypatch.setattr(om, 'records_for_pr', scan)
+    cache = tmp_path / 'closed.json'
+    full = om.review_records()
+
+    scanned.clear()
+    assert om.review_records(cache) == full
+    assert scanned == [3, 2, 1]
+
+    scanned.clear()
+    assert om.review_records(cache) == full
+    assert scanned == [3]
+
+    scanned.clear()
+    prs[1].update(title='Edited', updated_at='2026-12-12T01:00:00Z')
+    assert om.review_records(cache)[1]['title'] == 'Edited'
+    assert scanned == [3, 2]
+
+    scanned.clear()
+    prs[1]['state'] = 'open'
+    assert om.review_records(cache)[1]['state'] == 'open'
+    assert scanned == [3, 2]

@@ -41,9 +41,16 @@ jobs:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v4
       - run: uv sync --frozen --project _scripts
+      - name: Restore closed PR review cache
+        uses: actions/cache/restore@v6
+        with:
+          path: ${{ runner.temp }}/okf-closed-pr-reviews.json
+          key: okf-closed-pr-reviews-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: okf-closed-pr-reviews-v1-
       - name: Refresh shared metadata and fast-forward push
         env:
           GH_TOKEN: ${{ github.token }}
+          OKF_REVIEW_CACHE: ${{ runner.temp }}/okf-closed-pr-reviews.json
         shell: bash
         run: |
           set -euo pipefail
@@ -52,7 +59,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin master
             git checkout --detach origin/master
-            uv run --frozen --project _scripts python _scripts/okf_metadata.py --write
+            uv run --frozen --project _scripts python _scripts/okf_metadata.py --write --review-cache "$OKF_REVIEW_CACHE"
             uv run --frozen --project _scripts python _scripts/okf_lint.py --strict --allow-draft --check-index
             git add -- okf/_posts/index.md okf/index.md okf/log.md
             if git diff --cached --quiet; then exit 0; fi
@@ -64,3 +71,10 @@ jobs:
           done
           echo 'Metadata push failed after three attempts; inspect permissions or concurrent updates.' >&2
           exit 1
+      # Default-branch caches are read-only in workflow_run.
+      - name: Save closed PR review cache
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: actions/cache/save@v6
+        with:
+          path: ${{ runner.temp }}/okf-closed-pr-reviews.json
+          key: okf-closed-pr-reviews-v1-${{ github.run_id }}-${{ github.run_attempt }}

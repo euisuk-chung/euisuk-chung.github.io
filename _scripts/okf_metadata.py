@@ -39,29 +39,64 @@ def label(text: str) -> str:
     return html.escape(" ".join(str(text).split()), quote=False).replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
 
 
-def review_records() -> list[dict]:
+def records_for_pr(pr: dict) -> list[dict]:
     records = []
+    files = gh_pages(f"repos/{REPO}/pulls/{pr['number']}/files?per_page=100")
+    for file in files:
+        path = file['filename']
+        if not re.fullmatch(r"(?:okf/)?_posts/\d{4}/\d{4}-\d{2}-\d{2}-[^/]+\.md", path) or file['status'] == 'removed':
+            continue
+        # Read immutable blob data only; never check out or execute PR code.
+        blob = json.loads(subprocess.check_output(["gh", "api", f"repos/{REPO}/git/blobs/{file['sha']}"], text=True))
+        if blob.get('encoding') != 'base64' or blob.get('size', 0) > 2_000_000:
+            raise ValueError(f"Unexpected review blob for PR {pr['number']}")
+        fm = oc.parse_document(base64.b64decode(blob['content']).decode('utf-8')).front_matter
+        if fm.get('type') not in ('Paper Review', 'Repo Review', 'Model Review') and fm.get('source_type') not in ('paper', 'repo', 'model'):
+            continue
+        records.append(dict(number=pr['number'], state='merged' if pr['merged_at'] else pr['state'],
+                            title=label(fm.get('title', pr['title'])), description=label(fm.get('description', fm.get('summary', ''))),
+                            date=str(datetime.fromisoformat(pr['created_at'].replace('Z', '+00:00')).astimezone(timezone(timedelta(hours=9))).date()),
+                            sha=pr['head']['sha'], url=pr['html_url']))
+    return records
+
+
+def review_records(cache_path: Path | None = None) -> list[dict]:
+    cached = {}
+    if cache_path is not None:
+        try:
+            cached = json.loads(cache_path.read_text(encoding="utf-8"))
+        except (FileNotFoundError, json.JSONDecodeError):
+            pass
+
+    records = []
+    closed = {}
+    hits = scanned = 0
     for pr in gh_pages(f"repos/{REPO}/pulls?state=all&per_page=100"):
         if (pr['head'].get('repo') or {}).get('full_name') != REPO:
             continue
         if not re.match(r"codex/(paper|repo|model)-", pr['head']['ref']) and not re.match(r"\w+\((paper|repo|model)\):", pr['title']):
             continue
-        files = gh_pages(f"repos/{REPO}/pulls/{pr['number']}/files?per_page=100")
-        for file in files:
-            path = file['filename']
-            if not re.fullmatch(r"(?:okf/)?_posts/\d{4}/\d{4}-\d{2}-\d{2}-[^/]+\.md", path) or file['status'] == 'removed':
-                continue
-            # Read immutable blob data only; never check out or execute PR code.
-            blob = json.loads(subprocess.check_output(["gh", "api", f"repos/{REPO}/git/blobs/{file['sha']}"], text=True))
-            if blob.get('encoding') != 'base64' or blob.get('size', 0) > 2_000_000:
-                raise ValueError(f"Unexpected review blob for PR {pr['number']}")
-            fm = oc.parse_document(base64.b64decode(blob['content']).decode('utf-8')).front_matter
-            if fm.get('type') not in ('Paper Review', 'Repo Review', 'Model Review') and fm.get('source_type') not in ('paper', 'repo', 'model'):
-                continue
-            records.append(dict(number=pr['number'], state='merged' if pr['merged_at'] else pr['state'],
-                                title=label(fm.get('title', pr['title'])), description=label(fm.get('description', fm.get('summary', ''))),
-                                date=str(datetime.fromisoformat(pr['created_at'].replace('Z', '+00:00')).astimezone(timezone(timedelta(hours=9))).date()),
-                                sha=pr['head']['sha'], url=pr['html_url']))
+
+        # A closed PR has a fixed comparison. Reopening, retargeting or
+        # editing it must trigger a fresh scan, including an empty file list.
+        if cache_path is not None and pr['state'] == 'closed':
+            key = str(pr['number'])
+            revision = [pr['head']['sha'], pr['base']['sha'], pr['updated_at'], pr['merged_at']]
+            entry = cached.get(key)
+            if entry is not None and entry['revision'] == revision:
+                hits += 1
+            else:
+                scanned += 1
+                entry = {'revision': revision, 'records': records_for_pr(pr)}
+            closed[key] = entry
+            records.extend(entry['records'])
+        else:
+            scanned += 1
+            records.extend(records_for_pr(pr))
+
+    if cache_path is not None:
+        cache_path.write_text(json.dumps(closed, ensure_ascii=False), encoding="utf-8")
+        print(f"[metadata] reused {hits} closed PRs, scanned {scanned} PRs")
     return sorted(records, key=lambda x: (x['number'], x['title']), reverse=True)
 
 
@@ -113,10 +148,11 @@ def main(argv=None) -> int:
     mode = ap.add_mutually_exclusive_group(required=True)
     mode.add_argument("--write", action="store_true")
     mode.add_argument("--check", action="store_true")
+    ap.add_argument("--review-cache", type=Path, help="Optional disposable cache of closed PR review records")
     args = ap.parse_args(argv)
     cfg = oc.load_config()
     log = oc.REPO_ROOT / cfg["okf_root"] / "log.md"
-    pending, reviews = review_sections(review_records())
+    pending, reviews = review_sections(review_records(args.review_cache))
     targets = okf_index.targets(cfg, pending_block=pending)
     targets.append((log, update_log(log.read_text(encoding="utf-8"), reviews + entries(oc.REPO_ROOT, START))))
     changed = 0
