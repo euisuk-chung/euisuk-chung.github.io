@@ -1,19 +1,19 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.09.29 사람들은 AI에 무엇을 바랄까"
+title: "[Antropic Research][Societal Impacts] 26.12.10 사람들은 AI에 무엇을 바랄까"
 description: "앤스로픽의 49만 명 인터뷰를 통해 AI에 기대하는 안전과 접근성, 경제적 경험에 관한 응답의 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:
   - "Anthropic"
-resource: "https://www.anthropic.com/research/your-thoughts-on-ai"
+resource: "https://institute.anthropic.com/your-thoughts-on-ai"
 generated:
   by: "process:anthropic-research"
   at: "2026-12-12T16:17:15+09:00"
 sources:
-  - id: "article-c4acb156-0f4c-4f71-9d24-98aa93006675"
-    resource: "https://www.anthropic.com/research/your-thoughts-on-ai"
-    title: "What do you want from AI? "
-    last_modified: "2026-10-23T20:56:29Z"
+  - id: "7b1e4c52-6d0a-4f93-a8e7-2c95d3b0f614"
+    resource: "https://institute.anthropic.com/your-thoughts-on-ai"
+    title: "Your thoughts on AI, 2026"
+    last_modified: "2026-12-11T16:27:54.224Z"
 status: "stable"
 year: "2026"
 ---
@@ -30,4 +30,4 @@ AI가 더 신중하게 개발되길 바라는 사람과, 지금 있는 도구부
 
 AI가 바꾸지 않길 원하는 영역으로는 일자리, 우정, 예술이 자주 나왔습니다. 일자리를 잃을 수 있다는 걱정, 사람이 서로에게 기대는 일이 줄어들 수 있다는 걱정, 예술에서 인간의 경험이 가진 의미가 각기 다른 이유였습니다. 이 자료는 사람들이 어떤 기대와 불안을 표현하는지 읽는 데 쓸 수 있습니다. 모집단 전체의 비율을 해석할 때는 참여자 모집과 응답 분류 방식을 함께 확인해야 합니다.
 
-[Anthropic Research 원문](https://www.anthropic.com/research/your-thoughts-on-ai)
+[Anthropic Research 원문](https://institute.anthropic.com/your-thoughts-on-ai)
