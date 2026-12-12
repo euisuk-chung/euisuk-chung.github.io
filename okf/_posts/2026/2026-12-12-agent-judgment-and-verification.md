@@ -44,6 +44,16 @@ visual_sources:
     caption: "공용 동력축에 묶인 설비의 배치를 바꾸면 작업 방식도 달라집니다. 오스마니의 공장 비유를 바탕으로 Codex에서 생성한 일러스트입니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/aDi0_69C7nY"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=aDi0_69C7nY">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 고객 명단을 CSV 파일로 올릴 수 있는 서비스가 있다고 해봅시다. 어느 날 업로드가 실패해서 AI 에이전트에게 버그를 고쳐 달라고 했습니다. 몇 분 뒤 ‘수정 완료’라는 메시지가 왔고, 아까 실패했던 파일도 잘 올라갑니다. 이제 배포해도 될 것 같았습니다. 동료가 묻기 전까지는요. “업로드가 끝난 줄 모르고 같은 파일을 한 번 더 올리면 어떻게 돼요?”
 
 같은 고객이 두 번 저장될 수도 있고, 이미 있는 명단을 갱신하려고 일부러 다시 올리는 사람도 있을 겁니다. 어느 쪽을 허용할지에 따라 구현도, 테스트도 달라집니다. 첫 번째 업로드가 성공했다는 사실만으로는 두 번째 업로드에서 어떤 일이 일어나야 할지 정할 수 없습니다. 그런데 ‘수정 완료’라는 메시지를 보면 그 결정까지 끝난 것처럼 넘어가기 쉽습니다.
