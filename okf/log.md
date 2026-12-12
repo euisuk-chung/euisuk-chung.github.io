@@ -277,6 +277,10 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.12.09 여러 AI 에이전트가 함께 일하면 어디서 문제가 생길까](_posts/2026/2026-12-12-anthropic-research-multi-agent-governance.md) — `b49d5a9`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.12.08 공개 망원경 기록에서 찾은 왜행성 후보](_posts/2026/2026-12-12-anthropic-research-new-dwarf-planet-hidden-in-public-data.md) — `b49d5a9`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.12.07 코딩 에이전트가 사회과학 연구를 앞당길까](_posts/2026/2026-12-12-anthropic-research-social-science-rct.md) — `b49d5a9`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.12.10 사람들은 AI에 무엇을 바랄까](_posts/2026/2026-12-12-anthropic-research-your-thoughts-on-ai-2026.md) — `b49d5a9`
 * 2026-12-12 **Update**: [\[Anthropic Research\]\[Uncategorized\] 26.12.03 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까](_posts/2026/2026-12-12-anthropic-research-2026-midterms.md) — `a803ca1`
 * 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.04.22 AI로 시간을 아낀 사람들은 일자리도 더 걱정했나](_posts/2026/2026-12-12-anthropic-research-81k-economics.md) — `a803ca1`
 * 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.03.18 159개국의 Claude 이용자는 AI에 무엇을 바랐나](_posts/2026/2026-12-12-anthropic-research-81k-interviews.md) — `a803ca1`
