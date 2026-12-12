@@ -276,6 +276,26 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.09.09 네 건의 보안 평가 사건에서 점검한 모델 행동](_posts/2026/2026-12-12-anthropic-research-alignment-assessment-cybersecurity-incidents.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.08.28 AI가 제안한 안전 개선을 무엇으로 평가했나](_posts/2026/2026-12-12-anthropic-research-automated-researchers-mitigate-alignment-failures.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Uncategorized\] 26.09.23 미확인 효소 시스템의 발견을 어떻게 해석할까](_posts/2026/2026-12-12-anthropic-research-claude-discovers-novel-enzyme-system.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.09.17 생체분자 모형에서 계산 시간과 메모리를 어떻게 읽을까](_posts/2026/2026-12-12-anthropic-research-claude-uplifts-biomolecular-modeling.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.09.09 AI가 만드는 경제 시나리오에서 무엇을 바꿔 볼까](_posts/2026/2026-12-12-anthropic-research-econ-scenarios.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.09.04 페르마의 마지막 정리를 컴퓨터가 검사하는 증명으로 옮기다](_posts/2026/2026-12-12-anthropic-research-formalizing-fermats-last-theorem.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.09.17 AI 개발 속도를 살피는 세 가지 내부 지표](_posts/2026/2026-12-12-anthropic-research-measuring-pace-of-ai-development.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.09.24 AI 에이전트가 대신 책을 교환하면 어떤 일이 생길까](_posts/2026/2026-12-12-anthropic-research-project-swap.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.09.30 로봇이 할 수 있는 일과 당장 맡길 수 있는 일](_posts/2026/2026-12-12-anthropic-research-what-work-can-robots-do.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.09.29 앤스로픽은 AI에 바라는 점을 어떻게 물었나](_posts/2026/2026-12-12-anthropic-research-your-thoughts-on-ai.md) — `3c20ff7`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.10.16 일반 대중과 앤스로픽 직원의 AI 전망은 얼마나 다를까](_posts/2026/2026-12-12-anthropic-research-ai-expectations-gap.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.10.23 영국 AISI 보안 평가에서 드러난 권한 경계 문제](_posts/2026/2026-12-12-anthropic-research-alignment-assessment-ukaisi.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.10.20 전갈 독소에 결합하는 후보를 시험한 결과](_posts/2026/2026-12-12-anthropic-research-claude-scorpion-toxin-binder-design.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.10.01 AI가 잘 풀 수 있는 과학 문제를 고르는 법](_posts/2026/2026-12-12-anthropic-research-claude-shaped-science.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.10.16 Claude는 양자 회로의 비용을 어떻게 줄였나](_posts/2026/2026-12-12-anthropic-research-designing-efficient-quantum-circuits.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.10.16 앤스로픽 안에서 일과 채용은 어떻게 바뀌었나](_posts/2026/2026-12-12-anthropic-research-employment-at-anthropic.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.10.16 AI를 쓰는 환경은 미래 전망을 어떻게 바꿀까](_posts/2026/2026-12-12-anthropic-research-expectations-for-the-future.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.10.09 평가와 사내 사용에서 관찰된 의도 밖의 AI 행동](_posts/2026/2026-12-12-anthropic-research-investigating-unintended-model-actions.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.10.13 하루 3만 건의 변경을 처리한 소스 관리 설계](_posts/2026/2026-12-12-anthropic-research-redesigning-source-control.md) — `ba43162`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.10.08 관측이 비어 있던 하늘을 자외선 지도로 채우다](_posts/2026/2026-12-12-anthropic-research-the-missing-map-of-the-sky.md) — `ba43162`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Alignment\] 26.10.27 AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까](_posts/2026/2026-12-12-anthropic-research-agents-judgment-calls.md) — `ea61494`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.11.13 AI 안전성 평가를 어떻게 설계하고 검증할까](_posts/2026/2026-12-12-anthropic-research-building-strong-safety-evaluations.md) — `ea61494`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Science\] 26.11.09 Claude가 설계한 전자 기기 세 가지는 어떻게 만들어졌나](_posts/2026/2026-12-12-anthropic-research-claude-electronics-design.md) — `ea61494`
