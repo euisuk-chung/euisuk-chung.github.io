@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Model Review\] GPT-6.3 Astra — 오래 일하는 모델을 어떻게 검증하고 배포할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/285) — 검토 대기 · GPT-6.3 Astra 시스템 카드의 위험 등급, 안전 응답, 정렬과 모니터링 평가를 원문 순서대로 읽고 배포 판단의 근거를 짚습니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Model Review] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](2026/2026-12-12-nano-banana-3-model-review.md) - Nano Banana 3 모델 카드의 이미지 생성·편집 점수를 평가 방식별로 나누고, 전작과 비교해 좋아진 항목과 남은 제약을 살펴봅니다.
