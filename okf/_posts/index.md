@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/288) — 검토 대기 · NVIDIA의 NOOA 실험을 따라 모델이 직접 작업 이력을 압축하고 되찾을 때 과제 점수, 누적 입력 토큰, 추론 서버의 프리필 계산량이 어떻게 달라지는지 살펴봅니다.
-* [\[Repo Review\] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/287) — 검토 대기 · OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Repo Review] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](2026/2026-12-13-opencode-repo-review.md) - OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
+* [[Paper Review] 문맥이 찰 때, AI는 어떤 기록을 남길까?](2026/2026-12-13-model-driven-context-management-review.md) - NVIDIA의 NOOA 실험을 따라 모델이 직접 작업 이력을 압축하고 되찾을 때 과제 점수, 누적 입력 토큰, 추론 서버의 프리필 계산량이 어떻게 달라지는지 살펴봅니다.
 * [[Model Review] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](2026/2026-12-12-nano-banana-3-model-review.md) - Nano Banana 3 모델 카드의 이미지 생성·편집 점수를 평가 방식별로 나누고, 전작과 비교해 좋아진 항목과 남은 제약을 살펴봅니다.
 * [[Repo Review] MegaMemory — 다음 코딩 세션에 설계 결정을 남기는 법](2026/2026-12-12-megamemory-repo-review.md) - MegaMemory가 코딩 에이전트의 설계 기록을 SQLite에 저장하고, 벡터 검색으로 찾은 개념에 주변 관계를 붙여 돌려주는 과정을 코드로 살펴봅니다.
 * [[Model Review] GPT-6.3 Astra — 오래 일하는 모델을 어떻게 검증하고 배포할까요?](2026/2026-12-12-gpt-6-3-astra-model-review.md) - GPT-6.3 Astra 시스템 카드의 위험 등급, 안전 응답, 정렬과 모니터링 평가를 원문 순서대로 읽고 배포 판단의 근거를 짚습니다.
