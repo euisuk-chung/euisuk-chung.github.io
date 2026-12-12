@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-12 **Review**: [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/265) — 검토 대기 · PR #265 · `b12e282`
+* 2026-12-12 **Review**: [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/265) — 병합 완료 · PR #265 · `b12e282`
 * 2026-12-12 **Review**: [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/264) — 병합 완료 · PR #264 · `4916e3e`
 * 2026-12-12 **Review**: [\[Repo Review\] MegaMemory — 다음 코딩 세션에 설계 결정을 남기는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/263) — 병합 완료 · PR #263 · `1dbe496`
 * 2026-12-11 **Review**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/262) — 병합 완료 · PR #262 · `c8911c9`
@@ -272,6 +272,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Update**: [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](_posts/2026/2026-12-12-compositional-harnesses-review.md) — `688f6f3`
 * 2026-12-12 **Creation**: [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](_posts/2026/2026-12-12-compositional-harnesses-review.md) — `9dc3afb`
 * 2026-12-12 **Creation**: [\[Repo Review\] MegaMemory — 다음 코딩 세션에 설계 결정을 남기는 법](_posts/2026/2026-12-12-megamemory-repo-review.md) — `595ee6f`
 * 2026-12-11 **Update**: [\[Paper Review\] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](_posts/2026/2026-12-11-autoresearch-harness-review.md) — `71f7d19`

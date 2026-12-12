@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/265) — 검토 대기 · 재귀 언어 모델 하네스가 긴 문맥을 나누어 읽는 방식과, 합성 환경에서 배운 분해 전략이 긴 실제 과제의 점수와 토큰 사용량을 어떻게 바꾸는지 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] MegaMemory — 다음 코딩 세션에 설계 결정을 남기는 법](2026/2026-12-12-megamemory-repo-review.md) - MegaMemory가 코딩 에이전트의 설계 기록을 SQLite에 저장하고, 벡터 검색으로 찾은 개념에 주변 관계를 붙여 돌려주는 과정을 코드로 살펴봅니다.
