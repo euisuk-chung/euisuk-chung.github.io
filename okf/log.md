@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-13 **Review**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/288) — 검토 대기 · PR #288 · `a7eb951`
 * 2026-12-13 **Review**: [\[Repo Review\] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/287) — 검토 대기 · PR #287 · `591985b`
 * 2026-12-12 **Review**: [\[Model Review\] GPT-6.3 Astra — 오래 일하는 모델을 어떻게 검증하고 배포할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/285) — 병합 완료 · PR #285 · `c2de10d`
 * 2026-12-12 **Review**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/283) — 병합 완료 · PR #283 · `034b3cc`

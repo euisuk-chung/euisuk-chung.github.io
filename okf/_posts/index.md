@@ -3,6 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/288) — 검토 대기 · NVIDIA의 NOOA 실험을 따라 모델이 직접 작업 이력을 압축하고 되찾을 때 과제 점수, 누적 입력 토큰, 추론 서버의 프리필 계산량이 어떻게 달라지는지 살펴봅니다.
 * [\[Repo Review\] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/287) — 검토 대기 · OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
 <!-- okf-review-index:end -->
 
