@@ -50,6 +50,16 @@ visual_sources:
     figure: 6
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/txSgjG_HPX0"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=txSgjG_HPX0">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 문서 속 질문 787개를 주제별로 분류해 개수를 셀 줄 아는 모델이 같은 종류의 질문 6,374개도 셀 수 있을까요? 논문에 실린 한 실행에서는 같은 분류·집계 절차를 그대로 쓰고 하위 모델 호출을 41회에서 321회로 늘려 두 경우 모두 만점을 받았습니다. 루트 모델이 낸 프로그램에는 문서마다 달라질 내용 대신, 문서를 나누고 분류 결과를 세는 작업이 담겼습니다. 저자들은 이렇게 익숙한 작업을 조합해 새로운 문제를 푸는 능력을 **조합적 일반화**라고 부릅니다. (출처: [부록 D.4의 OOLONG 사례](https://arxiv.org/html/2611.28298v1#A4.SS4))
