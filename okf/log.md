@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-12 **Review**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/283) — 검토 대기 · PR #283 · `034b3cc`
+* 2026-12-12 **Review**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/283) — 병합 완료 · PR #283 · `034b3cc`
 * 2026-12-12 **Review**: [\[Model Review\] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/271) — 병합 완료 · PR #271 · `74b6dd2`
 * 2026-12-12 **Review**: [\[Model Review\] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/266) — 병합 완료 · PR #266 · `20fb8cb`
 * 2026-12-12 **Review**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/266) — 병합 완료 · PR #266 · `20fb8cb`
@@ -277,6 +277,108 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Uncategorized\] 26.12.03 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까](_posts/2026/2026-12-12-anthropic-research-2026-midterms.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.04.22 AI로 시간을 아낀 사람들은 일자리도 더 걱정했나](_posts/2026/2026-12-12-anthropic-research-81k-economics.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.03.18 159개국의 Claude 이용자는 AI에 무엇을 바랐나](_posts/2026/2026-12-12-anthropic-research-81k-interviews.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.12.10 AI 역량의 발전은 왜 빨라지는가](_posts/2026/2026-12-12-anthropic-research-acceleration-in-ai-capabilities.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.06.08 생명과학 데이터 수집에서 재현성이 중요한 이유](_posts/2026/2026-12-12-anthropic-research-agents-in-biology.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.10.27 AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까](_posts/2026/2026-12-12-anthropic-research-agents-judgment-calls.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.01.29 AI와 짠 코드를 직접 설명할 수 있을까](_posts/2026/2026-12-12-anthropic-research-ai-assistance-coding-skills.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.10.16 일반 대중과 앤스로픽 직원의 AI 전망은 얼마나 다를까](_posts/2026/2026-12-12-anthropic-research-ai-expectations-gap.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Uncategorized\] 26.02.23 AI 활용 능력은 대화에서 어떤 행동으로 나타날까](_posts/2026/2026-12-12-anthropic-research-ai-fluency-index.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.01.21 모델이 채용 과제를 잘 풀면 어떤 능력을 다시 측정해야 할까](_posts/2026/2026-12-12-anthropic-research-ai-resistant-technical-evaluations.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.09.09 네 건의 보안 평가 사건에서 점검한 모델 행동](_posts/2026/2026-12-12-anthropic-research-alignment-assessment-cybersecurity-incidents.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.10.23 영국 AISI 보안 평가에서 드러난 권한 경계 문제](_posts/2026/2026-12-12-anthropic-research-alignment-assessment-ukaisi.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Uncategorized\] 26.06.12 미국 응답자들은 AI에 무엇을 기대하고 걱정했나](_posts/2026/2026-12-12-anthropic-research-anthropic-public-record.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.04.23 4월 Claude Code 품질 문제를 일으킨 세 가지 변경](_posts/2026/2026-12-12-anthropic-research-april-23-postmortem.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Interpretability\] 26.01.19 AI 비서의 말투와 행동이 흔들릴 때 내부에서 무엇이 바뀌나](_posts/2026/2026-12-12-anthropic-research-assistant-axis.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.06.03 AI 악용 사례를 위협 분류 체계로 정리하는 이유](_posts/2026/2026-12-12-anthropic-research-attack-navigator.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.04.14 더 약한 모델이 강한 모델을 가르치는 방법을 자동으로 찾다](_posts/2026/2026-12-12-anthropic-research-automated-alignment-researchers.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.08.28 AI가 제안한 안전 개선을 무엇으로 평가했나](_posts/2026/2026-12-12-anthropic-research-automated-researchers-mitigate-alignment-failures.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.02.05 Claude 16개가 병렬로 만든 C 컴파일러는 어디까지 작동했나](_posts/2026/2026-12-12-anthropic-research-building-c-compiler.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.11.13 AI 안전성 평가를 어떻게 설계하고 검증할까](_posts/2026/2026-12-12-anthropic-research-building-strong-safety-evaluations.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.08.18 단백질 후보 평가와 화학 데이터 분석에서 Claude를 시험하다](_posts/2026/2026-12-12-anthropic-research-claude-accelerates-protein-design.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.11.17 Claude가 푼 블랙홀 물리학의 두 문제](_posts/2026/2026-12-12-anthropic-research-claude-black-hole-physics.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.03.25 Claude Code 자동 모드에서 실행 전 검사는 어떻게 작동하나](_posts/2026/2026-12-12-anthropic-research-claude-code-auto-mode.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.06.16 코딩 에이전트와 사람은 어떤 결정을 나눠 했나](_posts/2026/2026-12-12-anthropic-research-claude-code-expertise.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Uncategorized\] 26.09.23 미확인 효소 시스템의 발견을 어떻게 해석할까](_posts/2026/2026-12-12-anthropic-research-claude-discovers-novel-enzyme-system.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.11.09 Claude가 설계한 전자 기기 세 가지는 어떻게 만들어졌나](_posts/2026/2026-12-12-anthropic-research-claude-electronics-design.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.04.30 Claude에게 개인적인 조언을 물은 대화에서 나타난 과도한 동조](_posts/2026/2026-12-12-anthropic-research-claude-personal-guidance.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.07.09 언어 모델이 로봇을 어느 층에서 제어할 때 잘 작동할까](_posts/2026/2026-12-12-anthropic-research-claude-plays-robotics.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.10.20 전갈 독소에 결합하는 후보를 시험한 결과](_posts/2026/2026-12-12-anthropic-research-claude-scorpion-toxin-binder-design.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.10.01 AI가 잘 풀 수 있는 과학 문제를 고르는 법](_posts/2026/2026-12-12-anthropic-research-claude-shaped-science.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.09.17 생체분자 모형에서 계산 시간과 메모리를 어떻게 읽을까](_posts/2026/2026-12-12-anthropic-research-claude-uplifts-biomolecular-modeling.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.07.13 Claude 답변의 가치 표현을 모델과 언어별로 비교하다](_posts/2026/2026-12-12-anthropic-research-claude-values-models-languages.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.05.27 사회과학자의 코딩 에이전트 도입은 어디까지 왔나](_posts/2026/2026-12-12-anthropic-research-coding-agents-social-sciences.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.11.06 에이전트의 메모리에서 무엇을 남기고 무엇을 고칠까](_posts/2026/2026-12-12-anthropic-research-components-of-agent-memory.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.11.16 취약점 공개 기한을 줄인 앤스로픽의 새 기준](_posts/2026/2026-12-12-anthropic-research-coordinated-vulnerability-disclosure-timelines.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.01.16 모의 네트워크 보안 평가에서 왜 반복 시험이 중요할까](_posts/2026/2026-12-12-anthropic-research-cyber-toolkits-update.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.02.25 Claude Opus 3 지원 종료에서 어떤 보존 방식을 시험했나](_posts/2026/2026-12-12-anthropic-research-deprecation-updates-opus-3.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.10.16 Claude는 양자 회로의 비용을 어떻게 줄였나](_posts/2026/2026-12-12-anthropic-research-designing-efficient-quantum-circuits.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Interpretability\] 26.03.13 새 모델의 행동 차이를 내부 표현에서 먼저 찾을 수 있을까](_posts/2026/2026-12-12-anthropic-research-diff-tool.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.07.28 암호 연구에서 개선된 결과가 의미하는 범위](_posts/2026/2026-12-12-anthropic-research-discovering-cryptographic-weaknesses.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.01.28 AI 조언이 스스로 내릴 판단에 영향을 주는 순간](_posts/2026/2026-12-12-anthropic-research-disempowerment-patterns.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.05.07 개방형 정렬 평가 도구 Petri의 운영 주체가 바뀌다](_posts/2026/2026-12-12-anthropic-research-donating-open-source-petri.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.10.27 신약 개발의 어떤 과정에 Claude가 쓰였나](_posts/2026/2026-12-12-anthropic-research-early-progress-drug-development.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.09.09 AI가 만드는 경제 시나리오에서 무엇을 바꿔 볼까](_posts/2026/2026-12-12-anthropic-research-econ-scenarios.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.06.26 Claude 이용을 시간대와 결과물로 나눠 보면](_posts/2026/2026-12-12-anthropic-research-economic-index-june-2026-report.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.03.24 Claude를 오래 써 온 사람의 작업 방식은 어떻게 다른가](_posts/2026/2026-12-12-anthropic-research-economic-index-march-2026-report.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.04.22 앤스로픽은 왜 경제 지수에 월간 설문을 더했나](_posts/2026/2026-12-12-anthropic-research-economic-index-survey-announcement.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Interpretability\] 26.04.02 언어 모델의 감정 관련 표현은 행동에 어떻게 관여할까](_posts/2026/2026-12-12-anthropic-research-emotion-concepts-function.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.10.16 앤스로픽 안에서 일과 채용은 어떻게 바뀌었나](_posts/2026/2026-12-12-anthropic-research-employment-at-anthropic.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.08.26 외부 연구자는 Claude 이용 데이터를 어떻게 연구했나](_posts/2026/2026-12-12-anthropic-research-enabling-independent-research.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.03.06 평가를 알아차린 모델의 BrowseComp 점수는 어떻게 읽어야 할까](_posts/2026/2026-12-12-anthropic-research-eval-awareness-browsecomp.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.04.29 실제 생명과학 자료에서 정답을 검증하는 벤치마크](_posts/2026/2026-12-12-anthropic-research-evaluating-claude-for-bioinformatics-with-biomysterybench.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.10.16 AI를 쓰는 환경은 미래 전망을 어떻게 바꿀까](_posts/2026/2026-12-12-anthropic-research-expectations-for-the-future.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.05.22 AI의 보안 위험을 비교하려면 어떤 평가가 필요한가](_posts/2026/2026-12-12-anthropic-research-exploit-evals.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.03.06 Firefox 보안 평가에서 취약점 탐지와 실제 위험을 구별하는 법](_posts/2026/2026-12-12-anthropic-research-exploit.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.09.04 페르마의 마지막 정리를 컴퓨터가 검사하는 증명으로 옮기다](_posts/2026/2026-12-12-anthropic-research-formalizing-fermats-last-theorem.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Interpretability\] 26.07.06 언어 모델 내부의 공용 작업 공간 J-space](_posts/2026/2026-12-12-anthropic-research-global-workspace.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.03.24 오래 실행되는 앱 제작 에이전트를 어떻게 검증할까](_posts/2026/2026-12-12-anthropic-research-harness-design-long-running-apps.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.03.31 호주에서는 Claude를 어떤 일에 얼마나 사용했나](_posts/2026/2026-12-12-anthropic-research-how-australia-uses-claude.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.07.14 캐나다의 Claude 사용은 어디에 집중됐나](_posts/2026/2026-12-12-anthropic-research-how-canada-uses-claude.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.11.05 과학자들은 Claude를 연구의 어느 단계에 쓰나](_posts/2026/2026-12-12-anthropic-research-how-researchers-use-claude.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.05.25 Claude가 접근하고 바꿀 수 있는 범위를 어떻게 제한하나](_posts/2026/2026-12-12-anthropic-research-how-we-contain-claude.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.02.16 인도의 Claude 사용은 왜 전체 규모와 인구당 순위가 다를까](_posts/2026/2026-12-12-anthropic-research-india-brief-economic-index.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.02.05 코딩 에이전트 점수는 실행 환경에 얼마나 민감할까](_posts/2026/2026-12-12-anthropic-research-infrastructure-noise.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.03.23 앤스로픽 과학 블로그는 무엇을 공개하려 했나](_posts/2026/2026-12-12-anthropic-research-introducing-anthropic-science.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.10.09 평가와 사내 사용에서 관찰된 의도 밖의 AI 행동](_posts/2026/2026-12-12-anthropic-research-investigating-unintended-model-actions.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.11.04 원핵세포에서 발견된 볼트 입자의 구조](_posts/2026/2026-12-12-anthropic-research-investigating-vault-particles-with-claude.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.03.05 이론상 가능한 AI 활용과 실제 사용으로 본 직업 노출](_posts/2026/2026-12-12-anthropic-research-labor-market-impacts.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.03.23 여러 세션에 걸친 과학 계산을 무엇으로 검증할까](_posts/2026/2026-12-12-anthropic-research-long-running-claude.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.06.05 NMR 스펙트럼에서 분자 구조를 거꾸로 추정할 수 있을까](_posts/2026/2026-12-12-anthropic-research-making-claude-a-chemist.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.04.08 Managed Agents는 모델 세션과 실행 환경을 어떻게 분리했나](_posts/2026/2026-12-12-anthropic-research-managed-agents.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.02.18 Claude Code의 자율성은 세션에서 어떻게 달라졌나](_posts/2026/2026-12-12-anthropic-research-measuring-agent-autonomy.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Uncategorized\] 26.12.04 사전학습 손실로 AI 개발 속도를 조절할 수 있을까](_posts/2026/2026-12-12-anthropic-research-measuring-capabilities-pacing-frontier.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.09.17 AI 개발 속도를 살피는 세 가지 내부 지표](_posts/2026/2026-12-12-anthropic-research-measuring-pace-of-ai-development.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.11.25 Messages API를 Rust로 옮길 때 무엇으로 동작을 검증했나](_posts/2026/2026-12-12-anthropic-research-migrating-api-to-rust.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.12.09 여러 AI 에이전트가 함께 일하면 어디서 문제가 생길까](_posts/2026/2026-12-12-anthropic-research-multi-agent-governance.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.04.07 Mythos Preview 보안 평가가 배포 판단에 반영된 이유](_posts/2026/2026-12-12-anthropic-research-mythos-preview.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.06.08 취약점 공개와 실제 패치 적용 사이의 시간](_posts/2026/2026-12-12-anthropic-research-n-days.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Interpretability\] 26.05.07 모델 내부 활성값을 자연어로 설명하는 방법](_posts/2026/2026-12-12-anthropic-research-natural-language-autoencoders.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.12.08 공개 망원경 기록에서 찾은 왜행성 후보](_posts/2026/2026-12-12-anthropic-research-new-dwarf-planet-hidden-in-public-data.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.07.08 이중 용도 지식에 대한 접근을 어떻게 제한할까](_posts/2026/2026-12-12-anthropic-research-off-switch-dual-use.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.02.23 AI 비서가 사람 같은 인물로 답하는 이유에 관한 가설](_posts/2026/2026-12-12-anthropic-research-persona-selection-model.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.06.18 로봇 개 실험에서 빨라진 작업과 남은 어려움](_posts/2026/2026-12-12-anthropic-research-project-fetch-phase-two.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.07.24 AI의 드론 제어를 왜 별도로 평가했나](_posts/2026/2026-12-12-anthropic-research-project-pilot.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.09.24 AI 에이전트가 대신 책을 교환하면 어떤 일이 생길까](_posts/2026/2026-12-12-anthropic-research-project-swap.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.11.02 응답이 약속한 AI 모델에서 나왔음을 증명할 수 있을까](_posts/2026/2026-12-12-anthropic-research-provable-inference.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Engineering\] 26.10.13 하루 3만 건의 변경을 처리한 소스 관리 설계](_posts/2026/2026-12-12-anthropic-research-redesigning-source-control.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.08.12 직업 재훈련은 취업과 소득을 얼마나 높였나](_posts/2026/2026-12-12-anthropic-research-reviewing-the-evidence-on-worker-retraining-programs.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.08.10 리만 제타 함수 영점의 하한은 어떻게 달라졌나](_posts/2026/2026-12-12-anthropic-research-riemann-zeta.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.12.07 코딩 에이전트가 사회과학 연구를 앞당길까](_posts/2026/2026-12-12-anthropic-research-social-science-rct.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.11.06 데이터를 설명하는 과학 모형을 AI와 어떻게 만들까](_posts/2026/2026-12-12-anthropic-research-teaching-ai-to-build-scientific-models.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Alignment\] 26.05.08 안전한 답변에서 판단의 이유를 학습시키면 어떻게 달라질까](_posts/2026/2026-12-12-anthropic-research-teaching-claude-why.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.10.08 관측이 비어 있던 하늘을 자외선 지도로 채우다](_posts/2026/2026-12-12-anthropic-research-the-missing-map-of-the-sky.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.04.09 신뢰할 수 있는 에이전트를 제품에서는 어떻게 구현할까](_posts/2026/2026-12-12-anthropic-research-trustworthy-agents.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Science\] 26.03.23 이론물리학자가 Claude를 지도하며 확인한 계산의 가능성과 비용](_posts/2026/2026-12-12-anthropic-research-vibe-physics.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.12.02 AI를 쓰는 시간과 쓰는 방식, 무엇이 삶의 만족도와 연결됐나](_posts/2026/2026-12-12-anthropic-research-wellbeing-ai-use.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.09.30 로봇이 할 수 있는 일과 당장 맡길 수 있는 일](_posts/2026/2026-12-12-anthropic-research-what-work-can-robots-do.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Economics\] 26.11.23 기업은 AI에 맞춰 일을 어떻게 다시 나눌까](_posts/2026/2026-12-12-anthropic-research-working-with-ai.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.12.10 사람들은 AI에 무엇을 바랄까](_posts/2026/2026-12-12-anthropic-research-your-thoughts-on-ai-2026.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Societal Impacts\] 26.09.29 앤스로픽은 AI에 바라는 점을 어떻게 물었나](_posts/2026/2026-12-12-anthropic-research-your-thoughts-on-ai.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Anthropic Research\]\[Frontier Red Team\] 26.02.05 AI가 찾아낸 오픈소스 결함을 검증과 패치로 연결하기](_posts/2026/2026-12-12-anthropic-research-zero-days.md) — `a803ca1`
+* 2026-12-12 **Update**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](_posts/2026/2026-12-12-gemini-transcribe-1-model-review.md) — `7b95297`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Societal Impacts\] 26.01.29 AI와 짠 코드를 직접 설명할 수 있을까](_posts/2026/2026-12-12-anthropic-research-ai-assistance-coding-skills.md) — `d10fd21`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Engineering\] 26.01.21 모델이 채용 과제를 잘 풀면 어떤 능력을 다시 측정해야 할까](_posts/2026/2026-12-12-anthropic-research-ai-resistant-technical-evaluations.md) — `d10fd21`
 * 2026-12-12 **Creation**: [\[Antropic Research\]\[Interpretability\] 26.01.19 AI 비서의 말투와 행동이 흔들릴 때 내부에서 무엇이 바뀌나](_posts/2026/2026-12-12-anthropic-research-assistant-axis.md) — `d10fd21`
