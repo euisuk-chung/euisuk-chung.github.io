@@ -275,6 +275,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-12 **Update**: [AI가 코드를 짜면, 누가 ‘완료’를 결정할까?](_posts/2026/2026-12-12-agent-judgment-and-verification.md) — `cebabda`
+* 2026-12-12 **Creation**: [\[Antropic Research\]\[Economics\] 26.12.10 AI 역량의 발전은 왜 빨라지는가](_posts/2026/2026-12-12-anthropic-research-acceleration-in-ai-capabilities.md) — `607dde7`
 * 2026-12-12 **Creation**: [에이전트에게 더 큰 일을 맡길수록, 무엇을 직접 판단해야 할까](_posts/2026/2026-12-12-agent-judgment-and-verification.md) — `bcdad6c`
 * 2026-12-12 **Creation**: [Model Review](_concepts/model-review.md) — `63eb0b3`
 * 2026-12-12 **Creation**: [\[Model Review\] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](_posts/2026/2026-12-12-gemini-transcribe-1-model-review.md) — `63eb0b3`
