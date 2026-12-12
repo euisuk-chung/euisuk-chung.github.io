@@ -16,7 +16,13 @@ sources:
     last_modified: "2026-12-10T22:18:49.200Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-acceleration/cover.jpg"
 ---
+
+![AI 연구를 상징하는 칩과 위로 휘어지는 화살표가 담긴 표지](/img/reviews/2026/anthropic-research-acceleration/cover.jpg)
+
+AI가 다음 모델의 연구를 돕는 되먹임을 표현한 이 글의 표지입니다.
+{: .caption}
 
 ## AI가 다음 AI를 만드는 일을 얼마나 앞당길까
 
@@ -37,6 +43,11 @@ AI 자동화는 반대 방향으로 작용합니다. 새 모델이 연구 업무
 | 컴퓨팅 투입에 대한 역량의 반응이 일정하게 유지됨 | 108 | 44% |
 | 컴퓨팅 투입에 대한 역량의 반응이 갈수록 커짐 | 108 | 94% |
 | 개선하기 어려운 연구 업무가 전체 진전을 제한함 | 3 | 1개 |
+
+![2028년 말 AECI 300에 도달한 비율. 컴퓨팅 효과가 일정한 가정 44%, 커지는 가정 94%](/img/reviews/2026/anthropic-research-acceleration/scenario-comparison.jpg)
+
+각각 108개인 두 시나리오 묶음의 도달 비율을 다시 그렸습니다. 세 가지 병목 사례의 결과는 위 표에 있습니다. [Anthropic Research 원본 그림](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
+{: .caption}
 
 같은 과거 데이터에 들어맞아도 컴퓨팅에 둔 가정 하나에 따라 44%와 94%로 차이가 납니다. 저자들은 제시한 219개 시나리오에서 향후 2년의 역량 개선 속도가 2026년보다 높아졌다고 보고합니다. 이 숫자를 실제 발생 확률로 해석하려면 어느 가정에 얼마만큼의 가능성을 줄지에 대한 근거가 따로 필요합니다. 블로그에서 저자들이 밝힌 주관적 전망도 표의 시나리오 집계와 구분해서 읽어야 합니다. [Anthropic Research 시나리오 차트와 본문](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
 
