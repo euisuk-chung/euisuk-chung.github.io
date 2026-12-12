@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.06.05 NMR 스펙트럼에서 분자 구조를 거꾸로 추정할 수 있을까"
+title: "[Anthropic Research][Science] 26.06.05 NMR 스펙트럼에서 분자 구조를 거꾸로 추정할 수 있을까"
 description: "분자 구조에서 스펙트럼을 예측하는 것과 스펙트럼에서 구조를 찾는 실험의 차이를 설명합니다."
 date: "2026-12-12"
 tags:

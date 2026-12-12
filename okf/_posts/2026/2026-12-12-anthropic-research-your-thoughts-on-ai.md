@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.09.29 앤스로픽은 AI에 바라는 점을 어떻게 물었나"
+title: "[Anthropic Research][Societal Impacts] 26.09.29 앤스로픽은 AI에 바라는 점을 어떻게 물었나"
 description: "2026년 9월 공개된 AI 인터뷰 모집 글에서 어떤 질문을 하고 참여자에게 어떤 공개 선택을 주었는지 정리합니다."
 date: "2026-12-12"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Interpretability] 26.03.13 새 모델의 행동 차이를 내부 표현에서 먼저 찾을 수 있을까"
+title: "[Anthropic Research][Interpretability] 26.03.13 새 모델의 행동 차이를 내부 표현에서 먼저 찾을 수 있을까"
 description: "기존 문항으로 찾기 어려운 변화의 후보를 좁히기 위해 두 모델의 내부 표현을 비교한 해석 연구를 정리합니다."
 date: "2026-12-12"
 tags:

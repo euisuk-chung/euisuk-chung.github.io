@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.12.10 AI 역량의 발전은 왜 빨라지는가"
+title: "[Anthropic Research][Economics] 26.12.10 AI 역량의 발전은 왜 빨라지는가"
 description: "AI가 후속 모델 연구를 자동화할수록 역량 개선이 빨라질 수 있다는 경제 모형을 살펴보고, 219개 시나리오를 가르는 가정과 벤치마크의 한계를 짚습니다."
 date: "2026-12-12"
 tags:

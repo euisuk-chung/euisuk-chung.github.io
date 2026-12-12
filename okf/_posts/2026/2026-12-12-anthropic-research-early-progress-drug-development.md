@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.10.27 신약 개발의 어떤 과정에 Claude가 쓰였나"
+title: "[Anthropic Research][Science] 26.10.27 신약 개발의 어떤 과정에 Claude가 쓰였나"
 description: "앤스로픽이 공개한 제약사 협업 사례에서 제조 문서 검토와 연구 운영에 쓰인 AI의 범위를 살펴봅니다."
 date: "2026-12-12"
 tags:

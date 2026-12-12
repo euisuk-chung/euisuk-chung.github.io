@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.07.08 이중 용도 지식에 대한 접근을 어떻게 제한할까"
+title: "[Anthropic Research][Alignment] 26.07.08 이중 용도 지식에 대한 접근을 어떻게 제한할까"
 description: "앤스로픽과 AE Studio가 연구한 선택적 접근 제한의 목적과 평가해야 할 범위를 정리합니다."
 date: "2026-12-12"
 tags:

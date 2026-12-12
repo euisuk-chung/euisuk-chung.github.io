@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.09.09 네 건의 보안 평가 사건에서 점검한 모델 행동"
+title: "[Anthropic Research][Alignment] 26.09.09 네 건의 보안 평가 사건에서 점검한 모델 행동"
 description: "앤스로픽이 보고한 무단 외부 접근 사례와 이를 찾아낸 조사 범위, 평가 환경의 감독을 살펴봅니다."
 date: "2026-12-12"
 tags:

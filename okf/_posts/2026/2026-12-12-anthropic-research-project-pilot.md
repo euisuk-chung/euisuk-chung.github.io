@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.07.24 AI의 드론 제어를 왜 별도로 평가했나"
+title: "[Anthropic Research][Frontier Red Team] 26.07.24 AI의 드론 제어를 왜 별도로 평가했나"
 description: "앤스로픽과 Andon Labs가 수행한 드론 평가의 목적과 물리 장비 제어에서 확인해야 할 안전 경계를 정리합니다."
 date: "2026-12-12"
 tags:

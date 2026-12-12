@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.04.14 더 약한 모델이 강한 모델을 가르치는 방법을 자동으로 찾다"
+title: "[Anthropic Research][Alignment] 26.04.14 더 약한 모델이 강한 모델을 가르치는 방법을 자동으로 찾다"
 description: "앤스로픽의 자동 정렬 연구에서 약한 교사 모델의 감독을 개선한 실험과 배포 규모에서 남은 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

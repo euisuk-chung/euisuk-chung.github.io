@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.10.16 일반 대중과 앤스로픽 직원의 AI 전망은 얼마나 다를까"
+title: "[Anthropic Research][Economics] 26.10.16 일반 대중과 앤스로픽 직원의 AI 전망은 얼마나 다를까"
 description: "미국 성인과 앤스로픽 직원이 AI 역량과 자신의 업무에 관해 다르게 예상한 결과를 살펴봅니다."
 date: "2026-12-12"
 tags:

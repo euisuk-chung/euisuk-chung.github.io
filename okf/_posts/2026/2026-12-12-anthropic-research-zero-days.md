@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.02.05 AI가 찾아낸 오픈소스 결함을 검증과 패치로 연결하기"
+title: "[Anthropic Research][Frontier Red Team] 26.02.05 AI가 찾아낸 오픈소스 결함을 검증과 패치로 연결하기"
 description: "앤스로픽의 오픈소스 보안 평가에서 발견, 검증, 패치의 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

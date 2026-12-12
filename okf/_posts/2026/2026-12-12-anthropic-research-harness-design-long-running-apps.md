@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.03.24 오래 실행되는 앱 제작 에이전트를 어떻게 검증할까"
+title: "[Anthropic Research][Engineering] 26.03.24 오래 실행되는 앱 제작 에이전트를 어떻게 검증할까"
 description: "계획·구현·평가의 역할을 나눈 하네스가 긴 앱 제작에서 기준과 진행 상황을 보존하는 방식을 정리합니다."
 date: "2026-12-12"
 tags:

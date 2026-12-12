@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Interpretability] 26.04.02 언어 모델의 감정 관련 표현은 행동에 어떻게 관여할까"
+title: "[Anthropic Research][Interpretability] 26.04.02 언어 모델의 감정 관련 표현은 행동에 어떻게 관여할까"
 description: "Claude Sonnet 4.5에서 발견한 감정 관련 활성 패턴과 답변 행동에 관한 실험을 정리합니다."
 date: "2026-12-12"
 tags:

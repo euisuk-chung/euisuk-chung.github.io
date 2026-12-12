@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.12.08 공개 망원경 기록에서 찾은 왜행성 후보"
+title: "[Anthropic Research][Science] 26.12.08 공개 망원경 기록에서 찾은 왜행성 후보"
 description: "같은 방향으로 이동하는 희미한 천체 신호를 여러 관측 자료에서 추적하고 독립 영상으로 검증한 과정을 정리합니다."
 date: "2026-12-12"
 tags:

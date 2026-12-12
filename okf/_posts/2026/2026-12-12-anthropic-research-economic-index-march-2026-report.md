@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.03.24 Claude를 오래 써 온 사람의 작업 방식은 어떻게 다른가"
+title: "[Anthropic Research][Economics] 26.03.24 Claude를 오래 써 온 사람의 작업 방식은 어떻게 다른가"
 description: "경제 지수 3월 보고서가 본 숙련 사용자와 신규 사용자의 과제 선택 및 성공률 차이를 정리합니다."
 date: "2026-12-12"
 tags:

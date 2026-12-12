@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.11.05 과학자들은 Claude를 연구의 어느 단계에 쓰나"
+title: "[Anthropic Research][Economics] 26.11.05 과학자들은 Claude를 연구의 어느 단계에 쓰나"
 description: "Claude와 Claude Code 연구 세션 20만 7천 건에서 나타난 활용 유형과 연구 가속 시나리오를 구분해 살펴봅니다."
 date: "2026-12-12"
 tags:

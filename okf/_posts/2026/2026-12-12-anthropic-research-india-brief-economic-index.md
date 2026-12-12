@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.02.16 인도의 Claude 사용은 왜 전체 규모와 인구당 순위가 다를까"
+title: "[Anthropic Research][Economics] 26.02.16 인도의 Claude 사용은 왜 전체 규모와 인구당 순위가 다를까"
 description: "인도 Claude.ai 대화의 전체 규모와 지역별 집중도, 업무 성격을 함께 읽습니다."
 date: "2026-12-12"
 tags:

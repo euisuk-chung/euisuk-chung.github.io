@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.11.09 Claude가 설계한 전자 기기 세 가지는 어떻게 만들어졌나"
+title: "[Anthropic Research][Science] 26.11.09 Claude가 설계한 전자 기기 세 가지는 어떻게 만들어졌나"
 description: "회로와 기구, 펌웨어를 함께 설계해 시제품을 만든 실험과 실제 제조에서 남은 검증을 살펴봅니다."
 date: "2026-12-12"
 tags:

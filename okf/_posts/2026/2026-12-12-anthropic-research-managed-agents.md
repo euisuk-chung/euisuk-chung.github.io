@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.04.08 Managed Agents는 모델 세션과 실행 환경을 어떻게 분리했나"
+title: "[Anthropic Research][Engineering] 26.04.08 Managed Agents는 모델 세션과 실행 환경을 어떻게 분리했나"
 description: "장시간 에이전트에 필요한 세션 기록과 도구 실행 환경을 분리한 설계와 지연 시간의 변화를 설명합니다."
 date: "2026-12-12"
 tags:

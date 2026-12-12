@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.10.08 관측이 비어 있던 하늘을 자외선 지도로 채우다"
+title: "[Anthropic Research][Science] 26.10.08 관측이 비어 있던 하늘을 자외선 지도로 채우다"
 description: "여러 파장의 관측 자료로 자외선 지도에서 비어 있던 부분을 추정하고 검증한 과정을 정리합니다."
 date: "2026-12-12"
 tags:

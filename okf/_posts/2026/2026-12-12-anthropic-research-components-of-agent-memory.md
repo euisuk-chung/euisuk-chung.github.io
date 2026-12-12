@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.11.06 에이전트의 메모리에서 무엇을 남기고 무엇을 고칠까"
+title: "[Anthropic Research][Engineering] 26.11.06 에이전트의 메모리에서 무엇을 남기고 무엇을 고칠까"
 description: "작업 중 쓰는 기록과 세션 사이의 정리 과정이 에이전트의 판단에 어떻게 관여하는지 살펴봅니다."
 date: "2026-12-12"
 tags:

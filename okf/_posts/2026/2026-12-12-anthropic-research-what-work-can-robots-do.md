@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.09.30 로봇이 할 수 있는 일과 당장 맡길 수 있는 일"
+title: "[Anthropic Research][Economics] 26.09.30 로봇이 할 수 있는 일과 당장 맡길 수 있는 일"
 description: "미국 노동시간을 기준으로 로봇이 수행할 수 있는 물리 작업의 비중과 도입 비용의 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

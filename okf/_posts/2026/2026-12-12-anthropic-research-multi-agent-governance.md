@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.12.09 여러 AI 에이전트가 함께 일하면 어디서 문제가 생길까"
+title: "[Anthropic Research][Societal Impacts] 26.12.09 여러 AI 에이전트가 함께 일하면 어디서 문제가 생길까"
 description: "앤스로픽이 여러 에이전트에서 관찰한 집단 실패와 통제 실험에서 살펴본 운영 규칙을 정리합니다."
 date: "2026-12-12"
 tags:

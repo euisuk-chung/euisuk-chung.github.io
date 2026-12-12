@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.10.20 전갈 독소에 결합하는 후보를 시험한 결과"
+title: "[Anthropic Research][Science] 26.10.20 전갈 독소에 결합하는 후보를 시험한 결과"
 description: "전갈 독소를 대상으로 한 결합 단백질 후보의 평가와 치료 효과를 확인하는 별도 단계의 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

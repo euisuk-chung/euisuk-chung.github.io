@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.06.16 코딩 에이전트와 사람은 어떤 결정을 나눠 했나"
+title: "[Anthropic Research][Economics] 26.06.16 코딩 에이전트와 사람은 어떤 결정을 나눠 했나"
 description: "Claude Code 세션 약 40만 건에서 발견한 계획과 실행의 분담, 사용자 전문성과 성공 여부의 관계를 살펴봅니다."
 date: "2026-12-12"
 tags:

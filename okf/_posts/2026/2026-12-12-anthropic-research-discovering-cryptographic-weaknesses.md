@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.07.28 암호 연구에서 개선된 결과가 의미하는 범위"
+title: "[Anthropic Research][Frontier Red Team] 26.07.28 암호 연구에서 개선된 결과가 의미하는 범위"
 description: "앤스로픽의 암호 분석 보고에서 연구 대상과 실서비스의 영향 범위를 구분하는 방법을 살펴봅니다."
 date: "2026-12-12"
 tags:

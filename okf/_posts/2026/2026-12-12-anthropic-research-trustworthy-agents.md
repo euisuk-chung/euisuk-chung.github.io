@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.04.09 신뢰할 수 있는 에이전트를 제품에서는 어떻게 구현할까"
+title: "[Anthropic Research][Frontier Red Team] 26.04.09 신뢰할 수 있는 에이전트를 제품에서는 어떻게 구현할까"
 description: "앤스로픽의 에이전트 원칙이 사람의 통제, 도구 보안, 투명성과 개인정보 보호로 이어지는 이유를 정리합니다."
 date: "2026-12-12"
 tags:

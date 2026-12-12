@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.04.22 앤스로픽은 왜 경제 지수에 월간 설문을 더했나"
+title: "[Anthropic Research][Economics] 26.04.22 앤스로픽은 왜 경제 지수에 월간 설문을 더했나"
 description: "앤스로픽이 이용 통계와 노동시장 자료에 사람들의 경험과 기대를 더하기 위해 발표한 월간 설문을 정리합니다."
 date: "2026-12-12"
 tags:

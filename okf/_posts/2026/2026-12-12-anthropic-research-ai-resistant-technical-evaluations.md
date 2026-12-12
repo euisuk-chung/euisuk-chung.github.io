@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.01.21 모델이 채용 과제를 잘 풀면 어떤 능력을 다시 측정해야 할까"
+title: "[Anthropic Research][Engineering] 26.01.21 모델이 채용 과제를 잘 풀면 어떤 능력을 다시 측정해야 할까"
 description: "앤스로픽의 성능 최적화 과제를 통해 AI 사용이 허용된 기술 평가 설계를 살펴봅니다."
 date: "2026-12-12"
 tags:

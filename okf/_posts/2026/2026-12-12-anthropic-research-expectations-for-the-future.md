@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.10.16 AI를 쓰는 환경은 미래 전망을 어떻게 바꿀까"
+title: "[Anthropic Research][Economics] 26.10.16 AI를 쓰는 환경은 미래 전망을 어떻게 바꿀까"
 description: "앤스로픽이 공개한 사내 노동 변화와 미국 대중의 AI 기대 조사 두 편의 관계를 정리합니다."
 date: "2026-12-12"
 tags:

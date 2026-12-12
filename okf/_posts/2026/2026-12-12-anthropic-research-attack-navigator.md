@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.06.03 AI 악용 사례를 위협 분류 체계로 정리하는 이유"
+title: "[Anthropic Research][Frontier Red Team] 26.06.03 AI 악용 사례를 위협 분류 체계로 정리하는 이유"
 description: "앤스로픽이 조사한 악용 계정의 관측 통계를 방어 계획에 활용할 때 표본의 범위를 설명합니다."
 date: "2026-12-12"
 tags:

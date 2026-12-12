@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.05.08 안전한 답변에서 판단의 이유를 학습시키면 어떻게 달라질까"
+title: "[Anthropic Research][Alignment] 26.05.08 안전한 답변에서 판단의 이유를 학습시키면 어떻게 달라질까"
 description: "앤스로픽이 안전한 응답 예시와 그 이유를 함께 사용한 학습 실험 및 평가 분포의 한계를 정리합니다."
 date: "2026-12-12"
 tags:

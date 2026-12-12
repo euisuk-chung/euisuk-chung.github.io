@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.12.10 사람들은 AI에 무엇을 바랄까"
+title: "[Anthropic Research][Societal Impacts] 26.12.10 사람들은 AI에 무엇을 바랄까"
 description: "앤스로픽의 49만 명 인터뷰를 통해 AI에 기대하는 안전과 접근성, 경제적 경험에 관한 응답의 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

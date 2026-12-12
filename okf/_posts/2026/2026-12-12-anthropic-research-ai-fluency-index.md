@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Uncategorized] 26.02.23 AI 활용 능력은 대화에서 어떤 행동으로 나타날까"
+title: "[Anthropic Research][Uncategorized] 26.02.23 AI 활용 능력은 대화에서 어떤 행동으로 나타날까"
 description: "앤스로픽 교육 보고서가 익명 대화에서 검토, 질문, 협업 등 활용 능력을 나타내는 행동을 세는 방식을 정리합니다."
 date: "2026-12-12"
 tags:

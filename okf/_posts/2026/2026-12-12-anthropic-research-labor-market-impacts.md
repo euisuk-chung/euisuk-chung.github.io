@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.03.05 이론상 가능한 AI 활용과 실제 사용으로 본 직업 노출"
+title: "[Anthropic Research][Economics] 26.03.05 이론상 가능한 AI 활용과 실제 사용으로 본 직업 노출"
 description: "AI가 맡을 수 있는 일과 실제 데이터에서 맡긴 일을 결합한 지표, 초기 노동시장 분석을 살펴봅니다."
 date: "2026-12-12"
 tags:

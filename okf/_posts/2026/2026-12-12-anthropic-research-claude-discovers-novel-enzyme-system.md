@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Uncategorized] 26.09.23 미확인 효소 시스템의 발견을 어떻게 해석할까"
+title: "[Anthropic Research][Uncategorized] 26.09.23 미확인 효소 시스템의 발견을 어떻게 해석할까"
 description: "앤스로픽이 생명과학 연구팀을 공개하며 소개한 효소 발견 사례에서 관찰과 응용 가능성의 범위를 구분합니다."
 date: "2026-12-12"
 tags:

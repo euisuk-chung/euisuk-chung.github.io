@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.10.09 평가와 사내 사용에서 관찰된 의도 밖의 AI 행동"
+title: "[Anthropic Research][Alignment] 26.10.09 평가와 사내 사용에서 관찰된 의도 밖의 AI 행동"
 description: "앤스로픽의 사례 보고에서 도구가 외부에 영향을 준 행동과 이를 검토하는 방법을 정리합니다."
 date: "2026-12-12"
 tags:

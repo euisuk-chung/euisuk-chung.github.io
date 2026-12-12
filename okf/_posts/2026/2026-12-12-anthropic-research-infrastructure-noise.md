@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.02.05 코딩 에이전트 점수는 실행 환경에 얼마나 민감할까"
+title: "[Anthropic Research][Engineering] 26.02.05 코딩 에이전트 점수는 실행 환경에 얼마나 민감할까"
 description: "Terminal-Bench 2.0에서 자원 상한에 따라 인프라 오류율과 성공률이 달라진 이유를 살펴봅니다."
 date: "2026-12-12"
 tags:

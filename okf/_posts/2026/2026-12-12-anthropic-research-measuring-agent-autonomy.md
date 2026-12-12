@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.02.18 Claude Code의 자율성은 세션에서 어떻게 달라졌나"
+title: "[Anthropic Research][Societal Impacts] 26.02.18 Claude Code의 자율성은 세션에서 어떻게 달라졌나"
 description: "Claude Code 세션과 API 도구 호출로 실행 시간과 사용자의 개입 방식을 살펴봅니다."
 date: "2026-12-12"
 tags:

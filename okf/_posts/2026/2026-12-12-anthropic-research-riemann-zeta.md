@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.08.10 리만 제타 함수 영점의 하한은 어떻게 달라졌나"
+title: "[Anthropic Research][Science] 26.08.10 리만 제타 함수 영점의 하한은 어떻게 달라졌나"
 description: "리만 가설과 관련된 영점 비율의 하한을 41.6%에서 67.2%로 높였다는 결과를 설명합니다."
 date: "2026-12-12"
 tags:

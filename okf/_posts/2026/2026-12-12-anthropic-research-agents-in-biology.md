@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.06.08 생명과학 데이터 수집에서 재현성이 중요한 이유"
+title: "[Anthropic Research][Science] 26.06.08 생명과학 데이터 수집에서 재현성이 중요한 이유"
 description: "생명과학 데이터 연구에서 에이전트가 수집 조건과 결과를 일관되게 검증하기 어려웠던 사례를 정리합니다."
 date: "2026-12-12"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.02.05 Claude 16개가 병렬로 만든 C 컴파일러는 어디까지 작동했나"
+title: "[Anthropic Research][Engineering] 26.02.05 Claude 16개가 병렬로 만든 C 컴파일러는 어디까지 작동했나"
 description: "Rust로 작성한 C 컴파일러 시연에서 병렬 작업의 성과와 테스트의 역할을 살펴봅니다."
 date: "2026-12-12"
 tags:

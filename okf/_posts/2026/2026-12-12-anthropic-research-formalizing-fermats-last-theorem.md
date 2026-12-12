@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.09.04 페르마의 마지막 정리를 컴퓨터가 검사하는 증명으로 옮기다"
+title: "[Anthropic Research][Science] 26.09.04 페르마의 마지막 정리를 컴퓨터가 검사하는 증명으로 옮기다"
 description: "이미 알려진 정리의 증명을 Lean에서 처음부터 끝까지 검사하는 형식화 작업과 그 한계를 정리합니다."
 date: "2026-12-12"
 tags:

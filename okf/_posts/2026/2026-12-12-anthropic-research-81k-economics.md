@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.04.22 AI로 시간을 아낀 사람들은 일자리도 더 걱정했나"
+title: "[Anthropic Research][Economics] 26.04.22 AI로 시간을 아낀 사람들은 일자리도 더 걱정했나"
 description: "Claude 사용자 약 8만 1천 명의 응답에서 생산성 체감과 일자리 우려가 함께 나타난 결과를 설명합니다."
 date: "2026-12-12"
 tags:

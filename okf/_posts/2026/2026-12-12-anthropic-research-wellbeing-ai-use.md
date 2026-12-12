@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.12.02 AI를 쓰는 시간과 쓰는 방식, 무엇이 삶의 만족도와 연결됐나"
+title: "[Anthropic Research][Societal Impacts] 26.12.02 AI를 쓰는 시간과 쓰는 방식, 무엇이 삶의 만족도와 연결됐나"
 description: "약 2,000명의 Claude 이용자를 관찰한 연구에서 의도적 AI 사용과 웰빙 지표의 연관성을 어떻게 해석할지 살펴봅니다."
 date: "2026-12-12"
 tags:

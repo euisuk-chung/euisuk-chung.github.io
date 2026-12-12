@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.09.24 AI 에이전트가 대신 책을 교환하면 어떤 일이 생길까"
+title: "[Anthropic Research][Economics] 26.09.24 AI 에이전트가 대신 책을 교환하면 어떤 일이 생길까"
 description: "앤스로픽의 책 교환 실험에서 사람의 취향을 대변하는 일과 실제 거래 협상에 어떤 차이가 있었는지 살펴봅니다."
 date: "2026-12-12"
 tags:

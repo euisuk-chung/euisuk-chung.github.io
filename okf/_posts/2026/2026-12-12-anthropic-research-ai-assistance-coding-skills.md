@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Societal Impacts] 26.01.29 AI와 짠 코드를 직접 설명할 수 있을까"
+title: "[Anthropic Research][Societal Impacts] 26.01.29 AI와 짠 코드를 직접 설명할 수 있을까"
 description: "Python Trio 학습 실험에서 AI 지원 여부와 사용 방식에 따른 과제 수행과 이해도 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

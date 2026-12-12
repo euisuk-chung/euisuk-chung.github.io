@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.07.14 캐나다의 Claude 사용은 어디에 집중됐나"
+title: "[Anthropic Research][Economics] 26.07.14 캐나다의 Claude 사용은 어디에 집중됐나"
 description: "Anthropic Economic Index를 바탕으로 캐나다의 대화량과 주별 인구 대비 사용, 산업 구성의 연관성을 정리합니다."
 date: "2026-12-12"
 tags:

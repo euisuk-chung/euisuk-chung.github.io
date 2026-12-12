@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.02.25 Claude Opus 3 지원 종료에서 어떤 보존 방식을 시험했나"
+title: "[Anthropic Research][Alignment] 26.02.25 Claude Opus 3 지원 종료에서 어떤 보존 방식을 시험했나"
 description: "앤스로픽이 Opus 3 지원 종료 당시 밝힌 가중치 보존과 접근 방식, 모델 복지 실험을 정리합니다."
 date: "2026-12-12"
 tags:

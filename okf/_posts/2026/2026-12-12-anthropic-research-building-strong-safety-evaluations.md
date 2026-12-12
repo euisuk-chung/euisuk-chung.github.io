@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Engineering] 26.11.13 AI 안전성 평가를 어떻게 설계하고 검증할까"
+title: "[Anthropic Research][Engineering] 26.11.13 AI 안전성 평가를 어떻게 설계하고 검증할까"
 description: "안전성 평가에서 실제 배포 환경을 맞추고, 채점의 지름길을 줄여 결과의 범위를 명확히 하는 방법을 정리합니다."
 date: "2026-12-12"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Economics] 26.05.27 사회과학자의 코딩 에이전트 도입은 어디까지 왔나"
+title: "[Anthropic Research][Economics] 26.05.27 사회과학자의 코딩 에이전트 도입은 어디까지 왔나"
 description: "사회과학자 1,260명 조사에서 일반 챗봇과 코딩 에이전트 도입률, 연구 산출량의 연관성을 구분합니다."
 date: "2026-12-12"
 tags:

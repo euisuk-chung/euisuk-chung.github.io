@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Frontier Red Team] 26.07.09 언어 모델이 로봇을 어느 층에서 제어할 때 잘 작동할까"
+title: "[Anthropic Research][Frontier Red Team] 26.07.09 언어 모델이 로봇을 어느 층에서 제어할 때 잘 작동할까"
 description: "앤스로픽의 로봇 평가에서 관절 직접 제어와 학습된 제어기를 사용하는 방식의 차이를 살펴봅니다."
 date: "2026-12-12"
 tags:

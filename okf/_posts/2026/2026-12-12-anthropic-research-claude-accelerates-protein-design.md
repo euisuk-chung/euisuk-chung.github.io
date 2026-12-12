@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Science] 26.08.18 단백질 후보 평가와 화학 데이터 분석에서 Claude를 시험하다"
+title: "[Anthropic Research][Science] 26.08.18 단백질 후보 평가와 화학 데이터 분석에서 Claude를 시험하다"
 description: "앤스로픽이 발표한 단백질 결합과 화학 데이터 분석의 결과, 두 평가의 확인 범위를 정리합니다."
 date: "2026-12-12"
 tags:

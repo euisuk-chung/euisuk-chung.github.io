@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Antropic Research][Alignment] 26.05.07 개방형 정렬 평가 도구 Petri의 운영 주체가 바뀌다"
+title: "[Anthropic Research][Alignment] 26.05.07 개방형 정렬 평가 도구 Petri의 운영 주체가 바뀌다"
 description: "앤스로픽이 Petri의 개발을 Meridian Labs에 이관하며 소개한 평가 구조와 세 번째 버전의 변경을 살펴봅니다."
 date: "2026-12-12"
 tags:
