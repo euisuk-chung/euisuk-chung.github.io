@@ -16,6 +16,14 @@ sources:
     resource: "https://addyosmani.com/blog/cognitive-surrender/"
     title: "Cognitive Surrender"
     author: "Addy Osmani"
+  - id: "anthropic:running-an-ai-native-engineering-org"
+    resource: "https://claude.com/resources/articles/running-an-ai-native-engineering-org"
+    title: "Running an AI-native engineering org"
+    author: "Fiona Fung"
+  - id: "anthropic:solving-code-review-at-anthropic"
+    resource: "https://claude.dev/blog/solving-code-review-at-anthropic/"
+    title: "How the Claude Code team does code review"
+    author: "Addy Osmani, Morgan Westlee Lunt, and Qing Wang"
   - id: "x:2117512471930167377"
     resource: "https://x.com/addyosmani/status/2117512471930167377"
     title: "Critical thinking when agents do the work"
@@ -24,6 +32,9 @@ sources:
     resource: "https://x.com/addyosmani/status/2128026328871952420"
     title: "Your Ambition is your Agent's Bottleneck."
     author: "Addy Osmani"
+  - id: "pytorchkr:8105"
+    resource: "https://discuss.pytorch.kr/t/gn-with-addy-osmani/8105"
+    title: "바이브 코딩을 넘어 with Addy Osmani [유튜브 요약]"
 status: "stable"
 year: "2026"
 visual_sources:
@@ -40,6 +51,14 @@ visual_sources:
 애디 오스마니는 5월 5일 글에서 이때 무슨 일이 일어나는지 설명합니다. **인지적 위임**은 AI에 작업을 맡긴 뒤 그 결과가 말이 되는지 판단할 책임을 갖는 일입니다. **인지적 항복**은 자기 판단을 세우기도 전에 AI의 답을 그대로 받아들여 더 확인할 게 없다고 느끼는 일입니다. 이 용어는 오스마니가 인용한 스티븐 쇼와 기디언 네이브의 연구에서 가져왔습니다. (출처: [Cognitive Surrender](https://addyosmani.com/blog/cognitive-surrender/))
 
 한두 번은 아무 일도 없을 수 있습니다. 실제로 좋은 수정이었을 수도 있습니다. 문제는 그런 변경이 쌓일 때 드러납니다. 나중에 다른 버그가 생겼는데 팀이 기존 코드의 동작이나 설계 이유를 설명하지 못하면, 변경부터 시작할 수 없고 과거의 판단을 먼저 복원해야 합니다. 오스마니는 코드가 늘어나는 속도와 사람이 그 코드를 이해하는 속도 사이의 간극을 **이해 부채**라고 설명합니다. (출처: [Cognitive Surrender](https://addyosmani.com/blog/cognitive-surrender/))
+
+## 6월과 10월 · 팀은 어디에 사람의 시간을 쓰나
+
+6월 3일, Claude Code의 엔지니어링 리더 피오나 펑은 팀에서 코드 작성이 빨라지자 검증·코드 리뷰·보안에 더 많은 주의가 필요해졌다고 설명했습니다. 계획도 달라졌습니다. 긴 로드맵에 시간을 많이 쓰던 방식에서, 프로토타입을 만들어 내부 사용자의 반응을 보고 다음 작업을 정하는 쪽으로 옮겼습니다. 제품을 더 빨리 만드는 능력이 무엇을 만들지 다시 결정할 기회를 만든 셈입니다. (출처: [Running an AI-native engineering org](https://claude.com/resources/articles/running-an-ai-native-engineering-org))
+
+10월 15일 공개된 Claude Code 팀의 글은 이 변화가 리뷰에서 어떤 모습인지 보여 줍니다. 변경을 만든 에이전트가 먼저 테스트와 빌드를 실행하고, PR에는 자동 리뷰와 필수 검사가 붙습니다. 사람이 승인하는 범위는 변경의 위험도에 따라 달라집니다. 배포 후 이상을 빨리 감지하고 되돌릴 준비도 이 과정에 포함됩니다. 리뷰 시간을 줄여도 결함을 수정하는 시간이 늘면 이득이 줄어들기에, 팀은 사람의 승인과 대기 시간뿐 아니라 되돌림과 사고도 함께 추적합니다. (출처: [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/))
+
+이 사례를 CSV 예시에 대입하면, 같은 파일의 재시도를 확인하는 일은 매번 자동으로 반복할 수 있습니다. 재시도 때 데이터를 합칠지, 건너뛸지, 사용자에게 물을지를 바꾸는 결정에는 제품의 사용 맥락이 필요합니다. 어떤 위험을 어떤 검사로 발견할 수 있는지 정하는 것부터 팀의 리뷰 설계에 들어갑니다.
 
 ## 11월 3일 · 통과한 테스트는 무엇을 확인했을까
 
@@ -67,3 +86,5 @@ CSV 버그 하나를 고치는 데 드는 시간이 크게 줄었다면, 업로�
 5월에는 답을 받아들이기 전에 자기 판단을 세우는 문제였습니다. 11월에는 그 판단을 테스트나 관찰로 확인하는 습관이 됐습니다. 12월에는 쏟아지는 선택지 중 무엇을 사용자에게 내보내고 어떤 실험을 접을지의 문제로 커졌습니다. 같은 CSV 사례에서도 작업이 버그 수정에서 업로드 경험 전체로 넓어지는 순간, 검증 기준은 데이터가 중복되지 않는지에서 사용자가 덜 헤매는지까지 넓어집니다.
 
 에이전트는 코드도 만들고, 테스트도 돌리고, 두 안의 결과도 비교해 줄 수 있습니다. 사람에게 남는 건 **무엇을 개선하려는지 정하고, 어떤 증거면 충분한지 판단하고, 선택의 결과를 설명하는 일**입니다. 위임 범위가 넓어질수록 그 판단이 영향을 미치는 범위도 넓어집니다.
+
+관련 배경으로는 오스마니가 프로토타입과 실제 서비스에 필요한 검토 수준을 설명한 2025년 발표의 한국어 요약도 있습니다. (출처: [PyTorchKR의 발표 요약](https://discuss.pytorch.kr/t/gn-with-addy-osmani/8105))
