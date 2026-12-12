@@ -7,7 +7,17 @@
 * [[Model Review] GPT-6.3 Astra — 오래 일하는 모델을 어떻게 검증하고 배포할까요?](2026/2026-12-12-gpt-6-3-astra-model-review.md) - GPT-6.3 Astra 시스템 카드의 위험 등급, 안전 응답, 정렬과 모니터링 평가를 원문 순서대로 읽고 배포 판단의 근거를 짚습니다.
 * [[Model Review] Gemini Transcribe 1과 Live 1 — 긴 녹음과 실시간 통화를 따로 평가하는 이유](2026/2026-12-12-gemini-transcribe-1-model-review.md) - Gemini Transcribe 1과 Live 1의 입력·출력 제약을 대조하고, 공식 평가 자료에서 단어 오류율과 이름·숫자 인식이 어떻게 달라지는지 읽습니다.
 * [[Paper Review] Language Model Harnesses can be Compositional Generalizers — 긴 문제를 익숙한 호출로 나누는 법](2026/2026-12-12-compositional-harnesses-review.md) - 재귀 언어 모델 하네스가 긴 문맥을 나누어 읽는 방식과, 합성 환경에서 배운 분해 전략이 긴 실제 과제의 점수와 토큰 사용량을 어떻게 바꾸는지 살펴봅니다.
+* [[Antropic Research][Societal Impacts] 26.12.10 사람들은 AI에 무엇을 바랄까](2026/2026-12-12-anthropic-research-your-thoughts-on-ai-2026.md) - 앤스로픽의 49만 명 인터뷰를 통해 AI에 기대하는 안전과 접근성, 경제적 경험에 관한 응답의 차이를 살펴봅니다.
+* [[Antropic Research][Economics] 26.11.23 기업은 AI에 맞춰 일을 어떻게 다시 나눌까](2026/2026-12-12-anthropic-research-working-with-ai.md) - 앤스로픽 기업 고객 인터뷰를 바탕으로 AI로 빨라진 일과 새로 생긴 병목, 역할 재설계의 사례를 정리합니다.
+* [[Antropic Research][Societal Impacts] 26.12.02 AI를 쓰는 시간과 쓰는 방식, 무엇이 삶의 만족도와 연결됐나](2026/2026-12-12-anthropic-research-wellbeing-ai-use.md) - 약 2,000명의 Claude 이용자를 관찰한 연구에서 의도적 AI 사용과 웰빙 지표의 연관성을 어떻게 해석할지 살펴봅니다.
+* [[Antropic Research][Economics] 26.12.07 코딩 에이전트가 사회과학 연구를 앞당길까](2026/2026-12-12-anthropic-research-social-science-rct.md) - 사회과학자 대상 무작위 실험에서 코딩 에이전트 접근권이 연구 착수와 논문 제출에 미친 결과를 구분해 살펴봅니다.
+* [[Antropic Research][Science] 26.12.08 공개 망원경 기록에서 찾은 왜행성 후보](2026/2026-12-12-anthropic-research-new-dwarf-planet-hidden-in-public-data.md) - 같은 방향으로 이동하는 희미한 천체 신호를 여러 관측 자료에서 추적하고 독립 영상으로 검증한 과정을 정리합니다.
+* [[Antropic Research][Societal Impacts] 26.12.09 여러 AI 에이전트가 함께 일하면 어디서 문제가 생길까](2026/2026-12-12-anthropic-research-multi-agent-governance.md) - 앤스로픽이 여러 에이전트에서 관찰한 집단 실패와 통제 실험에서 살펴본 운영 규칙을 정리합니다.
+* [[Antropic Research][Engineering] 26.11.25 Messages API를 Rust로 옮길 때 무엇으로 동작을 검증했나](2026/2026-12-12-anthropic-research-migrating-api-to-rust.md) - Messages API의 Rust 전환에서 운영 시스템을 기준으로 동작 차이를 찾고 수정한 과정을 정리합니다.
+* [[Antropic Research][Uncategorized] 26.12.04 사전학습 손실로 AI 개발 속도를 조절할 수 있을까](2026/2026-12-12-anthropic-research-measuring-capabilities-pacing-frontier.md) - 사전학습 손실과 종합 역량 지표가 각각 무엇을 측정하며, 개발 속도 기준으로 쓸 때 어디에서 한계가 생기는지 살펴봅니다.
+* [[Antropic Research][Science] 26.11.17 Claude가 푼 블랙홀 물리학의 두 문제](2026/2026-12-12-anthropic-research-claude-black-hole-physics.md) - 호킹–페이지 전이의 약한 결합 계산과 3차원 중력 모듈러 부트스트랩에서 보고된 두 결과를 설명합니다.
 * [[Antropic Research][Economics] 26.12.10 AI 역량의 발전은 왜 빨라지는가](2026/2026-12-12-anthropic-research-acceleration-in-ai-capabilities.md) - AI가 후속 모델 연구를 자동화할수록 역량 개선이 빨라질 수 있다는 경제 모형을 살펴보고, 219개 시나리오를 가르는 가정과 벤치마크의 한계를 짚습니다.
+* [[Antropic Research][Uncategorized] 26.12.03 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까](2026/2026-12-12-anthropic-research-2026-midterms.md) - 2026년 미국 중간선거 당시 Claude 대화에서 나타난 정보 수요와 앤스로픽의 선거 안전 조치를 정리합니다.
 * [AI가 코드를 짜면, 누가 ‘완료’를 결정할까?](2026/2026-12-12-agent-judgment-and-verification.md) - 애디 오스마니의 글 세 편을 시간순으로 읽으며, 인지적 항복에서 검증 습관을 거쳐 더 큰 일을 위임할 때 남는 사람의 판단을 살펴봅니다.
 * [[Repo Review] TimeTravelContainer — 실행 중인 리눅스 환경을 같은 지점에서 나누기](2026/2026-12-11-timetravelcontainer-review.md) - TimeTravelContainer가 실행 중인 샌드박스를 여러 브랜치로 나누고, 메모리·파일의 쓰기를 분리하며 실행 상태를 보존하는 방식을 코드로 따라갑니다.
 * [[Paper Review] Demystifying the Autoresearch Harness — 지난 실험을 다시 펼쳐 보는 에이전트](2026/2026-12-11-autoresearch-harness-review.md) - 같은 모델과 실험 루프에서 시도별 기록을 펼쳐 보는 폴딩과 한동안 쓰지 않은 스킬을 삭제하는 정책이 연구 에이전트의 성능에 미치는 영향을 살펴봅니다.
