@@ -17,7 +17,13 @@ sources:
     last_modified: "2026-12-07T20:05:22.778Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-social-science-rct/cover.jpg"
 ---
+
+![두 연구팀과 연구 결과를 그린 사회과학 실험 표지](/img/reviews/2026/anthropic-research-social-science-rct/cover.jpg)
+
+두 연구팀과 연구 결과를 그린 사회과학 실험 표지입니다.
+{: .caption}
 
 ## 구독권을 무작위로 제공한 이유
 

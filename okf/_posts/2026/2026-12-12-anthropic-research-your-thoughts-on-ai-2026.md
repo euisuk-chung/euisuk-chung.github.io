@@ -16,7 +16,13 @@ sources:
     last_modified: "2026-12-11T16:27:54.224Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-your-thoughts-on-ai-2026/cover.jpg"
 ---
+
+![여러 사람의 말풍선을 그린 AI 인터뷰 조사 표지](/img/reviews/2026/anthropic-research-your-thoughts-on-ai-2026/cover.jpg)
+
+여러 사람의 말풍선을 그린 AI 인터뷰 조사 표지입니다.
+{: .caption}
 
 ## 지역에 따라 달라진 첫 번째 요구
 
