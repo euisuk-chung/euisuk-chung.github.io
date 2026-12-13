@@ -24,8 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-14 **Review**: [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/307) — 검토 대기 · PR #307 · `0ad2000`
-* 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/306) — 검토 대기 · PR #306 · `9736a0d`
+* 2026-12-14 **Review**: [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/307) — 병합 완료 · PR #307 · `0ad2000`
+* 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/306) — 병합 완료 · PR #306 · `9736a0d`
 * 2026-12-14 **Review**: [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/305) — 병합 완료 · PR #305 · `0b96102`
 * 2026-12-13 **Review**: [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/301) — 병합 완료 · PR #301 · `878bd32`
 * 2026-12-13 **Review**: [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/300) — 병합 완료 · PR #300 · `f8be04e`
@@ -286,6 +286,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-14 **Creation**: [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](_posts/2026/2026-12-14-delegent-repo-review.md) — `4059287`
+* 2026-12-14 **Creation**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](_posts/2026/2026-12-14-timetravelcontainer-paper-review.md) — `2fa9154`
 * 2026-12-14 **Update**: [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](_posts/2026/2026-12-13-universal-brain-model-review.md) — `38b863d`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Societal Impacts\] 22.08.22 AI 안전성 평가가 사람마다 다른 이유](_posts/2026/2026-12-14-anthropic-research-red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned.md) — `45048ee`
 * 2026-12-14 **Update**: [ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종 활용 가이드](_posts/2026/2026-12-13-personal-ai-agents.md) — `7b2913d`
