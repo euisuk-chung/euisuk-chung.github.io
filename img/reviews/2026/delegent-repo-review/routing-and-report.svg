@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="438" viewBox="0 0 680 438" role="img" aria-labelledby="title desc">
+  <title id="title">Delegent의 코딩 라우팅과 검색 위임</title>
+  <desc id="desc">왼쪽에서 Claude Code는 요청의 모델 이름을 보고 릴레이를 통해 주 모델 API 또는 vLLM으로 향합니다. 오른쪽에서 문서 검색의 주 모델은 Delegate로 조사를 요청하고, 근거 문장이 붙은 보고서를 받아 답변을 작성합니다.</desc>
+  <defs>
+    <style>
+      text { text-anchor: middle; fill: #172d44; font-family: system-ui, -apple-system, sans-serif; }
+      .lane { font-size: 30px; font-weight: 750; }
+      .node { font-size: 25px; font-weight: 650; }
+      .note { font-size: 19px; fill: #315471; }
+      .arrow { stroke: #476885; stroke-width: 2.7; fill: none; marker-end: url(#end); }
+    </style>
+    <marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#476885"/>
+    </marker>
+  </defs>
+  <rect width="680" height="438" rx="20" fill="#f4f8fb"/>
+  <rect x="13" y="13" width="319" height="412" rx="16" fill="#e9f4fa" stroke="#a6cadd" stroke-width="2"/>
+  <rect x="348" y="13" width="319" height="412" rx="16" fill="#eef4ec" stroke="#b9cdb2" stroke-width="2"/>
+  <text x="172" y="52" class="lane">코딩</text>
+  <text x="507" y="52" class="lane">독립 문서 검색</text>
+  <path d="M172 127 V156" class="arrow"/>
+  <path d="M172 223 V245 H245 V265" class="arrow"/>
+  <path d="M172 245 H99 V265" class="arrow"/>
+  <path d="M99 333 V346 H172 M245 333 V346 H172 V360" class="arrow"/>
+  <path d="M507 333 V360" class="arrow"/>
+  <path d="M507 127 V156 M507 223 V265" class="arrow"/>
+  <rect x="35" y="71" width="274" height="56" rx="13" fill="#ffffff" stroke="#c8d6e0" stroke-width="2"/>
+  <text x="172" y="100" class="node">Claude Code</text>
+  <text x="172" y="122" class="note">사용자의 코딩 요청</text>
+  <rect x="35" y="157" width="274" height="66" rx="13" fill="#ffffff" stroke="#c8d6e0" stroke-width="2"/>
+  <text x="172" y="191" class="node">요청의 모델 이름 확인</text>
+  <text x="172" y="213" class="note">Delegent 릴레이</text>
+  <rect x="29" y="267" width="140" height="66" rx="13" fill="#d5eaf6" stroke="#a2c8df" stroke-width="2"/>
+  <text x="99" y="301" class="node">주 모델</text>
+  <text x="99" y="323" class="note">모델 API</text>
+  <rect x="175" y="267" width="140" height="66" rx="13" fill="#ffffff" stroke="#a2c8df" stroke-width="2"/>
+  <text x="245" y="301" class="node">작은 모델</text>
+  <text x="245" y="323" class="note">vLLM</text>
+  <rect x="35" y="362" width="274" height="51" rx="13" fill="#d5eaf6" stroke="#a2c8df" stroke-width="2"/>
+  <text x="172" y="396.5" class="node">주 모델이 수정·응답</text>
+  <rect x="370" y="71" width="274" height="56" rx="13" fill="#ffffff" stroke="#c8d6e0" stroke-width="2"/>
+  <text x="507" y="100" class="node">주 모델</text>
+  <text x="507" y="122" class="note">문서 질문 읽기</text>
+  <rect x="370" y="157" width="274" height="66" rx="13" fill="#ffffff" stroke="#b4cbaa" stroke-width="2"/>
+  <text x="507" y="191" class="node">Delegate</text>
+  <text x="507" y="213" class="note">SLM이 문서 검색·열람</text>
+  <rect x="370" y="267" width="274" height="66" rx="13" fill="#ffffff" stroke="#b4cbaa" stroke-width="2"/>
+  <text x="507" y="301" class="node">보고서와 근거 문장</text>
+  <text x="507" y="323" class="note">관련 원문 구간을 첨부</text>
+  <rect x="370" y="362" width="274" height="51" rx="13" fill="#dcecd8" stroke="#b4cbaa" stroke-width="2"/>
+  <text x="507" y="396.5" class="node">주 모델이 답변 작성</text>
+</svg>
