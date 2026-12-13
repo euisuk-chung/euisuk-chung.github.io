@@ -38,6 +38,16 @@ visual_sources:
     caption: "장치별 토크나이저와 공통 인코더가 사전학습과 과제 적응에서 어떻게 이어지는지 정리한 리뷰어 도식입니다. 원문 그림 2a, PDF 3–4쪽 및 구현을 참고했습니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/_g5aN8M_JCc"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=_g5aN8M_JCc">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 같은 사람이 같은 이야기를 듣더라도, 두피에 붙인 EEG 전극과 fMRI 스캐너가 내놓는 기록은 다릅니다. EEG에서는 전압이 빠르게 변하고, fMRI에서는 뇌 부위별로 혈액 산소화와 관련된 신호가 더 느리게 달라집니다. 센서의 배열도, 1초 동안 기록하는 값의 개수도 다릅니다. 지금까지는 각 장치에 맞춰 입력과 모델, 평가 방법을 따로 정하는 일이 흔했습니다. 그러면 데이터가 적은 장치로 연구할 때 다른 장치에서 축적한 기록을 활용하기가 어려워집니다. (출처: [논문 1절, PDF 2쪽](https://raw.githubusercontent.com/facebookresearch/universal-brain/8bb91c7dfe6336eb3839436aee4568d4b9bad0ed/paper/universal_brain_model.pdf#page=2))
