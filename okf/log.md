@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-14 **Review**: [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/307) — 검토 대기 · PR #307 · `0ad2000`
+* 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/306) — 검토 대기 · PR #306 · `9736a0d`
 * 2026-12-14 **Review**: [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/305) — 병합 완료 · PR #305 · `0b96102`
 * 2026-12-13 **Review**: [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/301) — 병합 완료 · PR #301 · `878bd32`
 * 2026-12-13 **Review**: [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/300) — 병합 완료 · PR #300 · `f8be04e`

@@ -1,5 +1,12 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/307) — 검토 대기 · Delegent가 Claude Code 요청의 모델 이름으로 호출을 나누고, 문서 검색에서는 작은 모델의 보고서와 근거 문장을 큰 모델로 돌려보내는 과정을 따라갑니다.
+* [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/306) — 검토 대기 · TimeTravelContainer가 실행 중인 설계 도구의 상태를 복제하고 공통 메모리를 공유하는 방식과 Innovus·KLayout의 실험 결과를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Anthropic][Societal Impacts] 22.08.22 AI 안전성 평가가 사람마다 다른 이유](2026/2026-12-14-anthropic-research-red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned.md) - 앤스로픽의 레드팀 실험에서 평가 척도에 따라 사람들의 판단이 얼마나 일치했는지, 자동 평가와 사람의 평가가 모델 규모에 따라 어떤 차이를 보였는지 살펴봅니다.
