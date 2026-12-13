@@ -281,6 +281,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-13 **Creation**: [\[Anthropic\]\[Interpretability\] 22.03.08 문맥 학습은 언제 생길까?](_posts/2026/2026-12-13-anthropic-research-in-context-learning-and-induction-heads.md) — `b3ddbbd`
 * 2026-12-13 **Creation**: [\[Anthropic\]\[Societal Impacts\] 22.02.15 AI 성능은 어디까지 예측할 수 있을까](_posts/2026/2026-12-13-anthropic-research-predictability-and-surprise-in-large-generative-models.md) — `ae93d25`
 * 2026-12-13 **Creation**: [\[Anthropic\]\[Interpretability\] 21.12.22 트랜스포머는 반복을 어떻게 알아볼까](_posts/2026/2026-12-13-anthropic-research-a-mathematical-framework-for-transformer-circuits.md) — `51dfccd`
 * 2026-12-13 **Creation**: [\[Anthropic\]\[Alignment\] 21.12.01 AI 정렬을 대화로 실험하는 법](_posts/2026/2026-12-13-anthropic-research-a-general-language-assistant-as-a-laboratory-for-alignment.md) — `3318234`

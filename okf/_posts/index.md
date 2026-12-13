@@ -6,6 +6,7 @@
 * [[Repo Review] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](2026/2026-12-13-opencode-repo-review.md) - OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
 * [[Paper Review] 문맥이 찰 때, AI는 어떤 기록을 남길까?](2026/2026-12-13-model-driven-context-management-review.md) - NVIDIA의 NOOA 실험을 따라 모델이 직접 작업 이력을 압축하고 되찾을 때 과제 점수, 누적 입력 토큰, 추론 서버의 프리필 계산량이 어떻게 달라지는지 살펴봅니다.
 * [[Anthropic][Societal Impacts] 22.02.15 AI 성능은 어디까지 예측할 수 있을까](2026/2026-12-13-anthropic-research-predictability-and-surprise-in-large-generative-models.md) - 세 자리 덧셈과 영화 평점 예측, 유해 표현 실험을 통해 평균 손실의 변화가 개별 과제의 성능과 어떻게 다른지 살펴봅니다.
+* [[Anthropic][Interpretability] 22.03.08 문맥 학습은 언제 생길까?](2026/2026-12-13-anthropic-research-in-context-learning-and-induction-heads.md) - 앤스로픽이 반복되는 토큰을 찾는 induction head와 문맥 학습의 관계를 훈련 시점, 모델 구조 변경, 헤드 제거 실험으로 어떻게 확인했는지 살펴봅니다.
 * [[Anthropic][Interpretability] 21.12.22 트랜스포머는 반복을 어떻게 알아볼까](2026/2026-12-13-anthropic-research-a-mathematical-framework-for-transformer-circuits.md) - 앞에서 본 토큰의 다음 토큰을 예측하는 induction head의 동작을 작은 트랜스포머의 QK 회로와 OV 회로로 나눠 살펴봅니다.
 * [[Anthropic][Alignment] 21.12.01 AI 정렬을 대화로 실험하는 법](2026/2026-12-13-anthropic-research-a-general-language-assistant-as-a-laboratory-for-alignment.md) - 앤스로픽의 초기 연구를 통해 대화 예시 14개가 답변 선택에 미친 영향과 선호도 모델이 답변의 순위를 학습하는 방식을 살펴봅니다.
 * [[Model Review] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](2026/2026-12-12-nano-banana-3-model-review.md) - Nano Banana 3 모델 카드의 이미지 생성·편집 점수를 평가 방식별로 나누고, 전작과 비교해 좋아진 항목과 남은 제약을 살펴봅니다.
