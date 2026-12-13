@@ -5,6 +5,7 @@
 * [ChatGPT Dots, 피클, Meta Muse에 같은 일을 맡기면? 개인 AI 에이전트 8종 활용 가이드](2026/2026-12-13-personal-ai-agents.md) - 같은 뉴욕행 항공권을 찾은 세 서비스의 결과부터 국내 전화 대행, 업무 인계, 논문 수집까지 개인 AI 에이전트 8종의 활용법과 제약을 실제 사례로 비교합니다.
 * [[Repo Review] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](2026/2026-12-13-opencode-repo-review.md) - OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
 * [[Paper Review] 문맥이 찰 때, AI는 어떤 기록을 남길까?](2026/2026-12-13-model-driven-context-management-review.md) - NVIDIA의 NOOA 실험을 따라 모델이 직접 작업 이력을 압축하고 되찾을 때 과제 점수, 누적 입력 토큰, 추론 서버의 프리필 계산량이 어떻게 달라지는지 살펴봅니다.
+* [[Anthropic][Alignment] 21.12.01 AI 정렬을 대화로 실험하는 법](2026/2026-12-13-anthropic-research-a-general-language-assistant-as-a-laboratory-for-alignment.md) - 앤스로픽의 초기 연구를 통해 대화 예시 14개가 답변 선택에 미친 영향과 선호도 모델이 답변의 순위를 학습하는 방식을 살펴봅니다.
 * [[Model Review] Nano Banana 3 — 생성한 이미지에 글자·색·레이어를 얼마나 정확히 지정할 수 있을까요?](2026/2026-12-12-nano-banana-3-model-review.md) - Nano Banana 3 모델 카드의 이미지 생성·편집 점수를 평가 방식별로 나누고, 전작과 비교해 좋아진 항목과 남은 제약을 살펴봅니다.
 * [[Repo Review] MegaMemory — 다음 코딩 세션에 설계 결정을 남기는 법](2026/2026-12-12-megamemory-repo-review.md) - MegaMemory가 코딩 에이전트의 설계 기록을 SQLite에 저장하고, 벡터 검색으로 찾은 개념에 주변 관계를 붙여 돌려주는 과정을 코드로 살펴봅니다.
 * [[Model Review] GPT-6.3 Astra — 오래 일하는 모델을 어떻게 검증하고 배포할까요?](2026/2026-12-12-gpt-6-3-astra-model-review.md) - GPT-6.3 Astra 시스템 카드의 위험 등급, 안전 응답, 정렬과 모니터링 평가를 원문 순서대로 읽고 배포 판단의 근거를 짚습니다.
