@@ -96,7 +96,7 @@ Avatar는 약 0.5초 분량을 한 조각(chunk)으로 다룹니다. 같은 설�
 ```math
 \begin{aligned}
 x_{t_i}^{i} &= (1-t_i)x_0^{i}+t_i\epsilon_i,\qquad v_i^\star=\epsilon_i-x_0^{i},\\
-\hat v_i &= f_{\theta}^{\mathrm{ar}}(x_{t_i}^{i},t_i,r_{\mathrm{first}},r_{\mathrm{ref}},a_i,c_i,h_{<i}).
+\hat v_i &= f_{\theta}^{\mathrm{ar}}(x_{t_i}^{i},t_i,r_{\mathrm{first}},r_{\mathrm{ref}},a_i,c_i,h_{\lt i}).
 \end{aligned}
 ```
 
@@ -165,7 +165,7 @@ Self-Replay Forcing(SRF)에서는 먼저 그래디언트 없이 모델 자신의
 원본 영상 토큰, 스타일·인물 등의 참조 토큰, 노이즈가 섞인 출력 토큰은 같은 문맥에 놓입니다. M-RoPE 위치 정보로 원본·출력·참조를 구별하면서, **프레임 정렬 어텐션**은 출력 프레임이 같은 시간의 원본 프레임에만 접근하도록 제한합니다. 예를 들어 원본에서 왼팔을 드는 순간을 보면, 바뀐 옷도 그 시점의 팔을 따라야 합니다. 참조 이미지 정보는 모든 출력 프레임에 공유됩니다. 식 8은 Avatar의 음성 조건 대신 현재 원본 영상 조각 s를 받아 출력 영상의 속도를 예측합니다. 과거 캐시는 편집된 영상의 이력입니다. (출처: [보고서 3.2절·그림 11·식 8](https://arxiv.org/pdf/2612.05429v3#page=13))
 
 ```math
-\hat v_i = f_{\theta}^{\mathrm{edit,ar}}(x_{t_i}^{i},t_i,s_i,r,c_i,h_{<i}).
+\hat v_i = f_{\theta}^{\mathrm{edit,ar}}(x_{t_i}^{i},t_i,s_i,r,c_i,h_{\lt i}).
 ```
 
 영상 전체를 보는 편집 모델에서 인과적 모델을 초기화한 뒤, Avatar처럼 자기 출력 이력으로 학습합니다. 이때 편집된 조각에 다시 노이즈를 넣어 재생해도 원본의 시간 대응은 유지합니다. 고해상도 보정 단계는 직전 출력 창의 마지막 프레임과 VAE의 시간 상태를 이어 씁니다. (출처: [보고서 3.2절·인과적 학습](https://arxiv.org/pdf/2612.05429v3#page=13), [편집 보정기](https://arxiv.org/pdf/2612.05429v3#page=14))
