@@ -1,0 +1,331 @@
+---
+type: "Guide"
+title: "ChatGPT Dots, 피클, Meta Muse에 같은 일을 맡기면? 개인 AI 에이전트 8종 활용 가이드"
+description: "같은 뉴욕행 항공권을 찾은 세 서비스의 결과부터 국내 전화 대행, 업무 인계, 논문 수집까지 개인 AI 에이전트 8종의 활용법과 제약을 실제 사례로 비교합니다."
+date: "2026-12-13"
+tags:
+  - "AI Agent"
+  - "Tools"
+  - "ChatGPT"
+  - "OpenAI"
+  - "Claude"
+  - "Anthropic"
+resource: "https://biz.chosun.com/en/en-it/2026/12/10/HJUMEGQJXRASHLGZ67M6TD5PAA/?outputType=amp"
+generated:
+  by: "human:euisuk-chung"
+  at: "2026-12-13T17:28:23+09:00"
+sources:
+  - id: "chosunbiz-flights"
+    resource: "https://biz.chosun.com/en/en-it/2026/12/10/HJUMEGQJXRASHLGZ67M6TD5PAA/?outputType=amp"
+    title: "개인 AI 에이전트 3종 비교 실험"
+  - id: "dots-coffee"
+    resource: "https://madewithdots.com/projects/threads-DeCtrlBm82v"
+    title: "Made with Dots · 첫 주문 할인 문의"
+  - id: "openai-dot"
+    resource: "https://help.openai.com/ko-kr/articles/20001530-getting-started-with-your-dot"
+    title: "dot 시작하기"
+  - id: "zapier-dots"
+    resource: "https://zapier.com/blog/chatgpt-dots/"
+    title: "What Are ChatGPT Dots?"
+  - id: "dots-codex"
+    resource: "https://madewithdots.com/projects/2105410226086355357"
+    title: "Made with Dots · Codex 스레드 시연"
+  - id: "openai-dot-controls"
+    resource: "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs"
+    title: "Dots privacy, security, and safety FAQs"
+  - id: "pickle-google-play"
+    resource: "https://play.google.com/store/apps/details?hl=ko&id=com.pickle.client"
+    title: "피클 한국 앱 소개"
+  - id: "edaily-calls"
+    resource: "https://en.edaily.co.kr/news/eda202612115027/"
+    title: "한국의 AI 전화 대행 기능 비교"
+  - id: "pickle-app-store"
+    resource: "https://apps.apple.com/kr/app/%ED%94%BC%ED%81%B4-%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/id6795790129?platform=tv"
+    title: "피클 한국 App Store"
+  - id: "mk-pickle"
+    resource: "https://www.mk.co.kr/news/economy/12220177"
+    title: "한국형 AI 비서 피클 2주간 써보니"
+  - id: "weekly-khan-pickle"
+    resource: "https://weekly.khan.co.kr/article/202612041429001"
+    title: "피클의 식당 예약 체험기"
+  - id: "khan-korail"
+    resource: "https://www.khan.co.kr/article/202611121711011"
+    title: "코레일의 에이전트 접근 제한"
+  - id: "yna-naver"
+    resource: "https://www.yna.co.kr/amp/view/AKR20261203175700017"
+    title: "네이버의 피클 로그인 제한"
+  - id: "openai-dot-calls"
+    resource: "https://help.openai.com/en/articles/20001737-why-did-a-dot-call-my-business-and-how-can-i-opt-out"
+    title: "Why did a dot call my business?"
+  - id: "meta-muse-kr"
+    resource: "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/amp/"
+    title: "Meta의 개인 AI 에이전트 Muse 한국 출시"
+  - id: "jdn-muse"
+    resource: "https://www.journaldunet.com/en/1560083-we-test-meta-s-muse-ai-assistant-good-but-room-for-improvement/"
+    title: "We Test Meta’s Muse AI Assistant"
+  - id: "vooy-google-play"
+    resource: "https://play.google.com/store/apps/details?hl=ko&id=com.vooy.mobile"
+    title: "부이 한국 앱 소개"
+  - id: "vooy-app-store"
+    resource: "https://apps.apple.com/kr/app/vooy/id6800661620?platform=iphone&see-all=reviews"
+    title: "부이 사용자 리뷰"
+  - id: "claude-duet-release"
+    resource: "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    title: "Claude Duet is out of research preview"
+  - id: "claude-duet-help"
+    resource: "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+    title: "Get started with Claude Duet"
+  - id: "cowork-cloud"
+    resource: "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile"
+    title: "Use Claude Cowork on web, desktop, and mobile"
+  - id: "grok-bots"
+    resource: "https://docs.grok.com/grok-bot/bots"
+    title: "Create and manage Bots"
+  - id: "grok-team-bots"
+    resource: "https://docs.grok.com/grok-bot/team-bots"
+    title: "Team Bots"
+  - id: "grok-duet-comparison"
+    resource: "https://medium.com/%40raghavendran_c/i-tested-grok-bot-and-claude-duet-on-6-real-work-tasks-the-winner-depends-on-the-job-22b1a84578a0"
+    title: "I Tested Grok Bot and Claude Duet on 6 Real Work Tasks"
+  - id: "perplexity-computer"
+    resource: "https://www.perplexity.ai/en-GB/hub/academy/what-is-perplexity-computer"
+    title: "What Is Perplexity Computer?"
+  - id: "datacamp-computer"
+    resource: "https://www.datacamp.com/tutorial/perplexity-computer"
+    title: "Perplexity Computer Review"
+  - id: "openclaw-digest"
+    resource: "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/multi-source-tech-news-digest.md"
+    title: "Multi-Source Tech News Digest"
+  - id: "openclaw-cron"
+    resource: "https://docs.openclaw.ai/automation/cron-jobs"
+    title: "OpenClaw Cron Jobs"
+  - id: "dots-calendar"
+    resource: "https://madewithdots.com/projects/threads-Dd-0gPXkgUU"
+    title: "Made with Dots · 캘린더 알림"
+  - id: "awesome-dots"
+    resource: "https://github.com/mergisi/awesome-dots"
+    title: "mergisi/awesome-dots"
+  - id: "awesome-meta-muse"
+    resource: "https://github.com/ezcat207/awesome-meta-muse"
+    title: "ezcat207/awesome-meta-muse"
+  - id: "reddit-muse"
+    resource: "https://www.reddit.com/r/MetaAI/comments/1yel6ou/i_let_an_ai_assistant_run_my_life_for_4_days_and/"
+    title: "Muse 4일 사용기"
+  - id: "awesome-openclaw-usecases"
+    resource: "https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/README.md"
+    title: "hesamsheikh/awesome-openclaw-usecases"
+status: "stable"
+year: "2026"
+visual_sources:
+  - path: "img/reviews/2026/personal-ai-agents/flight-price-gaps.svg"
+    kind: "reviewer-diagram"
+    source_url: "https://biz.chosun.com/en/en-it/2026/12/10/HJUMEGQJXRASHLGZ67M6TD5PAA/?outputType=amp"
+    caption: "세 서비스의 항공권 제시가 차이와 특정 카드 할인액 비교"
+---
+
+요즘 개인 AI 에이전트가 우후죽순 나오고 있습니다. OpenAI의 ChatGPT Dots(닷스), 피클(Pickle), 그리고 얼마 전 국내에 출시된 Meta의 Muse(뮤즈)까지. 서비스 소개를 하나씩 읽어 보면 다들 메일도 확인해 주고, 일정도 잡아 주고, 여행 계획까지 짜 준다고 합니다.
+
+그런데 세 곳에 똑같이 뉴욕행 비행기 표를 알아봐 달라고 하면 어떻게 될까요?
+
+[조선비즈가 세 서비스에 직접 물어봤습니다](https://biz.chosun.com/en/en-it/2026/12/10/HJUMEGQJXRASHLGZ67M6TD5PAA/?outputType=amp). 재미있게도 세 곳이 가장 저렴하다며 추천한 비행기는 **모두 에어프레미아 직항**이었습니다. 여기까지만 보면 아무거나 써도 될 것 같은데, 그다음에 해 준 일이 제각각이었습니다.
+
+저도 어떤 일을 어디에 맡기면 좋을지 궁금해서 국내외 체험기와 공식 문서, 개발자들이 GitHub에 모아 둔 활용 사례들을 찾아봤습니다. 위 세 서비스에 부이, Claude Duet, Grok Bot, Perplexity Computer, OpenClaw를 더해 총 8개를 정리했습니다. 2026년 12월 13일 기준이며, 직접 8개에 가입해서 테스트한 결과는 아닙니다. 아래 인용문 형식의 요청은 각 사례를 응용해 제가 작성한 예시입니다.
+
+## 뉴욕행 항공권, 어느 쪽이 더 쌌을까?
+
+조건은 2027년 1월 1일 인천에서 출발해 15일 뉴욕에서 돌아오는 왕복 일정입니다. [기사에 나온 결과](https://biz.chosun.com/en/en-it/2026/12/10/HJUMEGQJXRASHLGZ67M6TD5PAA/?outputType=amp)를 표로 옮기면 다음과 같습니다.
+
+| 서비스 | 검색한 곳 | 제안한 항공편 | 제시한 최저가 |
+| --- | --- | --- | ---: |
+| ChatGPT Dots | 익스피디아 | 2개 | 2,076,100원 |
+| 피클 | 네이버 항공권 | 3개 | 2,052,800원 |
+| Meta Muse | 구글 항공편 | 4개 | 2,069,800원 |
+
+가장 높은 금액과 낮은 금액의 차이는 23,300원입니다. 그런데 피클은 국내 카드사 할인까지 찾아 특정 카드로는 1,936,200원에 살 수 있다고 알려줬습니다. 피클이 처음 제시한 가격에서 116,600원이 더 빠집니다.
+
+![세 서비스가 제시한 최저가 사이의 최대 차이 23,300원과 피클이 찾은 특정 카드 할인액 116,600원을 같은 눈금으로 비교한 막대그래프]({{ '/img/reviews/2026/personal-ai-agents/flight-price-gaps.svg' | relative_url }})
+
+[조선비즈 항공권 비교 실험](https://biz.chosun.com/en/en-it/2026/12/10/HJUMEGQJXRASHLGZ67M6TD5PAA/?outputType=amp)의 제시가로 계산한 두 차액입니다.
+{: .caption}
+
+물론 그 카드가 없으면 116,600원 할인은 받을 수 없습니다. 수하물이나 변경 수수료 조건이 같았는지, 실제로 그 가격에 발권했는지도 기사만으로는 알기 어렵습니다.
+
+한편 Muse는 기자가 전에 알아봤던 다른 여행과 이번 뉴욕행 날짜가 겹친다며 일정을 조정할지 먼저 물었습니다. Dots는 여권이나 카드 정보를 입력할 차례가 되자 기자가 예약 사이트에서 직접 입력하도록 브라우저 조작을 넘겼습니다.
+
+저라면 이 중 **다른 여행과 날짜가 겹친다**는 얘기를 가장 먼저 듣고 싶을 것 같습니다. 다만 전에 검색해 본 여행을 전부 확정 일정으로 취급해도 곤란하겠죠. 그래서 다음과 같이 물어보면 어떨까 합니다.
+
+> 내 캘린더와 예약 확정 메일을 보고 출국일과 귀국일이 겹치는 일정부터 알려줘. 예전에 검색만 해 본 여행은 따로 표시해 줘. 항공권은 위탁 수하물 1개를 포함한 총액으로 비교하고, 특정 카드가 있어야 받을 수 있는 할인은 옆에 따로 적어 줘. 발권은 내가 할게.
+
+## 어떤 일에 어떤 서비스를 쓸까?
+
+항공권처럼 같은 답을 받아도 그다음에 할 일은 사람마다 다릅니다. 평소에 어디에서 가장 시간을 많이 쓰는지에 따라 먼저 시도해 볼 서비스를 골라봤습니다.
+
+| 평소에 자주 하는 일 | 먼저 써볼 서비스 |
+| --- | --- |
+| 메일로 받은 요청을 챙기고 개발 작업까지 이어가기 | ChatGPT Dots |
+| 온라인에 없는 조건을 국내 매장에 전화해서 확인하기 | 피클 |
+| 인스타그램에 저장해 둔 장소들을 여행 일정으로 옮기기 | Meta Muse |
+| 친구들끼리 약속 날짜와 장소 정하기 | 부이(vooy) |
+| Claude 프로젝트와 Claude Code에서 진행 중인 일 챙기기 | Claude Duet |
+| 팀원들이 같은 기준으로 고객 인터뷰를 분석하기 | Grok Bot |
+| 여러 제품의 기능과 이용 조건을 같은 항목으로 조사하기 | Perplexity Computer |
+| 매일 볼 논문과 오픈 소스 소식을 직접 선별해 받아보기 | OpenClaw |
+
+## ChatGPT Dots, 메일 두 통을 같이 읽어야 보이는 일
+
+[Threads에 올라온 한 사례](https://madewithdots.com/projects/threads-DeCtrlBm82v)가 기억에 남았습니다. 커피를 주문하고 나서 첫 주문에 쓸 수 있는 20% 할인 코드가 도착했습니다. dot이 주문 내역과 할인 메일을 연결해 이미 결제한 주문에도 할인을 적용해 줄 수 있는지 묻는 메일을 작성하고, 보내도 될지 물어봤다고 합니다.
+
+주문 메일만 보면 결제가 끝난 일이고, 할인 메일만 보면 흔한 광고 메일입니다. 두 메일의 순서를 알고 보니 판매자에게 한번 물어볼 만한 일이 생겼습니다. 여기서 확인되는 결과는 **문의 메일 초안**까지입니다. 실제로 할인을 받았는지는 알 수 없습니다.
+
+[OpenAI의 설명](https://help.openai.com/ko-kr/articles/20001530-getting-started-with-your-dot)에 따르면 ChatGPT에서 만든 개인 비서 하나를 dot이라고 부릅니다. 자체 클라우드 컴퓨터가 있고, 연결한 앱을 살펴보다가 먼저 알려줄 일이 생기면 대화를 시작합니다. 개인 계정에서는 Plus와 Pro에서 쓸 수 있습니다.
+
+그렇다고 중요한 메일을 전부 골라 줄까요? [Zapier 필자의 사용기](https://zapier.com/blog/chatgpt-dots/)를 보면 배송지가 다른 두 배송 일정이 겹칠 수 있다는 건 잘 알려줬습니다. 정작 편집자가 원고를 일단 쓰지 말아 달라고 한 메일은 놓쳤습니다. 그 메일을 못 보고 원고를 다 썼다면 배송 알림을 몇 개 챙겨 준 보람이 없었을 겁니다.
+
+### 개발 업무에 써본다면
+
+코드 리뷰를 요청받은 뒤에 기획이 바뀌어 해당 PR의 머지를 잠깐 보류한 상황을 생각해 봅시다. 매일 아침 미처리 PR을 나열하면 그 PR도 계속 목록에 남습니다. 이럴 때는 목록에 들어갈 조건부터 바꿔 보는 게 좋겠습니다.
+
+> 어제 이후 내게 리뷰를 요청한 PR을 찾아줘. 연결한 Slack과 메일에서 같은 PR 번호나 링크가 언급된 대화를 확인해 줘. 보류, 취소, 요구사항 변경이 있으면 원문을 리뷰 요청 위에 붙여 줘. 접근하지 못한 채널은 따로 표시해 줘.
+
+[OpenAI 도움말](https://help.openai.com/ko-kr/articles/20001530-getting-started-with-your-dot)에는 미리 만든 Codex 클라우드 환경에서 dot이 작업을 시작하는 방법도 나옵니다. 대화를 정리한 뒤 진행해도 되는 PR만 골라 변경 영향과 빠진 테스트를 조사하도록 넘길 수 있겠습니다. [X에 공유된 초기 시연 기록](https://madewithdots.com/projects/2105410226086355357)에서도 dot이 Codex 작업을 만들고 추가 메시지를 보내는 과정을 볼 수 있습니다.
+
+여기서 알아둘 차이가 하나 있습니다. [OpenAI의 권한 안내](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs)를 보면 dot이 먼저 시작하는 조사에는 다른 사람에게 메시지를 보내거나 브라우저를 직접 조작하는 등의 제한이 있습니다. 미리 맡긴 작업의 실행 여부를 확인하려면 해당 작업의 활동 내역을 열어보는 게 정확합니다.
+
+## 피클, 식당 홈페이지에 적혀 있지 않은 것들
+
+국내에서 피클을 눈여겨보게 되는 이유는 역시 전화입니다. 가령 식당 정보에 ‘주차 가능’이라고 써 있어도 기계식 주차장에 SUV가 들어가는지, 식사하면 몇 시간까지 무료인지가 궁금하면 결국 전화를 하게 됩니다.
+
+[피클의 앱 설명](https://play.google.com/store/apps/details?hl=ko&id=com.pickle.client)에 따르면 피클이 대신 전화하는 동안 대화 내용을 실시간으로 확인할 수 있고, 통화가 끝나면 요약을 받습니다. [국내에서는 기본 사용량 안에서 무료](https://en.edaily.co.kr/news/eda202612115027/)이며 [한국 앱스토어](https://apps.apple.com/kr/app/%ED%94%BC%ED%81%B4-%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/id6795790129?platform=tv)에는 일일 한도를 초기화하는 유료 티켓도 있습니다.
+
+> 토요일 저녁 6시에 어른 네 명이 갈 예정이야. 이 식당에 영업시간 중 한 번만 전화해서 유아 의자 한 개와 SUV 주차가 가능한지 물어봐 줘. 6시가 안 되면 6시 반도 괜찮아. 예약은 하지 말고 가능한 시간만 알려줘.
+
+6시 반도 괜찮다는 말을 굳이 덧붙인 이유가 있습니다. [매경이코노미 기자가 2주간 사용한 후기](https://www.mk.co.kr/news/economy/12220177)에는 전화를 **받은 사람**의 이야기도 나옵니다. 상대가 저녁에 만날 수 있냐고 물어보자 피클이 기자의 의사를 다시 확인하느라 통화가 길어졌고, 이름도 제대로 알아듣지 못해 같은 말을 여러 번 했다고 합니다. 제가 통화하는 시간은 줄어도 상대방은 오히려 길어질 수 있겠더군요.
+
+### 지난달에 되던 예매가 오늘도 될까?
+
+[주간경향 체험기](https://weekly.khan.co.kr/article/202612041429001)에서는 기자가 광화문 부근에서 네 명이 식사할 곳을 예약해 달라고 하자 5분 만에 캐치테이블에서 확정 메시지가 왔습니다. 실제로 예약됐는지까지 확인한 사례입니다.
+
+반면 한때 피클 활용법으로 자주 소개되던 KTX 예매는 [코레일의 접근 차단](https://www.khan.co.kr/article/202611121711011)이 보도됐고, 12월에는 [네이버 계정 연동과 통신 3사 고객센터 대리 상담](https://www.yna.co.kr/amp/view/AKR20261203175700017)에도 제한이 생겼습니다. 앞서 피클이 네이버 항공권 가격을 찾은 것과 네이버 계정으로 로그인해서 예매를 마치는 건 별개의 일입니다.
+
+다른 두 서비스도 전화가 되는지 궁금할 텐데요. [OpenAI는 일부 사용자를 대상으로 사업체에 전화하는 기능을 시험 중](https://help.openai.com/en/articles/20001737-why-did-a-dot-call-my-business-and-how-can-i-opt-out)입니다. [12월 11일 이데일리 취재](https://en.edaily.co.kr/news/eda202612115027/)에서 한국의 Muse는 요청한 전화를 직접 걸어 대화하지 못했습니다. 앱에서 AI와 음성으로 대화하는 기능과 AI가 가게에 전화를 걸어 주는 기능을 구분해서 살펴볼 필요가 있습니다.
+
+## Meta Muse, 인스타그램에 저장한 맛집은 다 어디로 갔을까?
+
+인스타그램에서 가 보고 싶은 카페를 발견해 저장해 두고, 막상 그 동네에 가서는 지도 앱을 열어 처음부터 다시 검색해 본 적 있으신가요?
+
+[12월 10일 한국에 출시된 Muse](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/amp/)에서 가장 궁금했던 부분이 바로 이 저장함입니다. Instagram을 연결하면 저장한 게시물을 토대로 주말에 갈 만한 장소를 추천받을 수 있습니다. 이렇게 찾은 후보들을 계속 들여다볼 일이 있다면 **Spaces(공간)**에 모아 두면 됩니다. 여행을 예로 들면 항공편, 숙소, 날짜별 일정을 한 화면에서 보고 필요한 항목을 바꿔 가는 식입니다.
+
+> 인스타그램에 저장한 부산 맛집을 동네별로 묶어서 여행 공간을 만들어 줘. 토요일 점심에 문을 여는 곳만 첫날 후보에 넣어 줘. 게시물에 적힌 시간과 매장 공지가 다르면 두 링크를 같이 보여줘.
+
+이때 저장한 게시물은 취향을 알려 주는 데 좋고, 이번 토요일에 문을 여는지는 매장 공지가 더 유용합니다. 식당 한 곳이 빠지면 그 주변 동선만 다시 짜면 되니 대화창을 거슬러 올라가서 최신 일정을 찾을 일도 줄어듭니다.
+
+실제로 [프랑스 매체 JDN이 샤모니 여행을 맡긴 사례](https://www.journaldunet.com/en/1560083-we-test-meta-s-muse-ai-assistant-good-but-room-for-improvement/)에서 Muse는 두 사람이 일주일 동안 여행할 예산에 맞춰 숙소를 찾고 취소 조건을 재확인한 뒤 일정을 Space로 정리했습니다. 기자는 카드 결제 전에 멈췄습니다. 같은 실험에서 최근 일주일치 업무 메일을 정리할 때는 일부 메일을 찾지 못했고 답장도 평소 문체와 차이가 났습니다.
+
+크리에이터라면 협업 제안을 받은 DM에서 브랜드, 납기, 보수, 콘텐츠 2차 사용 기간을 뽑아 달라고 해도 좋겠습니다. [한국 출시 공지](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/amp/)에서는 DM을 연결해 제안 알림과 답장 초안을 받는 기능을 소개했습니다. Instagram DM 화면 안에서 Muse를 바로 부르거나 공유 버튼으로 게시물을 넘기는 기능은 당시 추후 적용 예정으로 안내했습니다. 기본 기능은 무료이며 추가 사용을 위한 구독도 있습니다.
+
+## 부이, 약속을 잡는 사람이 매번 같은 친구라면
+
+장소 후보를 세 곳이나 찾았는데 한 명은 수요일에 안 되고, 다른 한 명은 목요일에 안 됩니다. 금요일로 정하고 보니 한 친구만 집에 돌아가는 데 두 시간이 걸립니다. 이쯤 되면 식당에 전화하는 건 쉬운 일에 속합니다.
+
+[부이(vooy)](https://play.google.com/store/apps/details?hl=ko&id=com.vooy.mobile)는 친구들과 함께 들어간 그룹 대화에서 모임을 준비할 수 있습니다. [한국 앱스토어의 12월 2일 후기](https://apps.apple.com/kr/app/vooy/id6800661620?platform=iphone&see-all=reviews)에는 친구와 각자의 AI를 한 방에 불러 그 자리에서 일정을 조율했다는 이야기가 있습니다.
+
+> 이 방에 나온 답변만 보고 다음 주에 모두 가능한 날을 찾아줘. 아직 답하지 않은 사람은 미정으로 남겨 줘. 각자 알려준 출발역에서 가장 오래 걸리는 사람이 몇 분을 이동해야 하는지도 장소별로 적어 줘.
+
+여기서는 이동 시간의 평균을 구할지, 제일 오래 걸리는 사람의 시간을 줄일지도 정할 수 있습니다. 예를 들어 세 사람이 각각 10분, 10분, 70분 걸리는 장소와 30분, 30분, 30분 걸리는 장소는 평균이 같습니다. 모임을 준비하는 입장이라면 두 번째 장소를 먼저 제안하고 싶겠죠. 날짜와 장소가 정해지고 나면 앞서 예로 든 피클의 전화 문의가 유용해집니다.
+
+## Claude Duet과 Grok Bot, 같은 업무를 맡겨도 결과가 다른 이유
+
+업무용으로 넘어오면 Dots와 함께 비교해 볼 서비스가 두 가지 더 있습니다.
+
+### Claude Duet으로 지난주에 하던 일 이어가기
+
+[Claude Duet](https://claude.com/changelog/claude-duet-out-of-research-preview)은 아침에 오늘의 우선순위를 정리하고, 이후에도 몇 시간 간격으로 연결된 앱을 확인해 후속 조치를 챙겨 주는 서비스입니다. 개인 Pro, Max, Ultra 요금제에서 이용할 수 있습니다.
+
+Duet에서 눈여겨본 건 [Claude 프로젝트, Claude Code 세션, Cowork 작업과 대화하는 기능](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)입니다. 예를 들어 블로그에 올릴 글의 자료는 프로젝트에 있고, 실험을 재현하는 코드는 Claude Code에서 작성 중이며, 결과 파일은 Cowork로 정리하고 있다고 가정해 보겠습니다.
+
+> 지난주에 진행한 논문 리뷰에서 아직 확인하지 못한 주장을 찾아줘. 실험이 끝난 건 결과 파일과 연결해 주고, 실행을 기다리는 건 해당 Claude Code 세션을 알려줘. 내가 결정해야 하는 항목을 먼저 보여줘.
+
+결과 파일이 노트북에만 있다면 한 가지 더 확인해야 합니다. [Cowork의 클라우드 예약 작업](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile)은 노트북이 꺼져 있어도 돌아가지만 로컬 폴더를 읽으려면 그 컴퓨터의 Claude 데스크톱 앱이 열려 있어야 합니다. Duet의 아침 브리핑과 주기적인 확인도 [기존 요금제의 주간 사용량](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)에 포함됩니다.
+
+이미 Codex나 Claude Code로 작업을 여러 개 돌리고 계신 분이라면 어제 끝내지 못한 일 하나를 골라 Dots와 Duet에 각각 물어보세요. **어느 쪽에 파일 위치와 작업 경위를 덜 설명해도 되는지** 금방 알 수 있을 겁니다.
+
+### Grok Bot으로 팀에서 같이 쓰는 봇 만들기
+
+[Grok Bot](https://docs.grok.com/grok-bot/bots)에서는 업무별로 봇을 나눠 둘 수 있습니다. Team이나 Enterprise 플랜에서 사용할 수 있는 [Team Bots](https://docs.grok.com/grok-bot/team-bots)는 한 팀이 Slack이나 Microsoft Teams에서 함께 부르는 봇입니다.
+
+고객 인터뷰를 진행할 때 한 사람이 결제 오류를 세 번 언급한 것과 세 사람이 한 번씩 언급한 것은 구분해야 합니다. 팀원마다 집계 기준이 다르면 주간 회의에서 숫자부터 다시 맞추게 됩니다.
+
+> 이번 주 인터뷰에서 두 명 이상이 겪은 불편을 뽑아 줘. 같은 사람이 여러 번 언급한 건 한 번으로 세고, 각각 어느 인터뷰 몇 분에 나온 말인지 표시해 줘. 반대 의견이 있으면 같이 실어 줘.
+
+이런 기준을 팀 공통으로 정해 둘 수 있고, 협업자가 추가한 규칙은 관리자 검토를 거쳐 다른 팀원에게도 적용됩니다. 그래서 자주 바뀌는 분류 기준을 여럿이 맞춰 가는 상황에 특히 잘 어울립니다.
+
+### 두 서비스를 비교한 글에서 점수보다 먼저 봐야 할 것
+
+[일본에서 일하는 한 개발 리드가 두 서비스에 똑같이 업무 여섯 개를 맡겼습니다](https://medium.com/%40raghavendran_c/i-tested-grok-bot-and-claude-duet-on-6-real-work-tasks-the-winner-depends-on-the-job-22b1a84578a0). 결과는 30점 만점에 Grok Bot 25점, Duet 16점이었습니다. 그런데 실험 조건을 보면 이런 차이가 있었습니다.
+
+| 연결해 둔 정보 | Grok Bot | 당시 미리보기 버전의 Duet |
+| --- | --- | --- |
+| 메일 | 회사 Gmail | 개인 Gmail |
+| 회사 캘린더 | 연결 | 미연결 |
+| Slack | 연결 | 연결 |
+
+다음 회의를 준비하거나 한 주 일정을 검토하는 문제에서 Duet은 시작부터 불리했습니다. 반대로 받은 편지함을 계속 확인해 달라는 요청에는 Duet이 실제로 예약 작업을 만들었고 Grok Bot은 어떻게 할지 계획만 내놓았습니다. 게다가 이 실험은 한 차례씩 진행됐고 Grok Bot이 Duet에 프롬프트를 입력하는 과정에도 관여했습니다.
+
+이 비교에서 제가 챙겨 가고 싶은 건 두 가지입니다. 아침 브리핑이 부실하다면 어떤 계정의 메일을 읽었는지 확인하고, 매일 챙겨 주겠다는 답을 받았다면 **다음 실행 시각이 실제로 등록됐는지** 확인하는 겁니다.
+
+## Perplexity Computer, 서비스 8개를 한 번에 비교하려면
+
+이 글을 읽다 다른 서비스 하나를 더 발견했다고 해 보죠. 기존 표에 한 줄을 더하려면 한국에서 쓸 수 있는지, 무료로 어디까지 되는지, 공식 문서의 설명과 최근 사용기가 일치하는지부터 확인해야 합니다. 비교할 항목이 이미 정해져 있다면 [Perplexity Computer](https://www.perplexity.ai/en-GB/hub/academy/what-is-perplexity-computer)에 맡겨 볼 만한 일입니다. 여러 에이전트가 자료 조사와 분석을 나눠 진행하고 표나 보고서로 정리합니다.
+
+마침 [DataCamp에서 AI 코딩 도구 8개를 비교한 실험](https://www.datacamp.com/tutorial/perplexity-computer)이 있습니다. 제품별 비교표와 출처끼리 말이 다른 항목을 정리한 표, 추천 메모까지 요청했습니다.
+
+| 작업 | 이 실험에서 걸린 시간 |
+| --- | ---: |
+| Computer가 결과를 만드는 데 걸린 시간 | 7분 59초 |
+| 작성자가 결과를 손보는 데 걸린 시간 | 약 30분 |
+
+한 번 실행하는 데 225.71크레딧을 사용했습니다. 표는 거의 그대로 쓸 만했는데 수정 시간은 대부분 추천 메모에 들어갔다고 합니다. 표에 나온 근거와 추천 문장이 맞지 않는 경우가 있었고 일부 가격과 기능도 다시 확인해야 했습니다. 이 숫자는 한 번의 실행 기록이므로 같은 요청을 해도 비용과 시간은 달라질 수 있습니다.
+
+이 사례를 참고한다면 처음부터 순위를 정해 달라고 하기보다 표에 어떤 정보가 있어야 내가 직접 고를 수 있을지 적어 주겠습니다.
+
+> 지정한 8개 제품만 조사해 줘. 한국 개인 계정에서 쓸 수 있는 기능, 최소 요금제, 실제 완료 사례, 실패 사례를 한 행에 적어 줘. 각 셀에 근거 링크와 확인 날짜를 넣고, 공식 문서와 사용기가 다르면 둘 다 남겨 줘. 모르는 항목은 미확인으로 두고 여기서 멈춰 줘.
+
+특히 ‘국내 전화 지원’처럼 뜻이 여러 가지인 항목은 ‘사용자가 AI에게 전화하기’와 ‘AI가 국내 매장에 전화하기’로 열을 나눠야 앞에서 본 혼란을 줄일 수 있습니다.
+
+## OpenClaw, 매일 논문과 GitHub 소식을 받아본다면
+
+어떤 제품이 있는지 한 번 조사하고 나면 그다음부터는 어제와 달라진 내용만 궁금해집니다. 이때 수집할 사이트와 정보를 거르는 기준을 직접 관리하고 싶다면 OpenClaw를 살펴볼 만합니다.
+
+[GitHub에 공개된 기술 뉴스 수집 예시](https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/multi-source-tech-news-digest.md)는 RSS, X, GitHub 릴리스와 웹 검색에서 소식을 모으고 점수를 매겨 전달합니다. [OpenClaw의 예약 실행 기능](https://docs.openclaw.ai/automation/cron-jobs)과 조합해 정해진 시간에 돌릴 수 있습니다. 직접 운영할 때는 실행 환경을 유지하고 모델 사용료와 출처별 API 접근 조건도 챙겨야 합니다.
+
+제가 관심 있는 논문 리뷰에 적용한다면 같은 연구가 여러 번 들어오는 문제부터 다뤄 보고 싶습니다. 예를 들어 월요일에 논문이, 화요일에 연구소 블로그 글이, 금요일에 공식 구현이 올라왔다고 해보겠습니다.
+
+| 날짜 | 새로 수집한 자료 | 아침에 받고 싶은 내용 |
+| --- | --- | --- |
+| 월 | arXiv 논문 | 연구 질문과 주요 실험, 논문 링크 |
+| 화 | 연구소 블로그 | 논문에 없던 예시가 있으면 기존 항목에 추가 |
+| 금 | GitHub 코드 공개 | 기존 논문에 공식 구현 링크를 붙이고 다시 알림 |
+
+제목이 비슷하다고 전부 중복 처리하면 정작 기다리던 코드 공개 소식이 사라집니다. 그래서 **같은 연구인지**와 **새로 확인할 내용이 있는지**를 따로 판단하게 하는 게 좋겠습니다.
+
+> 매일 오전 8시에 지정한 연구소 블로그와 논문 피드, GitHub 릴리스를 확인해 줘. arXiv ID나 공식 링크로 같은 연구임을 확인한 자료는 묶어 줘. 코드나 평가 데이터가 처음 공개되면 이미 소개한 연구도 다시 알려줘. 읽지 못한 출처는 새 글이 없는 출처와 구분해 줘.
+
+위 표와 요청은 공개된 예시를 논문 수집에 맞게 응용한 설계입니다. 실제로 매일 써보려면 전날까지 확인한 논문 ID와 코드 공개 여부를 저장해 두고 다음 실행 때 비교해야 합니다.
+
+## 다른 사람들은 어디에 쓰고 있을까?
+
+자료를 찾으면서 나중에 다시 보고 싶은 곳도 몇 군데 남겨 둡니다. X와 Threads 사례는 원문 접근에 제한이 있어 게시물 내용을 옮겨 둔 아카이브와 저장소를 참고했습니다.
+
+- [Made with Dots](https://madewithdots.com/projects/threads-Dd-0gPXkgUU)에는 한국어로 일정을 옮기고 캘린더 등록과 알림을 받은 사례가 있습니다. 설정과 연동 도구까지 찾아보고 싶다면 [awesome-dots](https://github.com/mergisi/awesome-dots)도 참고할 만합니다.
+- [awesome-meta-muse](https://github.com/ezcat207/awesome-meta-muse)는 업체에 견적을 요청하거나 광고 메일을 정리한 사례를 X 게시물별로 모았습니다. [Reddit의 4일 사용기](https://www.reddit.com/r/MetaAI/comments/1yel6ou/i_let_an_ai_assistant_run_my_life_for_4_days_and/)에는 살까 말까 고민 중인 물건에 기준 가격을 정해 두고, 조건이 좋아질 때만 알림을 받는 방법도 나옵니다.
+- [awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/README.md)에는 기술 뉴스 외에도 유튜브 채널과 관심 있는 서브레딧의 새 글을 모아 보는 예시가 있습니다.
+
+## 그래서 하나만 고른다면?
+
+처음에는 세 서비스가 뉴욕행 비행기를 얼마나 싸게 찾아줄지가 궁금했습니다. 찾아보고 나니 항공권을 사는 과정을 어디까지 맡기고 싶은지에 따라 제 선택도 달라졌습니다.
+
+같이 갈 친구들과 날짜부터 맞춰야 한다면 부이에서 이야기를 시작하겠습니다. 인스타그램에 저장한 곳이 이미 수십 군데라면 Muse에 동선을 짜 달라고 하고, 숙소에 전화로 확인해야 할 게 남았다면 국내에서는 피클을 써볼 것 같습니다.
+
+평소 논문을 읽고 코드를 확인해서 블로그 글을 쓰는 제 입장에서는 **어제 읽은 논문의 코드가 오늘 공개됐을 때 알려 주는 일**부터 맡겨 보고 싶습니다. 처음에는 Dots에 관심 있는 논문 몇 편과 확인할 곳을 알려 주는 정도면 충분하겠죠. 그러다 매일 확인할 출처가 늘고 같은 논문을 묶는 기준을 직접 관리하고 싶어지면 OpenClaw를 검토할 것 같습니다.
+
+어떤 서비스를 먼저 써볼지 아직 고민된다면 지난주에 두 번 이상 다시 열어 본 메일이나 브라우저 탭 하나를 골라 보세요. 그 탭을 왜 다시 열었는지 떠올려 보면, AI에게 무슨 일을 부탁하고 어디까지 끝내 달라고 할지도 훨씬 구체적으로 정할 수 있습니다.

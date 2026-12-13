@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="428" viewBox="0 0 900 428" role="img" aria-labelledby="title desc">
+  <title id="title">인천에서 뉴욕까지, 항공권 가격을 얼마나 바꿨을까?</title>
+  <desc id="desc">에어프레미아 직항 왕복 항공권의 세 서비스 기본 제시가 차이는 최대 23,300원이다. 피클에서 안내한 특정 카드 사용 시 할인액은 116,600원이다. 두 금액을 동일한 축척으로 비교했다.</desc>
+  <rect width="900" height="428" rx="22" fill="#f1f5f8"/>
+  <g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" fill="#172f41">
+    <text x="44" y="62" font-weight="700" font-size="35">인천 ↔ 뉴욕 직항 왕복</text>
+    <text x="855" y="60" font-size="25" text-anchor="end" fill="#486075">2027. 1. 1. ~ 1. 15.</text>
+    <path d="M44 96H856" stroke="#b6c8d4" stroke-width="2"/>
+    <g font-size="28" font-weight="600">
+      <text x="44" y="153">세 서비스 제시가의 최대 차이</text>
+      <text x="856" y="153" text-anchor="end" font-size="34" fill="#36599a">23,300원</text>
+      <text x="44" y="296">피클이 찾은 특정 카드 할인액</text>
+      <text x="856" y="296" text-anchor="end" font-size="34" fill="#00695c">116,600원</text>
+    </g>
+    <g fill="#dce5ec">
+      <rect x="44" y="176" width="812" height="44" rx="6"/>
+      <rect x="44" y="319" width="812" height="44" rx="6"/>
+    </g>
+    <rect x="44" y="176" width="157.6633" height="44" rx="6" fill="#4c70b3"/>
+    <rect x="44" y="319" width="788.9933" height="44" rx="6" fill="#08796c"/>
+    <g font-size="22" fill="#486075">
+      <text x="44" y="401">0원</text>
+      <text x="450" y="401" text-anchor="middle">60,000원</text>
+      <text x="856" y="401" text-anchor="end">120,000원</text>
+    </g>
+  </g>
+</svg>
