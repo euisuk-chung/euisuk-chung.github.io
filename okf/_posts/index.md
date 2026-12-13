@@ -6,6 +6,7 @@
 * [[Repo Review] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](2026/2026-12-13-opencode-repo-review.md) - OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
 * [[Paper Review] 문맥이 찰 때, AI는 어떤 기록을 남길까?](2026/2026-12-13-model-driven-context-management-review.md) - NVIDIA의 NOOA 실험을 따라 모델이 직접 작업 이력을 압축하고 되찾을 때 과제 점수, 누적 입력 토큰, 추론 서버의 프리필 계산량이 어떻게 달라지는지 살펴봅니다.
 * [[Anthropic][Alignment] 22.04.12 AI는 어떻게 더 나은 답을 배울까?](2026/2026-12-13-anthropic-research-training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback.md) - 앤스로픽의 RLHF 실험에서 사람이 비교하는 답변의 구성이 선호 모델의 정확도와 실제 대화 평가에 어떤 영향을 줬는지 살펴봅니다.
+* [[Anthropic][Interpretability] 22.06.17 AI 뉴런은 무엇에 반응할까?](2026/2026-12-13-anthropic-research-softmax-linear-units.md) - 앤스로픽의 SoLU 실험에서 사람이 뉴런의 반응을 설명하기 쉬워진 이유와 강하게 반응한 사례만 볼 때 놓치는 부분을 살펴봅니다.
 * [[Anthropic][Interpretability] 22.05.21 같은 글을 100번 읽으면 어떻게 될까?](2026/2026-12-13-anthropic-research-scaling-laws-and-interpretability-of-learning-from-repeated-data.md) - 앤스로픽의 반복 데이터 실험에서 훈련 토큰 중 반복분의 비율이 같아도 반복 횟수에 따라 처음 보는 글의 예측 손실이 달라진 이유를 살펴봅니다.
 * [[Anthropic][Societal Impacts] 22.02.15 AI 성능은 어디까지 예측할 수 있을까](2026/2026-12-13-anthropic-research-predictability-and-surprise-in-large-generative-models.md) - 세 자리 덧셈과 영화 평점 예측, 유해 표현 실험을 통해 평균 손실의 변화가 개별 과제의 성능과 어떻게 다른지 살펴봅니다.
 * [[Anthropic][Interpretability] 22.03.08 문맥 학습은 언제 생길까?](2026/2026-12-13-anthropic-research-in-context-learning-and-induction-heads.md) - 앤스로픽이 반복되는 토큰을 찾는 induction head와 문맥 학습의 관계를 훈련 시점, 모델 구조 변경, 헤드 제거 실험으로 어떻게 확인했는지 살펴봅니다.
