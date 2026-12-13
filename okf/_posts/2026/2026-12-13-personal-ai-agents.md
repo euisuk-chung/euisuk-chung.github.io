@@ -123,6 +123,54 @@ sources:
 status: "stable"
 year: "2026"
 visual_sources:
+  - path: "img/reviews/2026/personal-ai-agents/dots-activity.webp"
+    kind: "service-screenshot"
+    source_url: "https://openai.com/ko-KR/index/bringing-dots-to-more-people-in-chatgpt/"
+    image_url: "https://images.ctfassets.net/kftzwdyauwt9/6Hy4HyCRwvQNIXllblDW7/d5f801d37edec1331f2eea30e894f12c/Web_still_activity_view.png?w=3840&q=90&fm=webp"
+    credit: "OpenAI"
+    caption: "dot의 활동 목록에서 수납장 배송 건을 열면 배송 추적, 지연 확인, 설치 일정 조정이 시간순으로 보인다."
+  - path: "img/reviews/2026/personal-ai-agents/pickle-call.png"
+    kind: "service-screenshot"
+    source_url: "https://play.google.com/store/apps/details?hl=ko&id=com.pickle.client"
+    image_url: "https://play-lh.googleusercontent.com/olk15ShKOWnUrTlo6eUiezIK2NL_yVdWPa5DFENAocg6u77O8ZTD0n6l2rruJqWLfcKf8CKI6Hvzj6_dKAoj9w=w1200-h1184"
+    credit: "Pickle, Inc."
+    caption: "통신비를 낮춰 달라는 요청 아래 고객센터와 통화 중인 시간과 요금제를 바꾼 결과가 차례로 보이는 피클 대화창"
+  - path: "img/reviews/2026/personal-ai-agents/muse-ideas.jpg"
+    kind: "service-screenshot"
+    source_url: "https://play.google.com/store/apps/details?gl=KR&hl=ko&id=com.facebook.aura"
+    image_url: "https://play-lh.googleusercontent.com/pcsb/AEecphZLsdKBsPJ93WnSlfJm4NWRp6SYM7RQ-dKG6-lEHqD1j5BE70fJLvtGFXRLgYM4JSue9hp2rrj_pnQ9PnMdRYt3Y9DWuOKe=w1200-h1184"
+    credit: "Meta Platforms, Inc."
+    caption: "항공권 환불 확인, 중고 유모차 찾기, 운동 계획과 함께 저장한 식당의 기념일 예약을 제안하는 Muse"
+  - path: "img/reviews/2026/personal-ai-agents/vooy-restaurant.jpg"
+    kind: "service-screenshot"
+    source_url: "https://play.google.com/store/apps/details?hl=ko&id=com.vooy.mobile"
+    image_url: "https://play-lh.googleusercontent.com/oRwNKw7K1uzeHQRabSXoa0xJyDzTA0c5Y-_7NmQNXGi41Z5lNmKfyBfn7oZzSLhprrSWX-HKurv_gttl0pkw7fg=w1200-h1184"
+    credit: "(주)부이코리아"
+    caption: "부모님과 갈 조용한 식당을 찾는 대화에서 부이가 식당 두 곳을 제안하고 선택한 곳의 예약 시간을 보여준다."
+  - path: "img/reviews/2026/personal-ai-agents/claude-duet-brief.png"
+    kind: "service-screenshot"
+    source_url: "https://claude.com/product/claude-duet"
+    image_url: "https://claude.com/static/duet/phone-0.png"
+    credit: "Anthropic"
+    caption: "Claude Duet의 아침 브리핑에 승인이 필요한 계약 조항, 회신 초안, 반영된 회의 안건과 처리한 경비 보고가 표시된다."
+  - path: "img/reviews/2026/personal-ai-agents/grok-bot-roles.png"
+    kind: "service-screenshot"
+    source_url: "https://play.google.com/store/apps/details?hl=ko&id=ai.x.grok.bot"
+    image_url: "https://play-lh.googleusercontent.com/rR_zTC4jy81Wnugv1sOLFPxYh6LQlNJD8NpDH1eedTCkWmS95-G7flSwoAfSyiuUpDpBQxRgkTCZzkS6Ovt4Ww=w1200-h1184"
+    credit: "SpaceX Super Intelligence / Anysphere, Inc."
+    caption: "Grok Bot에 영업, 채용, 고객 지원, 경비 관리 등 역할별 봇과 각 봇이 보고한 최근 처리 내역이 나열된다."
+  - path: "img/reviews/2026/personal-ai-agents/perplexity-computer-usage.png"
+    kind: "service-screenshot"
+    source_url: "https://www.datacamp.com/tutorial/perplexity-computer"
+    image_url: "https://media.datacamp.com/cms/829bceee5016edb56bafad97c7fc2e8f.png?w=419"
+    credit: "Khalid Abdelaty / DataCamp"
+    caption: "Perplexity Computer의 사용량 창에 7분 59초, 텍스트 225.71크레딧, 이미지·영상·오디오 각 0크레딧이 표시된다."
+  - path: "img/reviews/2026/personal-ai-agents/openclaw-morning-brief.webp"
+    kind: "service-screenshot"
+    source_url: "https://openclaw.ai/"
+    image_url: "https://openclaw.ai/product/desktop-morning-knot-light.webp"
+    credit: "OpenClaw"
+    caption: "OpenClaw가 치과에서 제안한 두 시각을 캘린더와 대조해 답장 초안을 작성하고 오른쪽에 작업 진행 상태와 반복 일정을 표시한다."
   - path: "img/reviews/2026/personal-ai-agents/flight-price-gaps.svg"
     kind: "reviewer-diagram"
     source_url: "https://biz.chosun.com/en/en-it/2026/12/10/HJUMEGQJXRASHLGZ67M6TD5PAA/?outputType=amp"
@@ -135,7 +183,7 @@ visual_sources:
 
 저도 어떤 일을 어디에 맡기면 좋을지 궁금해서 국내외 체험기와 공식 문서, 개발자들이 GitHub에 모아 둔 활용 사례를 찾아봤습니다. 먼저 8개 서비스를 하나씩 소개하고, 뒤에서 항공권 검색과 메일 정리, 업무 일정 관리를 여러 서비스에 맡긴 실험을 살펴보겠습니다.
 
-2026년 12월 13일 기준으로 공개된 자료를 정리했습니다. 실험 결과는 각 원문에서 가져왔고, 인용문으로 표시한 요청 예시는 제가 활용하고 싶은 상황에 맞춰 작성했습니다.
+2026년 12월 13일 기준으로 공개된 자료를 정리했습니다. 실험 결과는 각 원문에서 가져왔고, 인용문으로 표시한 요청 예시는 제가 활용하고 싶은 상황에 맞춰 작성했습니다. 화면은 각 서비스의 공개 자료와 사용기에서 인용했습니다. 이미지를 누르면 크게 볼 수 있습니다.
 
 ## ChatGPT Dots, 메일 두 통을 같이 읽어야 보이는 일
 
@@ -144,6 +192,13 @@ visual_sources:
 주문 메일만 보면 결제가 끝난 일이고, 할인 메일만 보면 흔한 광고 메일입니다. 두 메일의 순서를 알고 보니 판매자에게 한번 물어볼 만한 일이 생겼습니다. 여기서 확인되는 결과는 **문의 메일 초안**까지입니다. 실제로 할인을 받았는지는 알 수 없습니다.
 
 [OpenAI의 설명](https://help.openai.com/ko-kr/articles/20001530-getting-started-with-your-dot)에 따르면 ChatGPT에서 만든 개인 비서 하나를 dot이라고 부릅니다. 자체 클라우드 컴퓨터가 있고, 연결한 앱을 살펴보다가 먼저 알려줄 일이 생기면 대화를 시작합니다. 개인 계정에서는 Plus와 Pro에서 쓸 수 있습니다.
+
+![dot의 활동 목록에서 수납장 배송 건을 열면 배송 추적, 지연 확인, 설치 일정 조정이 시간순으로 보인다.]({{ '/img/reviews/2026/personal-ai-agents/dots-activity.webp' | relative_url }})
+
+[OpenAI](https://openai.com/ko-KR/index/bringing-dots-to-more-people-in-chatgpt/)가 공개한 dot의 활동 목록(왼쪽)과 배송 지연에 대응한 기록(오른쪽)입니다.
+{: .caption}
+
+수납장 배송이 미뤄지면 설치 기사와의 약속도 옮겨야겠죠. 오른쪽 진행 기록을 보면 배송 지연을 확인한 뒤 설치 날짜까지 금요일로 바꿨습니다.
 
 그렇다고 중요한 메일을 전부 골라 줄까요? [Zapier 필자의 사용기](https://zapier.com/blog/chatgpt-dots/)를 보면 배송지가 다른 두 배송 일정이 겹칠 수 있다는 건 잘 알려줬습니다. 정작 편집자가 원고를 일단 쓰지 말아 달라고 한 메일은 놓쳤습니다. 그 메일을 못 보고 원고를 다 썼다면 배송 알림을 몇 개 챙겨 준 보람이 없었을 겁니다.
 
@@ -163,6 +218,11 @@ visual_sources:
 
 [피클의 앱 설명](https://play.google.com/store/apps/details?hl=ko&id=com.pickle.client)에 따르면 피클이 대신 전화하는 동안 대화 내용을 실시간으로 확인할 수 있고, 통화가 끝나면 요약을 받습니다. [국내에서는 기본 사용량 안에서 무료](https://en.edaily.co.kr/news/eda202612115027/)이며 [한국 앱스토어](https://apps.apple.com/kr/app/%ED%94%BC%ED%81%B4-%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/id6795790129?platform=tv)에는 일일 한도를 초기화하는 유료 티켓도 있습니다.
 
+![통신비를 낮춰 달라는 요청 아래 고객센터와 통화 중인 시간과 요금제를 바꾼 결과가 차례로 보이는 피클 대화창]({{ '/img/reviews/2026/personal-ai-agents/pickle-call.png' | relative_url }})
+
+[피클의 통화 요약 화면](https://play.google.com/store/apps/details?hl=ko&id=com.pickle.client)입니다. 통신사 대리 상담은 [이용 제한 보도](https://www.yna.co.kr/amp/view/AKR20261203175700017)가 있었습니다.
+{: .caption}
+
 > 토요일 저녁 6시에 어른 네 명이 갈 예정이야. 이 식당에 영업시간 중 한 번만 전화해서 유아 의자 한 개와 SUV 주차가 가능한지 물어봐 줘. 6시가 안 되면 6시 반도 괜찮아. 예약은 하지 말고 가능한 시간만 알려줘.
 
 6시 반도 괜찮다는 말을 굳이 덧붙인 이유가 있습니다. [매경이코노미 기자가 2주간 사용한 후기](https://www.mk.co.kr/news/economy/12220177)에는 전화를 **받은 사람**의 이야기도 나옵니다. 상대가 저녁에 만날 수 있냐고 물어보자 피클이 기자의 의사를 다시 확인하느라 통화가 길어졌고, 이름도 제대로 알아듣지 못해 같은 말을 여러 번 했다고 합니다. 제가 통화하는 시간은 줄어도 상대방은 오히려 길어질 수 있겠더군요.
@@ -179,6 +239,13 @@ visual_sources:
 
 [12월 10일 한국에 출시된 Muse](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/amp/)에서 가장 궁금했던 부분이 바로 이 저장함입니다. Instagram을 연결하면 저장한 게시물을 토대로 주말에 갈 만한 장소를 추천받을 수 있습니다. 이렇게 찾은 후보들을 계속 들여다볼 일이 있다면 **Spaces(공간)**에 모아 두면 됩니다. 여행을 예로 들면 항공편, 숙소, 날짜별 일정을 한 화면에서 보고 필요한 항목을 바꿔 가는 식입니다.
 
+![항공권 환불 확인, 중고 유모차 찾기, 운동 계획과 함께 저장한 식당의 기념일 예약을 제안하는 Muse]({{ '/img/reviews/2026/personal-ai-agents/muse-ideas.jpg' | relative_url }})
+
+[Meta Muse의 아이디어 화면](https://play.google.com/store/apps/details?gl=KR&hl=ko&id=com.facebook.aura) 예시입니다.
+{: .caption}
+
+맨 아래 제안이 바로 그런 경우입니다. Instagram에 저장한 식당에 토요일 저녁 8시 자리가 있다며 기념일 식사로 두 자리를 예약할지 묻습니다. 어디에 갈지 골랐다면 다음은 동선을 짤 차례입니다.
+
 > 인스타그램에 저장한 부산 맛집을 동네별로 묶어서 여행 공간을 만들어 줘. 토요일 점심에 문을 여는 곳만 첫날 후보에 넣어 줘. 게시물에 적힌 시간과 매장 공지가 다르면 두 링크를 같이 보여줘.
 
 이때 저장한 게시물은 취향을 알려 주는 데 좋고, 이번 토요일에 문을 여는지는 매장 공지가 더 유용합니다. 식당 한 곳이 빠지면 그 주변 동선만 다시 짜면 되니 대화창을 거슬러 올라가서 최신 일정을 찾을 일도 줄어듭니다.
@@ -193,6 +260,13 @@ visual_sources:
 
 [부이(vooy)](https://play.google.com/store/apps/details?hl=ko&id=com.vooy.mobile)는 친구들과 함께 들어간 그룹 대화에서 모임을 준비할 수 있습니다. [한국 앱스토어의 12월 2일 후기](https://apps.apple.com/kr/app/vooy/id6800661620?platform=iphone&see-all=reviews)에는 친구와 각자의 AI를 한 방에 불러 그 자리에서 일정을 조율했다는 이야기가 있습니다.
 
+![부모님과 갈 조용한 식당을 찾는 대화에서 부이가 식당 두 곳을 제안하고 선택한 곳의 예약 시간을 보여준다.]({{ '/img/reviews/2026/personal-ai-agents/vooy-restaurant.jpg' | relative_url }})
+
+[부이코리아의 식당 예약 예시](https://play.google.com/store/apps/details?hl=ko&id=com.vooy.mobile)입니다. 두 후보 아래에 선택한 식당의 예약 내역이 보입니다.
+{: .caption}
+
+위 화면은 부모님과 갈 식당을 고르는 일대일 대화입니다. 친구들과 여럿이 만날 때는 같은 요청에 앞서 그룹 대화에서 먼저 시간을 맞춰 보겠습니다.
+
 > 이 방에 나온 답변만 보고 다음 주에 모두 가능한 날을 찾아줘. 아직 답하지 않은 사람은 미정으로 남겨 줘. 각자 알려준 출발역에서 가장 오래 걸리는 사람이 몇 분을 이동해야 하는지도 장소별로 적어 줘.
 
 여기서는 이동 시간의 평균을 구할지, 제일 오래 걸리는 사람의 시간을 줄일지도 정할 수 있습니다. 예를 들어 세 사람이 각각 10분, 10분, 70분 걸리는 장소와 30분, 30분, 30분 걸리는 장소는 평균이 같습니다. 모임을 준비하는 입장이라면 두 번째 장소를 먼저 제안하고 싶겠죠. 각자의 출발역과 가능한 날짜를 대화방에 남겨 두면 조건이 바뀌었을 때도 어디부터 다시 계산해야 할지 분명해집니다.
@@ -202,6 +276,13 @@ visual_sources:
 금요일에 논문 저자에게 실험 설정을 물어보는 메일을 보냈다고 해 보겠습니다. 답장이 오면 그 조건으로 코드를 다시 돌려보기로 했는데, 월요일 아침에 보니 저자가 주말 사이에 답장을 보냈습니다. 이때 제가 궁금한 건 딱 두 가지입니다. **어떤 설정을 바꿔야 하고, 지난번에 코드를 어디까지 돌려 놨을까요?**
 
 [Anthropic의 Claude Duet](https://claude.com/changelog/claude-duet-out-of-research-preview)은 아침마다 일정과 우선순위를 정리해 주고, 낮에도 몇 시간 간격으로 연결한 앱을 확인합니다. 답장이 끊긴 대화도 다시 살펴봅니다. 개인 Pro, Max, Ultra 요금제에서 별도 구독 없이 쓸 수 있습니다.
+
+![Claude Duet의 아침 브리핑에 승인이 필요한 계약 조항, 회신 초안, 반영된 회의 안건과 처리한 경비 보고가 표시된다.]({{ '/img/reviews/2026/personal-ai-agents/claude-duet-brief.png' | relative_url }})
+
+[Anthropic의 아침 브리핑 예시](https://claude.com/product/claude-duet)입니다. 하단에서 Chat, Tasks, Make 탭을 오갈 수 있습니다.
+{: .caption}
+
+첫 줄에는 승인이 필요한 계약 조항이, 마지막 줄에는 어젯밤 제출을 마친 경비 보고가 보입니다. 이 중 제 답을 기다리는 일만 골라 보려면 하단의 Tasks 탭을 열면 됩니다.
 
 ### 오늘 할 일과 내가 결정할 일
 
@@ -227,6 +308,11 @@ Claude Code를 많이 쓰는 분이라면 [사용량 계산 방식](https://supp
 
 [Grok Bot](https://docs.grok.com/grok-bot/bots)에서는 업무별로 봇을 나눠 둘 수 있습니다. Team이나 Enterprise 플랜에서 사용할 수 있는 [Team Bots](https://docs.grok.com/grok-bot/team-bots)는 한 팀이 Slack이나 Microsoft Teams에서 함께 부르는 봇입니다.
 
+![Grok Bot에 영업, 채용, 고객 지원, 경비 관리 등 역할별 봇과 각 봇이 보고한 최근 처리 내역이 나열된다.]({{ '/img/reviews/2026/personal-ai-agents/grok-bot-roles.png' | relative_url }})
+
+[Grok Bot의 업무별 봇 목록](https://play.google.com/store/apps/details?hl=ko&id=ai.x.grok.bot)에 고객 지원과 경비 관리가 따로 보입니다.
+{: .caption}
+
 고객 인터뷰를 진행할 때 한 사람이 결제 오류를 세 번 언급한 것과 세 사람이 한 번씩 언급한 것은 구분해야 합니다. 팀원마다 집계 기준이 다르면 주간 회의에서 숫자부터 다시 맞추게 됩니다.
 
 > 이번 주 인터뷰에서 두 명 이상이 겪은 불편을 뽑아 줘. 같은 사람이 여러 번 언급한 건 한 번으로 세고, 각각 어느 인터뷰 몇 분에 나온 말인지 표시해 줘. 반대 의견이 있으면 같이 실어 줘.
@@ -244,6 +330,11 @@ Claude Code를 많이 쓰는 분이라면 [사용량 계산 방식](https://supp
 | Computer가 결과를 만드는 데 걸린 시간 | 7분 59초 |
 | 작성자가 결과를 손보는 데 걸린 시간 | 약 30분 |
 
+![Perplexity Computer의 사용량 창에 7분 59초, 텍스트 225.71크레딧, 이미지·영상·오디오 각 0크레딧이 표시된다.]({{ '/img/reviews/2026/personal-ai-agents/perplexity-computer-usage.png' | relative_url }})
+
+[Khalid Abdelaty가 DataCamp에 공개한 실행 기록](https://www.datacamp.com/tutorial/perplexity-computer)입니다. 이 작업의 크레딧은 모두 텍스트 처리에 쓰였습니다.
+{: .caption}
+
 한 번 실행하는 데 225.71크레딧을 사용했습니다. 표는 거의 그대로 쓸 만했는데 수정 시간은 대부분 추천 메모에 들어갔다고 합니다. 표에 나온 근거와 추천 문장이 맞지 않는 경우가 있었고 일부 가격과 기능도 다시 확인해야 했습니다. 이 숫자는 한 번의 실행 기록이므로 같은 요청을 해도 비용과 시간은 달라질 수 있습니다.
 
 이 사례를 참고한다면 처음부터 순위를 정해 달라고 하기보다 표에 어떤 정보가 있어야 내가 직접 고를 수 있을지 적어 주겠습니다.
@@ -257,6 +348,13 @@ Claude Code를 많이 쓰는 분이라면 [사용량 계산 방식](https://supp
 어떤 제품이 있는지 한 번 조사하고 나면 그다음부터는 어제와 달라진 내용만 궁금해집니다. 이때 수집할 사이트와 정보를 거르는 기준을 직접 관리하고 싶다면 OpenClaw를 살펴볼 만합니다.
 
 [GitHub에 공개된 기술 뉴스 수집 예시](https://github.com/hesamsheikh/awesome-openclaw-usecases/blob/main/usecases/multi-source-tech-news-digest.md)는 RSS, X, GitHub 릴리스와 웹 검색에서 소식을 모으고 점수를 매겨 전달합니다. [OpenClaw의 예약 실행 기능](https://docs.openclaw.ai/automation/cron-jobs)과 조합해 정해진 시간에 돌릴 수 있습니다. 직접 운영할 때는 실행 환경을 유지하고 모델 사용료와 출처별 API 접근 조건도 챙겨야 합니다.
+
+![OpenClaw가 치과에서 제안한 두 시각을 캘린더와 대조해 답장 초안을 작성하고 오른쪽에 작업 진행 상태와 반복 일정을 표시한다.]({{ '/img/reviews/2026/personal-ai-agents/openclaw-morning-brief.webp' | relative_url }})
+
+[OpenClaw의 아침 브리핑](https://openclaw.ai/)입니다. 가운데는 일정 대조 결과, 오른쪽은 평일 오전 7시 실행 설정입니다.
+{: .caption}
+
+치과에서 제안한 두 시간 중 하나가 회의와 겹치자, 목요일 오전 9시에 가겠다는 답장을 써 뒀습니다. 여기서 눈여겨볼 부분은 아래에 붙은 한 줄입니다. 아직 예약을 옮기거나 메일을 보내지는 않았다고 명시했습니다.
 
 제가 관심 있는 논문 리뷰에 적용한다면 같은 연구가 여러 번 들어오는 문제부터 다뤄 보고 싶습니다. 예를 들어 월요일에 논문이, 화요일에 연구소 블로그 글이, 금요일에 공식 구현이 올라왔다고 해보겠습니다.
 
