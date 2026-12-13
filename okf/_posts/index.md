@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/305) — 검토 대기 · Universal Brain Model이 다섯 기록 장치에 하나의 인코더를 공유하는 방법과 NeuralBench의 점수, 데이터 분할, 공개 가중치가 뜻하는 범위를 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Anthropic][Societal Impacts] 22.08.22 AI 안전성 평가가 사람마다 다른 이유](2026/2026-12-14-anthropic-research-red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned.md) - 앤스로픽의 레드팀 실험에서 평가 척도에 따라 사람들의 판단이 얼마나 일치했는지, 자동 평가와 사람의 평가가 모델 규모에 따라 어떤 차이를 보였는지 살펴봅니다.
