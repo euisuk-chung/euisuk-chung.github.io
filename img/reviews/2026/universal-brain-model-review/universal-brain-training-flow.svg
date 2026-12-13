@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="532" viewBox="0 0 640 532" role="img" aria-labelledby="title desc">
+  <title id="title">Universal Brain Model의 신호 처리 흐름</title>
+  <desc id="desc">기록 장치에 맞는 입력층에서 토큰을 만들고 기록 위치와 시간을 붙입니다. 사전학습은 일부 토큰만 인코더에 보내고 디코더로 가린 신호와 자극 특징을 예측합니다. 과제 적응은 같은 인코더에 새 판독 헤드를 붙입니다.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L11 5.5 L0 11 Z" fill="#47576a"/>
+    </marker>
+  </defs>
+  <rect width="640" height="532" rx="20" fill="#f6f8fa"/>
+  <g font-family="system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" text-anchor="middle" fill="#1b293b">
+    <text x="320" y="44" font-size="28" font-weight="700">장치별 입력층</text>
+    <rect x="24" y="62" width="285" height="71" rx="12" fill="#ffffff" stroke="#bfccd8" stroke-width="1.5"/>
+    <rect x="331" y="62" width="285" height="71" rx="12" fill="#ffffff" stroke="#bfccd8" stroke-width="1.5"/>
+    <text x="166.5" y="91" font-size="24" font-weight="700">EEG · MEG · iEEG</text>
+    <text x="166.5" y="119" font-size="21" fill="#45566a">합성곱 변환</text>
+    <text x="473.5" y="91" font-size="24" font-weight="700">fMRI · fNIRS</text>
+    <text x="473.5" y="119" font-size="21" fill="#45566a">장치별 선형 변환</text>
+
+    <path d="M166.5 133 V147 H320 M473.5 133 V147 H320 V162" fill="none" stroke="#47576a" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="114" y="166" width="412" height="50" rx="12" fill="#e6eef6" stroke="#a7bacd" stroke-width="1.5"/>
+    <text x="320" y="200" font-size="25" font-weight="700">토큰에 기록 위치와 시간 추가</text>
+
+    <path d="M320 216 V238 H166.5 V254 M320 238 H473.5 V254" fill="none" stroke="#47576a" stroke-width="2"/>
+    <path d="M166.5 238 V254 M473.5 238 V254" fill="none" stroke="#47576a" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="24" y="259" width="285" height="252" rx="14" fill="#eff7fa" stroke="#b0c7d1" stroke-width="1.5"/>
+    <rect x="331" y="259" width="285" height="252" rx="14" fill="#f8f2fb" stroke="#cbbbd6" stroke-width="1.5"/>
+
+    <text x="166.5" y="295" font-size="26" font-weight="700">사전학습</text>
+    <text x="473.5" y="295" font-size="26" font-weight="700">과제 적응</text>
+    <text x="166.5" y="327" font-size="22">보이는 뇌 토큰 약 25%</text>
+    <text x="473.5" y="327" font-size="22">과제의 기록 토큰</text>
+    <path d="M166.5 336 V350 M473.5 336 V350" fill="none" stroke="#47576a" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="52" y="354" width="229" height="43" rx="10" fill="#d2e5ee" stroke="#9eb9c9" stroke-width="1.5"/>
+    <rect x="359" y="354" width="229" height="43" rx="10" fill="#d2e5ee" stroke="#9eb9c9" stroke-width="1.5"/>
+    <text x="166.5" y="383" font-size="23" font-weight="700">공통 인코더</text>
+    <text x="473.5" y="383" font-size="23" font-weight="700">같은 인코더</text>
+    <path d="M166.5 397 V416 M473.5 397 V416" fill="none" stroke="#47576a" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <text x="166.5" y="446" font-size="23" font-weight="700">공유 디코더</text>
+    <text x="166.5" y="479" font-size="21">가린 신호 · 자극 특징 예측</text>
+    <text x="473.5" y="446" font-size="23" font-weight="700">과제별 판독 헤드</text>
+    <text x="473.5" y="479" font-size="21">레이블 또는 연속값 예측</text>
+  </g>
+</svg>
