@@ -2,6 +2,7 @@
 
 ## 2026
 
+* [[Anthropic][Alignment] 22.07.11 AI는 자기가 아는 걸 얼마나 잘 알까?](2026/2026-12-14-anthropic-research-language-models-mostly-know-what-they-know.md) - 앤스로픽이 답변을 쓴 뒤 정답 여부를 평가하는 P(True)와 질문만 보고 정답을 낼 가능성을 추정하는 P(IK)를 어떻게 구분해 검증했는지 살펴봅니다.
 * [[Model Review] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](2026/2026-12-13-vidu-s3-model-review.md) - Vidu S3의 실시간 아바타·편집·게임 렌더링을 기술 보고서 순서대로 살펴보고, 1080p 추론 구조와 평가·공개 범위를 대조합니다.
 * [[Paper Review] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](2026/2026-12-13-universal-brain-model-review.md) - Universal Brain Model이 다섯 기록 장치에 하나의 인코더를 공유하는 방법과 NeuralBench의 점수, 데이터 분할, 공개 가중치가 뜻하는 범위를 살펴봅니다.
 * [ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종 활용 가이드](2026/2026-12-13-personal-ai-agents.md) - ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종의 활용법을 요청 예시로 소개하고 항공권 검색과 메일 정리, 업무 일정 관리 결과를 비교합니다.
