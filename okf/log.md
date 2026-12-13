@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-13 **Review**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/289) — 검토 대기 · PR #289 · `ba6aed6`
+* 2026-12-13 **Review**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/289) — 병합 완료 · PR #289 · `ba6aed6`
 * 2026-12-13 **Review**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/288) — 병합 완료 · PR #288 · `a7eb951`
 * 2026-12-13 **Review**: [\[Repo Review\] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/287) — 병합 완료 · PR #287 · `591985b`
 * 2026-12-12 **Review**: [\[Model Review\] GPT-6.3 Astra — 오래 일하는 모델을 어떻게 검증하고 배포할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/285) — 병합 완료 · PR #285 · `c2de10d`
@@ -281,6 +281,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-13 **Update**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](_posts/2026/2026-12-13-model-driven-context-management-review.md) — `f24688f`
 * 2026-12-13 **Creation**: [\[Repo Review\] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](_posts/2026/2026-12-13-opencode-repo-review.md) — `a63e927`
 * 2026-12-13 **Creation**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](_posts/2026/2026-12-13-model-driven-context-management-review.md) — `295bf5f`
 * 2026-12-12 **Update**: [AI가 코드를 짜면, 누가 ‘완료’를 결정할까?](_posts/2026/2026-12-12-agent-judgment-and-verification.md) — `51dd0b8`
