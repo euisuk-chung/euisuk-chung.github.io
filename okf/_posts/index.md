@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/305) — 검토 대기 · Universal Brain Model이 다섯 기록 장치에 하나의 인코더를 공유하는 방법과 NeuralBench의 점수, 데이터 분할, 공개 가중치가 뜻하는 범위를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Anthropic][Alignment] 22.07.11 AI는 자기가 아는 걸 얼마나 잘 알까?](2026/2026-12-14-anthropic-research-language-models-mostly-know-what-they-know.md) - 앤스로픽이 답변을 쓴 뒤 정답 여부를 평가하는 P(True)와 질문만 보고 정답을 낼 가능성을 추정하는 P(IK)를 어떻게 구분해 검증했는지 살펴봅니다.
