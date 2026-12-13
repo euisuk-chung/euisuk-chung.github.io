@@ -284,6 +284,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-14 **Creation**: [\[Anthropic\]\[Societal Impacts\] 22.08.22 AI 안전성 평가가 사람마다 다른 이유](_posts/2026/2026-12-14-anthropic-research-red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned.md) — `45048ee`
 * 2026-12-14 **Update**: [ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종 활용 가이드](_posts/2026/2026-12-13-personal-ai-agents.md) — `7b2913d`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Alignment\] 22.07.11 AI는 자기가 아는 걸 얼마나 잘 알까?](_posts/2026/2026-12-14-anthropic-research-language-models-mostly-know-what-they-know.md) — `50366a5`
 * 2026-12-13 **Creation**: [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](_posts/2026/2026-12-13-vidu-s3-model-review.md) — `2bf8e74`
