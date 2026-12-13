@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-13 **Review**: [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/300) — 검토 대기 · PR #300 · `f8be04e`
 * 2026-12-13 **Review**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/289) — 병합 완료 · PR #289 · `ba6aed6`
 * 2026-12-13 **Review**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/288) — 병합 완료 · PR #288 · `a7eb951`
 * 2026-12-13 **Review**: [\[Repo Review\] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/287) — 병합 완료 · PR #287 · `591985b`
