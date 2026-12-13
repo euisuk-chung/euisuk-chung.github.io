@@ -281,6 +281,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-13 **Creation**: [ChatGPT Dots, 피클, Meta Muse에 같은 일을 맡기면? 개인 AI 에이전트 8종 활용 가이드](_posts/2026/2026-12-13-personal-ai-agents.md) — `8d79ab2`
 * 2026-12-13 **Update**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](_posts/2026/2026-12-13-model-driven-context-management-review.md) — `f24688f`
 * 2026-12-13 **Creation**: [\[Repo Review\] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](_posts/2026/2026-12-13-opencode-repo-review.md) — `a63e927`
 * 2026-12-13 **Creation**: [\[Paper Review\] 문맥이 찰 때, AI는 어떤 기록을 남길까?](_posts/2026/2026-12-13-model-driven-context-management-review.md) — `295bf5f`
