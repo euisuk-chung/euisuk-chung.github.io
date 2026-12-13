@@ -286,6 +286,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-14 **Creation**: [\[Anthropic\]\[Interpretability\] 22.09.14 두 차원에 특징 다섯 개를 담는 법](_posts/2026/2026-12-14-anthropic-research-toy-models-of-superposition.md) — `6bc38fc`
 * 2026-12-14 **Creation**: [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](_posts/2026/2026-12-14-delegent-repo-review.md) — `4059287`
 * 2026-12-14 **Creation**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](_posts/2026/2026-12-14-timetravelcontainer-paper-review.md) — `2fa9154`
 * 2026-12-14 **Update**: [\[Paper Review\] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](_posts/2026/2026-12-13-universal-brain-model-review.md) — `38b863d`
