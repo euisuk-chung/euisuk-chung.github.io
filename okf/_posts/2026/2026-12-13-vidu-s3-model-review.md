@@ -63,6 +63,16 @@ visual_sources:
     figure: "29"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/A_O23p4y0Ag"
+    title="모델 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=A_O23p4y0Ag">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 기술 보고서 개요와 전체 구조
 
 영상 속 인물이 책을 읽고 있습니다. 화면이 재생되는 도중 “책을 내려놓고, 부채를 들어 춤춰 줘”라고 말하면 어떻게 될까요? 다음 장면에는 부채가 등장해야 하고, 조금 전까지 책을 들고 앉아 있었다는 사실도 이어져야 합니다. Vidu S3가 다루는 건 이렇게 영상이 흘러가는 동안 새 입력을 받고, 이미 벌어진 일을 이어받아 다음 장면을 만드는 문제입니다. 논문의 부채 춤 예에서도 시스템은 일어나서 책을 내려놓는 동작을 먼저 배치합니다. (출처: [보고서 2.4.1절·그림 9](https://arxiv.org/pdf/2612.05429v3#page=10))
