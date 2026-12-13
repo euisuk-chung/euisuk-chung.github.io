@@ -60,6 +60,16 @@ visual_sources:
     figure: 13
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/y8fQNZj5dVY"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=y8fQNZj5dVY">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 에이전트에게 정부 예산 문서를 읽고 숫자의 근거를 찾으라고 했다고 생각해 보겠습니다. 처음 찾은 표에는 답의 분모가 있고, 뒤이어 읽은 문서 열 편에는 검색 키워드와 비슷한 표현만 있습니다. 검색 결과가 쌓여 모델에 한 번에 보낼 수 있는 분량을 거의 다 쓰면, 실행 도구는 오래된 기록을 요약할 수 있습니다. 처음 찾은 표의 정확한 숫자가 요약에서 빠지면 다음 요청의 분량은 줄어도 답을 검증하기는 더 어려워집니다. 모델이 요약할 기록을 직접 고를 수 있다면 표는 남겨 두고 검색 기록부터 접을 수 있습니다. (출처: [원문 1–2절](https://arxiv.org/html/2611.34147v1#S1))
