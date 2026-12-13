@@ -1,13 +1,8 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/301) — 검토 대기 · Vidu S3의 실시간 아바타·편집·게임 렌더링을 기술 보고서 순서대로 살펴보고, 1080p 추론 구조와 평가·공개 범위를 대조합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Model Review] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](2026/2026-12-13-vidu-s3-model-review.md) - Vidu S3의 실시간 아바타·편집·게임 렌더링을 기술 보고서 순서대로 살펴보고, 1080p 추론 구조와 평가·공개 범위를 대조합니다.
 * [[Paper Review] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](2026/2026-12-13-universal-brain-model-review.md) - Universal Brain Model이 다섯 기록 장치에 하나의 인코더를 공유하는 방법과 NeuralBench의 점수, 데이터 분할, 공개 가중치가 뜻하는 범위를 살펴봅니다.
 * [ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종 활용 가이드](2026/2026-12-13-personal-ai-agents.md) - ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종의 활용법을 요청 예시로 소개하고 항공권 검색과 메일 정리, 업무 일정 관리 결과를 비교합니다.
 * [[Repo Review] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](2026/2026-12-13-opencode-repo-review.md) - OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
