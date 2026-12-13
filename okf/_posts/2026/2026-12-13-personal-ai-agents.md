@@ -177,6 +177,16 @@ visual_sources:
     caption: "세 서비스의 항공권 제시가 차이와 특정 카드 할인액 비교"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/D13mKRpGm4o"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=D13mKRpGm4o">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 요즘 개인 AI 에이전트가 우후죽순 나오고 있습니다. ChatGPT Dots(닷스), 피클(Pickle), Meta Muse(뮤즈), Claude Duet(클로드 듀엣)까지. 서비스 소개를 읽어 보면 다들 메일도 확인해 주고, 일정도 잡아 주고, 여행 계획까지 짜 준다고 합니다.
 
 그런데 “메일에서 오늘 할 일 좀 찾아줘”라고 했을 때, 채팅창에 다섯 줄로 정리해 주면 충분할까요? 어제 답장하겠다고 해 놓고 깜빡한 메일이라면 오늘 저녁까지 답장을 안 했을 때 한 번 더 알려 주는 쪽이 반가울 것 같습니다.
