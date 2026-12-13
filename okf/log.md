@@ -281,6 +281,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-13 **Update**: [ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종 활용 가이드](_posts/2026/2026-12-13-personal-ai-agents.md) — `05d4797`
 * 2026-12-13 **Creation**: [\[Anthropic\]\[Interpretability\] 22.05.21 같은 글을 100번 읽으면 어떻게 될까?](_posts/2026/2026-12-13-anthropic-research-scaling-laws-and-interpretability-of-learning-from-repeated-data.md) — `b120899`
 * 2026-12-13 **Creation**: [\[Anthropic\]\[Alignment\] 22.04.12 AI는 어떻게 더 나은 답을 배울까?](_posts/2026/2026-12-13-anthropic-research-training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback.md) — `f99f51d`
 * 2026-12-13 **Creation**: [\[Anthropic\]\[Interpretability\] 22.03.08 문맥 학습은 언제 생길까?](_posts/2026/2026-12-13-anthropic-research-in-context-learning-and-induction-heads.md) — `b3ddbbd`

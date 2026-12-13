@@ -2,7 +2,7 @@
 
 ## 2026
 
-* [ChatGPT Dots, 피클, Meta Muse에 같은 일을 맡기면? 개인 AI 에이전트 8종 활용 가이드](2026/2026-12-13-personal-ai-agents.md) - 같은 뉴욕행 항공권을 찾은 세 서비스의 결과부터 국내 전화 대행, 업무 인계, 논문 수집까지 개인 AI 에이전트 8종의 활용법과 제약을 실제 사례로 비교합니다.
+* [ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종 활용 가이드](2026/2026-12-13-personal-ai-agents.md) - ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종의 활용법을 요청 예시로 소개하고 항공권 검색과 메일 정리, 업무 일정 관리 결과를 비교합니다.
 * [[Repo Review] OpenCode — 터미널에서 보낸 한 줄이 답변이 되기까지](2026/2026-12-13-opencode-repo-review.md) - OpenCode에서 터미널 입력이 세션 대기열에 들어가고, 모델이 요청한 파일 읽기의 결과가 다음 모델 요청과 화면에 반영되는 과정을 따라갑니다.
 * [[Paper Review] 문맥이 찰 때, AI는 어떤 기록을 남길까?](2026/2026-12-13-model-driven-context-management-review.md) - NVIDIA의 NOOA 실험을 따라 모델이 직접 작업 이력을 압축하고 되찾을 때 과제 점수, 누적 입력 토큰, 추론 서버의 프리필 계산량이 어떻게 달라지는지 살펴봅니다.
 * [[Anthropic][Alignment] 22.04.12 AI는 어떻게 더 나은 답을 배울까?](2026/2026-12-13-anthropic-research-training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback.md) - 앤스로픽의 RLHF 실험에서 사람이 비교하는 답변의 구성이 선호 모델의 정확도와 실제 대화 평가에 어떤 영향을 줬는지 살펴봅니다.
