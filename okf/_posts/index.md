@@ -545,6 +545,7 @@
 * [[컨퍼][OpenAI] 2023 DevDay New Products: A Deep Dive 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 DevDay New Products_ A Deep Dive 요약.md) - OpenAI DevDay 세션에서 발표된 Assistants API의 스레드·Run·Steps 개념, 코드 인터프리터와 Retrieval 도구, JSON 모드와 병렬 함수 호출, 멀티모달·웹소켓 지원 계획을 정리한다.
 * [[TS] 시계열 이상탐지 시각화](2023/2023-11-13-[TS] 시계열 이상탐지 시각화.md) - 다변량 시계열의 각 변수를 GridSpec 서브플롯에 그리고 IForest 등 모델이 탐지한 이상치를 빨간 점으로 표시하는 matplotlib 함수와 viridis 컬러맵, suptitle 겹침 해결법을 정리한다.
 * [[TS] 주/월별 초기 날짜 변환 함수](2023/2023-11-07-[TS] 주_월별 초기 날짜 변환 함수.md) - YYYYMMDD 문자열을 ISO 주 번호 기준 주 시작일과 월 시작일로 바꾸는 파이썬 함수 두 개를 정의하고, 연초 52·53주차 처리와 DataFrame apply 적용 예시를 제시한다.
+* [[Anthropic][Societal Impacts] (23.10.04) AI 편향 점수 0, 정말 공정할까?](2023/2023-10-04-anthropic-research-evaluating-ai-systems.md) - Anthropic이 편향 점수 0을 받고도 평가를 다시 들여다본 이유와 객관식 시험부터 외부 감사까지 AI 평가에서 놓치기 쉬운 조건을 살펴봅니다.
 * [[Anthropic][Alignment] (23.08.08) 영어와 중국어, 어느 쪽을 먼저 보여 줘야 할까?](2023/2023-08-08-anthropic-research-studying-large-language-model-generalization-with-influence-functions.md) - Anthropic이 영향 함수로 영어와 중국어의 배치 순서가 언어 모델의 번역에 미치는 영향을 추정한 방법과 결과를 살펴봅니다.
 * [[Anthropic][Alignment] (23.08.08) AI는 수학 풀이를 통째로 외웠을까?](2023/2023-08-08-anthropic-research-influence-functions.md) - Anthropic이 영향 함수로 수학 풀이에 기여한 학습 자료를 추적하고 모델 크기와 층에 따라 어떤 차이가 나타났는지 살펴봅니다.
 * [[Anthropic][Alignment] (23.07.18) 질문을 쪼개면 AI의 풀이를 더 믿을 수 있을까?](2023/2023-07-18-anthropic-research-question-decomposition-improves-the-faithfulness-of-model-generated-reasoning.md) - Anthropic이 중간 풀이에 오류를 넣거나 질문에 오답을 암시해 언어 모델이 자신의 풀이에 얼마나 의존하는지 살펴본 연구입니다.

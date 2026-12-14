@@ -288,6 +288,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-15 **Creation**: [\[Anthropic\]\[Societal Impacts\] (23.10.04) AI 편향 점수 0, 정말 공정할까?](_posts/2023/2023-10-04-anthropic-research-evaluating-ai-systems.md) — `4999d25`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Alignment\] (23.08.08) AI는 수학 풀이를 통째로 외웠을까?](_posts/2023/2023-08-08-anthropic-research-influence-functions.md) — `a3d7405`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Alignment\] (23.08.08) 영어와 중국어, 어느 쪽을 먼저 보여 줘야 할까?](_posts/2023/2023-08-08-anthropic-research-studying-large-language-model-generalization-with-influence-functions.md) — `9cf458a`
 * 2026-12-14 **Creation**: [모두의 AI 출시 행사 — 식당에 전화한 AI, 회식 예약까지 했을까?](_posts/2026/2026-12-14-moduai-launch.md) — `d58b324`
