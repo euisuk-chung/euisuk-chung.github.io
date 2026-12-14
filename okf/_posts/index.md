@@ -544,6 +544,7 @@
 * [[컨퍼][OpenAI] 2023 DevDay New Products: A Deep Dive 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 DevDay New Products_ A Deep Dive 요약.md) - OpenAI DevDay 세션에서 발표된 Assistants API의 스레드·Run·Steps 개념, 코드 인터프리터와 Retrieval 도구, JSON 모드와 병렬 함수 호출, 멀티모달·웹소켓 지원 계획을 정리한다.
 * [[TS] 시계열 이상탐지 시각화](2023/2023-11-13-[TS] 시계열 이상탐지 시각화.md) - 다변량 시계열의 각 변수를 GridSpec 서브플롯에 그리고 IForest 등 모델이 탐지한 이상치를 빨간 점으로 표시하는 matplotlib 함수와 viridis 컬러맵, suptitle 겹침 해결법을 정리한다.
 * [[TS] 주/월별 초기 날짜 변환 함수](2023/2023-11-07-[TS] 주_월별 초기 날짜 변환 함수.md) - YYYYMMDD 문자열을 ISO 주 번호 기준 주 시작일과 월 시작일로 바꾸는 파이썬 함수 두 개를 정의하고, 연초 52·53주차 처리와 DataFrame apply 적용 예시를 제시한다.
+* [[Anthropic][Societal Impacts] (23.06.29) AI의 설문 답변은 어느 나라 여론과 닮았을까?](2023/2023-06-29-anthropic-research-towards-measuring-the-representation-of-subjective-global-opinions-in-language-models.md) - Anthropic이 국제 설문 2,556문항으로 언어 모델의 응답 분포를 비교한 방법과, 국가를 지정해도 실제 여론과 어긋난 사례를 살펴봅니다.
 * [[Anthropic][Interpretability] (23.05.24) 강아지를 맞힌 AI, 얼굴을 본 걸까?](2023/2023-05-24-anthropic-research-interpretability-dreams.md) - 강아지 얼굴을 구별하는 선형 프로브부터 곡선에 반응하는 뉴런과 인덕션 헤드까지, 모델이 어떤 정보를 실제로 쓰는지 확인하는 방법을 살펴봅니다.
 * [[Anthropic][Interpretability] (23.05.24) 어텐션 헤드 4개로 규칙 5개를 어떻게 배울까?](2023/2023-05-24-anthropic-research-circuits-updates-may-2023.md) - 한 층짜리 트랜스포머에서 다섯 규칙이 어텐션 헤드 네 개를 공유한 실험을 따라가며, 중첩된 특징을 분리하기 어려운 이유를 살펴봅니다.
 * [파이썬 마스터하기 : 람다(Lambda) 함수](2023/2023-05-09-파이썬 마스터하기 _ 람다(Lambda) 함수.md) - 파이썬 람다(익명) 함수의 정의 문법과 map(), filter(), sorted(), reduce()와 함께 사용하는 활용 예제를 통해 함수형 프로그래밍 기법을 소개한다.

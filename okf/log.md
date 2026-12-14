@@ -288,6 +288,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-14 **Creation**: [\[Anthropic\]\[Societal Impacts\] (23.06.29) AI의 설문 답변은 어느 나라 여론과 닮았을까?](_posts/2023/2023-06-29-anthropic-research-towards-measuring-the-representation-of-subjective-global-opinions-in-language-models.md) — `d6619a0`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Interpretability\] (23.05.24) 어텐션 헤드 4개로 규칙 5개를 어떻게 배울까?](_posts/2023/2023-05-24-anthropic-research-circuits-updates-may-2023.md) — `19540e9`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Interpretability\] (23.05.24) 강아지를 맞힌 AI, 얼굴을 본 걸까?](_posts/2023/2023-05-24-anthropic-research-interpretability-dreams.md) — `4b8296a`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Interpretability\] (23.05.04) 도형 15개를 뉴런 4개로 구별하면 뭘 잃을까?](_posts/2023/2023-05-04-anthropic-research-distributed-representations-composition-superposition.md) — `d7e6625`
