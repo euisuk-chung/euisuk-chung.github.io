@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/314) — 검토 대기 · TimeTravelContainer가 실행 중인 설계 도구의 상태를 복제하고 공통 메모리를 공유하는 방식과 Innovus·KLayout의 실험 결과를 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](2026/2026-12-14-timetravelcontainer-paper-review.md) - TimeTravelContainer가 실행 중인 설계 도구의 상태를 복제하고 공통 메모리를 공유하는 방식과 Innovus·KLayout의 실험 결과를 살펴봅니다.

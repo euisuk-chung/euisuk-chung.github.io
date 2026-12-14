@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/314) — 검토 대기 · PR #314 · `9fb7aa0`
+* 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/314) — 병합 완료 · PR #314 · `9fb7aa0`
 * 2026-12-14 **Review**: [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/310) — 병합 완료 · PR #310 · `4dabd0c`
 * 2026-12-14 **Review**: [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/307) — 병합 완료 · PR #307 · `0ad2000`
 * 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/306) — 병합 완료 · PR #306 · `9736a0d`
@@ -288,6 +288,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-14 **Update**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](_posts/2026/2026-12-14-timetravelcontainer-paper-review.md) — `b97629b`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Interpretability\] 23.01.05 데이터가 늘면 왜 오차가 커질까?](_posts/2026/2026-12-14-anthropic-research-superposition-memorization-and-double-descent.md) — `fae9de0`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Alignment\] 22.12.19 내 의견에 따라 AI의 답도 달라질까?](_posts/2026/2026-12-14-anthropic-research-discovering-language-model-behaviors-with-model-written-evaluations.md) — `a907eea`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Alignment\] 22.12.15 AI에게 거절하는 법을 가르치려면](_posts/2026/2026-12-14-anthropic-research-constitutional-ai-harmlessness-from-ai-feedback.md) — `edf9f99`
