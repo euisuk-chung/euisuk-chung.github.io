@@ -545,6 +545,7 @@
 * [[TS] 시계열 이상탐지 시각화](2023/2023-11-13-[TS] 시계열 이상탐지 시각화.md) - 다변량 시계열의 각 변수를 GridSpec 서브플롯에 그리고 IForest 등 모델이 탐지한 이상치를 빨간 점으로 표시하는 matplotlib 함수와 viridis 컬러맵, suptitle 겹침 해결법을 정리한다.
 * [[TS] 주/월별 초기 날짜 변환 함수](2023/2023-11-07-[TS] 주_월별 초기 날짜 변환 함수.md) - YYYYMMDD 문자열을 ISO 주 번호 기준 주 시작일과 월 시작일로 바꾸는 파이썬 함수 두 개를 정의하고, 연초 52·53주차 처리와 DataFrame apply 적용 예시를 제시한다.
 * [[Anthropic][Interpretability] (23.05.24) 강아지를 맞힌 AI, 얼굴을 본 걸까?](2023/2023-05-24-anthropic-research-interpretability-dreams.md) - 강아지 얼굴을 구별하는 선형 프로브부터 곡선에 반응하는 뉴런과 인덕션 헤드까지, 모델이 어떤 정보를 실제로 쓰는지 확인하는 방법을 살펴봅니다.
+* [[Anthropic][Interpretability] (23.05.24) 어텐션 헤드 4개로 규칙 5개를 어떻게 배울까?](2023/2023-05-24-anthropic-research-circuits-updates-may-2023.md) - 한 층짜리 트랜스포머에서 다섯 규칙이 어텐션 헤드 네 개를 공유한 실험을 따라가며, 중첩된 특징을 분리하기 어려운 이유를 살펴봅니다.
 * [파이썬 마스터하기 : 람다(Lambda) 함수](2023/2023-05-09-파이썬 마스터하기 _ 람다(Lambda) 함수.md) - 파이썬 람다(익명) 함수의 정의 문법과 map(), filter(), sorted(), reduce()와 함께 사용하는 활용 예제를 통해 함수형 프로그래밍 기법을 소개한다.
 * [파이썬 마스터하기 : apply(), map(), applymap() 함수](2023/2023-05-09-파이썬 마스터하기 _ apply(), map(), applymap() 함수.md) - Pandas에서 혼동하기 쉬운 apply(), applymap(), map(), replace() 메소드의 차이를 열·원소·시리즈 단위 적용 예제와 람다 함수 활용 코드로 비교 설명한다.
 * [파이썬 마스터하기 : Group By 함수](2023/2023-05-09-파이썬 마스터하기 _ Group By 함수.md) - Pandas groupby로 학년·지역별 데이터를 묶어 agg로 평균·최소·최대·개수를 구하고, 막대그래프 시각화와 pivot_table을 이용한 다중 기준 집계까지 예제로 설명한다.
