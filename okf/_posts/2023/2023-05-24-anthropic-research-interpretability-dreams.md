@@ -41,7 +41,7 @@ image: "/img/reviews/2023/anthropic-research-dreams/cover.jpg"
 
 곡선에 반응하는 뉴런이 여럿 있다고 해 보겠습니다. 어떤 뉴런은 위로 볼록한 곡선에, 다른 뉴런은 옆으로 휜 곡선에 강하게 반응합니다. 이 둘이 사실은 같은 모양을 방향만 달리해서 감지한다면, 한쪽이 좋아하는 사진을 돌렸을 때 다른 쪽의 반응이 커져야 합니다.
 
-![곡선에 반응하는 네 뉴런의 특징 시각화와 입력을 회전했을 때 서로 다른 위치에서 높아지는 반응 곡선](/img/reviews/2023/anthropic-research-dreams/rotate.png)
+![곡선에 반응하는 네 뉴런의 특징 시각화와 입력을 회전했을 때 서로 다른 위치에서 높아지는 반응 곡선]({{site.baseurl}}/img/reviews/2023/anthropic-research-dreams/rotate.png)
 
 왼쪽은 뉴런별 특징 시각화, 오른쪽은 회전 각도에 따른 반응입니다. Olah 외, Distill(2020)의 원본 도표입니다. (출처: [Rotational Equivariance](https://distill.pub/2020/circuits/equivariance/#rotation-features) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 {: .caption}
