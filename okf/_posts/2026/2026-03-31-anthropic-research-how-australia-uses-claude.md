@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Economics] 26.03.31 호주에서는 Claude를 어떤 일에 얼마나 사용했나"
+title: "[Anthropic][Economics] (26.03.31) 호주에서는 Claude를 어떤 일에 얼마나 사용했나"
 description: "Anthropic Economic Index에서 호주의 인구 대비 사용량과 주별 집중, 업무 유형의 차이를 살펴봅니다."
 date: "2026-03-31"
 tags:

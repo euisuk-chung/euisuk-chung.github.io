@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Alignment] 22.04.12 AI는 어떻게 더 나은 답을 배울까?"
+title: "[Anthropic][Alignment] (22.04.12) AI는 어떻게 더 나은 답을 배울까?"
 description: "앤스로픽의 RLHF 실험에서 사람이 비교하는 답변의 구성이 선호 모델의 정확도와 실제 대화 평가에 어떤 영향을 줬는지 살펴봅니다."
 date: "2022-04-12"
 tags:

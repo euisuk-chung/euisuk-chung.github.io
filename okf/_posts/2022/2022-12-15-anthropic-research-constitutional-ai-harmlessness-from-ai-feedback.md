@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Alignment] 22.12.15 AI에게 거절하는 법을 가르치려면"
+title: "[Anthropic][Alignment] (22.12.15) AI에게 거절하는 법을 가르치려면"
 description: "앤스로픽의 Constitutional AI가 원칙을 바탕으로 답변을 고치고 비교하는 과정과 평가자가 무해성과 회피를 구분한 방법을 살펴봅니다."
 date: "2022-12-15"
 tags:

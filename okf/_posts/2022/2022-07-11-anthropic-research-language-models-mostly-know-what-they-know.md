@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Alignment] 22.07.11 AI는 자기가 아는 걸 얼마나 잘 알까?"
+title: "[Anthropic][Alignment] (22.07.11) AI는 자기가 아는 걸 얼마나 잘 알까?"
 description: "앤스로픽이 답변을 쓴 뒤 정답 여부를 평가하는 P(True)와 질문만 보고 정답을 낼 가능성을 추정하는 P(IK)를 어떻게 구분해 검증했는지 살펴봅니다."
 date: "2022-07-11"
 tags:

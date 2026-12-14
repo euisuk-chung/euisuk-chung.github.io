@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Societal Impacts] 22.02.15 AI 성능은 어디까지 예측할 수 있을까"
+title: "[Anthropic][Societal Impacts] (22.02.15) AI 성능은 어디까지 예측할 수 있을까"
 description: "세 자리 덧셈과 영화 평점 예측, 유해 표현 실험을 통해 평균 손실의 변화가 개별 과제의 성능과 어떻게 다른지 살펴봅니다."
 date: "2022-02-15"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Interpretability] 22.09.14 두 차원에 특징 다섯 개를 담는 법"
+title: "[Anthropic][Interpretability] (22.09.14) 두 차원에 특징 다섯 개를 담는 법"
 description: "앤스로픽의 작은 신경망이 드물게 나타나는 특징 다섯 개를 평면에 배치하는 과정과 서로 다른 특징 사이에 간섭이 생기는 이유를 살펴봅니다."
 date: "2022-09-14"
 tags:

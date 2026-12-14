@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Science] 26.11.04 원핵세포에서 발견된 볼트 입자의 구조"
+title: "[Anthropic][Science] (26.11.04) 원핵세포에서 발견된 볼트 입자의 구조"
 description: "앤스로픽이 보고한 볼트 입자의 3차원 구조와 구조를 관찰하는 일의 해석 범위를 살펴봅니다."
 date: "2026-11-04"
 tags:

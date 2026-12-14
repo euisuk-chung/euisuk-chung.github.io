@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Alignment] 22.11.04 AI가 더 잘 푸는 문제를 사람이 검토하려면"
+title: "[Anthropic][Alignment] (22.11.04) AI가 더 잘 푸는 문제를 사람이 검토하려면"
 description: "앤스로픽의 5분 독해와 전문 지식 시험에서 사람이 AI와 함께 고른 답의 정확도와 확신도가 어떻게 달라졌는지 살펴봅니다."
 date: "2022-11-04"
 tags:

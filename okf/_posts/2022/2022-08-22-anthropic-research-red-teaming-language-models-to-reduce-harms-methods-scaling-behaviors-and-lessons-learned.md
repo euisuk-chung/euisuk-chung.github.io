@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Societal Impacts] 22.08.22 AI 안전성 평가가 사람마다 다른 이유"
+title: "[Anthropic][Societal Impacts] (22.08.22) AI 안전성 평가가 사람마다 다른 이유"
 description: "앤스로픽의 레드팀 실험에서 평가 척도에 따라 사람들의 판단이 얼마나 일치했는지, 자동 평가와 사람의 평가가 모델 규모에 따라 어떤 차이를 보였는지 살펴봅니다."
 date: "2022-08-22"
 tags:

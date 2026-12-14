@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Interpretability] 22.03.08 문맥 학습은 언제 생길까?"
+title: "[Anthropic][Interpretability] (22.03.08) 문맥 학습은 언제 생길까?"
 description: "앤스로픽이 반복되는 토큰을 찾는 induction head와 문맥 학습의 관계를 훈련 시점, 모델 구조 변경, 헤드 제거 실험으로 어떻게 확인했는지 살펴봅니다."
 date: "2022-03-08"
 tags:
