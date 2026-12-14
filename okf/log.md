@@ -290,6 +290,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-15 **Creation**: [\[Anthropic\]\[Societal Impacts\] (24.04.09) AI가 쓴 글, 사람만큼 설득력 있을까?](_posts/2024/2024-04-09-anthropic-research-measuring-model-persuasiveness.md) — `93ed266`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (24.04.02) AI 탈옥 성공률 2%, 어디까지 믿을까?](_posts/2024/2024-04-02-anthropic-research-many-shot-jailbreaking.md) — `6548e84`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Interpretability\] (24.03.08) 상관계수는 0.82인데 그래프는 왜 다를까?](_posts/2024/2024-03-08-anthropic-research-transformer-circuits.md) — `00a01c8`
 * 2026-12-15 **Creation**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](_posts/2026/2026-12-15-pi-agent-repo-review.md) — `e199198`
