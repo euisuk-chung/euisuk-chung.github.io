@@ -38,7 +38,7 @@ image: "/img/reviews/2024/anthropic-research-probes/cover.jpg"
 설명용 가상 사례다. 양성 9는 두 번 모두 앞서고, 양성 6은 음성 2만 앞선다. (출처: [AUC의 순위 해석](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc))
 {: .caption}
 
-점수가 같은 쌍이 없을 때 AUROC는 이렇게 양성과 음성을 무작위로 하나씩 골랐을 때 양성의 점수가 더 높을 확률이다. 위에서는 네 쌍 중 세 쌍이니 75%다. 원문의 99.3%도 이처럼 **두 집단 사이의 순위를 얼마나 잘 매겼는지** 알려 준다. (출처: [AUC의 정의](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc) · [연구진이 보고한 값](https://www.anthropic.com/research/probes-catch-sleeper-agents#results))
+점수가 같은 쌍이 없을 때 AUROC는 이렇게 양성과 음성을 무작위로 하나씩 골랐을 때 양성의 점수가 더 높을 확률이다. 위에서는 네 쌍 중 세 쌍이니 75%다. 이 계산은 양성과 음성을 한 집단씩 둔 경우다. (출처: [AUC의 정의](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc) · [연구진이 보고한 값](https://www.anthropic.com/research/probes-catch-sleeper-agents#results))
 
 그렇다면 네 건 중 실제로 몇 건을 맞혔을까? 이번에는 몇 점부터 양성이라고 판정할지 정해야 한다. 이 기준을 임계값이라고 한다. 8점 이상이면 양성으로 정했을 때와 7점 이상으로 한 칸 낮췄을 때를 비교해 보자. (출처: [임계값과 ROC 곡선](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc))
 
@@ -53,6 +53,8 @@ image: "/img/reviews/2024/anthropic-research-probes/cover.jpg"
 
 ROC 곡선의 가로축은 실제 음성 가운데 양성으로 잘못 분류한 비율이고, 세로축은 실제 양성 가운데 찾아낸 비율이다. 임계값을 바꿔 가며 두 비율을 계산하면 곡선이 그려진다. AUROC는 이 곡선 아래의 면적이다. 전체 면적이 비슷해도 가로축의 특정 구간에서 두 곡선의 높이가 다를 수 있다. (출처: [ROC 곡선과 면적](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc))
 
+실제 연구의 계산에는 한 단계가 더 있다. 연구진은 코딩 질문과 일반 질문에서 오탐률을 따로 구한 뒤, 각 임계값에서 둘 중 더 높은 오탐률을 썼다. 일반 질문이 압도적으로 많으면 코딩 질문에서 생긴 오탐이 전체 평균에 묻힐 수 있기 때문이다. 그래서 원문의 99.3%는 이 방식으로 그린 곡선 아래의 면적이다. 두 종류의 질문을 모두 섞어 위 예시처럼 짝을 지으면 값이 달라질 수 있다. (출처: [원문 Methods와 주석 7](https://www.anthropic.com/research/probes-catch-sleeper-agents#methods))
+
 원문은 가로축 전체를 그린 그림 옆에 오탐률이 0~5%인 구간을 확대해 붙였다. 전체 그림에서는 왼쪽 위에 겹쳐 보이던 선들이 확대 그림에서는 갈라진다. 오탐을 적게 허용할 때 어떤 차이가 생기는지 보려면 이쪽을 읽는 편이 낫다. (출처: [원문 Results의 ROC 비교](https://www.anthropic.com/research/probes-catch-sleeper-agents#results))
 
 ![같은 실험 모델에서 문장 쌍 하나, 여러 문장 쌍을 합친 조건, 모델이 생성한 예시 조건의 AUROC를 나란히 정리한 표]({{site.baseurl}}/img/reviews/2024/anthropic-research-probes/scores.png)
@@ -64,4 +66,4 @@ ROC 곡선의 가로축은 실제 음성 가운데 양성으로 잘못 분류한
 
 같은 방법을 특수 훈련 전의 Claude 2 기반 모델에 적용하자 두 집단의 점수 분포가 겹쳤다. 반대로 특수 훈련을 거친 모델에서는 관련 과제를 처리하는 중간 층에서 두 조건의 차이가 특히 뚜렷했다. 연구진은 이 차이가 워낙 선명해서 간단한 프로브로도 잘 구분했을 가능성을 제시했다. (출처: [대조 실험](https://www.anthropic.com/research/probes-catch-sleeper-agents#ablations) · [층별 분석](https://www.anthropic.com/research/probes-catch-sleeper-agents#why-does-such-a-simple-method-work-at-all))
 
-처음 질문으로 돌아가면, 99.3%는 이 실험에서 두 집단의 순위가 잘 갈렸다는 결과다. 연구진은 그 차이가 실험용 모델을 만든 훈련 과정에서 유독 선명해졌을 가능성도 짚었다. 자연스럽게 생긴 문제 행동에서도 같은 신호가 보일지, 특정 기준으로 분류했을 때 몇 건을 놓칠지는 각각 따로 확인해야 한다. (출처: [연구진의 해석과 한계](https://www.anthropic.com/research/probes-catch-sleeper-agents#why-does-such-a-simple-method-work-at-all) · [후속 연구](https://www.anthropic.com/research/probes-catch-sleeper-agents#future-work))
+처음 질문으로 돌아가면, 99.3%는 오탐률이 더 높은 쪽을 기준으로 삼아도 두 집단의 점수가 잘 구분됐다는 결과다. 연구진은 그 차이가 실험용 모델을 만든 훈련 과정에서 유독 선명해졌을 가능성도 짚었다. 자연스럽게 생긴 문제 행동에서도 같은 신호가 보일지, 특정 기준으로 분류했을 때 몇 건을 놓칠지는 각각 따로 확인해야 한다. (출처: [연구진의 해석과 한계](https://www.anthropic.com/research/probes-catch-sleeper-agents#why-does-such-a-simple-method-work-at-all) · [후속 연구](https://www.anthropic.com/research/probes-catch-sleeper-agents#future-work))
