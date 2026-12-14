@@ -41,6 +41,16 @@ visual_sources:
     figure: 1
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/0kQ6JLkEhck"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=0kQ6JLkEhck">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 칩 배치 도구에 설계를 올린 뒤 큰 회로 블록 두 곳의 위치를 바꿔 본다고 생각해 보겠습니다. 위치를 어느 쪽으로 옮겨야 신호가 제시간에 도착하는지 알려면, 같은 출발점에서 두 후보를 각각 시험해야 합니다. 설계 파일만 복제하면 도구가 이미 메모리에 읽어 둔 회로 구조와 라이브러리를 다시 준비해야 합니다. 바로 이 시점의 도구 세션을 통째로 나눌 수 있다면, 두 후보 모두 준비가 끝난 상태에서 시작할 수 있습니다. (출처: [원문 1절](https://arxiv.org/html/2611.32255v1#S1)과 [4절 B](https://arxiv.org/html/2611.32255v1#S4.SS2))
