@@ -3,6 +3,7 @@
 ## 2026
 
 * [[Paper Review] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](2026/2026-12-14-timetravelcontainer-paper-review.md) - TimeTravelContainer가 실행 중인 설계 도구의 상태를 복제하고 공통 메모리를 공유하는 방식과 Innovus·KLayout의 실험 결과를 살펴봅니다.
+* [모두의 AI 출시 행사 — 식당에 전화한 AI, 회식 예약까지 했을까?](2026/2026-12-14-moduai-launch.md) - 모두의 AI 출시 행사에서 SK텔레콤 에이닷올의 식당 전화, KT 이음큐브의 난방비 지원 안내, 카카오 톡톡박사의 KTX 예매를 따라가며 세 서비스의 이용 방법과 승인 절차를 정리합니다.
 * [[Repo Review] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](2026/2026-12-14-delegent-repo-review.md) - Delegent가 Claude Code 요청의 모델 이름으로 호출을 나누고, 문서 검색에서는 작은 모델의 보고서와 근거 문장을 큰 모델로 돌려보내는 과정을 따라갑니다.
 * [[Model Review] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](2026/2026-12-13-vidu-s3-model-review.md) - Vidu S3의 실시간 아바타·편집·게임 렌더링을 기술 보고서 순서대로 살펴보고, 1080p 추론 구조와 평가·공개 범위를 대조합니다.
 * [[Paper Review] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](2026/2026-12-13-universal-brain-model-review.md) - Universal Brain Model이 다섯 기록 장치에 하나의 인코더를 공유하는 방법과 NeuralBench의 점수, 데이터 분할, 공개 가중치가 뜻하는 범위를 살펴봅니다.
