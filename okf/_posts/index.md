@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/310) — 검토 대기 · Vidu S3의 실시간 아바타·편집·게임 렌더링을 기술 보고서 순서대로 살펴보고, 1080p 추론 구조와 평가·공개 범위를 대조합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](2026/2026-12-14-timetravelcontainer-paper-review.md) - TimeTravelContainer가 실행 중인 설계 도구의 상태를 복제하고 공통 메모리를 공유하는 방식과 Innovus·KLayout의 실험 결과를 살펴봅니다.
