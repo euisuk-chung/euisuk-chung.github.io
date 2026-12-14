@@ -287,6 +287,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-14 **Creation**: [\[Anthropic\]\[Alignment\] 22.12.15 AI에게 거절하는 법을 가르치려면](_posts/2026/2026-12-14-anthropic-research-constitutional-ai-harmlessness-from-ai-feedback.md) — `edf9f99`
 * 2026-12-14 **Update**: [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](_posts/2026/2026-12-13-vidu-s3-model-review.md) — `9a6cd46`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Alignment\] 22.11.04 AI가 더 잘 푸는 문제를 사람이 검토하려면](_posts/2026/2026-12-14-anthropic-research-measuring-progress-on-scalable-oversight-for-large-language-models.md) — `0ebbf29`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Interpretability\] 22.09.14 두 차원에 특징 다섯 개를 담는 법](_posts/2026/2026-12-14-anthropic-research-toy-models-of-superposition.md) — `6bc38fc`
