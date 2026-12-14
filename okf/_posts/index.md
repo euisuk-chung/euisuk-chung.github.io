@@ -540,6 +540,7 @@
 
 ## 2023
 
+* [[Anthropic][Societal Impacts] (23.12.07) 나이만 바꿔도 AI의 판단이 달라질까?](2023/2023-12-07-anthropic-research-evaluating-and-mitigating-discrimination-in-language-model-decisions.md) - Claude 2.0에 가상의 의사결정 질문 70가지를 던진 연구를 통해 인구통계 정보가 답에 미친 영향과 프롬프트로 줄일 수 있었던 차이를 살펴봅니다.
 * [[컨퍼][OpenAI] 2023 Techniques for Maximizing LLM Performance 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 Techniques for Maximizing LLM Performance 요약.md) - OpenAI DevDay 세션을 바탕으로 프롬프트 엔지니어링, RAG, 파인튜닝을 문맥 최적화와 모델 최적화 두 축으로 나누어 언제 무엇을 적용할지 판단하는 LLM 성능 최적화 여정을 정리한다.
 * [[컨퍼][OpenAI] 2023 DevDay Opening KeyNote 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 DevDay Opening KeyNote 요약.md) - OpenAI DevDay 오프닝 키노트의 GPT-4 Turbo, 맞춤형 챗봇을 만드는 GPTs와 GPT 스토어, Assistants API, 코드 인터프리터·병렬 함수 호출, 음성 인식·TTS API 발표 내용을 요약한다.
 * [[컨퍼][OpenAI] 2023 DevDay New Products: A Deep Dive 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 DevDay New Products_ A Deep Dive 요약.md) - OpenAI DevDay 세션에서 발표된 Assistants API의 스레드·Run·Steps 개념, 코드 인터프리터와 Retrieval 도구, JSON 모드와 병렬 함수 호출, 멀티모달·웹소켓 지원 계획을 정리한다.
