@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 검토 대기 · PR #338 · `cfb6972`
 * 2026-12-15 **Review**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 검토 대기 · PR #337 · `f5972f2`
 * 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/314) — 병합 완료 · PR #314 · `9fb7aa0`
 * 2026-12-14 **Review**: [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/310) — 병합 완료 · PR #310 · `4dabd0c`

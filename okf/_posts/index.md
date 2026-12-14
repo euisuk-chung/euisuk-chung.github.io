@@ -3,6 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 검토 대기 · 코딩 에이전트가 과제 해결에 성공한 작업 기록 7,660건에서 수정 블록을 하나씩 되돌려, 테스트가 놓친 동작 변화와 자동 삭제의 위험을 살펴봅니다.
 * [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 검토 대기 · Pi가 터미널에서 받은 방향 수정과 후속 작업을 별도 대기열에 넣고, 도구 호출 결과와 함께 다음 모델 요청을 구성하는 순서를 코드와 테스트로 살펴봅니다.
 <!-- okf-review-index:end -->
 
