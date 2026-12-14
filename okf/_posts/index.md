@@ -513,6 +513,7 @@
 * [[설치] pipenv로 pyenv 뽕 뽑기](2024/2024-04-27-[설치] pipenv로 pyenv 뽕 뽑기.md) - pipenv로 Pipfile과 Pipfile.lock 기반 의존성 관리와 프로젝트별 가상환경을 구성하는 방법, pipenv install과 lock의 차이, 주요 명령어와 pip 옵션 변환 팁을 정리한다.
 * [[설치] pyenv 어서 오고](2024/2024-04-26-[설치] pyenv 어서 오고.md) - 아나콘다 라이선스 문제의 대안으로 pyenv를 택해 venv·virtualenv·pipenv와 비교하고, 리눅스와 윈도우에서의 설치, 쉘 설정, 파이썬 버전 설치와 전환 방법을 단계별로 정리한다.
 * [[Linux] 딥러닝 환경 구축 : CUDA, CuDNN](2024/2024-04-24-[Linux] 딥러닝 환경 구축 _ CUDA, CuDNN.md) - NVIDIA 드라이버·CUDA·CUDA Toolkit·cuDNN의 개념을 정리하고, Ubuntu 18.04에 드라이버와 CUDA 11.8, cuDNN 8.7을 설치한 뒤 PATH를 설정하고 버전을 확인하는 절차를 설명한다.
+* [[Anthropic][Alignment] (24.04.23) AUROC가 99.3%면 정답률도 99.3%일까?](2024/2024-04-23-anthropic-research-probes-catch-sleeper-agents.md) - Anthropic이 실험용 언어 모델에서 측정한 AUROC 99.3%가 무엇을 뜻하는지 점수 네 개로 계산해 보고 대조 실험의 결과와 한계를 살펴본다.
 * [[꿀팁] 직장인 필수! 파워포인트 단축키 모음 TOP 10](2024/2024-04-12-[꿀팁] 직장인 필수! 파워포인트 단축키 모음 TOP 10.md) - 새 슬라이드 삽입, 슬라이드 쇼, 글꼴 서식, 글자 크기 조정, 그룹화, 정렬, 맞춤법 검사 등 파워포인트 작업 속도를 높이는 단축키 10가지를 사용 예와 함께 정리했다.
 * [[Anthropic][Societal Impacts] (24.04.09) AI가 쓴 글, 사람만큼 설득력 있을까?](2024/2024-04-09-anthropic-research-measuring-model-persuasiveness.md) - Anthropic의 설득력 실험에서 사람과 Claude 3 Opus가 쓴 글을 읽은 뒤 지지도가 얼마나, 또 얼마나 자주 올랐는지 공개 데이터로 비교한다.
 * [[Anthropic][Alignment] (24.04.02) AI 탈옥 성공률 2%, 어디까지 믿을까?](2024/2024-04-02-anthropic-research-many-shot-jailbreaking.md) - Anthropic의 긴 문맥 안전성 실험에서 탈옥 성공률 2%와 응답 분류 정확도 98%가 각각 무엇을 측정했는지 살펴본다.
