@@ -24,8 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 검토 대기 · PR #338 · `cfb6972`
-* 2026-12-15 **Review**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 검토 대기 · PR #337 · `f5972f2`
+* 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 병합 완료 · PR #338 · `cfb6972`
+* 2026-12-15 **Review**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 병합 완료 · PR #337 · `f5972f2`
 * 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/314) — 병합 완료 · PR #314 · `9fb7aa0`
 * 2026-12-14 **Review**: [\[Model Review\] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/310) — 병합 완료 · PR #310 · `4dabd0c`
 * 2026-12-14 **Review**: [\[Repo Review\] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/307) — 병합 완료 · PR #307 · `0ad2000`
@@ -290,6 +290,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-15 **Creation**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](_posts/2026/2026-12-15-pi-agent-repo-review.md) — `e199198`
+* 2026-12-15 **Creation**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](_posts/2026/2026-12-15-coding-agent-overediting-paper-review.md) — `c403dd6`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (24.01.14) 같은 AI인데 문제 응답률이 0%와 99%?](_posts/2024/2024-01-14-anthropic-research-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training.md) — `f141389`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Societal Impacts\] (23.12.07) 나이만 바꿔도 AI의 판단이 달라질까?](_posts/2023/2023-12-07-anthropic-research-evaluating-and-mitigating-discrimination-in-language-model-decisions.md) — `f55ca85`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (23.10.24) AI에게 원칙 하나만 가르쳐도 될까?](_posts/2023/2023-10-24-anthropic-research-specific-versus-general-principles-for-constitutional-ai.md) — `a272343`

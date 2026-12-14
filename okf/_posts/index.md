@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 검토 대기 · 코딩 에이전트가 과제 해결에 성공한 작업 기록 7,660건에서 수정 블록을 하나씩 되돌려, 테스트가 놓친 동작 변화와 자동 삭제의 위험을 살펴봅니다.
-* [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 검토 대기 · Pi가 터미널에서 받은 방향 수정과 후속 작업을 별도 대기열에 넣고, 도구 호출 결과와 함께 다음 모델 요청을 구성하는 순서를 코드와 테스트로 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Repo Review] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](2026/2026-12-15-pi-agent-repo-review.md) - Pi가 터미널에서 받은 방향 수정과 후속 작업을 별도 대기열에 넣고, 도구 호출 결과와 함께 다음 모델 요청을 구성하는 순서를 코드와 테스트로 살펴봅니다.
+* [[Paper Review] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](2026/2026-12-15-coding-agent-overediting-paper-review.md) - 코딩 에이전트가 과제 해결에 성공한 작업 기록 7,660건에서 수정 블록을 하나씩 되돌려, 테스트가 놓친 동작 변화와 자동 삭제의 위험을 살펴봅니다.
 * [[Paper Review] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](2026/2026-12-14-timetravelcontainer-paper-review.md) - TimeTravelContainer가 실행 중인 설계 도구의 상태를 복제하고 공통 메모리를 공유하는 방식과 Innovus·KLayout의 실험 결과를 살펴봅니다.
 * [모두의 AI 출시 행사 — 식당에 전화한 AI, 회식 예약까지 했을까?](2026/2026-12-14-moduai-launch.md) - 모두의 AI 출시 행사에서 SK텔레콤 에이닷올의 식당 전화, KT 이음큐브의 난방비 지원 안내, 카카오 톡톡박사의 KTX 예매를 따라가며 세 서비스의 이용 방법과 승인 절차를 정리합니다.
 * [[Repo Review] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](2026/2026-12-14-delegent-repo-review.md) - Delegent가 Claude Code 요청의 모델 이름으로 호출을 나누고, 문서 검색에서는 작은 모델의 보고서와 근거 문장을 큰 모델로 돌려보내는 과정을 따라갑니다.
