@@ -288,6 +288,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-14 **Creation**: [\[Anthropic\]\[Societal Impacts\] (23.02.15) 편견을 피하라면 AI의 답이 달라질까?](_posts/2023/2023-02-15-anthropic-research-the-capacity-for-moral-self-correction-in-large-language-models.md) — `2381136`
+* 2026-12-14 **Deletion**: [\[Anthropic\]\[Societal Impacts\] 23.02.15 편견을 피하라면 AI의 답이 달라질까?](https://github.com/euisuk-chung/euisuk-chung.github.io/blob/1202ed6b6acef5e889399add28f9633af65d7b13/okf/_posts/2026/2026-12-14-anthropic-research-the-capacity-for-moral-self-correction-in-large-language-models.md) — `2381136`
 * 2026-12-14 **Creation**: [\[Anthropic\]\[Societal Impacts\] 23.02.15 편견을 피하라면 AI의 답이 달라질까?](_posts/2026/2026-12-14-anthropic-research-the-capacity-for-moral-self-correction-in-large-language-models.md) — `6aa19c5`
 * 2026-12-14 **Update**: [\[Anthropic\]\[Alignment\] (21.12.01) AI 정렬을 대화로 실험하는 법](_posts/2021/2021-12-01-anthropic-research-a-general-language-assistant-as-a-laboratory-for-alignment.md) — `40a3725`
 * 2026-12-14 **Update**: [\[Anthropic\]\[Interpretability\] (21.12.22) 트랜스포머는 반복을 어떻게 알아볼까](_posts/2021/2021-12-22-anthropic-research-a-mathematical-framework-for-transformer-circuits.md) — `40a3725`

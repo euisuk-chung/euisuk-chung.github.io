@@ -4,7 +4,6 @@
 
 * [[Paper Review] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](2026/2026-12-14-timetravelcontainer-paper-review.md) - TimeTravelContainer가 실행 중인 설계 도구의 상태를 복제하고 공통 메모리를 공유하는 방식과 Innovus·KLayout의 실험 결과를 살펴봅니다.
 * [[Repo Review] Delegent — 작은 모델에 조사를 맡기면 큰 모델의 비용은 왜 줄어들까요?](2026/2026-12-14-delegent-repo-review.md) - Delegent가 Claude Code 요청의 모델 이름으로 호출을 나누고, 문서 검색에서는 작은 모델의 보고서와 근거 문장을 큰 모델로 돌려보내는 과정을 따라갑니다.
-* [[Anthropic][Societal Impacts] 23.02.15 편견을 피하라면 AI의 답이 달라질까?](2026/2026-12-14-anthropic-research-the-capacity-for-moral-self-correction-in-large-language-models.md) - 앤스로픽의 세 가지 실험을 통해 편견을 피하라는 지시가 언어 모델의 답을 어떻게 바꿨고, 어떤 경우에 집단 간 격차가 반대로 나타났는지 살펴봅니다.
 * [[Model Review] Vidu S3 — 영상이 재생되는 동안 다음 장면을 바꾸는 법](2026/2026-12-13-vidu-s3-model-review.md) - Vidu S3의 실시간 아바타·편집·게임 렌더링을 기술 보고서 순서대로 살펴보고, 1080p 추론 구조와 평가·공개 범위를 대조합니다.
 * [[Paper Review] Universal Brain Model — 서로 다른 다섯 뇌 신호를 한 모델이 읽는 법](2026/2026-12-13-universal-brain-model-review.md) - Universal Brain Model이 다섯 기록 장치에 하나의 인코더를 공유하는 방법과 NeuralBench의 점수, 데이터 분할, 공개 가중치가 뜻하는 범위를 살펴봅니다.
 * [ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종 활용 가이드](2026/2026-12-13-personal-ai-agents.md) - ChatGPT Dots, 피클, Meta Muse, Claude Duet 등 개인 AI 에이전트 8종의 활용법을 요청 예시로 소개하고 항공권 검색과 메일 정리, 업무 일정 관리 결과를 비교합니다.
@@ -558,6 +557,7 @@
 * [[Git] 깃(Git)을 활용한 프로젝트 관리](2023/2023-05-02-[Git] 깃(Git)을 활용한 프로젝트 관리.md) - 저장소 초기화와 clone부터 add·commit, 브랜치, push·pull, log 확인, reset·revert·stash·rebase까지 자주 쓰는 Git 명령어를 설명과 사용 예시로 정리한 명령어 모음입니다.
 * [[Git] Git 충돌 시 해결 방법](2023/2023-05-02-[Git] Git 충돌 시 해결 방법.md) - 브랜치 병합 시 나타나는 HEAD 충돌 마커의 의미를 설명하고, 원하는 변경 사항을 골라 파일을 수정한 뒤 add와 commit으로 충돌을 마무리하는 절차를 정리합니다.
 * [[Git] Git Branch에 대한 이해와 활용](2023/2023-05-02-[Git] Git Branch에 대한 이해와 활용.md) - 브랜치 생성·전환·삭제 명령어와 로컬·원격 브랜치의 관계, Git Flow·GitHub Flow·GitLab Flow 전략, 충돌 해결과 merge·rebase 비교까지 실습 예제로 정리합니다.
+* [[Anthropic][Societal Impacts] (23.02.15) 편견을 피하라면 AI의 답이 달라질까?](2023/2023-02-15-anthropic-research-the-capacity-for-moral-self-correction-in-large-language-models.md) - 앤스로픽의 세 가지 실험을 통해 편견을 피하라는 지시가 언어 모델의 답을 어떻게 바꿨고, 어떤 경우에 집단 간 격차가 반대로 나타났는지 살펴봅니다.
 * [[Anthropic][Interpretability] (23.01.05) 데이터가 늘면 왜 오차가 커질까?](2023/2023-01-05-anthropic-research-superposition-memorization-and-double-descent.md) - 앤스로픽의 작은 신경망에서 훈련 예시를 통째로 외울 때와 입력의 특징을 학습할 때 나타나는 기하 구조를 비교하고 그 사이에서 테스트 오차가 커진 실험을 살펴봅니다.
 
 ## 2022
