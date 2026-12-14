@@ -552,6 +552,7 @@
 * [파이썬 마스터하기 : Jupyter](2023/2023-05-08-파이썬 마스터하기 _ Jupyter.md) - Jupyter Notebook의 pip 설치와 실행 방법, 셀 실행·추가·삭제 등 주요 단축키, 코드 셀과 마크다운 셀, 패키지 설치, 파일 내보내기, 커널 재시작 같은 기본 사용법을 정리합니다.
 * [[SPL] stats와 eventstats 차이점 이해하기](2023/2023-05-08-[SPL] stats와 eventstats 차이점 이해하기.md) - Splunk SPL에서 집계 결과만 남기는 stats와 원본 이벤트를 유지한 채 집계 값을 각 이벤트에 덧붙이는 eventstats의 차이를 count by 예제 쿼리로 비교합니다.
 * [[SPL] Splunk & SPL 개요](2023/2023-05-08-[SPL] Splunk and SPL 개요.md) - 실시간 기계 데이터 수집·검색·분석 솔루션 Splunk와, SQL과 유사한 문법으로 데이터를 필터링·집계·시각화하는 검색 언어 SPL의 개념과 활용 목적을 소개합니다.
+* [[Anthropic][Interpretability] (23.05.04) 도형 15개를 뉴런 4개로 구별하면 뭘 잃을까?](2023/2023-05-04-anthropic-research-distributed-representations-composition-superposition.md) - 색과 모양을 조합하는 방법과 뉴런을 여러 특징이 공유하는 방법을 비교하고, 도형을 구별하면서도 빨간색을 선형으로 읽어 내지 못하는 이유를 계산해 봅니다.
 * [[Git] 깃(Git)이란?](2023/2023-05-02-[Git] 깃(Git)이란_.md) - 분산 버전 관리 시스템 Git의 정의와 Repository·Commit·Branch 핵심 개념, 스냅샷으로 변경 이력을 추적하고 로컬과 원격 저장소를 오가며 협업하는 동작 원리를 소개합니다.
 * [[Git] 깃(Git)을 활용한 협업 방법](2023/2023-05-02-[Git] 깃(Git)을 활용한 협업 방법.md) - Pull Request, Merge, Fork를 이용한 Git 협업 흐름과 GitHub·GitLab 원격 저장소 활용법, 충돌·잘못된 머지·이전 버전 복구 등 협업 중 생기는 문제의 대처법을 정리합니다.
 * [[Git] 깃(Git)을 활용한 프로젝트 관리](2023/2023-05-02-[Git] 깃(Git)을 활용한 프로젝트 관리.md) - 저장소 초기화와 clone부터 add·commit, 브랜치, push·pull, log 확인, reset·revert·stash·rebase까지 자주 쓰는 Git 명령어를 설명과 사용 예시로 정리한 명령어 모음입니다.
