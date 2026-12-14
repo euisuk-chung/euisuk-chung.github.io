@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="492" viewBox="0 0 660 492" role="img" aria-labelledby="title desc">
+  <title id="title">빈 문자열을 처리하는 데 필요한 수정은 어느 것일까요?</title>
+  <desc id="desc">네 가지 수정이 담긴 최종 패치에서 매번 하나만 되돌립니다. 빈 문자열 처리를 뺀 경우만 테스트가 실패해 네 개 중 하나가 필요하다고 판정합니다.</desc>
+  <rect width="660" height="492" rx="18" fill="#f3f6fb"/>
+  <g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" text-anchor="middle" fill="#172e49">
+    <rect x="18" y="18" width="624" height="86" rx="12" fill="#19314c"/>
+    <text x="330" y="52" font-size="23" fill="#ecf5ff" font-weight="600">도구 호출을 재생해 최종 패치 복원</text>
+    <text x="330" y="84" fill="#b9e9e0" font-family="monospace" font-size="23">parse_date("") is None</text>
+    <path d="M330 105V139m-9 -10l9 10 9 -10" stroke="#526985" stroke-width="3" fill="none"/>
+    <text x="330" y="170" font-size="24" font-weight="700">매번 원래 패치에서 한 곳만 되돌리기</text>
+    <g font-size="20" fill="#4a5f78">
+      <text x="110" y="208">작성 단계</text><text x="330" y="208">되돌린 수정</text><text x="548" y="208">테스트</text>
+    </g>
+    <path d="M18 220H642M18 270H642M18 370H642" stroke="#d1dce8" stroke-width="2"/>
+    <rect x="18" y="272" width="624" height="48" rx="6" fill="#d1ede6"/>
+    <g font-size="23">
+      <text x="110" y="253">탐색 실험</text><text x="330" y="253">입력 타입 검사</text><text x="548" y="253">통과</text>
+      <g fill="#00594d" font-weight="700">
+        <text x="110" y="304">버그 수정</text><text x="330" y="304">빈 문자열 처리</text><text x="548" y="304">실패 → 필요</text>
+      </g>
+      <text x="110" y="354">후속 수정</text><text x="330" y="354">변수명 변경</text><text x="548" y="354">통과</text>
+      <text x="110" y="404">탐색 실험</text><text x="330" y="404">디버그 로그</text><text x="548" y="404">통과</text>
+    </g>
+    <rect x="18" y="425" width="624" height="50" rx="10" fill="#006858"/>
+    <text x="330" y="458" font-size="24" font-weight="700" fill="#fff">과제 테스트가 요구한 수정은 4개 중 1개</text>
+  </g>
+</svg>
