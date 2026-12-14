@@ -557,6 +557,7 @@
 * [[Git] 깃(Git)을 활용한 프로젝트 관리](2023/2023-05-02-[Git] 깃(Git)을 활용한 프로젝트 관리.md) - 저장소 초기화와 clone부터 add·commit, 브랜치, push·pull, log 확인, reset·revert·stash·rebase까지 자주 쓰는 Git 명령어를 설명과 사용 예시로 정리한 명령어 모음입니다.
 * [[Git] Git 충돌 시 해결 방법](2023/2023-05-02-[Git] Git 충돌 시 해결 방법.md) - 브랜치 병합 시 나타나는 HEAD 충돌 마커의 의미를 설명하고, 원하는 변경 사항을 골라 파일을 수정한 뒤 add와 commit으로 충돌을 마무리하는 절차를 정리합니다.
 * [[Git] Git Branch에 대한 이해와 활용](2023/2023-05-02-[Git] Git Branch에 대한 이해와 활용.md) - 브랜치 생성·전환·삭제 명령어와 로컬·원격 브랜치의 관계, Git Flow·GitHub Flow·GitLab Flow 전략, 충돌 해결과 merge·rebase 비교까지 실습 예제로 정리합니다.
+* [[Anthropic][Interpretability] (23.03.16) 트랜스포머에서 왜 특정 좌표만 유독 튈까?](2023/2023-03-16-anthropic-research-privileged-bases-in-the-transformer-residual-stream.md) - 앤스로픽의 회전 실험에서 잔차 스트림과 MLP 입력의 첨도가 어떻게 달라졌는지 살펴보고, 연구진이 Adam을 원인 후보로 꼽은 이유를 짚습니다.
 * [[Anthropic][Societal Impacts] (23.02.15) 편견을 피하라면 AI의 답이 달라질까?](2023/2023-02-15-anthropic-research-the-capacity-for-moral-self-correction-in-large-language-models.md) - 앤스로픽의 세 가지 실험을 통해 편견을 피하라는 지시가 언어 모델의 답을 어떻게 바꿨고, 어떤 경우에 집단 간 격차가 반대로 나타났는지 살펴봅니다.
 * [[Anthropic][Interpretability] (23.01.05) 데이터가 늘면 왜 오차가 커질까?](2023/2023-01-05-anthropic-research-superposition-memorization-and-double-descent.md) - 앤스로픽의 작은 신경망에서 훈련 예시를 통째로 외울 때와 입력의 특징을 학습할 때 나타나는 기하 구조를 비교하고 그 사이에서 테스트 오차가 커진 실험을 살펴봅니다.
 
