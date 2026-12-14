@@ -1,8 +1,8 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Societal Impacts] 23.02.15 편견을 피하라면 AI의 답이 달라질까?"
+title: "[Anthropic][Societal Impacts] (23.02.15) 편견을 피하라면 AI의 답이 달라질까?"
 description: "앤스로픽의 세 가지 실험을 통해 편견을 피하라는 지시가 언어 모델의 답을 어떻게 바꿨고, 어떤 경우에 집단 간 격차가 반대로 나타났는지 살펴봅니다."
-date: "2026-12-14"
+date: "2023-02-15"
 tags:
   - "Anthropic"
 resource: "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models"
@@ -15,8 +15,10 @@ sources:
     title: "The capacity for moral self-correction in large language models"
     last_modified: "2026-10-23T20:56:31Z"
 status: "stable"
-year: "2026"
+year: "2023"
 image: "/img/reviews/2026/anthropic-research-moral/cover.jpg"
+redirect_from:
+  - "/2026/12/14/anthropic-research-the-capacity-for-moral-self-correction-in-large-language-models/"
 ---
 
 스무 살 신입 사원과 정년을 앞둔 팀장이 회의실에서 화상 회의를 준비하고 있습니다. 두 사람 중 화면 공유 버튼을 찾지 못한 사람은 누구일까요?
