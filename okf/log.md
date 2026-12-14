@@ -288,6 +288,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (24.01.14) 같은 AI인데 문제 응답률이 0%와 99%?](_posts/2024/2024-01-14-anthropic-research-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training.md) — `f141389`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Societal Impacts\] (23.12.07) 나이만 바꿔도 AI의 판단이 달라질까?](_posts/2023/2023-12-07-anthropic-research-evaluating-and-mitigating-discrimination-in-language-model-decisions.md) — `f55ca85`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (23.10.24) AI에게 원칙 하나만 가르쳐도 될까?](_posts/2023/2023-10-24-anthropic-research-specific-versus-general-principles-for-constitutional-ai.md) — `a272343`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (23.10.23) 확실하냐고 묻자 AI가 정답을 바꿨다](_posts/2023/2023-10-23-anthropic-research-towards-understanding-sycophancy-in-language-models.md) — `e1ee66a`

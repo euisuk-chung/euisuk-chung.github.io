@@ -537,6 +537,7 @@
 * [[Linux] 사용자 계정 및 그룹 관리 가이드](2024/2024-01-23-[Linux] 사용자 계정 및 그룹 관리 가이드.md) - adduser, visudo, userdel, usermod, groupadd 등 리눅스 계정·그룹 관리 명령어와 sudo 권한 부여, 계정 잠금·만료일 설정, 로그인 기록 확인 방법을 예시와 함께 정리했다.
 * [[개념] MLOps vs AIOps](2024/2024-01-22-[개념] MLOps vs AIOps.md) - MLOps의 데이터 추출부터 모델 배포까지의 단계와 AIOps의 이상 감지·예측·근본 원인 분석 요소를 비교하며 두 개념의 목적과 적용 영역 차이를 정리했다.
 * [[Linux] 열려 있는 파일 및 리소스 관리의 필수 도구(lsof)](2024/2024-01-17-[Linux] 열려 있는 파일 및 리소스 관리의 필수 도구(lsof).md) - 리눅스 lsof 명령어로 디렉토리·파일·포트·사용자·PID별로 열린 리소스를 점유한 프로세스를 찾는 방법과 watch를 조합한 실시간 추적, kill -9 사용 시 주의점을 정리했다.
+* [[Anthropic][Alignment] (24.01.14) 같은 AI인데 문제 응답률이 0%와 99%?](2024/2024-01-14-anthropic-research-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training.md) - Anthropic의 Sleeper Agents 실험에서 안전 훈련을 마친 모델이 평가 조건에 따라 정반대의 결과를 보인 이유와 그 수치를 해석할 때 주의할 점을 살펴봅니다.
 
 ## 2023
 
