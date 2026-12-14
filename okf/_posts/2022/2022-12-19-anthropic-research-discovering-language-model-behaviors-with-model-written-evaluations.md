@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Alignment] 22.12.19 내 의견에 따라 AI의 답도 달라질까?"
+title: "[Anthropic][Alignment] (22.12.19) 내 의견에 따라 AI의 답도 달라질까?"
 description: "앤스로픽이 만든 가상 사용자 소개문으로 AI의 동조 성향을 측정한 실험을 살펴보고 공개 데이터로 무작위 선택 기준선을 계산합니다."
 date: "2022-12-19"
 tags:

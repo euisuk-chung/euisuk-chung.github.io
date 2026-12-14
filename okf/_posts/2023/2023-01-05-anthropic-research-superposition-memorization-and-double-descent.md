@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Interpretability] 23.01.05 데이터가 늘면 왜 오차가 커질까?"
+title: "[Anthropic][Interpretability] (23.01.05) 데이터가 늘면 왜 오차가 커질까?"
 description: "앤스로픽의 작은 신경망에서 훈련 예시를 통째로 외울 때와 입력의 특징을 학습할 때 나타나는 기하 구조를 비교하고 그 사이에서 테스트 오차가 커진 실험을 살펴봅니다."
 date: "2023-01-05"
 tags:

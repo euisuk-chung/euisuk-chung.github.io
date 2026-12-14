@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Interpretability] 22.06.17 AI 뉴런은 무엇에 반응할까?"
+title: "[Anthropic][Interpretability] (22.06.17) AI 뉴런은 무엇에 반응할까?"
 description: "앤스로픽의 SoLU 실험에서 사람이 뉴런의 반응을 설명하기 쉬워진 이유와 강하게 반응한 사례만 볼 때 놓치는 부분을 살펴봅니다."
 date: "2022-06-17"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Interpretability] 21.12.22 트랜스포머는 반복을 어떻게 알아볼까"
+title: "[Anthropic][Interpretability] (21.12.22) 트랜스포머는 반복을 어떻게 알아볼까"
 description: "앞에서 본 토큰의 다음 토큰을 예측하는 induction head의 동작을 작은 트랜스포머의 QK 회로와 OV 회로로 나눠 살펴봅니다."
 date: "2021-12-22"
 tags:

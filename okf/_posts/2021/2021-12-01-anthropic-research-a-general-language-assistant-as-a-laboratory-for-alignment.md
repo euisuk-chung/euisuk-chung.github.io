@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Alignment] 21.12.01 AI 정렬을 대화로 실험하는 법"
+title: "[Anthropic][Alignment] (21.12.01) AI 정렬을 대화로 실험하는 법"
 description: "앤스로픽의 초기 연구를 통해 대화 예시 14개가 답변 선택에 미친 영향과 선호도 모델이 답변의 순위를 학습하는 방식을 살펴봅니다."
 date: "2021-12-01"
 tags:

@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Interpretability] 22.05.21 같은 글을 100번 읽으면 어떻게 될까?"
+title: "[Anthropic][Interpretability] (22.05.21) 같은 글을 100번 읽으면 어떻게 될까?"
 description: "앤스로픽의 반복 데이터 실험에서 훈련 토큰 중 반복분의 비율이 같아도 반복 횟수에 따라 처음 보는 글의 예측 손실이 달라진 이유를 살펴봅니다."
 date: "2022-05-21"
 tags:
