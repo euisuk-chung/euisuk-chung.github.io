@@ -495,6 +495,7 @@
 * [[개념정리] 빈도주의(Frequentist) vs 베이지안(Bayesian)](2024/2024-07-04-[개념정리] 빈도주의(Frequentist) vs 베이지안(Bayesian).md) - 확률을 장기 빈도로 보는 빈도주의와 믿음의 갱신으로 보는 베이지안 관점을 대수의 법칙, MLE, 베이즈 정리 등 핵심 이론과 동전 던지기, A/B 테스트 예시로 비교한다.
 * [[개념] Deep Learning Normalization Techniques](2024/2024-07-02-[개념] Deep Learning Normalization Techniques.md) - Batch, Layer, Instance, Group, RMS 정규화의 작동 원리와 수식을 PyTorch 구현 예시와 함께 설명하고 계산 단위, 장단점, 응용 모델을 표로 비교한다.
 * [[트리] 트리 기반 ML 알고리즘](2024/2024-06-24-[트리] 트리 기반 ML 알고리즘.md) - 의사결정나무부터 랜덤 포레스트, AdaBoost, XGBoost, LightGBM, CatBoost, HGBT까지 트리 기반 알고리즘의 역사와 원리를 장단점과 함께 정리하고 scikit-learn 예제로 성능을 비교한다.
+* [[Anthropic][Frontier Red Team] (24.06.12) 레드팀이 문제를 더 많이 찾은 AI가 더 위험할까?](2024/2024-06-12-anthropic-research-challenges-in-red-teaming-ai-systems.md) - 싱가포르의 다국어 평가와 공개 참여 행사를 비교하고 레드팀의 발견을 반복해서 측정할 수 있는 평가로 옮길 때 필요한 조건을 살펴본다.
 * [[파이썬] 우분투에서 한글 폰트 설치하고 matplotlib에 사용하기](2024/2024-06-09-[파이썬] 우분투에서 한글 폰트 설치하고 matplotlib에 사용하기.md) - 우분투에 나눔 폰트를 apt로 설치하고 matplotlib 폰트 디렉터리에 복사한 뒤 캐시를 지워 한글 그래프가 깨지지 않게 설정하는 과정과 주피터용 일괄 실행 스니펫을 소개한다.
 * [[파이썬] VS-Code keymap 오류 해결하기 (shift+enter, ctrl+a 등)](2024/2024-06-09-[파이썬] VS-Code keymap 오류 해결하기 (shift+enter, ctrl+a 등).md) - VS Code에서 Shift+Enter, Ctrl+A 같은 단축키가 먹통이 될 때 Jupyter Keymap 확장 설치와 keybindings.json 직접 편집으로 해결하는 두 가지 방법을 정리한다.
 * [[Anthropic][Alignment] (24.06.08) Claude는 언제 내 말에 반대해야 할까?](2024/2024-06-08-anthropic-research-claude-character.md) - Claude 3의 성향 학습에서 연구자가 정한 기준이 합성 질문과 답변 순위를 거쳐 선호 모델의 학습 데이터가 되는 과정을 살펴본다.
