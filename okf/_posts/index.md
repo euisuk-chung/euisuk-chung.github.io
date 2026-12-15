@@ -461,6 +461,7 @@
 * [[개념] 인공지능을 위한 선형대수 : 행렬편](2024/2024-09-24-[개념] 인공지능을 위한 선형대수 _ 행렬편.md) - 행렬 곱셈, 역행렬, 전치 행렬부터 고윳값과 고유벡터, 기저, 대각화, 닮은 행렬, 직교 대각화, 특이값 분해(SVD)까지 딥러닝 논문 이해에 필요한 선형대수 개념을 예제 계산과 함께 정리한다.
 * [[Paper Review] Resurrecting Recurrent Neural Networks for Long Sequences](2024/2024-09-24-[Paper Review] Resurrecting Recurrent Neural Networks for Long Sequences.md) - ICML 2023 논문 LRU를 리뷰하며 선형 재귀, 복소수 대각 행렬, 안정적 지수 파라미터화, 정규화를 통해 deep RNN이 S4 같은 상태 공간 모델과 동등한 LRA 성능과 병렬 학습 속도를 달성하는 과정을 정리한다.
 * [[개념] 시스템, 미분방정식, 그리고 상태 공간 모델](2024/2024-09-20-[개념] 시스템, 미분방정식, 그리고 상태 공간 모델.md) - 동적 시스템과 상태(State)의 개념부터 선형 시불변 시스템의 상태 방정식, 상태 전이 행렬, 상미분방정식, 오일러 방법을 이용한 이산화까지 Mamba 이해에 필요한 상태 공간 모델의 기초를 단계별로 설명한다.
+* [[Anthropic][Engineering] (24.09.19) RAG는 왜 정답이 있는 문단을 놓칠까?](2024/2024-09-19-anthropic-research-contextual-retrieval.md) - Anthropic의 Contextual Retrieval 실험에서 문서를 나눌 때 사라진 단서를 복원하는 방법과 상위 20개 검색 결과의 누락률이 5.7%에서 1.9%로 줄어든 조건을 살펴본다.
 * [[정리] OpenAI API Document](2024/2024-09-19-[정리] OpenAI API Document.md) - OpenAI 플랫폼 문서를 바탕으로 Chat Completions, Fine-tuning, Embeddings, Whisper 등 주요 엔드포인트와 Function Calling, Structured Outputs 등 핵심 기능을 파이썬 예제와 함께 정리한다.
 * [[IT] LLMOps와 RAG](2024/2024-09-19-[IT] LLMOps와 RAG.md) - LLMOps의 정의와 데이터 관리·학습·평가·배포·모니터링 라이프사이클을 MLOps, AIOps와 비교해 정리하고, RAG의 동작 원리와 데이터 파이프라인, 활용 사례, 주요 용어를 설명한다.
 * [[강의노트] Text Splitting For Retrieval](2024/2024-09-16-[강의노트] Text Splitting For Retrieval.md) - The 5 Levels of Text Splitting 영상을 바탕으로 문자 분할, 재귀적 문자 분할, 문서 특화 분할, 의미 기반 분할, 에이전트 기반 분할의 원리와 장단점을 예제 코드로 정리한다.
