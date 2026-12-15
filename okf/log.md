@@ -291,6 +291,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.02.03) 클로드 탈옥 성공률 4.4%, 무엇을 센 걸까?](_posts/2025/2025-02-03-anthropic-research-constitutional-classifiers.md) — `a2eded3`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Engineering\] (25.01.06) 클로드의 버그 수정 점수 49%, 무엇을 채점했을까?](_posts/2025/2025-01-06-anthropic-research-swe-bench-sonnet.md) — `d4ddf0a`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Engineering\] (24.12.19) 워크플로와 AI 에이전트, 다음 작업은 누가 정할까?](_posts/2024/2024-12-19-anthropic-research-building-effective-agents.md) — `b0e5387`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (24.12.18) 학습에 쓰인다고 알려 주면 모델의 답이 달라질까?](_posts/2024/2024-12-18-anthropic-research-alignment-faking.md) — `16350f5`
