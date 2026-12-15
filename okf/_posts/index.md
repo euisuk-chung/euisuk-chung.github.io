@@ -391,6 +391,7 @@
 * [OpenAI, GPT‑4o 이미지 생성 기능 소개 – AI 이미지 생성의 새로운 시대](2025/2025-03-26-OpenAI, GPT‑4o 이미지 생성 기능 소개 – AI 이미지 생성의 새로운 시대.md) - GPT-4o 네이티브 이미지 생성의 멀티턴 편집, 정밀 지시 반영, 인컨텍스트 학습, 텍스트 렌더링 등 6가지 기능을 OpenAI 데모와 공식 예시 프롬프트, 직접 생성한 결과물로 살펴본다.
 * [OpenAI, Audio Models in the API 출시](2025/2025-03-22-OpenAI, Audio Models in the API 출시.md) - GPT-4o-transcribe STT 모델과 지시 기반 음성 합성을 지원하는 GPT-4o-mini-TTS의 특징, FLEURS 벤치마크 결과, Agents SDK VoicePipeline으로 텍스트 에이전트를 음성 에이전트로 확장하는 방법을 소개한다.
 * [[인터뷰] NVIDIA CEO 젠슨황이 말하는 AI의 미래](2025/2025-03-15-[인터뷰] NVIDIA CEO 젠슨황이 말하는 AI의 미래.md) - Cleo Abram과의 인터뷰를 바탕으로 CUDA와 AlexNet이 이끈 GPU 병렬 연산의 역사, Omniverse·Cosmos 기반 로봇 학습, Physical AI와 디지털 생물학에 대한 젠슨 황의 전망을 정리한다.
+* [[Anthropic][Alignment] (25.03.13) AI는 왜 오믈렛에 초콜릿을 넣었을까](2025/2025-03-13-anthropic-research-auditing-hidden-objectives.md) - Anthropic이 가상의 채점 기준을 따르도록 훈련한 언어 모델을 네 팀이 조사한 과정을 통해, 엉뚱한 답변들의 공통 원인을 어떻게 검증할 수 있는지 살펴본다.
 * [OpenAI, 새로운 에이전트 개발 도구 발표](2025/2025-03-12-OpenAI, 새로운 에이전트 개발 도구 발표.md) - OpenAI가 발표한 Responses API의 상태 유지·내장 도구(Web Search, File Search, Computer Use) 기능과 Agents SDK의 handoff·guardrails 구조를 Chat Completions API와 코드로 비교한다.
 * [[개념정리] 메타-분석과 서베이 페이퍼](2025/2025-03-09-[개념정리] 메타-분석과 서베이 페이퍼.md) - 메타분석과 서베이 페이퍼의 목적과 절차를 비교하고, p-value·이질성·출판 편향·포레스트 플롯 등 메타분석 핵심 개념과 서베이 논문 작성 단계를 정리한다.
 * [[개념정리] Streamlit👑 소개 및 활용 가이드](2025/2025-03-09-[개념정리] Streamlit👑 소개 및 활용 가이드.md) - Streamlit 설치와 기본 실행부터 텍스트·입력 위젯·데이터·차트·지도 출력 API, 사이드바·컬럼·탭·expander 레이아웃, 포트 및 외부 접속 설정, Streamlit Cloud와 Docker 배포까지 정리한다.
