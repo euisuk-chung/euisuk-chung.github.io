@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/348) — 검토 대기 · PR #348 · `125acc4`
+* 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/348) — 병합 완료 · PR #348 · `125acc4`
 * 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 병합 완료 · PR #338 · `cfb6972`
 * 2026-12-15 **Review**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 병합 완료 · PR #337 · `f5972f2`
 * 2026-12-14 **Review**: [\[Paper Review\] TimeTravelContainer — 실행 중인 도구에서 다른 선택지를 시험하는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/314) — 병합 완료 · PR #314 · `9fb7aa0`
@@ -291,6 +291,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-15 **Update**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](_posts/2026/2026-12-15-coding-agent-overediting-paper-review.md) — `045330c`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (24.06.12) 레드팀이 문제를 더 많이 찾은 AI가 더 위험할까?](_posts/2024/2024-06-12-anthropic-research-challenges-in-red-teaming-ai-systems.md) — `88d947b`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (24.06.08) Claude는 언제 내 말에 반대해야 할까?](_posts/2024/2024-06-08-anthropic-research-claude-character.md) — `5657619`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Interpretability\] (24.05.23) 10달러를 어디에 쓸까? Claude가 금문교를 고른 이유](_posts/2024/2024-05-23-anthropic-research-golden-gate-claude.md) — `ea2ac2a`
