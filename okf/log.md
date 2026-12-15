@@ -291,6 +291,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-15 **Creation**: [\[Anthropic\]\[Alignment\] (24.06.17) AI의 아첨을 줄이면 보상 조작도 사라질까?](_posts/2024/2024-06-17-anthropic-research-reward-tampering.md) — `532e792`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Interpretability\] (24.06.13) AI 해석 연구에서 100TB를 어떻게 섞을까?](_posts/2024/2024-06-13-anthropic-research-engineering-challenges-interpretability.md) — `fc17b6d`
 * 2026-12-15 **Update**: [모두의 AI 출시 행사 — 세 서비스에 참여한 51곳은 어떤 일을 맡았을까?](_posts/2026/2026-12-14-moduai-launch.md) — `d5ecfb3`
 * 2026-12-15 **Update**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](_posts/2026/2026-12-15-coding-agent-overediting-paper-review.md) — `045330c`
