@@ -24,6 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-16 **Review**: [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/371) — 검토 대기 · PR #371 · `e95d2fd`
+* 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/370) — 검토 대기 · PR #370 · `0592301`
+* 2026-12-16 **Review**: [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/369) — 검토 대기 · PR #369 · `ccd27b4`
 * 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/348) — 병합 완료 · PR #348 · `125acc4`
 * 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 병합 완료 · PR #338 · `cfb6972`
 * 2026-12-15 **Review**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 병합 완료 · PR #337 · `f5972f2`

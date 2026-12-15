@@ -1,5 +1,13 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/371) — 검토 대기 · Lyria 4가 후렴 한 줄과 악기 한 파트를 고치는 방식을 살펴보고, 전작과의 청취 비교로 알 수 있는 범위와 제품별 입력 제약을 짚습니다.
+* [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/370) — 검토 대기 · HyperHarness가 사용자마다 다른 검색 규칙과 답변 지침을 만드는 과정을 두 추천 사례로 따라가고, 개인화 점수와 토큰 비용을 나눠 살펴봅니다.
+* [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/369) — 검토 대기 · MoLT-KV가 프롬프트를 두 번 읽고 새 토큰은 한 번씩 처리하는 과정을 따라가며, 이전 토큰과 현재 층의 정보를 어디서 읽고 언제 캐시에 쓰는지 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](2026/2026-12-15-pi-agent-repo-review.md) - Pi가 터미널에서 받은 방향 수정과 후속 작업을 별도 대기열에 넣고, 도구 호출 결과와 함께 다음 모델 요청을 구성하는 순서를 코드와 테스트로 살펴봅니다.
