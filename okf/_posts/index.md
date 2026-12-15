@@ -503,6 +503,7 @@
 * [[Git] SSH로 GitHub Repository Clone하기 🔑](2024/2024-05-28-[Git] SSH로 GitHub Repository Clone하기 🔑.md) - ssh-keygen으로 RSA 키를 만들어 GitHub에 등록하고 SSH URL로 저장소를 클론하는 과정과 함께 PowerShell 경로 오류, ssh-agent와 ~/.ssh/config 설정의 차이를 설명한다.
 * [[Git] Credential Helper로 GitHub 인증하기 🔑](2024/2024-05-28-[Git] Credential Helper로 GitHub 인증하기 🔑.md) - Git Credential Helper의 cache, store, osxkeychain, wincred 방식으로 GitHub 인증 정보를 저장하고 삭제하는 git config 명령을 정리하며 개인 PC는 store, 공용 PC는 cache를 권한다.
 * [[꿀팁] Python으로 다양한 데이터 다루기](2024/2024-05-24-[꿀팁] Python으로 다양한 데이터 다루기.md) - CSV, Excel, JSON, YAML, 피클, SQLite, HDF5, MAT, XML, PPTX, PDF 등 13가지 파일 형식을 pandas, PIL, h5py, python-pptx, PyPDF2 등으로 읽고 저장하는 코드를 정리한다.
+* [[Anthropic][Interpretability] (24.05.23) 10달러를 어디에 쓸까? Claude가 금문교를 고른 이유](2024/2024-05-23-anthropic-research-golden-gate-claude.md) - Golden Gate Claude가 통행료를 추천한 사연을 따라가며 금문교 특징의 활성값을 바꾼 실험과 논문 속 네 가지 응답 비교를 살펴본다.
 * [[Anthropic][Interpretability] (24.05.21) 3,355만 개 중 한 토큰에 몇 개가 켜질까?](2024/2024-05-21-anthropic-research-mapping-mind-language-model.md) - Claude 3 Sonnet의 중간 층을 분석한 세 가지 특징 사전에서 토큰당 활성 특징 수와 미활성 비율을 비교하고 금문교와 샌프란시스코 사례를 살펴본다.
 * [[이탐] 통계 기반 이상탐지 알고리즘](2024/2024-05-14-[이탐] 통계 기반 이상탐지 알고리즘.md) - 가우시안 혼합 모델(GMM)과 PCA 재구성 오차를 이용한 통계 기반 이상탐지의 원리와 scikit-learn GaussianMixture, PCA의 매개변수·속성·메서드, 예제 코드를 정리한다.
 * [[이탐] 앙상블 기반 이상탐지 알고리즘](2024/2024-05-14-[이탐] 앙상블 기반 이상탐지 알고리즘.md) - 랜덤 분할 트리 앙상블로 이상치를 빠르게 고립시키고 경로 길이로 점수를 매기는 Isolation Forest의 원리와 scikit-learn IsolationForest의 매개변수, 속성, 메서드, 예제 코드를 정리한다.
