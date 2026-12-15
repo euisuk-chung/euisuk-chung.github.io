@@ -27,7 +27,7 @@ image: "/img/reviews/2024/anthropic-research-august/cover.jpg"
 
 언어 모델이 문장을 읽을 때 내부에 남기는 신호를 여러 패턴의 조합으로 풀어내는 방법 중 하나가 희소 오토인코더(Sparse Autoencoder, SAE)다. 패턴 하나를 피처라고 부른다. 예문에서 특정 단어를 읽는 순간 어떤 피처가 얼마나 강하게 반응했는지 알 수 있다. 연구팀은 Claude에게 단어별 활성값과 주변 문맥을 보여 주고, 새 사례에서 실제로 관측한 반응을 정답으로 삼았다. (출처: [피처의 반응을 예측하는 평가](https://transformer-circuits.pub/2024/august-update/index.html#interp-evals))
 
-![피처 하나에 문장 둘을 주는 평가와 문장 하나에 피처 둘을 주는 평가](/img/reviews/2024/anthropic-research-august/choice.png)
+![피처 하나에 문장 둘을 주는 평가와 문장 하나에 피처 둘을 주는 평가]({{site.baseurl}}/img/reviews/2024/anthropic-research-august/choice.png)
 
 두 평가에서 Claude가 고르는 대상이 다르다. (출처: [Contrastive Eval과 Sort Eval](https://transformer-circuits.pub/2024/august-update/index.html#interp-evals))
 {: .caption}
@@ -46,7 +46,7 @@ image: "/img/reviews/2024/anthropic-research-august/cover.jpg"
 
 연구진은 정답 문장에서 관측한 활성값을 **그 피처가 SAE 학습 데이터에서 보인 최댓값**으로 나눴다. 이 값을 각 문제의 가중치로 쓴다. 맞힌 문제의 가중치가 0.9이고 틀린 문제는 0.1이라면, 정답에 해당하는 0.9를 전체 가중치의 합 1로 나눠 90%가 된다. 여기까지는 계산을 보여 주기 위해 넣은 숫자다. (출처: [활성값으로 가중한 평균](https://transformer-circuits.pub/2024/august-update/index.html#interp-evals))
 
-![평가 손실 약 418 부근에서 문장 선택 정답률이 동일 가중 약 56%, 활성값 가중 약 65%인 막대그래프](/img/reviews/2024/anthropic-research-august/scores.png)
+![평가 손실 약 418 부근에서 문장 선택 정답률이 동일 가중 약 56%, 활성값 가중 약 65%인 막대그래프]({{site.baseurl}}/img/reviews/2024/anthropic-research-august/scores.png)
 
 기본 SAE로 얻은 두 그래프에서 평가 손실이 비슷한 점을 하나씩 읽어 다시 그렸다. (출처: [Evaluating Our Evaluations의 Contrastive Eval 그래프](https://transformer-circuits.pub/2024/august-update/index.html#evals-case-study))
 {: .caption}
@@ -67,7 +67,7 @@ image: "/img/reviews/2024/anthropic-research-august/cover.jpg"
 
 마지막 실험에서는 예문을 읽고 뜻을 짐작하는 단계를 건너뛴다. 모델에 ‘단어 X의 뜻은’에 해당하는 영어 문장을 넣고, X 위치의 잔차 스트림에 피처의 디코더 벡터를 더한다. 그러고 나서 모델이 문장을 어떻게 이어 쓰는지 본다. 18층 모델의 초반부에서 ‘크다’에 반응한 피처를 100배로 키워 넣자 실제로 크다는 뜻의 단어가 나왔다. (출처: [Self-explaining SAE features의 주입 실험](https://transformer-circuits.pub/2024/august-update/index.html#self-explaining-sae))
 
-![마이클 조던 관련 피처를 10배, 60배, 410배로 주입했을 때 달라진 설명](/img/reviews/2024/anthropic-research-august/jordan.png)
+![마이클 조던 관련 피처를 10배, 60배, 410배로 주입했을 때 달라진 설명]({{site.baseurl}}/img/reviews/2024/anthropic-research-august/jordan.png)
 
 첫 번째 조던 피처의 주입 배율별 응답을 한국어로 요약했다. (출처: [첫 번째 Jordan 피처의 응답 표](https://transformer-circuits.pub/2024/august-update/index.html#self-explaining-sae))
 {: .caption}
