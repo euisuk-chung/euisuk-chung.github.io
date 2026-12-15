@@ -427,6 +427,7 @@
 * [[TREND] Google Cloud 2025 AI business trend](2024/2024-12-20-[TREND] Google Cloud 2025 AI business trend.md) - 구글 클라우드의 2025 AI 비즈니스 트렌드 보고서를 바탕으로 멀티모달 AI, 6가지 AI 에이전트 유형, 보조 검색, AI 기반 고객 경험, 보안 강화라는 다섯 가지 흐름과 기업 사례를 요약한다.
 * [[Day 12] introducing o3 and o3-mini](2024/2024-12-19-[Day 12] introducing o3 and o3-mini.md) - 12 Days of OpenAI 마지막 날 공개된 o3와 o3-mini의 SWE-bench, AIME, GPQA, ARC AGI 벤치마크 성과와 적응형 사고 시간, 함수 호출 정확도, Deliberative Alignment 기법을 정리한다.
 * [[Day 11] ChatGPT x Desktop Application 💻](2024/2024-12-19-[Day 11] ChatGPT x Desktop Application 💻.md) - Mac·Windows용 ChatGPT 데스크톱 앱의 Work with Apps 기능으로 터미널, VS Code·Xcode 등 IDE, Apple Notes·Notion 문서 앱과 연동해 작업하는 방법과 지원 앱 목록, 단축키를 정리한다.
+* [[Anthropic][Alignment] (24.12.18) 학습에 쓰인다고 알려 주면 모델의 답이 달라질까?](2024/2024-12-18-anthropic-research-alignment-faking.md) - Claude 3 Opus의 거절률과 연구진이 분류한 추론 기록을 비교해 학습 조건에 따른 행동 차이를 살펴본다.
 * [[Day 9] OpenAI o1 및 개발자를 위한 새로운 도구](2024/2024-12-18-[Day 9] OpenAI o1 및 개발자를 위한 새로운 도구.md) - API로 공개된 o1 모델의 함수 호출·구조화 출력·비전·reasoning_effort, WebRTC 기반 Realtime API와 가격 인하, Preference Fine-Tuning과 SFT의 차이, Go·Java SDK 예제를 정리한다.
 * [[Day 10] 1-800-CHAT-GPT: ChatGPT랑 통화랑 문자를 할 수 있다고? 📞💬](2024/2024-12-18-[Day 10] 1-800-CHAT-GPT_ ChatGPT랑 통화랑 문자를 할 수 있다고_ 📞💬.md) - 미국 전화번호 1-800-CHAT-GPT와 WhatsApp으로 인터넷 없이도 ChatGPT와 대화할 수 있는 신규 채널의 사용법, 월 15분 무료 통화 한도, 텍스트 전용이라는 현재 제약을 정리한다.
 * [[Day 8] Introducing ChatGPT Search](2024/2024-12-16-[Day 8] Introducing ChatGPT Search.md) - 무료 사용자까지 확대된 ChatGPT Search의 속도·모바일 개선, Advanced Voice 통합, 기본 검색엔진 설정과 이벤트·음식점·영화 검색 활용 사례를 정리한다.
