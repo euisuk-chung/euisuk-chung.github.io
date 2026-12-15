@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="496" viewBox="0 0 680 496" role="img" aria-labelledby="title desc">
+<title id="title">사용자 52와 93을 위한 서로 다른 추천 절차</title>
+<desc id="desc">첫 추천 요청에서 사용자 52는 미리 정한 검색어로 기록 세 건을, 사용자 93은 음악 태그에 반응해 다섯 건을 골랐습니다. 두 요청 모두 상위 다섯 개에 정답이 없었습니다.</desc>
+<rect width="680" height="496" rx="20" fill="#f4f7fa"/>
+<g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" text-anchor="middle" fill="#172941" font-size="21">
+<rect x="20" y="18" width="640" height="68" rx="12" fill="#192d49"/>
+<text x="340" y="47" fill="#ffffff" font-weight="700" font-size="23">같은 생성기가 만든 두 사람의 검색 규칙</text>
+<text x="340" y="72" fill="#dce7f4" font-size="18">PersonaMemv3 · 첫 추천 목록 · Qwen3.5-9B</text>
+<g stroke-width="2">
+<rect x="20" y="112" width="310" height="228" rx="13" fill="#e2f3ee" stroke="#8dc5b6"/>
+<rect x="350" y="112" width="310" height="228" rx="13" fill="#fbeedf" stroke="#e4b37e"/>
+<path d="M175 86v24m330-24v24M175 340v24m330-24v24" stroke="#607283"/>
+</g>
+<g fill="#607283"><path d="M168 103h14l-7 9zM498 103h14l-7 9zM168 357h14l-7 9zM498 357h14l-7 9z"/></g>
+<text x="175" y="150" font-weight="700" fill="#08594a">52번 · 고정 검색어</text>
+<text x="505" y="150" font-weight="700" fill="#89400c">93번 · 후보에 따라 선택</text>
+<text x="175" y="191">추천 요청을 감지</text><text x="505" y="191">#LatinMusic 발견</text>
+<text x="175" y="230">스페인어 가족 코미디와</text><text x="175" y="258">춤 관련 기록 검색</text>
+<text x="505" y="230">코트니 해드윈과</text><text x="505" y="258">클래식 솔 음악 기록 검색</text>
+<path d="M45 279h260M375 279h260" stroke="#8d9ba8"/>
+<text x="175" y="316" font-weight="700" fill="#08594a">기록 3건 + 선호 지침</text>
+<text x="505" y="316" font-weight="700" fill="#89400c">기록 5건 + 주제 지침</text>
+<rect x="20" y="366" width="640" height="112" rx="12" fill="white" stroke="#cad7e3"/>
+<text x="340" y="399" font-weight="700">첫 추천에서 두 사람 모두 NDCG@5는 0점</text>
+<text x="340" y="434">여러 추천에 걸친 평균 점수는 올랐습니다.</text>
+<text y="462" font-size="20" font-weight="700"><tspan x="175" fill="#08594a">14.50 → 30.50</tspan><tspan x="505" fill="#89400c">11.80 → 21.20</tspan></text>
+</g></svg>
