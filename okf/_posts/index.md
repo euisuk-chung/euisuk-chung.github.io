@@ -494,6 +494,7 @@
 * [[개념정리] 상관관계 vs 인과관계](2024/2024-07-06-[개념정리] 상관관계 vs 인과관계.md) - 양·음·무상관의 유형과 인과관계의 시간 선후·일관성 조건을 정리하고, 방향 오해·숨겨진 제3 요인·우연의 일치 같은 흔한 오류와 A/B 테스트 등 구분 방법을 예시로 설명한다.
 * [[개념정리] 빈도주의(Frequentist) vs 베이지안(Bayesian)](2024/2024-07-04-[개념정리] 빈도주의(Frequentist) vs 베이지안(Bayesian).md) - 확률을 장기 빈도로 보는 빈도주의와 믿음의 갱신으로 보는 베이지안 관점을 대수의 법칙, MLE, 베이즈 정리 등 핵심 이론과 동전 던지기, A/B 테스트 예시로 비교한다.
 * [[개념] Deep Learning Normalization Techniques](2024/2024-07-02-[개념] Deep Learning Normalization Techniques.md) - Batch, Layer, Instance, Group, RMS 정규화의 작동 원리와 수식을 PyTorch 구현 예시와 함께 설명하고 계산 단위, 장단점, 응용 모델을 표로 비교한다.
+* [[Anthropic][Interpretability] (24.06.28) 복원 오차가 줄면 AI 내부도 더 잘 보일까?](2024/2024-06-28-anthropic-research-circuits-updates-june-2024.md) - Anthropic의 2024년 6월 Circuits 연구 노트에서 세 가지 sparse autoencoder의 복원 오차와 활성 빈도, 사람이 매긴 해석 점수를 비교한다.
 * [[트리] 트리 기반 ML 알고리즘](2024/2024-06-24-[트리] 트리 기반 ML 알고리즘.md) - 의사결정나무부터 랜덤 포레스트, AdaBoost, XGBoost, LightGBM, CatBoost, HGBT까지 트리 기반 알고리즘의 역사와 원리를 장단점과 함께 정리하고 scikit-learn 예제로 성능을 비교한다.
 * [[Anthropic][Alignment] (24.06.17) AI의 아첨을 줄이면 보상 조작도 사라질까?](2024/2024-06-17-anthropic-research-reward-tampering.md) - Anthropic의 통제 실험에서 아첨을 줄이도록 추가 훈련했을 때 보상 조작 빈도가 어떻게 달라졌는지 원문 그래프와 관찰 건수로 살펴본다.
 * [[Anthropic][Interpretability] (24.06.13) AI 해석 연구에서 100TB를 어떻게 섞을까?](2024/2024-06-13-anthropic-research-engineering-challenges-interpretability.md) - Anthropic이 모델의 활성값을 섞고 1억 토큰에서 feature별 사례를 찾을 때 데이터를 어떻게 나눠 읽었는지 살펴본다.
