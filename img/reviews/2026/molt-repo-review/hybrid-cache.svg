@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="454" viewBox="0 0 628 454" role="img" aria-labelledby="title desc">
+<title id="title">MoLT-KV의 다섯 번째 토큰 처리 순서</title>
+<desc id="desc">네 토큰을 두 번 처리한 뒤 다섯 번째 토큰을 받습니다. 두 번째 인덱스의 층에서 이전 네 위치의 메모리와 현재 토큰의 세 층 정보를 함께 읽고, 스택을 마친 뒤에만 새 메모리를 추가합니다.</desc>
+<defs>
+<marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#455b74" d="M0 0 L8 4 L0 8Z"/></marker>
+</defs>
+<rect width="628" height="454" rx="17" fill="#f4f7fa"/>
+<g font-family="Apple SD Gothic Neo, Pretendard, Noto Sans KR, sans-serif" font-size="22" text-anchor="middle" fill="#142f49">
+<g font-weight="700">
+<rect x="18" y="18" width="289" height="62" rx="11" fill="#d8eeeb"/>
+<text x="162" y="56" fill="#09594c">프롬프트 4개 · 두 바퀴</text>
+<rect x="321" y="18" width="289" height="62" rx="11" fill="#fae7cf"/>
+<text x="465" y="56" fill="#85460d">새 토큰 1개 · 한 바퀴</text>
+</g>
+<g stroke="#455b74" stroke-width="2.5" fill="none" marker-end="url(#tip)">
+<path d="M162 80v24"/><path d="M465 80v24"/>
+<path d="M162 194v27h152v23"/><path d="M465 194v27H314v23"/>
+<path d="M314 300v34"/>
+</g>
+<rect x="18" y="108" width="289" height="86" fill="white" stroke="#399483" stroke-width="2" rx="11"/>
+<text x="162" y="141" fill="#09594c" font-weight="700">이전 위치 · Memory KV</text>
+<text x="162" y="174">토큰 1, 2, 3, 4</text>
+<rect x="321" y="108" width="289" height="86" fill="white" stroke="#b67c41" stroke-width="2" rx="11"/>
+<text x="465" y="141" fill="#85460d" font-weight="700">현재 위치 · Local KV</text>
+<text x="465" y="174">토큰 5의 0, 1, 2번 층</text>
+<rect x="52" y="248" width="524" height="52" rx="10" fill="#193954"/>
+<text x="314" y="281" fill="white" font-weight="700">2번 층에서 일곱 점수에 softmax 한 번</text>
+<rect x="52" y="338" width="524" height="95" rx="10" fill="#e1eaf4"/>
+<text x="314" y="374" font-weight="700">스택 완료 후 토큰 5의 Memory KV 추가</text>
+<text x="314" y="410">토큰 6을 처리할 때 1~5번을 읽을 수 있습니다</text>
+</g>
+</svg>
