@@ -395,6 +395,7 @@
 * [[꿀팁] VS Code 특정 버전 설치 및 다운그레이드 방법](2025/2025-03-06-[꿀팁] VS Code 특정 버전 설치 및 다운그레이드 방법.md) - Windows에서 VS Code를 제거하고 update.code.visualstudio.com URL을 편집해 특정 버전의 유저/시스템 설치 파일을 받는 방법과 update.mode 설정으로 자동 업데이트를 막는 방법을 설명한다.
 * [[Pandas] 판다스 피클(.pkl) 파일의 압축 방식 비교](2025/2025-03-04-[Pandas] 판다스 피클(.pkl) 파일의 압축 방식 비교.md) - Pandas to_pickle/read_pickle에서 지원하는 gzip, bz2, zip, xz 압축 방식의 압축률과 속도, 호환성을 비교하고 상황별로 어떤 방식을 선택할지 예제 코드와 함께 정리한다.
 * [OpenAI, 더 자연스럽고 지능적인 대화 능력을 갖춘 GPT-4.5 출시](2025/2025-02-28-OpenAI, 더 자연스럽고 지능적인 대화 능력을 갖춘 GPT-4.5 출시.md) - OpenAI GPT-4.5 연구 프리뷰의 비지도 학습 확장, 감성 지능 향상, 환각 감소 등 개선점과 SimpleQA·GPQA·AIME 벤치마크에서 GPT-4o 및 o3-mini와의 성능 비교, 배포 일정을 정리한다.
+* [[Anthropic][Interpretability] (25.02.20) 한 모델에만 나타나는 특징은 왜 해석하기 어려울까](2025/2025-02-20-anthropic-research-crosscoder-model-diffing.md) - 크로스코더로 두 모델을 비교할 때 한쪽에 치우친 특징에 여러 의미가 섞이는 이유와 공유 특징의 학습 조건을 조정한 실험을 살펴본다.
 * [[Anthropic][Economics] (25.02.10) 클로드 대화의 43%가 ‘자동화’로 분류된 이유](2025/2025-02-10-anthropic-research-the-anthropic-economic-index.md) - 첫 Anthropic Economic Index가 클로드 대화에서 협업과 자동화를 구분한 기준을 살펴보고, 직종별 사용 비중과 직업별 업무 범위를 비교한다.
 * [[도서리뷰] 경사 하강법 계보 정리(혁펜하임의 『Easy! 딥러닝』)](2025/2025-02-08-[도서리뷰] 경사 하강법 계보 정리(혁펜하임의 『Easy! 딥러닝』).md) - 혁펜하임의 『Easy! 딥러닝』 2장을 바탕으로 그래디언트의 의미와 GD, SGD, Mini-Batch, Momentum, NAG, AdaGrad, RMSProp, AdaDelta, Adam, Nadam까지 최적화 기법의 등장 배경과 수식, 한계를 계보순으로 정리한다.
 * [OpenAI, Deep Research 기능 공개](2025/2025-02-04-OpenAI, Deep Research 기능 공개.md) - OpenAI Deep Research가 o3 추론 모델과 강화학습을 바탕으로 다단계 웹 검색과 보고서 생성을 수행하는 방식, HLE·GAIA 벤치마크 결과, 시장조사·논문조사·투자분석 데모 사례를 정리한다.
