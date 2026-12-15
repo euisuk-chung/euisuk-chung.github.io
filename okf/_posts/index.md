@@ -415,6 +415,7 @@
 * [[CES 2025] Keynote : CEO of X Corp, Linda Yaccarino](2025/2025-01-09-[CES 2025] Keynote _ CEO of X Corp, Linda Yaccarino.md) - X의 Community Notes와 Meta의 채택, 실시간 트렌드 광고 도구 Trend Genius, NFL Portal, 크리에이터 수익 공유, X Money와 Grok 등 CES 2025 발표 내용을 정리한다.
 * [[CES 2025] Keynote : CEO of Delta, Ed Bastian](2025/2025-01-09-[CES 2025] Keynote _ CEO of Delta, Ed Bastian.md) - Sphere에서 열린 Delta 100주년 키노트에서 AI 개인 비서 Delta Concierge의 여행 시나리오, Delta Sync, Joby·Uber·Airbus 파트너십과 지속 가능 항공 연료 전략을 정리한다.
 * [[CES 2025] Keynote : Accenture Chair and CEO, Julie Sweet](2025/2025-01-09-[CES 2025] Keynote _ Accenture Chair and CEO, Julie Sweet.md) - AI Refinery 플랫폼과 산업별 AI 에이전트, 기술적·정서적 신뢰와 인력 재교육, KION과의 물리적 AI·디지털 트윈 협력, AI 보안과 규제까지 Accenture의 기업 AI 도입 전략을 정리한다.
+* [[Anthropic][Engineering] (25.01.06) 클로드의 버그 수정 점수 49%, 무엇을 채점했을까?](2025/2025-01-06-anthropic-research-swe-bench-sonnet.md) - Claude 3.5 Sonnet이 scikit-learn 오류를 고친 과정을 따라가며 SWE-bench Verified의 채점 방식과 해결률 49%의 의미를 살펴본다.
 * [제1회 AI FC (AI Fight Club) 대회 소개 및 정보 공유🥊](2025/2025-01-05-제1회 AI FC (AI Fight Club) 대회 소개 및 정보 공유🥊.md) - AIKive가 주최한 AI 이미지 창작 대회 AI FC의 참여 방법과 심사 기준을 정리하고, 직접 제출한 작품과 지인들의 작품에 사용한 생성 프롬프트를 공유한다.
 
 ## 2024
