@@ -497,6 +497,7 @@
 * [[트리] 트리 기반 ML 알고리즘](2024/2024-06-24-[트리] 트리 기반 ML 알고리즘.md) - 의사결정나무부터 랜덤 포레스트, AdaBoost, XGBoost, LightGBM, CatBoost, HGBT까지 트리 기반 알고리즘의 역사와 원리를 장단점과 함께 정리하고 scikit-learn 예제로 성능을 비교한다.
 * [[파이썬] 우분투에서 한글 폰트 설치하고 matplotlib에 사용하기](2024/2024-06-09-[파이썬] 우분투에서 한글 폰트 설치하고 matplotlib에 사용하기.md) - 우분투에 나눔 폰트를 apt로 설치하고 matplotlib 폰트 디렉터리에 복사한 뒤 캐시를 지워 한글 그래프가 깨지지 않게 설정하는 과정과 주피터용 일괄 실행 스니펫을 소개한다.
 * [[파이썬] VS-Code keymap 오류 해결하기 (shift+enter, ctrl+a 등)](2024/2024-06-09-[파이썬] VS-Code keymap 오류 해결하기 (shift+enter, ctrl+a 등).md) - VS Code에서 Shift+Enter, Ctrl+A 같은 단축키가 먹통이 될 때 Jupyter Keymap 확장 설치와 keybindings.json 직접 편집으로 해결하는 두 가지 방법을 정리한다.
+* [[Anthropic][Alignment] (24.06.08) Claude는 언제 내 말에 반대해야 할까?](2024/2024-06-08-anthropic-research-claude-character.md) - Claude 3의 성향 학습에서 연구자가 정한 기준이 합성 질문과 답변 순위를 거쳐 선호 모델의 학습 데이터가 되는 과정을 살펴본다.
 * [[꿀팁] Confluence 단축키📖 (북마크 추천!!)](2024/2024-05-31-[꿀팁] Confluence 단축키📖 (북마크 추천!!).md) - Confluence Cloud와 On-Premise 버전의 페이지 뷰 모드·편집 모드 단축키, 자동완성 문자, 블록 서식 단축키를 표로 비교 정리한 치트시트다.
 * [[개념] 신호처리 및 푸리에 변환](2024/2024-05-31-[개념] 신호처리 및 푸리에 변환.md) - 신호처리의 목적과 응용 분야를 소개한 뒤 푸리에 변환의 정의, 오일러 공식을 통한 실수부·허수부 해석, 진폭과 위상 계산, 역 푸리에 변환을 설명하고 NumPy FFT 예제로 확인한다.
 * [[꿀팁] Notion 단축키📖 (북마크 추천!!)](2024/2024-05-30-[꿀팁] Notion 단축키📖 (북마크 추천!!).md) - Notion의 Mac/Windows 키보드 단축키, Markdown 문법, 블록 편집과 이동, @·[[·+ 명령어와 슬래시 명령어를 표로 정리한 참고용 치트시트다.
