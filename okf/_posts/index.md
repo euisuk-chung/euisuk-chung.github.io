@@ -480,6 +480,7 @@
 * [[CV Notes] Lecture 18 - Videos](2024/2024-08-16-[CV Notes] Lecture 18 - Videos.md) - EECS 498 강의를 바탕으로 비디오 분류를 위한 Single Frame·Late/Early Fusion·3D CNN(C3D), Optical Flow 기반 Two-Stream, Nonlocal Block, I3D, SlowFast 모델을 비교 정리한다.
 * [[CV Notes] Lecture 17 - 3D Vision](2024/2024-08-14-[CV Notes] Lecture 17 - 3D Vision.md) - Justin Johnson의 EECS 498 강의를 바탕으로 깊이 맵, 표면 법선, 복셀, 암시적 표면, 포인트 클라우드, 메쉬 등 3D 형상 표현 방식과 IoU·Chamfer Distance·F1 평가 지표를 정리한다.
 * [[CS294] Deep Unsupervised Learning: Introduction](2024/2024-08-14-[CS294] Deep Unsupervised Learning_ Introduction.md) - Pieter Abbeel의 CS294 첫 강의를 바탕으로 라벨 상태·학습 목적·데이터 양에 따라 딥러닝 학습 방법론을 계층적으로 분류하고, Hinton과 LeCun의 관점에서 비지도학습의 중요성을 정리한다.
+* [[Anthropic][Interpretability] (24.07.31) 뇌과학 피처는 왜 뇌과학 글을 놓칠까?](2024/2024-07-31-anthropic-research-circuits-updates-july-2024.md) - Anthropic의 2024년 7월 Circuits 연구 노트에서 뇌과학 피처가 놓친 글을 따라가며 피처의 민감도를 어떻게 측정하고 해석해야 하는지 살펴본다.
 * [[NLP] 4. Natural Language Embeddings](2024/2024-07-29-[NLP] 4. Natural Language Embeddings.md) - BoW, TF-IDF, N-gram 벡터화부터 NNLM·Word2Vec·GloVe·FastText 분산 표현, 평균 임베딩·PV-DM·PV-DBOW 문서 임베딩까지 gensim 코드와 함께 설명한다.
 * [[NLP] 3. Natural Language Preprocessing](2024/2024-07-29-[NLP] 3. Natural Language Preprocessing.md) - 음운론부터 담론까지 NLP 6개 영역의 발전 수준을 짚고, 토큰화·형태소 분석·품사 태깅·NER·구문 분석·언어 모델링을 NLTK와 spaCy 코드 예시로 정리한다.
 * [[NLP] 2. Steps of Text Analytics](2024/2024-07-28-[NLP] 2. Steps of Text Analytics.md) - 텍스트 분석 4단계를 따라 Level 0~2 전처리, BoW·TF-IDF·원핫·분산 표현 변환, LSA·LDA·Doc2Vec 특징 추출, 군집·분류·추출 알고리즘을 예시와 함께 설명한다.
