@@ -38,6 +38,16 @@ visual_sources:
     caption: "빈 문자열 처리 사례에서 수정 블록을 각각 되돌려 필요성을 판별하는 과정. 그림 1·알고리즘 1과 부록 B.1에 기반한 리뷰어 도식."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/alGHCZMjKjw"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=alGHCZMjKjw">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “빈 문자열을 넣으면 예외가 나요. 그때는 `None`을 돌려주세요.”
