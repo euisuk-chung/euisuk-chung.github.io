@@ -446,6 +446,7 @@
 * [[정리] SK AI SUMMIT 키노트 정리 - Day1 오전](2024/2024-11-08-[정리] SK AI SUMMIT 키노트 정리 - Day1 오전.md) - 최태원 회장 키노트, Greg Brockman 대담, SKT AI 인프라 슈퍼하이웨이, SK하이닉스 AI 메모리 로드맵을 정리하고 팹리스·파운드리·HBM 등 반도체 산업 구조와 8대 공정을 보충 설명한다.
 * [[Linux] 리눅스 파일 시스템 마운트 가이드](2024/2024-11-05-[Linux] 리눅스 파일 시스템 마운트 가이드.md) - /etc/fstab의 6개 필드 구조와 백업 요령, df -h·mount·umount·findmnt·blkid 명령어, 새 디스크·USB·NFS 마운트 사례와 noexec·nosuid 보안 옵션까지 다룬다.
 * [Unlearning : 머신러닝 모델도 '잊을 수 있다'](2024/2024-11-03-Unlearning _ 머신러닝 모델도 _잊을 수 있다_.md) - 머신 언러닝의 개념과 검증 절차, 정확·근사 언러닝 분류, 재학습·그라디언트 수정·지식 증류·SISA 기법, 프라이버시·편향 제거 관점의 필요성과 도전 과제를 정리한다.
+* [[Anthropic][Societal Impacts] (24.10.25) 피처 하나를 키웠더니 두 편향 점수가 함께 올랐다](2024/2024-10-25-anthropic-research-evaluating-feature-steering.md) - Anthropic이 Claude 3 Sonnet의 피처 29개를 조절한 실험에서 편향 점수와 정답률이 어떻게 달라졌는지 살펴본다.
 * [[Anthropic][Alignment] (24.10.18) AI 조언을 의심한 사람은 더 나은 결정을 내렸을까?](2024/2024-10-18-anthropic-research-sabotage-evaluations.md) - Anthropic의 네 가지 방해 행동 평가를 살펴보고, 가상 경영 과제에서 참가자의 정답률과 AI를 의심한 정도를 따로 측정한 이유를 짚어 본다.
 * [[Anthropic][Interpretability] (24.10.16) 마지막 토큰만 볼까, 피처마다 가장 큰 값을 고를까?](2024/2024-10-16-anthropic-research-features-as-classifiers.md) - Anthropic이 두 모델에서 피처와 원래 활성값으로 분류기를 학습한 실험을 바탕으로, 합성 데이터와 전문가가 쓴 질문에서 두 가지 집계 방식의 순위가 어떻게 달라졌는지 살펴본다.
 * [[강의노트] LangChain Academy : Introduction to LangGraph (Module 4)](2024/2024-10-16-[강의노트] LangChain Academy _ Introduction to LangGraph (Module 4).md) - 팬아웃·팬인 병렬화와 리듀서, 서브그래프 간 상태 공유, Send API 기반 Map-Reduce를 익힌 뒤 분석가 생성, Human-in-the-loop, 병렬 인터뷰, 보고서 작성으로 이어지는 STORM식 Research Assistant 멀티 에이전트를 구현한다.
