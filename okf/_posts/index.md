@@ -433,6 +433,7 @@
 * [[꿀팁] Cursor AI - AI 기반 코드 편집기](2024/2024-12-14-[꿀팁] Cursor AI - AI 기반 코드 편집기.md) - VS Code 기반 AI 코드 편집기 Cursor AI의 Tab 자동완성, Ctrl+K 편집, 코드베이스 챗, @ 참조 등 핵심 기능과 단축키, 요금제를 정리하고 GitHub Copilot·Replit·Devin과 비교한다.
 * [[Day 7] Introducing Projects](2024/2024-12-14-[Day 7] Introducing Projects.md) - ChatGPT Projects의 대화 정리, 파일 업로드, 맞춤 지시사항, 캔버스 연동 기능을 비밀 산타·홈 관리·웹사이트 관리 사례로 살펴보고 Custom GPTs 및 Claude Projects와 차이를 비교한다.
 * [[Day 6] Santa Mode & Video in Advanced Voice](2024/2024-12-13-[Day 6] Santa Mode and Video in Advanced Voice.md) - 산타클로스와 음성으로 대화하는 Santa Mode와 Advanced Voice에 추가된 실시간 비디오·화면 공유 기능의 활성화 방법, 활용 사례, 플랜별 제공 일정을 정리한다.
+* [[Anthropic][Societal Impacts] (24.12.12) 클로드 대화 100만 건에서 무엇을 알 수 있을까?](2024/2024-12-12-anthropic-research-clio.md) - Anthropic이 Clio로 대화에서 개인 정보를 걸러 내고 사용 목적을 집계한 방법과 언어별 통계의 분모를 살펴본다.
 * [[Day 5] ChatGPT x Apple Intelligence](2024/2024-12-12-[Day 5] ChatGPT x Apple Intelligence.md) - Siri 연동, 문서 작성 도구, iPhone 16 카메라 비주얼 인텔리전스, macOS 통합 등 ChatGPT와 Apple Intelligence 결합 기능과 iOS·Mac에서의 활성화 절차를 정리한다.
 * [[Day 4] Canvas 기능, 전보다 확실히 더 좋아진듯?!](2024/2024-12-11-[Day 4] Canvas 기능, 전보다 확실히 더 좋아진듯_!.md) - ChatGPT Canvas의 협업 편집, 글쓰기·코딩 단축키, 버전 기록, Python 실행과 Custom GPT 연동을 예시로 살펴보고 시작 방법과 활용 팁을 정리한다.
 * [[Day 3] SORA 떴다!! 혁신적인 AI 비디오 생성 플랫폼의 등장](2024/2024-12-10-[Day 3] SORA 떴다!! 혁신적인 AI 비디오 생성 플랫폼의 등장.md) - 12 Days of OpenAI 3일차에 공개된 비디오 생성 플랫폼 Sora의 텍스트·이미지 기반 영상 생성, 스토리보드, 리믹스·블렌드·루프 기능과 Plus·Pro 요금제별 생성 한도를 정리한다.
