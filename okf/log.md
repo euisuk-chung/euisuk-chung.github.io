@@ -294,6 +294,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-16 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.03.19) AI 시험 점수가 오르면 실제 위험도 커질까](_posts/2025/2025-03-19-anthropic-research-strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team.md) — `7ae912b`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.03.13) AI는 왜 오믈렛에 초콜릿을 넣었을까](_posts/2025/2025-03-13-anthropic-research-auditing-hidden-objectives.md) — `105997a`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.02.25) 질문 1천 개로 10만 개의 최대 위험을 예측하는 법](_posts/2025/2025-02-25-anthropic-research-forecasting-rare-behaviors.md) — `33db8d9`
 * 2026-12-16 **Creation**: [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](_posts/2026/2026-12-16-molt-repo-review.md) — `12f65d0`
