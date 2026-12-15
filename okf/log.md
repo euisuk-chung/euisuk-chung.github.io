@@ -24,9 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-16 **Review**: [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/371) — 검토 대기 · PR #371 · `e95d2fd`
-* 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/370) — 검토 대기 · PR #370 · `0592301`
-* 2026-12-16 **Review**: [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/369) — 검토 대기 · PR #369 · `ccd27b4`
+* 2026-12-16 **Review**: [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/371) — 병합 완료 · PR #371 · `e95d2fd`
+* 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/370) — 병합 완료 · PR #370 · `0592301`
+* 2026-12-16 **Review**: [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/369) — 병합 완료 · PR #369 · `ccd27b4`
 * 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/348) — 병합 완료 · PR #348 · `125acc4`
 * 2026-12-15 **Review**: [\[Paper Review\] 코딩 에이전트가 고친 코드, 어디까지 남겨야 할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/338) — 병합 완료 · PR #338 · `cfb6972`
 * 2026-12-15 **Review**: [\[Repo Review\] Pi — 코딩 에이전트가 일하는 중에 Enter를 누르면](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/337) — 병합 완료 · PR #337 · `f5972f2`
@@ -294,6 +294,9 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-16 **Creation**: [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](_posts/2026/2026-12-16-molt-repo-review.md) — `12f65d0`
+* 2026-12-16 **Creation**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](_posts/2026/2026-12-16-hyperharness-paper-review.md) — `f144516`
+* 2026-12-16 **Creation**: [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](_posts/2026/2026-12-16-lyria-4-model-review.md) — `428c22b`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Interpretability\] (25.02.20) 한 모델에만 나타나는 특징은 왜 해석하기 어려울까](_posts/2025/2025-02-20-anthropic-research-crosscoder-model-diffing.md) — `224d7d3`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Economics\] (25.02.10) 클로드 대화의 43%가 ‘자동화’로 분류된 이유](_posts/2025/2025-02-10-anthropic-research-the-anthropic-economic-index.md) — `a0af27b`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.02.03) 클로드 탈옥 성공률 4.4%, 무엇을 센 걸까?](_posts/2025/2025-02-03-anthropic-research-constitutional-classifiers.md) — `a2eded3`
