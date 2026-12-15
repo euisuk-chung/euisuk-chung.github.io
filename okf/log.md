@@ -291,6 +291,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-15 **Creation**: [\[Anthropic\]\[Interpretability\] (24.10.16) 마지막 토큰만 볼까, 피처마다 가장 큰 값을 고를까?](_posts/2024/2024-10-16-anthropic-research-features-as-classifiers.md) — `0ef153e`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Interpretability\] (24.10.01) 수요일 다음에 목요일을 떠올리는 헤드는 어디에 있을까?](_posts/2024/2024-10-01-anthropic-research-circuits-updates-sept-2024.md) — `d7b7290`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Engineering\] (24.09.19) RAG는 왜 정답이 있는 문단을 놓칠까?](_posts/2024/2024-09-19-anthropic-research-contextual-retrieval.md) — `0574152`
 * 2026-12-15 **Creation**: [\[Anthropic\]\[Interpretability\] (24.09.06) 장미에 반응한 피처는 튤립에도 반응할까?](_posts/2024/2024-09-06-anthropic-research-circuits-updates-august-2024.md) — `5a84397`
