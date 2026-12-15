@@ -474,6 +474,7 @@
 * [[OpenAI] GPT-4o 다음 버전 떴나!?](2024/2024-09-13-[OpenAI] GPT-4o 다음 버전 떴나!_.md) - OpenAI가 2024년 9월 공개한 o1 모델이 Chain of Thought 추론으로 AIME·Codeforces·GPQA에서 GPT-4o를 능가한 성능과 안전성 향상, 암호 해독·코딩·수학 예시 답변을 정리한다.
 * [[GPU] nvidia-smi의 시대는 갔다?](2024/2024-09-13-[GPU] nvidia-smi의 시대는 갔다_.md) - nvidia-smi를 대체하는 NVIDIA GPU 모니터링 도구 nvtop과 nvitop의 주요 기능, apt·pip·conda 설치 방법, 단축키와 옵션 사용법, 프로세스 관리 측면의 차이를 비교한다.
 * [[파이썬] 정규표현식 활용 방법](2024/2024-09-11-[파이썬] 정규표현식 활용  방법.md) - 파이썬 re 모듈의 search·match·findall·sub·split 함수와 메타문자, 캡처·비캡처 그룹을 설명하고 이메일·URL·전화번호·IPv4·비밀번호·한글 검증 등 실전 패턴을 예제로 다룬다.
+* [[Anthropic][Interpretability] (24.09.06) 장미에 반응한 피처는 튤립에도 반응할까?](2024/2024-09-06-anthropic-research-circuits-updates-august-2024.md) - Anthropic의 2024년 8월 Circuits 연구 노트에서 피처의 반응을 예측하는 두 가지 평가와 모델에 직접 피처의 뜻을 묻는 실험을 살펴본다.
 * [[Pandas] 실무에서 쓰려고 정리해둔 Code Snippet](2024/2024-09-06-[Pandas] 실무에서 쓰려고 정리해둔 Code Snippet.md) - sort_values 정렬, 컬럼 이름·순서 변경, 조건 필터링, dropna·fillna·ffill·bfill 결측치 처리, apply와 lambda 변환, groupby 집계, 타입 변환 등 실무용 Pandas 코드 조각을 모았다.
 * [[개념] 데이터 기반 의사결정 방법](2024/2024-08-28-[개념] 데이터 기반 의사결정 방법.md) - 객관적 데이터로 비즈니스 결정을 내리는 데이터 기반 의사결정의 특징과 A/B 테스트, 퍼널 분석, 코호트 분석, 히트맵 분석의 작동 방식을 예시와 함께 설명한다.
 * [[Paper Review] 합성 데이터 = 모델 붕괴?](2024/2024-08-26-[Paper Review] 합성 데이터 = 모델 붕괴_.md) - Nature에 실린 두 논문을 바탕으로 생성 모델이 자체 생성 데이터를 재귀적으로 학습할 때 발생하는 모델 붕괴의 원인과 OPT-125m 실험 결과, 워터마크 등 대응책을 정리한다.
