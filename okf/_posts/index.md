@@ -511,6 +511,7 @@
 * [[이탐] 거리 기반 이상탐지 알고리즘](2024/2024-05-14-[이탐] 거리 기반 이상탐지 알고리즘.md) - K-Means 클러스터링과 KNN(NearestNeighbors)을 활용한 거리 기반 이상탐지의 원리와 적합한 데이터, scikit-learn 매개변수·속성·메서드와 예제 코드, 두 방법의 차이를 정리한다.
 * [[꿀팁] 설마 수식/테이블 직접 코드로 작성하시나요?!](2024/2024-04-29-[꿀팁] 설마 수식_테이블 직접 코드로 작성하시나요_!.md) - 수식이나 표 이미지를 캡처해 LaTeX, MathML(DOCX), Markdown, SMILES로 변환해 주는 Mathpix의 Snip 사용 예시와 주요 기능, 무료·Pro 플랜을 소개한다.
 * [[설치] pipenv로 pyenv 뽕 뽑기](2024/2024-04-27-[설치] pipenv로 pyenv 뽕 뽑기.md) - pipenv로 Pipfile과 Pipfile.lock 기반 의존성 관리와 프로젝트별 가상환경을 구성하는 방법, pipenv install과 lock의 차이, 주요 명령어와 pip 옵션 변환 팁을 정리한다.
+* [[Anthropic][Interpretability] (24.04.26) AI의 특징 하나를 끄면 예측이 달라질까?](2024/2024-04-26-anthropic-research-circuits-updates-april-2024.md) - Anthropic이 희소 오토인코더로 찾은 특징을 끄거나 두 배로 키웠을 때 언어 모델의 예측 손실이 어떻게 달라졌는지 두 가지 무작위 대조군과 비교한다.
 * [[설치] pyenv 어서 오고](2024/2024-04-26-[설치] pyenv 어서 오고.md) - 아나콘다 라이선스 문제의 대안으로 pyenv를 택해 venv·virtualenv·pipenv와 비교하고, 리눅스와 윈도우에서의 설치, 쉘 설정, 파이썬 버전 설치와 전환 방법을 단계별로 정리한다.
 * [[Linux] 딥러닝 환경 구축 : CUDA, CuDNN](2024/2024-04-24-[Linux] 딥러닝 환경 구축 _ CUDA, CuDNN.md) - NVIDIA 드라이버·CUDA·CUDA Toolkit·cuDNN의 개념을 정리하고, Ubuntu 18.04에 드라이버와 CUDA 11.8, cuDNN 8.7을 설치한 뒤 PATH를 설정하고 버전을 확인하는 절차를 설명한다.
 * [[Anthropic][Alignment] (24.04.23) AUROC가 99.3%면 정답률도 99.3%일까?](2024/2024-04-23-anthropic-research-probes-catch-sleeper-agents.md) - Anthropic이 실험용 언어 모델에서 측정한 AUROC 99.3%가 무엇을 뜻하는지 점수 네 개로 계산해 보고 대조 실험의 결과와 한계를 살펴본다.
