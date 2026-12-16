@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/381) — 검토 대기 · PR #381 · `d005eb5`
+* 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/381) — 병합 완료 · PR #381 · `d005eb5`
 * 2026-12-16 **Review**: [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/371) — 병합 완료 · PR #371 · `e95d2fd`
 * 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/370) — 병합 완료 · PR #370 · `0592301`
 * 2026-12-16 **Review**: [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/369) — 병합 완료 · PR #369 · `ccd27b4`
@@ -295,6 +295,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-16 **Update**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](_posts/2026/2026-12-16-hyperharness-paper-review.md) — `2903c65`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Engineering\] (25.04.18) Claude Code로 테스트부터 쓰는 이유](_posts/2025/2025-04-18-anthropic-research-claude-code-best-practices.md) — `2179397`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Uncategorized\] (25.04.08) 대학생은 AI와 어떻게 공부할까](_posts/2025/2025-04-08-anthropic-research-anthropic-education-report-how-university-students-use-claude.md) — `731a7f7`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.04.03) AI는 답을 바꾼 이유를 다 말할까](_posts/2025/2025-04-03-anthropic-research-reasoning-models-dont-say-think.md) — `c7fb9c7`
