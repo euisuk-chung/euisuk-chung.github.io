@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/381) — 검토 대기 · PR #381 · `d005eb5`
 * 2026-12-16 **Review**: [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/371) — 병합 완료 · PR #371 · `e95d2fd`
 * 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/370) — 병합 완료 · PR #370 · `0592301`
 * 2026-12-16 **Review**: [\[Repo Review\] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/369) — 병합 완료 · PR #369 · `ccd27b4`

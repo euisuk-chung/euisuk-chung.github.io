@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/381) — 검토 대기 · HyperHarness가 사용자마다 다른 검색 규칙과 답변 지침을 만드는 과정을 두 추천 사례로 따라가고, 개인화 점수와 토큰 비용을 나눠 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](2026/2026-12-16-molt-repo-review.md) - MoLT-KV가 프롬프트를 두 번 읽고 새 토큰은 한 번씩 처리하는 과정을 따라가며, 이전 토큰과 현재 층의 정보를 어디서 읽고 언제 캐시에 쓰는지 살펴봅니다.
