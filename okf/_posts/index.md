@@ -380,6 +380,7 @@
 * [[개념] API에 대해서 이해해보자!](2025/2025-04-27-[개념] API에 대해서 이해해보자!.md) - API의 요청·응답 구조와 동기/비동기 통신, REST·GraphQL·gRPC·JSON-RPC 형식, HTTP·WebSocket·SSE·STDIO 프로토콜, FastAPI를 설명하고 Python requests로 Kakao 검색 API를 호출하는 예제를 다룬다.
 * [💻 내가 보려고 작성한 UV 완벽 가이드](2025/2025-04-24-💻 내가 보려고 작성한 UV 완벽 가이드.md) - Rust 기반 Python 환경 관리 도구 UV의 설치, Python 버전 관리, uv init·venv·sync, uv add와 uv tool·uvx의 차이, 실무 프로젝트 템플릿과 기존 도구 대비 성능까지 정리한다.
 * [내가 보려고 정리한 터미널 함수 25선](2025/2025-04-24-내가 보려고 정리한 터미널 함수 25선.md) - ls, cp, rm, find, grep, xargs, tee, history 등 자주 쓰는 리눅스 명령어 25개를 Windows PowerShell의 대응 cmdlet(Get-ChildItem, Select-String 등)과 나란히 비교한 치트시트다.
+* [[Anthropic][Alignment] (25.04.24) AI의 복지까지 생각해야 할까](2025/2025-04-24-anthropic-research-exploring-model-welfare.md) - Anthropic이 모델의 선호와 고통의 징후를 연구하는 이유와 AI의 자기보고를 해석할 때 살펴볼 근거를 정리한다.
 * [[Anthropic][Societal Impacts] (25.04.21) Claude는 언제 내 편을 들까](2025/2025-04-21-anthropic-research-values-wild.md) - Anthropic이 실제 대화에서 Claude가 사용자의 가치를 지지하거나 새로운 관점을 제시한 경우를 어떻게 구분했는지 살펴본다.
 * [[Anthropic][Engineering] (25.04.18) Claude Code로 테스트부터 쓰는 이유](2025/2025-04-18-anthropic-research-claude-code-best-practices.md) - 매출이 0인 매장이 차트에서 사라지는 버그를 예로 들어 Claude Code에 탐색과 구현을 맡기고 테스트와 스크린샷으로 결과를 검증하는 방법을 살펴본다.
 * [[꿀팁] 사람처럼 글을 쓰는 프롬프팅 팁](2025/2025-04-18-[꿀팁] 사람처럼 글을 쓰는 프롬프팅 팁.md) - ChatGPT의 기계적인 문체를 벗어나 친근한 대화체, 개인 경험, 감정 강조, 질문, 유머, 비유, 행동 유도 마무리 등 사람처럼 자연스러운 글을 얻기 위한 10가지 프롬프트 템플릿과 활용 팁을 정리한다.
