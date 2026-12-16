@@ -371,6 +371,7 @@
 * [[OpenAI] Introducing ChatGPT agent](2025/2025-07-20-[OpenAI] Introducing ChatGPT agent.md) - Operator와 Deep Research를 통합한 ChatGPT Agent의 텍스트·GUI 브라우저, 터미널, 커넥터 도구 활용을 데모별로 분석하고 벤치마크 성능과 출시 일정, 한계를 정리한다.
 * [[트렌드] Skywork.ai 과연 GenSpark 붐을 꺾을 수 있는가](2025/2025-07-02-[트렌드] Skywork.ai 과연 GenSpark 붐을 꺾을 수 있는가.md) - Skywork.ai의 문서·슬라이드·표·웹페이지·팟캐스트·범용 6종 AI 에이전트를 직접 테스트해 Genspark와 비교하고, 개인 지식 베이스 기능과 요금제를 정리한다.
 * [🐍 내가 보려고 작성한 *args, **kwargs, 그리고 **vars(args) 파이썬 함수 인자 정리](2025/2025-07-01-🐍 내가 보려고 작성한 _args, _kwargs, 그리고 _vars(args) 파이썬 함수 인자 정리.md) - 위치 인자와 키워드 인자의 차이를 바탕으로 *args가 튜플, **kwargs가 딕셔너리로 인자를 받는 원리와 언패킹 규칙을 예제로 설명하고, argparse Namespace를 **vars(args)로 함수에 넘기는 패턴을 정리한다.
+* [[Anthropic][Engineering] (25.06.26) MCP 서버 설치, 파일 하나에 뭘 담았을까?](2025/2025-06-26-anthropic-research-desktop-extensions.md) - Claude Desktop의 MCP 번들에 담긴 서버 코드와 매니페스트를 살펴보고, 사용자가 고른 폴더 경로가 로컬 서버까지 전달되는 과정을 따라간다.
 * [[Anthropic][Alignment] (25.06.20) AI의 협박 메일, 96%는 어떻게 나왔을까?](2025/2025-06-20-anthropic-research-agentic-misalignment.md) - Anthropic의 가상 메일함 실험에서 Claude Opus 4의 협박 비율 96%가 나온 조건을 짚고, 목표 설정과 금지 지시를 바꿨을 때 결과가 어떻게 달라졌는지 살펴본다.
 * [[Anthropic][Engineering] (25.06.18) AI에 보낸 문서, 어디서 암호가 풀릴까?](2025/2025-06-18-anthropic-research-confidential-inference-trusted-vms.md) - Anthropic과 Pattern Labs가 제안한 기밀 추론 설계에서 사용자 입력과 모델 가중치가 어디서 복호화되고 키 서버는 무엇을 검증하는지 살펴본다.
 * [[Anthropic][Alignment] (25.06.16) AI의 수상한 행동을 얼마나 잘 잡아낼까?](2025/2025-06-16-anthropic-research-shade-arena-sabotage-monitoring.md) - SHADE-Arena에서 에이전트의 과제 수행과 감시 모델의 판정 능력을 어떻게 구분했는지 살펴보고, 탐지율과 오탐률을 가상의 업무 기록에 적용해 본다.
