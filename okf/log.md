@@ -295,6 +295,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-17 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.09.05) AI와 생물학적 위험, 왜 결론 전에 대응했을까?](_posts/2025/2025-09-05-anthropic-research-biorisk.md) — `cb7b9e5`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Uncategorized\] (25.08.27) 교수들은 채점을 AI에 얼마나 맡길까?](_posts/2025/2025-08-27-anthropic-research-anthropic-education-report-how-educators-use-claude.md) — `462d770`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.08.21) AI와 핵확산 위험, 연구 결과는 어디까지 공유할까?](_posts/2025/2025-08-21-anthropic-research-nuclear-safeguards-for-ai.md) — `5118f92`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Alignment\] (25.08.15) 클로드는 언제 대화를 먼저 끝낼까?](_posts/2025/2025-08-15-anthropic-research-end-subset-conversations.md) — `796427c`
