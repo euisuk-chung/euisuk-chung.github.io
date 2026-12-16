@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="480" viewBox="0 0 620 480" role="img" aria-labelledby="title desc">
+  <title id="title">대화상자 바깥 클릭 요청에서 포인터 판정까지</title>
+  <desc id="desc">SKILL.md에서 검색한 다음 외부 CLI로 선택한 가이드를 불러온다. dialog 가이드의 대체 코드는 누른 지점과 뗀 지점이 모두 대화상자 바깥일 때만 닫는다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#324a63"/></marker>
+  </defs>
+  <rect width="620" height="480" rx="19" fill="#f3f6fb"/>
+  <g font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif" font-size="21" text-anchor="middle" fill="#112e48">
+    <rect x="18" y="14" width="584" height="54" rx="12" fill="#183753"/>
+    <text x="310" y="49" fill="white" font-weight="700">SKILL.md  ·  “바깥을 누르면 창을 닫아 줘”</text>
+    <g fill="none" stroke="#324a63" stroke-width="3" marker-end="url(#arrow)">
+      <path d="M310 68 V89"/>
+      <path d="M310 153 V176"/>
+      <path d="M310 236 V260"/>
+    </g>
+    <rect x="18" y="93" width="584" height="60" fill="#fff" rx="12" stroke="#536987" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="310" y="131">외부 CLI  ·  search로 목록 조회 후 ID로 retrieve</text>
+    <rect x="18" y="180" width="584" height="56" rx="12" fill="#dae7fa"/>
+    <text x="310" y="215" font-weight="700">dialog 가이드  ·  closedBy 미지원 시 대체 코드</text>
+    <rect x="18" y="265" width="584" height="198" rx="14" fill="#dde4ef"/>
+    <rect x="40" y="287" width="238" height="154" rx="12" fill="white" stroke="#8697af" stroke-width="2"/>
+    <text x="159" y="323" fill="#425876">대화상자 안쪽</text>
+    <text x="431" y="306" fill="#425876">바깥 배경</text>
+    <g stroke="#324a63" stroke-width="4" marker-end="url(#arrow)">
+      <path d="M336 340 H435"/>
+      <path d="M157 397 H435"/>
+    </g>
+    <g fill="#324a63"><circle cx="336" cy="340" r="7"/><circle cx="157" cy="397" r="7"/></g>
+    <g font-weight="700"><text x="511" y="348" fill="#9a3d04">닫기</text><text x="511" y="405" fill="#066455">유지</text></g>
+  </g>
+</svg>
