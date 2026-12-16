@@ -43,6 +43,16 @@ visual_sources:
     caption: "사용자 52와 93의 첫 추천 검색 경로와 전체 추천 평균. 그림 7과 부록 E.2를 바탕으로 그린 도식."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/FEaj6A4o52k"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=FEaj6A4o52k">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “이번 주말에 볼 만한 영상 좀 골라 줘.”
