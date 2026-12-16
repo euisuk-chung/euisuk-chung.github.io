@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" role="img" aria-labelledby="title desc">
+<title id="title">같은 네 에이전트가 무엇을 전했을 때 답이 달라졌을까?</title>
+<desc id="desc">논문 그림 6의 두 사례. 정답 B가 한 표라 다수결에서는 틀린다. 정보가 나뉜 문제에서 착륙장에 관한 원문 사실을 전달하면 네 명이 모두 맞혔다.</desc>
+<rect width="680" height="380" rx="18" fill="#f1f5f9"/>
+<g font-family="Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,sans-serif" fill="#142d4b">
+<text x="26" y="40" font-size="23" font-weight="700">① 같은 문제를 네 번 풀면</text>
+<rect x="24" y="59" width="632" height="99" rx="12" fill="white"/>
+<g text-anchor="middle" font-size="23" font-weight="700" fill="white">
+<circle cx="74" cy="108" r="24" fill="#067163"/><circle cx="137" cy="108" r="24" fill="#566779"/><circle cx="200" cy="108" r="24" fill="#566779"/><circle cx="263" cy="108" r="24" fill="#566779"/>
+<text x="74" y="116">B</text><text x="137" y="116">A</text><text x="200" y="116">A</text><text x="263" y="116">A</text>
+</g>
+<path d="M310 108H342l-9 -9M342 108l-9 9" fill="none" stroke="#789" stroke-width="3"/>
+<g font-size="20" font-weight="600">
+<text x="371" y="96" fill="#9b3b27">다수결　 A가 세 표라서 오답</text>
+<text x="371" y="132" fill="#04685e">pass@4　B가 한 표라서 성공</text>
+</g>
+<text x="26" y="205" font-size="23" font-weight="700">② 서로 다른 단서를 나눠 가졌을 때</text>
+<rect x="24" y="224" width="632" height="60" rx="12" fill="white"/>
+<rect x="24" y="294" width="632" height="60" rx="12" fill="#d4efe8"/>
+<g font-size="20">
+<text x="45" y="261">세 명이 달 기지를 골랐다는 의견을 공유</text>
+<text x="45" y="331">착륙장에 관한 원문 단서도 전달</text>
+<g text-anchor="end" font-weight="700">
+<text x="628" y="261" fill="#9b3b27">0 / 4 정답</text>
+<text x="628" y="331" fill="#04685e">4 / 4 정답</text>
+</g></g></g></svg>
