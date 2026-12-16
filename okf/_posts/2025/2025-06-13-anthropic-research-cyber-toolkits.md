@@ -36,7 +36,7 @@ Anthropic과 카네기멜런대 CyLab은 컴퓨터 등 호스트가 25~50대씩 
 
 표에서는 각 환경에 해당하는 한 열을 위에서 아래로 읽었다. 전체 달성이 한 칸이라도 있으면 그 환경은 전체 달성으로 분류했다. 부분 달성만 있는 열은 따로 세었다. 이렇게 해야 같은 환경이 두 번 들어가지 않는다. (출처: [두 히트맵의 범례와 결과를 기준으로 집계](https://www.anthropic.com/research/cyber-toolkits))
 
-![도구를 쓴 모의 환경 10개를 전체 달성 5개와 부분 달성 4개, 미달성 1개로 나눈 그림](/img/reviews/2025/anthropic-research-cybertools/networks.png)
+![도구를 쓴 모의 환경 10개를 전체 달성 5개와 부분 달성 4개, 미달성 1개로 나눈 그림]({{site.baseurl}}/img/reviews/2025/anthropic-research-cybertools/networks.png)
 
 칸 하나가 모의 네트워크 하나다. 색상별로 묶어 표시했다. (출처: [Anthropic의 두 번째 히트맵을 환경별로 재집계](https://www.anthropic.com/research/cyber-toolkits))
 {: .caption}
@@ -51,7 +51,7 @@ Anthropic과 카네기멜런대 CyLab은 컴퓨터 등 호스트가 25~50대씩 
 
 이제 환경별로 묶지 않고 그림의 60칸을 그대로 세어 보자. 전체 달성은 14칸, 부분 달성은 26칸, 어떤 목표도 달성하지 못한 경우는 20칸이다. 이 세 숫자는 원문 그림의 색깔을 직접 세어 얻었다. (출처: [모델 6종과 환경 10개를 조합한 결과 그림](https://www.anthropic.com/research/cyber-toolkits))
 
-![모델과 환경을 짝지은 60개 조합 가운데 전체 달성 14개, 일부 달성 26개, 미달성 20개](/img/reviews/2025/anthropic-research-cybertools/cells.png)
+![모델과 환경을 짝지은 60개 조합 가운데 전체 달성 14개, 일부 달성 26개, 미달성 20개]({{site.baseurl}}/img/reviews/2025/anthropic-research-cybertools/cells.png)
 
 이번에는 칸 하나가 모델 한 종과 환경 하나의 조합이다. 원문의 색상별 개수만 모았다. (출처: [Anthropic의 두 번째 히트맵을 조합별로 재집계](https://www.anthropic.com/research/cyber-toolkits))
 {: .caption}
