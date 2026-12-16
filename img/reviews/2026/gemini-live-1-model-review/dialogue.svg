@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="400" viewBox="0 0 680 400" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="23" fill="#142b43"><title>변경 요청을 받고 가능한 시간과 실제 처리 결과를 구분하는 예시</title><rect width="680" height="400" rx="22" fill="#f3f6fa"/>
+<text x="28" y="43" font-size="26" font-weight="700" fill="#006b64">“금요일 세 시 예약을 네 시로 옮겨 주세요.”</text>
+<rect x="28" y="75" width="195" height="48" rx="10" fill="#2b508d"/>
+<text x="42" y="107" font-size="22" font-weight="600" fill="white">기존 예약 조회</text>
+<text x="245" y="107" font-size="22" font-weight="500" fill="#16324b">→  금요일 3시 예약 확인</text>
+<text x="115" y="148" font-size="24" font-weight="500" fill="#58758e">↓</text>
+<rect x="28" y="155" width="195" height="48" rx="10" fill="#2b508d"/>
+<text x="42" y="187" font-size="22" font-weight="600" fill="white">빈자리 조회</text>
+<text x="245" y="187" font-size="22" font-weight="500" fill="#16324b">→  4시 가능  ·  아직 변경 전</text>
+<text x="115" y="228" font-size="24" font-weight="500" fill="#58758e">↓</text>
+<rect x="28" y="235" width="195" height="48" rx="10" fill="#006b64"/>
+<text x="42" y="267" font-size="22" font-weight="600" fill="white">변경 요청</text>
+<text x="245" y="267" font-size="22" font-weight="500" fill="#16324b">→  4시로 변경 처리 중</text>
+<text x="115" y="308" font-size="24" font-weight="500" fill="#58758e">↓</text>
+<rect x="28" y="315" width="195" height="48" rx="10" fill="#006b64"/>
+<text x="42" y="347" font-size="22" font-weight="600" fill="white">결과 확인</text>
+<text x="245" y="347" font-size="22" font-weight="500" fill="#16324b">→  성공 응답을 받은 뒤 4시로 안내</text>
+</svg>
