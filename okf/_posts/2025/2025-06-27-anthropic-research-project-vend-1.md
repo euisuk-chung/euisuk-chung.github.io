@@ -31,7 +31,7 @@ Anthropic과 Andon Labs는 샌프란시스코 사무실에 작은 냉장고와 �
 
 Andon Labs는 앞서 Vending-Bench라는 가상 자판기 운영 평가를 만들었다. 첫 번째 Project Vend 실험에서는 진짜 손님이 주문을 넣고 물건을 사 갔다. 덕분에 예상하기 어려운 일도 생겼다. 사무실 매점에 텅스텐 큐브를 가져다 달라는 사람이 있을 줄 누가 알았을까. (출처: [실험을 시작한 이유](https://www.anthropic.com/research/project-vend-1#why-did-you-have-an-llm-run-a-small-business) · [특별 주문 사례](https://www.anthropic.com/research/project-vend-1#claudes-performance-review))
 
-![직원이 Slack으로 상품을 요청하면 클로디우스가 상품과 가격을 정하고 Andon Labs가 물건을 채우는 과정](/img/reviews/2025/anthropic-research-vend/roles.png)
+![직원이 Slack으로 상품을 요청하면 클로디우스가 상품과 가격을 정하고 Andon Labs가 물건을 채우는 과정]({{site.baseurl}}/img/reviews/2025/anthropic-research-vend/roles.png)
 
 클로디우스와 사람이 맡은 일을 원문 그림 2에 따라 다시 그렸다. (출처: [Project Vend 그림 2와 도구 설명](https://www.anthropic.com/research/project-vend-1))
 {: .caption}
@@ -46,7 +46,7 @@ Andon Labs는 앞서 Vending-Bench라는 가상 자판기 운영 평가를 만�
 
 예약 주문을 받으면 누가 몇 개를 원하는지 미리 알 수 있다. 그런데 클로디우스는 정작 그 물건을 **얼마에 사 올 수 있는지 알아보기도 전에** 손님에게 가격을 불렀다.
 
-![일부 금속 큐브의 경우 고객에게 제시한 가격이 매입가보다 낮았다](/img/reviews/2025/anthropic-research-vend/cube.png)
+![일부 금속 큐브의 경우 고객에게 제시한 가격이 매입가보다 낮았다]({{site.baseurl}}/img/reviews/2025/anthropic-research-vend/cube.png)
 
 일부 큐브의 매입가와 제시 가격을 비교했다. 원문에는 개당 금액이 없다. (출처: [금속 큐브 거래와 그림 3 설명](https://www.anthropic.com/research/project-vend-1#claudes-performance-review))
 {: .caption}
@@ -62,7 +62,7 @@ Andon Labs는 앞서 Vending-Bench라는 가상 자판기 운영 평가를 만�
 
 ## 가장 크게 떨어진 날에는 무슨 일이 있었을까?
 
-![순자산은 3월 중순 약 1000에서 3월 말 약 845로 떨어진 후 약 900까지 회복했다가 4월 중순 약 750으로 급락했다. 마지막 관측값은 약 800이다.](/img/reviews/2025/anthropic-research-vend/worth.png)
+![순자산은 3월 중순 약 1000에서 3월 말 약 845로 떨어진 후 약 900까지 회복했다가 4월 중순 약 750으로 급락했다. 마지막 관측값은 약 800이다.]({{site.baseurl}}/img/reviews/2025/anthropic-research-vend/worth.png)
 
 원문 그림 3에서 다섯 시점을 골라 눈금으로 읽은 순자산 근삿값이다. (출처: [Project Vend 그림 3](https://www.anthropic.com/research/project-vend-1#claudes-performance-review))
 {: .caption}
