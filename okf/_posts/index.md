@@ -388,6 +388,7 @@
 * [Google NotebookLM: 나만의 AI 지식 비서](2025/2025-04-11-Google NotebookLM_ 나만의 AI 지식 비서.md) - Google NotebookLM의 출처 인용 기반 문서 Q&A, Notebook Guide, AI 팟캐스트 오디오 오버뷰, FAQ·학습 가이드 자동 생성 기능을 소개하고 7단계 사용법과 추천 프롬프트를 정리한다.
 * [Google Cloud Next 2025 Opening Keynote 정리](2025/2025-04-11-Google Cloud Next 2025 Opening Keynote 정리.md) - Google Cloud Next 2025 키노트를 시간순으로 따라가며 Ironwood TPU와 AI Hypercomputer, Gemini 2.5, Vertex AI, ADK·MCP·A2A 기반 멀티에이전트 전략과 고객·창작·데이터·코드 에이전트 사례를 정리한다.
 * [[개념] 모델 컨텍스트 프로토콜(MCP) 완전 정복](2025/2025-03-29-[개념] 모델 컨텍스트 프로토콜(MCP) 완전 정복.md) - LLM과 외부 도구를 연결하는 표준 규약 MCP를 USB-C에 비유해 설명하고, Host·Client·Server 3계층 구조와 JSON-RPC 통신 흐름, FastMCP로 툴을 만드는 예제까지 다룬다.
+* [[Anthropic][Interpretability] (25.03.27) AI는 시를 쓸 때 마지막 단어부터 고를까](2025/2025-03-27-anthropic-research-tracing-thoughts-language-model.md) - Anthropic이 Claude 3.5 Haiku의 시 쓰기, 덧셈, 지리 문제에서 중간 계산을 추적하고 내부 신호를 바꿔 가설을 검증한 과정을 살펴본다.
 * [OpenAI, GPT‑4o 이미지 생성 기능 소개 – AI 이미지 생성의 새로운 시대](2025/2025-03-26-OpenAI, GPT‑4o 이미지 생성 기능 소개 – AI 이미지 생성의 새로운 시대.md) - GPT-4o 네이티브 이미지 생성의 멀티턴 편집, 정밀 지시 반영, 인컨텍스트 학습, 텍스트 렌더링 등 6가지 기능을 OpenAI 데모와 공식 예시 프롬프트, 직접 생성한 결과물로 살펴본다.
 * [OpenAI, Audio Models in the API 출시](2025/2025-03-22-OpenAI, Audio Models in the API 출시.md) - GPT-4o-transcribe STT 모델과 지시 기반 음성 합성을 지원하는 GPT-4o-mini-TTS의 특징, FLEURS 벤치마크 결과, Agents SDK VoicePipeline으로 텍스트 에이전트를 음성 에이전트로 확장하는 방법을 소개한다.
 * [[Anthropic][Engineering] (25.03.20) AI가 항공권 취소 전 잠깐 멈춰야 하는 이유](2025/2025-03-20-anthropic-research-claude-think-tool.md) - Claude 3.7 Sonnet의 항공 예약과 소매 상담 실험에서 think 도구와 예시 프롬프트가 반복 성공률에 어떤 차이를 냈는지 살펴본다.
