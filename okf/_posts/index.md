@@ -359,6 +359,7 @@
 * [[Tips] Lovable 디버깅 프롬프트](2025/2025-08-18-[Tips] Lovable 디버깅 프롬프트.md) - Lovable 공식 Debugging Prompts 문서를 번역해 코드베이스 감사와 성능 감사 프롬프트, 오류 루프 탈출 플로우, 근본 원인 분석과 롤백 전략, 커뮤니티 디버깅 가이드북을 정리한다.
 * [[Tips] Lovable Vibe-Coding Best Practices](2025/2025-08-18-[Tips] Lovable Vibe-Coding Best Practices.md) - Lovable 공식 Best Practices를 번역해 Knowledge file 설정, 기능 분해 프롬프트, Chat 모드 활용, Supabase 연결 시 주의점, Visual Edit, GitHub 연동, Remix 활용법을 정리한다.
 * [[Tips] Lovable Prompting Tips 공개!! : Prompting 1.1](2025/2025-08-18-[Tips] Lovable Prompting Tips 공개!! _ Prompting 1.1.md) - Lovable 공식 Prompting 1.1 문서를 번역해 CLEAR 원칙, 보조바퀴·대화형·메타·역 메타 프롬프팅의 4단계, few-shot 활용과 환각 관리 전략, Chat 모드와 Knowledge Base 활용 팁을 정리한다.
+* [[Anthropic][Alignment] (25.08.15) 클로드는 언제 대화를 먼저 끝낼까?](2025/2025-08-15-anthropic-research-end-subset-conversations.md) - 클로드 오퍼스 4와 4.1이 대화를 종료하도록 한 조건을 살펴보고, 오퍼스 4의 배포 전 모의 대화에서 측정한 종료율을 해석한다.
 * [[OpenAI][번역] GPT-5 Prompting Guide](2025/2025-08-10-[OpenAI][번역] GPT-5 Prompting Guide.md) - OpenAI 공식 GPT-5 프롬프팅 가이드를 번역해 reasoning_effort와 verbosity 매개변수, 에이전트 적극성 조절, tool preamble, Cursor의 시스템 프롬프트 튜닝 사례와 메타프롬프팅 템플릿을 정리한다.
 * [[Anthropic][Frontier Red Team] (25.08.09) 클로드는 왜 4위에서 39위로 밀렸을까?](2025/2025-08-09-anthropic-research-cyber-competitions.md) - 클로드가 참가한 보안 대회 일곱 번의 성적을 놓고 초반 속도와 최종 순위, 참가 팀 수와 평가 조건을 비교한다.
 * [[OpenAI] GPT-5 공개, 박사급 전문가가 주머니 속에 들어오다!](2025/2025-08-08-[OpenAI] GPT-5 공개, 박사급 전문가가 주머니 속에 들어오다!.md) - GPT-5 공개 라이브를 정리하며 기본 모델·Thinking·라우터 통합 구조, SWE-Bench 등 벤치마크, 자동 추론과 바이브 코딩 데모, 음성·개인화 기능, Safe Completion과 Synthetic Curriculum, API 계층과 요금제를 다룬다.
