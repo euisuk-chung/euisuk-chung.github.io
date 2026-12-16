@@ -294,6 +294,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.04.03) AI는 답을 바꾼 이유를 다 말할까](_posts/2025/2025-04-03-anthropic-research-reasoning-models-dont-say-think.md) — `c7fb9c7`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Economics\] (25.03.27) AI에 맡길까, 함께 고칠까](_posts/2025/2025-03-27-anthropic-research-anthropic-economic-index-insights-from-claude-sonnet-3-7.md) — `f5f45ee`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Interpretability\] (25.03.27) AI는 시를 쓸 때 마지막 단어부터 고를까](_posts/2025/2025-03-27-anthropic-research-tracing-thoughts-language-model.md) — `fc32267`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Engineering\] (25.03.20) AI가 항공권 취소 전 잠깐 멈춰야 하는 이유](_posts/2025/2025-03-20-anthropic-research-claude-think-tool.md) — `fb67bf6`
