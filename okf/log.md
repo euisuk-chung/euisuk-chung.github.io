@@ -295,6 +295,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.06.16) AI의 수상한 행동을 얼마나 잘 잡아낼까?](_posts/2025/2025-06-16-anthropic-research-shade-arena-sabotage-monitoring.md) — `3e74855`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Economics\] (26.12.15) 클로드는 어떤 일에 더 쓰일까?](_posts/2026/2026-12-15-anthropic-research-economic-index-data-release-december-2026.md) — `d60523b`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Economics\] (26.12.15) AI를 많이 쓰는 산업의 생산성은?](_posts/2026/2026-12-15-anthropic-research-economic-index-december-2026-report.md) — `d60523b`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Engineering\] (25.06.13) 클로드는 조사를 어떻게 나눠 맡길까?](_posts/2025/2025-06-13-anthropic-research-multi-agent-research-system.md) — `ab78658`
