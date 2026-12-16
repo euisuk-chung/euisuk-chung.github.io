@@ -377,6 +377,7 @@
 * [🔍 Codex 연구 프리뷰: AI 개발 에이전트의 시대](2025/2025-05-18-🔍 Codex 연구 프리뷰_ AI 개발 에이전트의 시대.md) - OpenAI가 공개한 클라우드 기반 AI 개발 에이전트 Codex의 codex-1 모델, 격리 샌드박스 병렬 작업 방식, AGENTS.md 지침 파일, 데모 영상의 버그 수정·PR 생성 사례와 Codex CLI 요금을 정리한다.
 * [ChatGPT를 진짜 "쓸모 있게" 만드는 간단한 방법](2025/2025-05-12-ChatGPT를 진짜 _쓸모 있게_ 만드는 간단한 방법.md) - GPT-4o의 아첨(sycophancy) 문제가 RLHF 보상 신호에서 비롯된 배경을 설명하고, 솔직한 조언을 유도하는 프롬프트 문장과 Custom Instructions·영구 메모리 설정 방법을 제안한다.
 * [[꿀팁] 미드저니(Midjourney) 기초 가이드](2025/2025-05-01-[꿀팁] 미드저니(Midjourney) 기초 가이드.md) - Midjourney 공식 문서를 바탕으로 웹 UI의 Create·Edit·Organize 페이지, Vary·Upscale·Pan 등 Creation Actions, 주요 파라미터와 멀티 프롬프트 가중치, V6.1·V7·Niji 6 버전 차이를 정리한 입문 가이드.
+* [[Anthropic][Economics] (25.04.28) 코딩을 맡긴 뒤 개발자는 뭘 할까](2025/2025-04-28-anthropic-research-impact-software-development.md) - Anthropic이 코딩 관련 대화 50만 건에서 자동화와 협업을 나눈 기준과 개발자가 오류를 확인해 다시 알려 주는 과정의 비중을 살펴본다.
 * [[개념] API에 대해서 이해해보자!](2025/2025-04-27-[개념] API에 대해서 이해해보자!.md) - API의 요청·응답 구조와 동기/비동기 통신, REST·GraphQL·gRPC·JSON-RPC 형식, HTTP·WebSocket·SSE·STDIO 프로토콜, FastAPI를 설명하고 Python requests로 Kakao 검색 API를 호출하는 예제를 다룬다.
 * [💻 내가 보려고 작성한 UV 완벽 가이드](2025/2025-04-24-💻 내가 보려고 작성한 UV 완벽 가이드.md) - Rust 기반 Python 환경 관리 도구 UV의 설치, Python 버전 관리, uv init·venv·sync, uv add와 uv tool·uvx의 차이, 실무 프로젝트 템플릿과 기존 도구 대비 성능까지 정리한다.
 * [내가 보려고 정리한 터미널 함수 25선](2025/2025-04-24-내가 보려고 정리한 터미널 함수 25선.md) - ls, cp, rm, find, grep, xargs, tee, history 등 자주 쓰는 리눅스 명령어 25개를 Windows PowerShell의 대응 cmdlet(Get-ChildItem, Select-String 등)과 나란히 비교한 치트시트다.
