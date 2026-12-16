@@ -295,6 +295,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-16 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.06.13) AI 보안 평가에서 9와 5가 갈린 이유](_posts/2025/2025-06-13-anthropic-research-cyber-toolkits.md) — `1c93f5d`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Interpretability\] (25.05.29) AI의 답을 바꾼 두 가지 신호](_posts/2025/2025-05-29-anthropic-research-open-source-circuit-tracing.md) — `29987f7`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Economics\] (25.04.28) 코딩을 맡긴 뒤 개발자는 뭘 할까](_posts/2025/2025-04-28-anthropic-research-impact-software-development.md) — `6509b9c`
 * 2026-12-16 **Creation**: [\[Anthropic\]\[Alignment\] (25.04.24) AI의 복지까지 생각해야 할까](_posts/2025/2025-04-24-anthropic-research-exploring-model-welfare.md) — `dfdea26`
