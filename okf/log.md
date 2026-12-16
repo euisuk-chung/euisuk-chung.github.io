@@ -24,10 +24,10 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/406) — 검토 대기 · PR #406 · `d2522a2`
-* 2026-12-17 **Review**: [\[Repo Review\] Modern Web Guidance — 모달 바깥을 클릭했을 때만 닫아 주세요](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/405) — 검토 대기 · PR #405 · `261d969`
-* 2026-12-17 **Review**: [\[Model Review\] Gemini Live 1 — 전화로 예약을 바꿀 때, 목소리보다 먼저 확인할 숫자](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/404) — 검토 대기 · PR #404 · `d1b6e84`
-* 2026-12-17 **Review**: [\[Model Review\] Gemini Live Duplex 1 — “네”에는 계속 말하고 “잠깐만요”에는 멈추는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/403) — 검토 대기 · PR #403 · `ba51190`
+* 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/406) — 병합 완료 · PR #406 · `d2522a2`
+* 2026-12-17 **Review**: [\[Repo Review\] Modern Web Guidance — 모달 바깥을 클릭했을 때만 닫아 주세요](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/405) — 병합 완료 · PR #405 · `261d969`
+* 2026-12-17 **Review**: [\[Model Review\] Gemini Live 1 — 전화로 예약을 바꿀 때, 목소리보다 먼저 확인할 숫자](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/404) — 병합 완료 · PR #404 · `d1b6e84`
+* 2026-12-17 **Review**: [\[Model Review\] Gemini Live Duplex 1 — “네”에는 계속 말하고 “잠깐만요”에는 멈추는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/403) — 병합 완료 · PR #403 · `ba51190`
 * 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/381) — 병합 완료 · PR #381 · `d005eb5`
 * 2026-12-16 **Review**: [\[Model Review\] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/371) — 병합 완료 · PR #371 · `e95d2fd`
 * 2026-12-16 **Review**: [\[Paper Review\] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/370) — 병합 완료 · PR #370 · `0592301`
@@ -299,6 +299,10 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-17 **Creation**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](_posts/2026/2026-12-17-recursive-collective-intelligence-paper-review.md) — `d81a3dc`
+* 2026-12-17 **Creation**: [\[Repo Review\] Modern Web Guidance — 모달 바깥을 클릭했을 때만 닫아 주세요](_posts/2026/2026-12-17-modern-web-guidance-repo-review.md) — `38f78c3`
+* 2026-12-17 **Creation**: [\[Model Review\] Gemini Live Duplex 1 — “네”에는 계속 말하고 “잠깐만요”에는 멈추는 법](_posts/2026/2026-12-17-gemini-live-duplex-1-model-review.md) — `c8f7816`
+* 2026-12-17 **Creation**: [\[Model Review\] Gemini Live 1 — 전화로 예약을 바꿀 때, 목소리보다 먼저 확인할 숫자](_posts/2026/2026-12-17-gemini-live-1-model-review.md) — `a8c537f`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Engineering\] (25.09.11) 에이전트용 도구, 응답을 어디까지 줄일까?](_posts/2025/2025-09-11-anthropic-research-writing-tools-for-agents.md) — `9d2c524`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.09.05) AI와 생물학적 위험, 왜 결론 전에 대응했을까?](_posts/2025/2025-09-05-anthropic-research-biorisk.md) — `cb7b9e5`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Uncategorized\] (25.08.27) 교수들은 채점을 AI에 얼마나 맡길까?](_posts/2025/2025-08-27-anthropic-research-anthropic-education-report-how-educators-use-claude.md) — `462d770`
