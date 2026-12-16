@@ -30,7 +30,7 @@ image: "/img/reviews/2025/anthropic-research-postmortem/cover.jpg"
 
 8월 5일부터 짧은 문맥을 처리할 Sonnet 4 요청 일부가 100만 토큰 컨텍스트 윈도우용 서버로 넘어갔다. 처음에는 Sonnet 4 요청 중 약 0.8%가 영향을 받았다. 8월 29일에 서버 간 부하를 분산하는 방식을 바꾸면서 잘못 연결되는 요청이 늘었다. 원문 도표는 변경일인 29일에 16%를 함께 표시한다. 본문을 보면 실제로 **16%까지 올라간 시점은 8월 31일 중 가장 심했던 한 시간**이다. (출처: [사건 일지](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#timeline-of-events) · [라우팅 오류의 시간대별 수치](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#three-overlapping-issues))
 
-![Sonnet 4 요청 중 잘못된 서버에 연결된 비율이 초기 0.8%에서 8월 31일 가장 심했던 한 시간에 16%까지 올랐다](/img/reviews/2025/anthropic-research-postmortem/exposure.png)
+![Sonnet 4 요청 중 잘못된 서버에 연결된 비율이 초기 0.8%에서 8월 31일 가장 심했던 한 시간에 16%까지 올랐다]({{site.baseurl}}/img/reviews/2025/anthropic-research-postmortem/exposure.png)
 
 각 시점의 Sonnet 4 요청을 기준으로 그렸다. (출처: [라우팅 오류 본문](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#three-overlapping-issues))
 {: .caption}
@@ -41,7 +41,7 @@ image: "/img/reviews/2025/anthropic-research-postmortem/cover.jpg"
 
 8월 말에는 라우팅 문제와 별개로 다음 토큰을 고르는 과정에서도 두 가지 오류가 발생했다. 세 문제가 겹친 시기를 먼저 정리해 봤다. (출처: [Claude API 타임라인](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#timeline-of-events))
 
-![라우팅 오류가 이어지던 8월 말에 출력 손상과 top-k 오류가 겹쳤고 9월에 각각 대응했다](/img/reviews/2025/anthropic-research-postmortem/timeline.png)
+![라우팅 오류가 이어지던 8월 말에 출력 손상과 top-k 오류가 겹쳤고 9월에 각각 대응했다]({{site.baseurl}}/img/reviews/2025/anthropic-research-postmortem/timeline.png)
 
 원문 도표를 사건 순서에 맞춰 다시 그렸다. top-k 변경 시점은 요약에 8월 25일, 도표와 상세 설명에 26일로 나온다. (출처: [원문 타임라인](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#timeline-of-events) · [세 가지 오류](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#three-overlapping-issues) · [샘플링 코드 변경](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#a-closer-look-at-the-xla-compiler-bug))
 {: .caption}
@@ -59,7 +59,7 @@ image: "/img/reviews/2025/anthropic-research-postmortem/cover.jpg"
 
 세 번째 오류를 이해하려면 클로드가 다음 토큰을 고르는 과정을 조금 더 들여다봐야 한다. 예를 들어 다음에 올 수 있는 토큰이 네 개이고 확률이 각각 55%, 30%, 10%, 5%라고 해 보자.
 
-![가상의 토큰 A와 B의 확률을 합치면 85%로 top-p 기준 80%를 넘는다](/img/reviews/2025/anthropic-research-postmortem/candidates.png)
+![가상의 토큰 A와 B의 확률을 합치면 85%로 top-p 기준 80%를 넘는다]({{site.baseurl}}/img/reviews/2025/anthropic-research-postmortem/candidates.png)
 
 설명을 위해 만든 확률 분포다. (출처: [토큰 샘플링과 분산 정렬](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues#a-closer-look-at-the-xla-compiler-bug))
 {: .caption}
