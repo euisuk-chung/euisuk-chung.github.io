@@ -1,17 +1,12 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/426) — 검토 대기 · 로봇이 자판기를 본 장소와 시각을 어떻게 기억하는지 따라가며, 영상과 문장을 압축해도 위치 기록을 보존하는 방법과 무응답이 평가 점수에 미치는 영향을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](2026/2026-12-17-recursive-collective-intelligence-paper-review.md) - AI 네 명이 토론할 때와 단서를 그대로 주고받을 때의 성적을 같은 토큰 예산에서 비교하고, 다음 세대가 앞선 팀의 기록으로 무엇을 배우는지 살펴봅니다.
 * [[Repo Review] Modern Web Guidance — 모달 바깥을 클릭했을 때만 닫아 주세요](2026/2026-12-17-modern-web-guidance-repo-review.md) - Modern Web Guidance가 코딩 에이전트의 검색을 안내하는 과정과 대화상자 바깥 클릭을 판정하는 두 가이드의 차이를 살펴봅니다.
 * [[Model Review] Gemini Live Duplex 1 — “네”에는 계속 말하고 “잠깐만요”에는 멈추는 법](2026/2026-12-17-gemini-live-duplex-1-model-review.md) - Gemini Live Duplex 1이 말하는 동안에도 소리와 화면을 받아들이는 방식과 맞장구, 끼어들기, 화면 이해를 나눠 보는 이유를 살펴봅니다.
 * [[Model Review] Gemini Live 1 — 전화로 예약을 바꿀 때, 목소리보다 먼저 확인할 숫자](2026/2026-12-17-gemini-live-1-model-review.md) - Gemini Live 1의 음성 에이전트가 여러 단계의 요청을 어떻게 처리하는지 살펴보고 대화 선호도와 과제 완료율을 비교합니다.
+* [[Paper Review] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](2026/2026-12-17-caramel-paper-review.md) - 로봇이 자판기를 본 장소와 시각을 어떻게 기억하는지 따라가며, 영상과 문장을 압축해도 위치 기록을 보존하는 방법과 무응답이 평가 점수에 미치는 영향을 살펴봅니다.
 * [[Repo Review] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](2026/2026-12-16-molt-repo-review.md) - MoLT-KV가 프롬프트를 두 번 읽고 새 토큰은 한 번씩 처리하는 과정을 따라가며, 이전 토큰과 현재 층의 정보를 어디서 읽고 언제 캐시에 쓰는지 살펴봅니다.
 * [[Model Review] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](2026/2026-12-16-lyria-4-model-review.md) - Lyria 4가 후렴 한 줄과 악기 한 파트를 고치는 방식을 살펴보고, 전작과의 청취 비교로 알 수 있는 범위와 제품별 입력 제약을 짚습니다.
 * [[Paper Review] HyperHarness — AI가 내 취향을 언제 꺼내 써야 할까?](2026/2026-12-16-hyperharness-paper-review.md) - HyperHarness가 사용자마다 다른 검색 규칙과 답변 지침을 만드는 과정을 두 추천 사례로 따라가고, 개인화 점수와 토큰 비용을 나눠 살펴봅니다.
