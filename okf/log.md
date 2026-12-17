@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/415) — 검토 대기 · PR #415 · `e093384`
+* 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/415) — 병합 완료 · PR #415 · `e093384`
 * 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/406) — 병합 완료 · PR #406 · `d2522a2`
 * 2026-12-17 **Review**: [\[Repo Review\] Modern Web Guidance — 모달 바깥을 클릭했을 때만 닫아 주세요](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/405) — 병합 완료 · PR #405 · `261d969`
 * 2026-12-17 **Review**: [\[Model Review\] Gemini Live 1 — 전화로 예약을 바꿀 때, 목소리보다 먼저 확인할 숫자](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/404) — 병합 완료 · PR #404 · `d1b6e84`
@@ -300,6 +300,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-17 **Update**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](_posts/2026/2026-12-17-recursive-collective-intelligence-paper-review.md) — `bcedcf0`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Economics\] (25.10.14) AI로 일이 바뀌면 누구를 어떻게 지원할까?](_posts/2025/2025-10-14-anthropic-research-economic-policy-responses.md) — `21001a9`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Alignment\] (25.10.09) 학습 데이터가 늘면 오염의 영향도 줄어들까?](_posts/2025/2025-10-09-anthropic-research-small-samples-poison.md) — `01365f2`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Alignment\] (25.10.06) 회의 자료를 읽던 AI는 왜 제보하려 했을까?](_posts/2025/2025-10-06-anthropic-research-petri-open-source-auditing.md) — `1942408`
