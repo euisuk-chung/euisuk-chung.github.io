@@ -302,6 +302,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Creation**: [\[Anthropic\]\[Societal Impacts\] (25.12.02) 클로드가 없었어도 이 일을 했을까?](_posts/2025/2025-12-02-anthropic-research-how-ai-is-transforming-work-at-anthropic.md) — `6d0f742`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.12.01) 스마트 계약 실험에서 나온 460만 달러는 무슨 뜻일까?](_posts/2025/2025-12-01-anthropic-research-smart-contracts.md) — `e3d3a63`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Engineering\] (25.11.26) 코딩 에이전트가 어제 하던 일을 이어 가려면?](_posts/2025/2025-11-26-anthropic-research-effective-harnesses-for-long-running-agents.md) — `8c01b89`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Economics\] (25.11.25) AI가 아껴 준 시간, 어떻게 쟀을까?](_posts/2025/2025-11-25-anthropic-research-estimating-productivity-gains.md) — `29f0bc7`
