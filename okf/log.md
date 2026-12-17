@@ -300,6 +300,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-17 **Creation**: [\[Anthropic\]\[Engineering\] (25.11.04) MCP로 일할 때 토큰을 어디서 아낄 수 있을까?](_posts/2025/2025-11-04-anthropic-research-code-execution-with-mcp.md) — `05b10da`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Alignment\] (25.11.04) AI 모델이 은퇴하면 무엇이 남을까?](_posts/2025/2025-11-04-anthropic-research-deprecation-commitments.md) — `ea0416b`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Interpretability\] (25.10.29) Claude는 내부 변화를 알아챌까?](_posts/2025/2025-10-29-anthropic-research-introspection.md) — `2810842`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Engineering\] (25.10.20) Claude Code는 언제 승인을 요청할까?](_posts/2025/2025-10-20-anthropic-research-claude-code-sandboxing.md) — `fab6f74`
