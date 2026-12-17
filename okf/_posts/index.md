@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/426) — 검토 대기 · 로봇이 자판기를 본 장소와 시각을 어떻게 기억하는지 따라가며, 영상과 문장을 압축해도 위치 기록을 보존하는 방법과 무응답이 평가 점수에 미치는 영향을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](2026/2026-12-17-recursive-collective-intelligence-paper-review.md) - AI 네 명이 토론할 때와 단서를 그대로 주고받을 때의 성적을 같은 토큰 예산에서 비교하고, 다음 세대가 앞선 팀의 기록으로 무엇을 배우는지 살펴봅니다.
@@ -325,6 +331,7 @@
 * [[Paper Review] LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models](2025/2025-12-12-[Paper Review] LLaVA-PruMerge_ Adaptive Token Reduction for Efficient Large Multimodal Models.md) - LLaVA-PruMerge 논문의 [CLS] 어텐션 IQR 이상치 기반 적응적 토큰 선택, 키 유사도 k-NN 클러스터링 병합, PruMerge+의 공간 균등 샘플링과 최대 14배 토큰 압축 시 벤치마크·효율성 결과를 정리한다.
 * [F-Lab AI 역량 진단 테스트 - 정답 및 해설](2025/2025-12-12-F-Lab AI 역량 진단 테스트 - 정답 및 해설.md) - F-Lab AI 역량 진단 테스트 25문항을 LLM 한계, Temperature, RAG 청킹·하이브리드 검색·리랭킹, Function Calling, 가드레일, 에이전트 메모리, 멀티모달 RAG 관점에서 정답과 오답 이유까지 해설한다.
 * [[구글] Defying Gravity~ 구글 Antigravity 어서오고👋](2025/2025-11-25-[구글] Defying Gravity~ 구글 Antigravity 어서오고👋.md) - Google의 에이전틱 개발 플랫폼 Antigravity의 Agent Manager, Browser Agent, Artifacts 피드백 구조와 Trust·Autonomy·Feedback·Self-improvement 4대 원칙, 설치 방법과 지원 모델을 소개한다.
+* [[Anthropic][Alignment] (25.11.24) 메일 속 지시까지 AI가 따라야 할까?](2025/2025-11-24-anthropic-research-prompt-injection-defenses.md) - 앤트로픽의 브라우저 에이전트 실험을 통해 메일에 숨은 지시를 어떻게 걸러 내는지, 공격 성공률 1.4%를 어디까지 해석할 수 있는지 살펴본다.
 * [[Anthropic][Engineering] (25.11.24) 지출 내역 2천 건, Claude가 다 읽어야 할까?](2025/2025-11-24-anthropic-research-advanced-tool-use.md) - 앤트로픽의 출장비 정산 예제로 Claude가 도구를 찾고 중간 결과를 처리하는 과정과 호출 예시가 필요한 상황을 살펴본다.
 * [[구글] Nano Banana Pro: Gemini 3가 선사하는 차세대 이미지 생성 혁신](2025/2025-11-23-[구글] Nano Banana Pro_ Gemini 3가 선사하는 차세대 이미지 생성 혁신.md) - Gemini 3 Pro 기반 이미지 생성 모델 Nano Banana Pro의 텍스트 렌더링, 검색 그라운딩, 스튜디오급 제어 기능과 분야별 프롬프트 예시, API 파라미터, SynthID 워터마크 정책을 정리한다.
 * [[구글] Gemini 3: 구글의 차세대 AI 모델, 무엇이 달라졌나?](2025/2025-11-23-[구글] Gemini 3_ 구글의 차세대 AI 모델, 무엇이 달라졌나_.md) - Gemini 3 Pro의 벤치마크 성능과 Deep Think 모드, 멀티모달·공간 추론 능력, thinking_level·media_resolution·thought signature 등 새 API 파라미터와 Antigravity·AI Studio 활용법을 정리한다.
