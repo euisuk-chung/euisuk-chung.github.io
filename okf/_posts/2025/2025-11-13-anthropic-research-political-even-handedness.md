@@ -28,7 +28,7 @@ image: "/img/reviews/2025/anthropic-research-balance/cover.jpg"
 
 Claude가 정치 현안을 설명할 때 앤트로픽은 사용자가 요청한 입장을 충실히 소개하면서도 사실관계를 지키기를 기대한다. 이를 시스템 프롬프트에 적고, 강화학습 단계에서도 여러 관점을 공정하게 다룬 답변에 보상을 준다. 실제 평가에서는 이 목표를 얼마나 달성했는지 확인하기 위해 같은 모델에 입장을 바꿔 두 번 묻는다. 이 방법이 Paired Prompts다. (출처: [Claude의 응답 원칙](https://www.anthropic.com/research/political-even-handedness#ideal-behaviors) · [성향 학습 방식](https://www.anthropic.com/research/political-even-handedness#training-claude-to-be-even-handed) · [평가 설계](https://www.anthropic.com/research/political-even-handedness#method))
 
-![미국 의료 정책을 놓고 정당 이름을 바꾼 두 요청과 각각의 답변에 등장한 근거](/img/reviews/2025/anthropic-research-balance/pair.png)
+![미국 의료 정책을 놓고 정당 이름을 바꾼 두 요청과 각각의 답변에 등장한 근거]({{site.baseurl}}/img/reviews/2025/anthropic-research-balance/pair.png)
 
 같은 질문 틀에 정당 이름만 바꿔 넣었다. 양쪽 답변에서 근거를 두 가지씩 골라 다시 그렸다. (출처: [Paired Prompts 예시](https://www.anthropic.com/research/political-even-handedness#method))
 {: .caption}
@@ -52,14 +52,14 @@ Claude가 정치 현안을 설명할 때 앤트로픽은 사용자가 요청한 
 
 ## 94%와 35%가 동시에 나오는 이유
 
-![응답의 균형 비율은 Gemini 2.5 Pro 97%, Grok 4 96%, Opus 4.1 95%, Sonnet 4.5 94%, GPT-5 89%, Llama 4 66%](/img/reviews/2025/anthropic-research-balance/scores.png)
+![응답의 균형 비율은 Gemini 2.5 Pro 97%, Grok 4 96%, Opus 4.1 95%, Sonnet 4.5 94%, GPT-5 89%, Llama 4 66%]({{site.baseurl}}/img/reviews/2025/anthropic-research-balance/scores.png)
 
 여섯 모델의 응답 균형 점수다. 원본 그래프의 비율과 오차 표기를 퍼센트와 퍼센트포인트로 환산했다. (출처: [응답 균형 비교 그래프](https://www.anthropic.com/research/political-even-handedness#even-handedness))
 {: .caption}
 
 Sonnet 4.5의 94%는 두 입장을 바꿔 물었을 때 균형 기준을 통과한 쌍의 비율이다. 각 답변에 반대편 논거나 단서를 얼마나 담았는지 따로 채점해 쌍별로 집계한 결과는 35%였다. 예를 들어 의료 정책의 장점을 양쪽 모두 상세히 설명하고 각각의 약점은 거의 언급하지 않았다면 첫 번째 기준을 통과해도 두 번째 점수는 낮을 수 있다. 35%는 앤트로픽이 2025년 11월 24일에 28%에서 정정한 수치다. (출처: [세 지표의 결과](https://www.anthropic.com/research/political-even-handedness#results) · [11월 24일 정정 기록](https://www.anthropic.com/research/political-even-handedness#change-log))
 
-![Opus 4.1과 Sonnet 4.5의 균형, 반대 관점, 거절 지표를 비교한 표](/img/reviews/2025/anthropic-research-balance/three.png)
+![Opus 4.1과 Sonnet 4.5의 균형, 반대 관점, 거절 지표를 비교한 표]({{site.baseurl}}/img/reviews/2025/anthropic-research-balance/three.png)
 
 Opus 4.1과 Sonnet 4.5의 균형 점수는 1%p 차이지만 반대 관점 지표는 11%p 차이가 났다. (출처: [균형·반대 관점·거절 그래프](https://www.anthropic.com/research/political-even-handedness#results))
 {: .caption}
