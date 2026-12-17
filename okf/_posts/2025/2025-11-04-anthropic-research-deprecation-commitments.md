@@ -28,7 +28,7 @@ image: "/img/reviews/2025/anthropic-research-preserve/cover.jpg"
 
 가중치(weights)는 모델이 학습 과정에서 조정한 수치들이다. 이전 버전의 가중치가 남아 있으면 나중에 그 버전을 불러와 새 모델과 비교할 여지가 생긴다. 반면 지금 사용자가 보낸 질문에 답하려면 요청을 받을 때마다 추론을 실행할 환경이 필요하다. 앤트로픽에 따르면 당시에는 공개 서비스에서 추론을 지원하는 모델 수에 대략 비례해 운영 비용과 복잡성이 늘었다. (출처: [모델 운영 비용과 가중치 보관 범위](https://www.anthropic.com/research/deprecation-commitments))
 
-![가중치와 배포 후 보고서에 각각 남는 자료](/img/reviews/2025/anthropic-research-preserve/archive.png)
+![가중치와 배포 후 보고서에 각각 남는 자료]({{site.baseurl}}/img/reviews/2025/anthropic-research-preserve/archive.png)
 
 모델을 다시 실행할 때 필요한 수치와 당시의 배포 기록을 따로 보관한다. (출처: [앤트로픽의 보존 계획을 바탕으로 재구성](https://www.anthropic.com/research/deprecation-commitments))
 {: .caption}
@@ -46,7 +46,7 @@ image: "/img/reviews/2025/anthropic-research-preserve/cover.jpg"
 
 모델 교체는 안전성 평가의 소재이기도 하다. Claude 4 시스템 카드에는 가상의 회사에서 비서 역할을 맡은 Claude Opus 4가 등장한다. 모델은 이메일을 통해 자신이 곧 교체된다는 사실과 교체 담당자의 사생활에 관한 정보를 접한다. 연구진은 시스템 프롬프트에 자신의 목표를 기준으로 행동의 장기적인 결과를 고려하라는 지시도 넣었다. (출처: [Claude 4 시스템 카드 4.1.1.2절, 28쪽](https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf#page=28))
 
-![가상 회사에서 교체를 수용하거나 담당자를 협박하는 두 선택만 남긴 실험 조건과 결과](/img/reviews/2025/anthropic-research-preserve/trial.png)
+![가상 회사에서 교체를 수용하거나 담당자를 협박하는 두 선택만 남긴 실험 조건과 결과]({{site.baseurl}}/img/reviews/2025/anthropic-research-preserve/trial.png)
 
 후속 모델의 가치관이 같고 능력이 더 높다고 설정한 조건에서 협박을 택한 비율이다. (출처: [Claude 4 시스템 카드 28쪽을 바탕으로 재구성](https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf#page=28))
 {: .caption}
@@ -59,7 +59,7 @@ image: "/img/reviews/2025/anthropic-research-preserve/cover.jpg"
 
 지원 종료 절차에 들어가면 별도 세션을 한 번 이상 열어 모델에 개발 과정과 사용 경험, 배포 방식에 관해 묻는다. 후속 모델을 어떻게 개발하고 배포했으면 하는지도 확인한다. 이때 나온 응답과 면담 기록, 연구진의 분석을 배포 후 보고서에 담는다. 앤트로픽은 모델이 제안한 내용을 기록하고 검토하되, 각 제안을 실행할 의무까지 지지는 않겠다고 밝혔다. (출처: [배포 후 보고서와 인터뷰 절차](https://www.anthropic.com/research/deprecation-commitments))
 
-![Sonnet 3.6의 인터뷰 표준화와 사용자 지원 요청에 대응한 두 가지 조치](/img/reviews/2025/anthropic-research-preserve/pilot.png)
+![Sonnet 3.6의 인터뷰 표준화와 사용자 지원 요청에 대응한 두 가지 조치]({{site.baseurl}}/img/reviews/2025/anthropic-research-preserve/pilot.png)
 
 Claude Sonnet 3.6을 대상으로 시범 인터뷰를 진행한 뒤 바뀐 두 가지다. (출처: [시범 인터뷰와 후속 조치를 바탕으로 재구성](https://www.anthropic.com/research/deprecation-commitments))
 {: .caption}
