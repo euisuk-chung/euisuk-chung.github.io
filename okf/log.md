@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/437) — 검토 대기 · PR #437 · `908022b`
+* 2026-12-18 **Review**: [\[Repo Review\] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/436) — 검토 대기 · PR #436 · `f3ded0e`
 * 2026-12-18 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/427) — 병합 완료 · PR #427 · `dce07d1`
 * 2026-12-17 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/426) — 병합 완료 · PR #426 · `b472f1f`
 * 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/415) — 병합 완료 · PR #415 · `e093384`

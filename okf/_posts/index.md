@@ -1,5 +1,12 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/437) — 검토 대기 · 언어 모델이 선택지 순서에 따라 답을 바꾸는 이유를 살피고, 순환 배치와 확률 보정, 조기 종료가 정확도와 처리량에 미치는 영향을 비교합니다.
+* [\[Repo Review\] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/436) — 검토 대기 · AnyJev가 보기의 위치별 로그 확률을 선택지별로 합치는 과정을 따라가며 배치 보정과 조기 종료가 분류 결과에 미치는 영향을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](2026/2026-12-17-recursive-collective-intelligence-paper-review.md) - AI 네 명이 토론할 때와 단서를 그대로 주고받을 때의 성적을 같은 토큰 예산에서 비교하고, 다음 세대가 앞선 팀의 기록으로 무엇을 배우는지 살펴봅니다.
