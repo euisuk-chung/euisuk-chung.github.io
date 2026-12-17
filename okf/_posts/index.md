@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/427) — 검토 대기 · 로봇이 자판기를 본 장소와 시각을 어떻게 기억하는지 따라가며, 영상과 문장을 압축해도 위치 기록을 보존하는 방법과 무응답이 평가 점수에 미치는 영향을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](2026/2026-12-17-recursive-collective-intelligence-paper-review.md) - AI 네 명이 토론할 때와 단서를 그대로 주고받을 때의 성적을 같은 토큰 예산에서 비교하고, 다음 세대가 앞선 팀의 기록으로 무엇을 배우는지 살펴봅니다.
