@@ -57,6 +57,16 @@ visual_sources:
     license: "CC BY 4.0"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/QnFOUlq_rgc"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=QnFOUlq_rgc">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “아까 자판기 어디서 봤지? 몇 분 전이었어?” 로봇이 로비를 지나며 남긴 기록을 열어 보니 ‘자판기’라는 단어 옆에 좌표 (18.2, −4.6) m와 시각 12시 4분 31초가 찍혀 있습니다. 이 정도면 답할 수 있을 것 같습니다. 그런데 논문 저자들이 언어 모델이 대답을 포기한 사례 20건을 확인하자, 8건은 이미 정답에 해당하는 기록을 찾아 놓은 상태였습니다. (출처: [그림 1의 예시](https://openreview.net/pdf?id=8bxrbbOHsv#page=2) · [부록 A.17](https://openreview.net/pdf?id=8bxrbbOHsv#page=24))
