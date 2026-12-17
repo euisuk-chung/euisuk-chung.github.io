@@ -321,6 +321,7 @@
 ## 2025
 
 * [[토크] LLM 완벽 입문 가이드: Andrej Karpathy 강의 정리](2025/2025-12-26-[토크] LLM 완벽 입문 가이드_ Andrej Karpathy 강의 정리.md) - Andrej Karpathy 강의를 바탕으로 LLM의 두 파일 구조, 사전학습·미세조정·RLHF, Scaling Laws, Tool Use, LLM OS 개념과 Jailbreak·Prompt Injection·Data Poisoning 보안 위협을 정리한다.
+* [[Anthropic][Alignment] (25.12.19) 하나의 행동을 평가할 시나리오 100개는 어떻게 쓰일까](2025/2025-12-19-anthropic-research-bloom.md) - 앤트로픽의 Bloom이 AI의 자기 선호 편향을 측정하는 과정을 따라가며, 모델이 자기 답을 덜 고른 이유를 대화 기록에서 살펴봅니다.
 * [AI 에이전트의 핵심 개념 20가지: 문제와 해결책으로 배우는 실전 가이드](2025/2025-12-19-AI 에이전트의 핵심 개념 20가지_ 문제와 해결책으로 배우는 실전 가이드.md) - Tom Yeh의 Agentic AI Problem Set을 바탕으로 Agent Loop, ReAct, MCP, Graph RAG, Reflection, Tree of Thought 등 에이전트 개념 20가지를 문제 상황·해결책·기업 사례로 설명한다.
 * [[Anthropic][Frontier Red Team] (25.12.18) AI가 매점을 운영한 두 번째 실험에서 무엇을 바꿨나](2025/2025-12-18-anthropic-research-project-vend-2.md) - 앤트로픽의 사내 매점에서 AI 점장에게 관리자를 붙인 뒤 할인과 환불이 어떻게 달라졌는지, 상품별 판매량과 이익률은 왜 엇갈렸는지 살펴봅니다.
 * [[Paper Review] LLaVA: Visual Instruction Tuning - 멀티모달 AI의 새로운 패러다임](2025/2025-12-12-[Paper Review] LLaVA_ Visual Instruction Tuning - 멀티모달 AI의 새로운 패러다임.md) - LLaVA 논문의 GPT-4 기반 158K 멀티모달 instruction 데이터 생성, CLIP-Projection-Vicuna 구조와 2단계 학습, LLaVA-Bench·ScienceQA 결과를 정리하고 공식 코드 구현을 분석한다.
