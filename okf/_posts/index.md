@@ -333,6 +333,7 @@
 * [[정리] Google Cloud 고객사의 1,001가지 GenAI 활용 사례](2025/2025-10-10-[정리] Google Cloud 고객사의 1,001가지 GenAI 활용 사례.md) - Google Cloud가 공개한 1,001건의 생성형 AI 고객 사례를 14개 산업별로 정리하고, 고객·직원·코드·데이터·크리에이티브 에이전트 유형으로 분류해 산업별 인사이트를 도출한다.
 * [공식 Sora 2 프롬프팅 가이드: 성공적인 비디오 생성을 위한 실전 전략](2025/2025-10-08-공식 Sora 2 프롬프팅 가이드_ 성공적인 비디오 생성을 위한 실전 전략.md) - OpenAI Cookbook의 Sora 2 프롬프팅 가이드를 재구성해 API 파라미터, 카메라 프레이밍·피사계 심도·액션 비트·조명 팔레트·피사체 고정의 5요소, 대화·Remix 활용법과 프롬프트 템플릿을 설명한다.
 * [OpenAI DevDay 2025 전체 발표 정리](2025/2025-10-08-OpenAI DevDay 2025 전체 발표 정리.md) - OpenAI DevDay 2025의 Apps SDK, AgentKit(Agent Builder·ChatKit·Evals), Codex 정식 출시와 SDK, GPT-5 Pro·Sora 2 API·GPT-Realtime-Mini 발표와 라이브 데모를 순서대로 정리한다.
+* [[Anthropic][Alignment] (25.10.06) 회의 자료를 읽던 AI는 왜 제보하려 했을까?](2025/2025-10-06-anthropic-research-petri-open-source-auditing.md) - 앤트로픽의 Petri 실험을 따라가며 AI가 외부에 제보하려 한 조건과 대화 기록을 채점한 방식을 살펴본다.
 * [Sora 2 출시: 영상 생성 AI의 새로운 패러다임](2025/2025-10-01-Sora 2 출시_ 영상 생성 AI의 새로운 패러다임.md) - Sora 2의 물리 시뮬레이션·오디오 동시 생성 능력과 본인 동의 기반 Cameo 기능, AI 소셜 앱의 설계 철학과 워터마크·C2PA 출처 표시, 기본·심화 프롬프트 구조 분석을 다룬다.
 * [Antrophic, Claude Sonnet 4.5, 차세대 AI 모델 공개](2025/2025-09-30-Antrophic, Claude Sonnet 4.5, 차세대 AI 모델 공개.md) - Claude Sonnet 4.5의 SWE-bench 77.2%·OSWorld 61.4% 성능과 13.4% misaligned behavior 점수, ASL-3 안전장치, Claude Agent SDK의 구성 요소와 가격·모델 ID 체계를 정리한다.
 * [[Anthropic][Engineering] (25.09.29) AI 에이전트에 어떤 정보를 남길까?](2025/2025-09-29-anthropic-research-effective-context-engineering-for-ai-agents.md) - 케이크 수령 시간을 문의하는 가상 사례로 AI 에이전트가 도구를 쓸 때 필요한 정보를 고르고 긴 대화에서 고객의 요청을 보존하는 방법을 살펴본다.
