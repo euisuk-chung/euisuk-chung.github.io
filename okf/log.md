@@ -304,6 +304,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (26.01.14) 예상 출력 대신 항상 지켜야 할 성질로 코드 검사하기](_posts/2026/2026-01-14-anthropic-research-property-based-testing.md) — `889306f`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Engineering\] (26.01.09) 에이전트 평가에서 대화와 실제 결과를 함께 보는 법](_posts/2026/2026-01-09-anthropic-research-demystifying-evals-for-ai-agents.md) — `820a842`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Alignment\] (26.01.09) 안전 분류기의 비용과 정상 요청 거절률을 함께 보기](_posts/2026/2026-01-09-anthropic-research-next-generation-constitutional-classifiers.md) — `b9cbf0d`
 * 2026-12-18 **Creation**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](_posts/2026/2026-12-18-anyjev-paper-review.md) — `790b25f`
