@@ -331,6 +331,7 @@
 * [Chrome에서 "조직에서 관리" 문구가 뜬다면...😈](2025/2025-11-06-Chrome에서 _조직에서 관리_ 문구가 뜬다면...😈.md) - 개인 PC의 Chrome에 뜬 '조직에서 관리' 메시지가 레지스트리 정책 주입 악성코드일 때의 감염 경로와 chrome://policy 자가진단, 확장프로그램 점검부터 레지스트리 정리·Windows 재설치까지의 제거 절차를 정리한다.
 * [Lovable Cloud & AI: 자연어만으로 풀스택 앱을 만드는 시대](2025/2025-10-14-Lovable Cloud and AI_ 자연어만으로 풀스택 앱을 만드는 시대.md) - Lovable Cloud가 Supabase 기반 DB·인증·스토리지·Edge Functions를 자연어로 자동 구성하는 방식과 Lovable AI의 Gemini·GPT 모델 선택, 영수증 OCR 재무 앱 구축 과정과 사용량 기반 요금을 설명한다.
 * [[정리] Google Cloud 고객사의 1,001가지 GenAI 활용 사례](2025/2025-10-10-[정리] Google Cloud 고객사의 1,001가지 GenAI 활용 사례.md) - Google Cloud가 공개한 1,001건의 생성형 AI 고객 사례를 14개 산업별로 정리하고, 고객·직원·코드·데이터·크리에이티브 에이전트 유형으로 분류해 산업별 인사이트를 도출한다.
+* [[Anthropic][Alignment] (25.10.09) 학습 데이터가 늘면 오염의 영향도 줄어들까?](2025/2025-10-09-anthropic-research-small-samples-poison.md) - 앤트로픽의 언어 모델 사전 학습 실험을 바탕으로 오염된 문서의 비율과 개수를 구분하고 일반 벤치마크 점수가 놓치는 변화를 살펴본다.
 * [공식 Sora 2 프롬프팅 가이드: 성공적인 비디오 생성을 위한 실전 전략](2025/2025-10-08-공식 Sora 2 프롬프팅 가이드_ 성공적인 비디오 생성을 위한 실전 전략.md) - OpenAI Cookbook의 Sora 2 프롬프팅 가이드를 재구성해 API 파라미터, 카메라 프레이밍·피사계 심도·액션 비트·조명 팔레트·피사체 고정의 5요소, 대화·Remix 활용법과 프롬프트 템플릿을 설명한다.
 * [OpenAI DevDay 2025 전체 발표 정리](2025/2025-10-08-OpenAI DevDay 2025 전체 발표 정리.md) - OpenAI DevDay 2025의 Apps SDK, AgentKit(Agent Builder·ChatKit·Evals), Codex 정식 출시와 SDK, GPT-5 Pro·Sora 2 API·GPT-Realtime-Mini 발표와 라이브 데모를 순서대로 정리한다.
 * [[Anthropic][Alignment] (25.10.06) 회의 자료를 읽던 AI는 왜 제보하려 했을까?](2025/2025-10-06-anthropic-research-petri-open-source-auditing.md) - 앤트로픽의 Petri 실험을 따라가며 AI가 외부에 제보하려 한 조건과 대화 기록을 채점한 방식을 살펴본다.
