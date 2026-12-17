@@ -299,6 +299,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-17 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.09.29) AI 보안 평가 76.5%는 무슨 뜻일까?](_posts/2025/2025-09-29-anthropic-research-building-ai-cyber-defenders.md) — `2a7abc0`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Engineering\] (25.09.29) AI 에이전트에 어떤 정보를 남길까?](_posts/2025/2025-09-29-anthropic-research-effective-context-engineering-for-ai-agents.md) — `b2161d1`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Engineering\] (25.09.17) 클로드 답변이 왜 갑자기 이상해졌을까?](_posts/2025/2025-09-17-anthropic-research-a-postmortem-of-three-recent-issues.md) — `85e0f35`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Economics\] (25.09.15) 클로드 API의 자동화 비중 77%, 무엇을 센 걸까?](_posts/2025/2025-09-15-anthropic-research-anthropic-economic-index-september-2025-report.md) — `44c8701`
