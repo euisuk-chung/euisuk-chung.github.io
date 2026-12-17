@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-18 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/427) — 검토 대기 · PR #427 · `dce07d1`
 * 2026-12-17 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/426) — 병합 완료 · PR #426 · `b472f1f`
 * 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/415) — 병합 완료 · PR #415 · `e093384`
 * 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/406) — 병합 완료 · PR #406 · `d2522a2`
