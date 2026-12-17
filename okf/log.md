@@ -300,6 +300,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-17 **Creation**: [\[Anthropic\]\[Engineering\] (25.10.20) Claude Code는 언제 승인을 요청할까?](_posts/2025/2025-10-20-anthropic-research-claude-code-sandboxing.md) — `fab6f74`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Engineering\] (25.10.16) Claude는 스킬을 한 번에 다 읽을까?](_posts/2025/2025-10-16-anthropic-research-equipping-agents-for-the-real-world-with-agent-skills.md) — `b86221f`
 * 2026-12-17 **Update**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](_posts/2026/2026-12-17-recursive-collective-intelligence-paper-review.md) — `bcedcf0`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Economics\] (25.10.14) AI로 일이 바뀌면 누구를 어떻게 지원할까?](_posts/2025/2025-10-14-anthropic-research-economic-policy-responses.md) — `21001a9`
