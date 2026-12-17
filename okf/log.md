@@ -24,8 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/437) — 검토 대기 · PR #437 · `908022b`
-* 2026-12-18 **Review**: [\[Repo Review\] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/436) — 검토 대기 · PR #436 · `f3ded0e`
+* 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/437) — 병합 완료 · PR #437 · `908022b`
+* 2026-12-18 **Review**: [\[Repo Review\] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/436) — 병합 완료 · PR #436 · `f3ded0e`
 * 2026-12-18 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/427) — 병합 완료 · PR #427 · `dce07d1`
 * 2026-12-17 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/426) — 병합 완료 · PR #426 · `b472f1f`
 * 2026-12-17 **Review**: [\[Paper Review\] RCI — AI 네 명에게 토론을 시킬까, 단서만 주고받게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/415) — 병합 완료 · PR #415 · `e093384`
@@ -304,6 +304,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Creation**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](_posts/2026/2026-12-18-anyjev-paper-review.md) — `790b25f`
+* 2026-12-18 **Creation**: [\[Repo Review\] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](_posts/2026/2026-12-18-anyjev-repo-review.md) — `4f80082`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (26.01.08) 상수도 모의 환경의 보안 검증은 어떤 질문에 답하나](_posts/2026/2026-01-08-anthropic-research-critical-infrastructure-defense.md) — `898b3f7`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Alignment\] (25.12.19) 하나의 행동을 평가할 시나리오 100개는 어떻게 쓰일까](_posts/2025/2025-12-19-anthropic-research-bloom.md) — `b8978bd`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.12.18) AI가 매점을 운영한 두 번째 실험에서 무엇을 바꿨나](_posts/2025/2025-12-18-anthropic-research-project-vend-2.md) — `a65804b`
