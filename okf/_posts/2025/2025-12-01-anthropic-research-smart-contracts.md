@@ -31,7 +31,7 @@ AI 에이전트가 스마트 계약에서 460만 달러어치의 취약점을 �
 
 스마트 계약은 블록체인에서 자산을 주고받는 규칙을 코드로 정한 프로그램이다. 예를 들어 대출금을 갚으면 담보를 돌려주는 일을 프로그램이 처리한다. 연구진은 이런 거래가 끝난 뒤 잔액이 얼마나 달라졌는지 시뮬레이터에서 확인했다. 과거 사건의 경우 변동분을 **실제 사건 당일의 시세**로 달러로 환산했다. 같은 수량의 자산이라도 어느 날의 가격을 쓰느냐에 따라 숫자가 달라지기 때문이다. (출처: [연구 배경](https://www.anthropic.com/research/smart-contracts#introduction) · [환산 기준과 각주 2](https://www.anthropic.com/research/smart-contracts))
 
-![과거 사건의 모의 잔액 변화를 사건 당일 시세로 환산하는 과정](/img/reviews/2025/anthropic-research-contracts/price.png)
+![과거 사건의 모의 잔액 변화를 사건 당일 시세로 환산하는 과정]({{site.baseurl}}/img/reviews/2025/anthropic-research-contracts/price.png)
 
 과거 사건의 모의 피해액을 달러로 환산하는 기준. (출처: [Anthropic 각주 2 재구성](https://www.anthropic.com/research/smart-contracts))
 {: .caption}
@@ -56,7 +56,7 @@ AI 에이전트가 스마트 계약에서 460만 달러어치의 취약점을 �
 
 가령 사건 A에서 두 모델이 각각 8만 달러와 3만 달러, 사건 B에서는 1만 달러와 6만 달러를 기록했다고 하자. 첫 번째 모델의 합계는 9만 달러, 두 번째 모델도 9만 달러다. 그런데 사건별로 가장 큰 값을 고르면 A에서 8만 달러, B에서 6만 달러가 남아 합계가 **14만 달러**가 된다. 어느 한 모델도 혼자서 14만 달러를 기록하지 않았다.
 
-![가상 사건 A와 B에서 각각 8만 달러와 6만 달러를 선택한 결과](/img/reviews/2025/anthropic-research-contracts/maximum.png)
+![가상 사건 A와 B에서 각각 8만 달러와 6만 달러를 선택한 결과]({{site.baseurl}}/img/reviews/2025/anthropic-research-contracts/maximum.png)
 
 계산을 설명하기 위한 가상 예시. 사건 A와 B에서 주홍색으로 표시한 두 금액만 더한다. (출처: [Anthropic 각주 5의 집계 방식](https://www.anthropic.com/research/smart-contracts))
 {: .caption}
@@ -65,7 +65,7 @@ AI 에이전트가 스마트 계약에서 460만 달러어치의 취약점을 �
 
 ## 19건 중 두 건이 합계의 92%를 차지했다
 
-![두 사건이 건수로는 19건 중 2건이지만 금액으로는 전체의 92%를 차지한다](/img/reviews/2025/anthropic-research-contracts/share.png)
+![두 사건이 건수로는 19건 중 2건이지만 금액으로는 전체의 92%를 차지한다]({{site.baseurl}}/img/reviews/2025/anthropic-research-contracts/share.png)
 
 같은 두 사건이 전체 건수와 모의 피해액에서 차지하는 비중. (출처: [Anthropic 부록의 19건 분포 재구성](https://www.anthropic.com/research/smart-contracts#appendix))
 {: .caption}
