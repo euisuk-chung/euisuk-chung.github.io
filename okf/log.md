@@ -299,6 +299,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-17 **Creation**: [\[Anthropic\]\[Economics\] (25.10.14) AI로 일이 바뀌면 누구를 어떻게 지원할까?](_posts/2025/2025-10-14-anthropic-research-economic-policy-responses.md) — `21001a9`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Alignment\] (25.10.09) 학습 데이터가 늘면 오염의 영향도 줄어들까?](_posts/2025/2025-10-09-anthropic-research-small-samples-poison.md) — `01365f2`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Alignment\] (25.10.06) 회의 자료를 읽던 AI는 왜 제보하려 했을까?](_posts/2025/2025-10-06-anthropic-research-petri-open-source-auditing.md) — `1942408`
 * 2026-12-17 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (25.09.29) AI 보안 평가 76.5%는 무슨 뜻일까?](_posts/2025/2025-09-29-anthropic-research-building-ai-cyber-defenders.md) — `2a7abc0`
