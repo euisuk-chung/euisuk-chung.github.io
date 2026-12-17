@@ -46,6 +46,16 @@ visual_sources:
     caption: "다수결이 놓친 정답과 단서 전달로 답이 바뀐 사례. 그림 6(a, b)를 한국어로 재구성한 도식."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/qZkxYTZdpao"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=qZkxYTZdpao">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “나 말고 세 명이 따로 생각했는데도 다 달 기지래.” 대피할 곳을 고르는 중에 이런 얘기를 들으면 저라도 제 판단을 한 번쯤 의심할 것 같습니다. 그런데 그 세 명이 제가 가진 착륙장 정보를 못 봤다면요? 논문에 실린 AI 네 명의 대화에서 의견을 모았을 때는 네 명 모두 틀렸습니다. 착륙장에 관한 단서를 그대로 전달하자 네 명 모두 맞혔습니다. (출처: [그림 6b](https://arxiv.org/html/2611.32606v1#S5.F6))
