@@ -335,6 +335,7 @@
 * [OpenAI DevDay 2025 전체 발표 정리](2025/2025-10-08-OpenAI DevDay 2025 전체 발표 정리.md) - OpenAI DevDay 2025의 Apps SDK, AgentKit(Agent Builder·ChatKit·Evals), Codex 정식 출시와 SDK, GPT-5 Pro·Sora 2 API·GPT-Realtime-Mini 발표와 라이브 데모를 순서대로 정리한다.
 * [Sora 2 출시: 영상 생성 AI의 새로운 패러다임](2025/2025-10-01-Sora 2 출시_ 영상 생성 AI의 새로운 패러다임.md) - Sora 2의 물리 시뮬레이션·오디오 동시 생성 능력과 본인 동의 기반 Cameo 기능, AI 소셜 앱의 설계 철학과 워터마크·C2PA 출처 표시, 기본·심화 프롬프트 구조 분석을 다룬다.
 * [Antrophic, Claude Sonnet 4.5, 차세대 AI 모델 공개](2025/2025-09-30-Antrophic, Claude Sonnet 4.5, 차세대 AI 모델 공개.md) - Claude Sonnet 4.5의 SWE-bench 77.2%·OSWorld 61.4% 성능과 13.4% misaligned behavior 점수, ASL-3 안전장치, Claude Agent SDK의 구성 요소와 가격·모델 ID 체계를 정리한다.
+* [[Anthropic][Engineering] (25.09.29) AI 에이전트에 어떤 정보를 남길까?](2025/2025-09-29-anthropic-research-effective-context-engineering-for-ai-agents.md) - 케이크 수령 시간을 문의하는 가상 사례로 AI 에이전트가 도구를 쓸 때 필요한 정보를 고르고 긴 대화에서 고객의 요청을 보존하는 방법을 살펴본다.
 * [GPT-5-Codex 완벽 가이드: AI 코딩 에이전트의 새로운 패러다임](2025/2025-09-29-GPT-5-Codex 완벽 가이드_ AI 코딩 에이전트의 새로운 패러다임.md) - GPT-5-Codex의 에이전트형 코딩 특성과 'Less is More' 프롬프팅 원칙, Codex CLI 설치법과 시스템 프롬프트 섹션별 분석, SWE-bench 성능 지표와 기업 도입 사례를 정리한다.
 * [[Anthropic][Engineering] (25.09.17) 클로드 답변이 왜 갑자기 이상해졌을까?](2025/2025-09-17-anthropic-research-a-postmortem-of-three-recent-issues.md) - 2025년 8월 클로드의 답변 품질을 떨어뜨린 세 가지 인프라 오류를 서버 라우팅부터 TPU의 토큰 선택 과정까지 살펴본다.
 * [[Anthropic][Economics] (25.09.15) 한국의 클로드 사용량, 3.7%와 3.73은 어떻게 다를까?](2025/2025-09-15-anthropic-research-economic-index-geography.md) - 앤트로픽의 2025년 9월 경제 지수에서 한국의 클로드 대화 비중 3.7%와 생산가능인구를 반영한 사용 지수 3.73이 각각 무엇을 뜻하는지 살펴본다.
