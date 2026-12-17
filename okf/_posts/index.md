@@ -322,6 +322,7 @@
 
 * [[토크] LLM 완벽 입문 가이드: Andrej Karpathy 강의 정리](2025/2025-12-26-[토크] LLM 완벽 입문 가이드_ Andrej Karpathy 강의 정리.md) - Andrej Karpathy 강의를 바탕으로 LLM의 두 파일 구조, 사전학습·미세조정·RLHF, Scaling Laws, Tool Use, LLM OS 개념과 Jailbreak·Prompt Injection·Data Poisoning 보안 위협을 정리한다.
 * [AI 에이전트의 핵심 개념 20가지: 문제와 해결책으로 배우는 실전 가이드](2025/2025-12-19-AI 에이전트의 핵심 개념 20가지_ 문제와 해결책으로 배우는 실전 가이드.md) - Tom Yeh의 Agentic AI Problem Set을 바탕으로 Agent Loop, ReAct, MCP, Graph RAG, Reflection, Tree of Thought 등 에이전트 개념 20가지를 문제 상황·해결책·기업 사례로 설명한다.
+* [[Anthropic][Frontier Red Team] (25.12.18) AI가 매점을 운영한 두 번째 실험에서 무엇을 바꿨나](2025/2025-12-18-anthropic-research-project-vend-2.md) - 앤트로픽의 사내 매점에서 AI 점장에게 관리자를 붙인 뒤 할인과 환불이 어떻게 달라졌는지, 상품별 판매량과 이익률은 왜 엇갈렸는지 살펴봅니다.
 * [[Paper Review] LLaVA: Visual Instruction Tuning - 멀티모달 AI의 새로운 패러다임](2025/2025-12-12-[Paper Review] LLaVA_ Visual Instruction Tuning - 멀티모달 AI의 새로운 패러다임.md) - LLaVA 논문의 GPT-4 기반 158K 멀티모달 instruction 데이터 생성, CLIP-Projection-Vicuna 구조와 2단계 학습, LLaVA-Bench·ScienceQA 결과를 정리하고 공식 코드 구현을 분석한다.
 * [[Paper Review] LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models](2025/2025-12-12-[Paper Review] LLaVA-PruMerge_ Adaptive Token Reduction for Efficient Large Multimodal Models.md) - LLaVA-PruMerge 논문의 [CLS] 어텐션 IQR 이상치 기반 적응적 토큰 선택, 키 유사도 k-NN 클러스터링 병합, PruMerge+의 공간 균등 샘플링과 최대 14배 토큰 압축 시 벤치마크·효율성 결과를 정리한다.
 * [F-Lab AI 역량 진단 테스트 - 정답 및 해설](2025/2025-12-12-F-Lab AI 역량 진단 테스트 - 정답 및 해설.md) - F-Lab AI 역량 진단 테스트 25문항을 LLM 한계, Temperature, RAG 청킹·하이브리드 검색·리랭킹, Function Calling, 가드레일, 에이전트 메모리, 멀티모달 RAG 관점에서 정답과 오답 이유까지 해설한다.
