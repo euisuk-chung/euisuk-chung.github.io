@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-19 **Review**: [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/481) — 검토 대기 · PR #481 · `5948b6c`
 * 2026-12-19 **Review**: [\[Model Review\] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/480) — 검토 대기 · PR #480 · `b1891c2`
 * 2026-12-19 **Review**: [\[Paper Review\] EvolveCast — 새 소식을 들은 AI는 왜 전망을 조금만 바꿀까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/478) — 병합 완료 · PR #478 · `7d90751`
 * 2026-12-19 **Review**: [\[Paper Review\] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/475) — 병합 완료 · PR #475 · `6065fb4`
