@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/472) — 검토 대기 · 한 번의 사건 결과로는 알기 어려운 확률의 불확실성을 사람들의 예측으로 학습하는 방법과 언어 모델의 예측 오차가 줄어든 조건을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](2026/2026-12-18-lm-forecaster-evaluation.md) - 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.
