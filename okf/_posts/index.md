@@ -3,6 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/449) — 검토 대기 · 사람의 평점 분포를 언어 모델에 학습시키는 방법을 살펴보고, 최빈 응답 정확도가 같아도 평가자 간 의견 차이를 포착하는 능력이 어떻게 달라지는지 비교합니다.
 * [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/447) — 검토 대기 · Aurora가 글과 시계열 이미지로 과거 구간의 가중치와 미래 파형을 정하는 과정을 살펴보고, 다섯 벤치마크에서 제로샷 예측 성능을 비교합니다.
 * [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/446) — 검토 대기 · 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.
 * [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/445) — 검토 대기 · δ-Adapter가 기존 시계열 예측기의 가중치를 고정한 채 입출력을 보정하는 원리와 예측 길이별 오차, 두 가지 예측 구간의 포함률을 살펴봅니다.
