@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="448" viewBox="0 0 760 448" role="img" aria-labelledby="title desc">
+  <title id="title">Exchange에서 DistPred의 예측 길이별 오차 감소량</title>
+  <desc id="desc">보정 전 오차에서 보정 후 오차를 뺀 값입니다. 96일에서 입력 보정은 오차를 0.004 늘리고 출력 보정은 그대로였지만 720일에서는 각각 0.156과 0.095를 줄였습니다.</desc>
+  <rect width="760" height="448" rx="18" fill="#f5f8fa"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="23" fill="#16344a" style="font-variant-numeric:tabular-nums">
+    <text x="25" y="41" font-size="25" font-weight="700">오차 감소량</text>
+    <rect x="342" y="21" width="22" height="22" fill="#006b61"/><text x="377" y="41">입력 Ada-X</text>
+    <rect x="550" y="21" width="22" height="22" fill="#a0431c"/><text x="585" y="41">출력 Ada-Y</text>
+    <path d="M170 65v321" stroke="#698095" stroke-width="2"/>
+    <path d="M320 65v321M470 65v321M620 65v321" stroke="#c6d1da" stroke-dasharray="5 5"/>
+    <g text-anchor="middle" font-size="21">
+      <text x="170" y="420">0</text><text x="320" y="420">0.05</text><text x="470" y="420">0.10</text><text x="620" y="420">0.15</text>
+    </g>
+    <text x="120" y="110" font-weight="700" text-anchor="end">96일</text>
+    <rect x="158" y="75" width="12" height="23" fill="#006b61"/><text x="180" y="95" fill="#006b61">−0.004</text>
+    <rect x="170" y="106" width="0" height="23" fill="#a0431c"/><text x="180" y="126" fill="#a0431c">0.000</text>
+    <text x="120" y="190" font-weight="700" text-anchor="end">192일</text>
+    <rect x="170" y="155" width="12" height="23" fill="#006b61"/><text x="192" y="175" fill="#006b61">0.004</text>
+    <rect x="170" y="186" width="24" height="23" fill="#a0431c"/><text x="204" y="206" fill="#a0431c">0.008</text>
+    <text x="120" y="270" font-weight="700" text-anchor="end">336일</text>
+    <rect x="170" y="235" width="114" height="23" fill="#006b61"/><text x="294" y="255" fill="#006b61">0.038</text>
+    <rect x="170" y="266" width="75" height="23" fill="#a0431c"/><text x="255" y="286" fill="#a0431c">0.025</text>
+    <text x="120" y="350" font-weight="700" text-anchor="end">720일</text>
+    <rect x="170" y="315" width="468" height="23" fill="#006b61"/><text x="648" y="335" fill="#006b61">0.156</text>
+    <rect x="170" y="346" width="285" height="23" fill="#a0431c"/><text x="465" y="366" fill="#a0431c">0.095</text>
+  </g>
+</svg>
