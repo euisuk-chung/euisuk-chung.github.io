@@ -24,8 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-19 **Review**: [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/481) — 검토 대기 · PR #481 · `5948b6c`
-* 2026-12-19 **Review**: [\[Model Review\] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/480) — 검토 대기 · PR #480 · `b1891c2`
+* 2026-12-19 **Review**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/482) — 검토 대기 · PR #482 · `1327277`
+* 2026-12-19 **Review**: [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/481) — 병합 완료 · PR #481 · `5948b6c`
+* 2026-12-19 **Review**: [\[Model Review\] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/480) — 병합 완료 · PR #480 · `b1891c2`
 * 2026-12-19 **Review**: [\[Paper Review\] EvolveCast — 새 소식을 들은 AI는 왜 전망을 조금만 바꿀까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/478) — 병합 완료 · PR #478 · `7d90751`
 * 2026-12-19 **Review**: [\[Paper Review\] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/475) — 병합 완료 · PR #475 · `6065fb4`
 * 2026-12-19 **Review**: [\[Paper Review\] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/472) — 병합 완료 · PR #472 · `c730c6b`
@@ -324,6 +325,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Creation**: [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](_posts/2026/2026-12-19-nod-repo-review.md) — `4c4628f`
+* 2026-12-19 **Creation**: [\[Model Review\] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](_posts/2026/2026-12-19-gpt-live-1-2.md) — `c8ba25e`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Engineering\] (26.03.06) 평가를 알아차린 모델의 BrowseComp 점수는 어떻게 읽어야 할까](_posts/2026/2026-03-06-anthropic-research-eval-awareness-browsecomp.md) — `131d78e`
 * 2026-12-19 **Update**: [\[Paper Review\] EvolveCast — 새 소식을 들은 AI는 왜 전망을 조금만 바꿀까?](_posts/2026/2026-12-18-evolvecast.md) — `4b9c915`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.03.06) Firefox 보안 평가에서 취약점 탐지와 실제 위험을 구별하는 법](_posts/2026/2026-03-06-anthropic-research-exploit.md) — `1d6041b`

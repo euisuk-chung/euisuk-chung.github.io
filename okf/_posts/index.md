@@ -3,12 +3,13 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
-* [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/481) — 검토 대기 · Nod의 모의 메일함과 Gmail 승인 테스트를 따라가며 서버가 발송 권한을 판단하고 중복 클릭과 실행 결과가 불확실한 상황을 처리하는 과정을 살펴봅니다.
-* [\[Model Review\] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/480) — 검토 대기 · GPT-Live-1.2가 말을 하면서 화면 변화를 반영하는 방식과 영상 안전 응답률 93.8%의 의미를 실제 경고가 작동하는 조건과 함께 살펴봅니다.
+* [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/482) — 검토 대기 · 코딩 에이전트 11개 시스템의 실행 루프와 편집 도구, 권한 검사, 기억과 위임 방식을 비교하고 하네스가 플랫폼으로 바뀌는 과정을 살펴봅니다.
 <!-- okf-review-index:end -->
 
 ## 2026
 
+* [[Repo Review] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](2026/2026-12-19-nod-repo-review.md) - Nod의 모의 메일함과 Gmail 승인 테스트를 따라가며 서버가 발송 권한을 판단하고 중복 클릭과 실행 결과가 불확실한 상황을 처리하는 과정을 살펴봅니다.
+* [[Model Review] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](2026/2026-12-19-gpt-live-1-2.md) - GPT-Live-1.2가 말을 하면서 화면 변화를 반영하는 방식과 영상 안전 응답률 93.8%의 의미를 실제 경고가 작동하는 조건과 함께 살펴봅니다.
 * [[Paper Review] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](2026/2026-12-18-lm-forecaster-evaluation.md) - 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.
 * [[ICML 2026] 비 올 확률 70%, 야외 공연을 취소할까? — AI 예측 워크숍 84편 읽기](2026/2026-12-18-icml-forecasting-workshop.md) - ICML 2026 AI 예측 워크숍 구두 발표 5편을 살펴보고, 채택 논문 84편을 판단의 불확실성부터 예측시장과 시계열 응용까지 주제별로 정리합니다.
 * [[Paper Review] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](2026/2026-12-18-geopolitical-elicitation.md) - 같은 국가 지표를 두고 언어 모델에 상승 확률과 예상 점수를 각각 물었을 때 두 국가 집단의 전망이 어떻게 달라지는지 살펴봅니다.
