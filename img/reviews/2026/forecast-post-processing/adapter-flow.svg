@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" role="img" aria-labelledby="title desc">
+  <title id="title">Ada-X+Y의 예측과 학습</title>
+  <desc id="desc">입력 보정, 고정 예측기, 출력 보정을 거쳐 예측합니다. 역전파는 고정 예측기를 통과하며 두 보정기만 갱신합니다.</desc>
+  <rect width="760" height="336" fill="#f5f8fa" rx="18"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#16344a">
+    <text x="26" y="43" font-size="25" font-weight="700">예측할 때</text>
+    <text x="730" y="43" text-anchor="end" font-size="22">과거 관측값에서 최종 예측까지 →</text>
+    <rect x="24" y="68" width="198" height="108" rx="10" fill="#006b61"/>
+    <rect x="281" y="68" width="198" height="108" rx="10" fill="#233d58"/>
+    <rect x="538" y="68" width="198" height="108" rx="10" fill="#006b61"/>
+    <g fill="white" text-anchor="middle">
+      <g font-size="27" font-weight="700">
+        <text x="123" y="111">Ada-X</text><text x="380" y="111">예측기 F</text><text x="637" y="111">Ada-Y</text>
+      </g>
+      <g font-size="24">
+        <text x="123" y="149">입력 보정</text><text x="380" y="149">가중치 고정</text><text x="637" y="149">출력 보정</text>
+      </g>
+    </g>
+    <path d="M230 122h40l-10 -10m10 10l-10 10 M487 122h40l-10 -10m10 10l-10 10" fill="none" stroke="#233d58" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M637 189v38H123v-38M114 200l9 -11 9 11" stroke="#006b61" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <text x="380" y="213" text-anchor="middle" font-size="22" fill="#00574e">손실 기울기 전달</text>
+    <text x="26" y="291" font-size="25" font-weight="700">학습할 때</text>
+    <text x="730" y="291" text-anchor="end" font-size="22">한 번의 역전파로 Ada-X와 Ada-Y를 함께 갱신</text>
+  </g>
+</svg>
