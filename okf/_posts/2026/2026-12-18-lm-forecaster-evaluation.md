@@ -44,6 +44,16 @@ visual_sources:
     caption: "뉴스에서 생성한 4지선다 문항의 무작위 선택 기준선과 DeBERTa 정확도. Paleka 외, ICLR 2026 학회본 부록 C 16쪽 수치로 리뷰어가 작성한 그래프입니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Vjcrd-EvIAU"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Vjcrd-EvIAU">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 2021년에 “엘리자베스 2세는 100세가 될까요?”라는 질문을 받았다고 가정해 보겠습니다. 당시의 정보만으로는 여왕의 건강과 기대 수명을 따져 봐야 할 듯합니다. 그런데 출제자가 한마디 덧붙입니다. **“2025년까지 정답이 확정된 문제만 골랐습니다.”** 여왕의 100세 생일은 2026년에 돌아옵니다. 2025년에 벌써 채점할 수 있다면 답은 ‘아니요’로 정해집니다. (출처: [2.1절의 예시](https://proceedings.iclr.cc/paper_files/paper/2026/file/b9d69c72e4587ddf3fa6352890aefc4f-Paper-Conference.pdf#page=3))
