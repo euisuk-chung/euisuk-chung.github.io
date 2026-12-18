@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-10-18T21:26:18Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-compiler/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-building-c-compiler/"
 ---
@@ -24,10 +25,8 @@ redirect_from:
 
 ## 여러 작업을 한 저장소에서 합치기
 
-작업을 병렬화하면 서로 다른 구성 요소를 동시에 고칠 수 있지만, 여러 에이전트가 같은 실패에 달려들거나 서로의 진전을 되돌릴 수 있습니다. 이 실험에서 버전 관리와 반복 가능한 테스트는 팀의 공통 상태였습니다. 에이전트가 수정한 뒤 테스트 결과를 읽고, 그 결과를 다음 작업의 입력으로 삼을 수 있어야 세션이 바뀌어도 작업이 이어졌습니다.
+작업을 병렬화하면 서로 다른 구성 요소를 동시에 고칠 수 있지만, 여러 에이전트가 같은 실패에 달려들거나 서로의 진전을 되돌릴 수 있습니다. 이 실험에서 버전 관리와 반복 가능한 테스트는 팀의 공통 상태였습니다. 에이전트가 수정한 뒤 테스트 결과를 읽고, 그 결과를 다음 작업의 입력으로 삼을 수 있어야 세션이 바뀌어도 작업이 이어졌습니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/building-c-compiler))
 
 ## 커널 빌드가 보여 주는 범위
 
 커널 빌드는 상당히 많은 컴파일러 기능을 함께 검증하는 기준입니다. 컴파일러를 실제 도구로 평가할 때에는 생성 코드의 성능, 진단 품질, 지원하는 대상과 라이브러리까지 따로 봐야 합니다. 이 사례가 특히 잘 보여 주는 부분은 모델 수를 늘리는 것만으로는 검증 범위가 넓어지지 않는다는 점입니다. 어떤 성공 기준을 설정하는지가 결과물의 성격을 결정했습니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/building-c-compiler)
