@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-11-18T17:12:33.276Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-interviews/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-81k-interviews/"
 ---
@@ -26,6 +27,4 @@ redirect_from:
 
 ## 기대하는 사람과 걱정하는 사람이 꼭 갈라지지는 않았습니다
 
-응답에는 일을 더 빠르게 하면서도 스스로 판단하는 능력을 잃을까 걱정하는 사례가 함께 있었습니다. 정해진 답을 고르는 설문과 달리, 같은 사람이 여러 감정을 어떻게 설명하는지 살펴볼 수 있는 방식입니다. Claude에 계정이 있고 초대에 응한 이용자의 답이라는 점을 감안하면 질적 결과를 각 나라 전체로 확대하기는 어렵습니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/features/81k-interviews)
+응답에는 일을 더 빠르게 하면서도 스스로 판단하는 능력을 잃을까 걱정하는 사례가 함께 있었습니다. 정해진 답을 고르는 설문과 달리, 같은 사람이 여러 감정을 어떻게 설명하는지 살펴볼 수 있는 방식입니다. Claude에 계정이 있고 초대에 응한 이용자의 답이라는 점을 감안하면 질적 결과를 각 나라 전체로 확대하기는 어렵습니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/features/81k-interviews))
