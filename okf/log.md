@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-19 **Review**: [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/484) — 검토 대기 · PR #484 · `5a74157`
+* 2026-12-19 **Review**: [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/484) — 병합 완료 · PR #484 · `5a74157`
 * 2026-12-19 **Review**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/482) — 병합 완료 · PR #482 · `1327277`
 * 2026-12-19 **Review**: [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/481) — 병합 완료 · PR #481 · `5948b6c`
 * 2026-12-19 **Review**: [\[Model Review\] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/480) — 병합 완료 · PR #480 · `b1891c2`
@@ -326,6 +326,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](_posts/2026/2026-12-18-bayesian-linguistic-forecaster.md) — `8d20094`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Interpretability\] (26.03.13) 새 모델의 행동 차이를 내부 표현에서 먼저 찾을 수 있을까](_posts/2026/2026-03-13-anthropic-research-diff-tool.md) — `7a7aeba`
 * 2026-12-19 **Creation**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](_posts/2026/2026-12-19-harness-engineering-eleven-agents.md) — `17240a9`
 * 2026-12-19 **Creation**: [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](_posts/2026/2026-12-19-nod-repo-review.md) — `4c4628f`
