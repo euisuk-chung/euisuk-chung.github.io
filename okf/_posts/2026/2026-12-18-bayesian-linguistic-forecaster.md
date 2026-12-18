@@ -57,6 +57,16 @@ visual_sources:
     caption: "첫 시행에서의 출처별 평균 도구 호출 횟수. Kevin Murphy, 그림 4, PDF 4쪽. CC BY 4.0, 원문 발췌, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/dBig-Oi-Xdk"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=dBig-Oi-Xdk">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “2025년 7월 1일 전에 WorldAtlas.com 지도에 ‘Gulf of America’라는 이름이 표시될까?” 이 문제를 다섯 번 풀게 했더니 한 번은 28%, 또 한 번은 83%가 나왔습니다. 무엇을 찾아봤길래 같은 모델의 답이 이렇게 갈렸을까요? (출처: [그림 3](https://openreview.net/pdf?id=Iw4jKx6hIx#page=4))
