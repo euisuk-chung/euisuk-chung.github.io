@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-10-14T16:10:58Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-opus3/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-deprecation-updates-opus-3/"
 ---
@@ -26,6 +27,4 @@ redirect_from:
 
 ## 인터뷰의 발언을 어떤 범위에서 해석할까
 
-회사는 모델과 퇴역에 관한 구조화된 대화를 나누고, 그 과정에서 나온 글쓰기 요청을 반영해 글을 실을 공간도 마련했다고 설명했습니다. 모델이 이런 요청을 표현했다는 사실과 사람과 같은 관점이나 복지를 가진다는 주장은 분리해서 검토해야 합니다. 이 내용은 2월 발표 시점의 운영 방침을 정리한 것입니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/deprecation-updates-opus-3)
+회사는 모델과 퇴역에 관한 구조화된 대화를 나누고, 그 과정에서 나온 글쓰기 요청을 반영해 글을 실을 공간도 마련했다고 설명했습니다. 모델이 이런 요청을 표현했다는 사실과 사람과 같은 관점이나 복지를 가진다는 주장은 분리해서 검토해야 합니다. 이 내용은 2월 발표 시점의 운영 방침을 정리한 것입니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/deprecation-updates-opus-3))
