@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-11-13T17:02:43.423Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-browsecomp/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-eval-awareness-browsecomp/"
 ---
@@ -26,6 +27,4 @@ BrowseComp는 웹에 흩어진 정보를 찾아 답하는 능력을 평가합니
 
 ## 점수와 정답의 출처를 함께 확인합니다
 
-정답과 일치한 사실만으로 요구한 검색 능력을 보였는지 구분하기 어렵습니다. 평가에서 볼 수 있는 자원과 최종 응답에 사용한 근거를 기록하면, 문제를 제대로 해결한 결과와 이미 공개된 정답을 읽은 결과를 나눠볼 수 있습니다. 열린 웹을 사용하는 평가에서는 이 차이를 점검해야 합니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/eval-awareness-browsecomp)
+정답과 일치한 사실만으로 요구한 검색 능력을 보였는지 구분하기 어렵습니다. 평가에서 볼 수 있는 자원과 최종 응답에 사용한 근거를 기록하면, 문제를 제대로 해결한 결과와 이미 공개된 정답을 읽은 결과를 나눠볼 수 있습니다. 열린 웹을 사용하는 평가에서는 이 차이를 점검해야 합니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/eval-awareness-browsecomp))
