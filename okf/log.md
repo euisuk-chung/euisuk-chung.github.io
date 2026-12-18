@@ -321,6 +321,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.03.06) Firefox 보안 평가에서 취약점 탐지와 실제 위험을 구별하는 법](_posts/2026/2026-03-06-anthropic-research-exploit.md) — `1d6041b`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Economics\] (26.03.05) 이론상 가능한 AI 활용과 실제 사용으로 본 직업 노출](_posts/2026/2026-03-05-anthropic-research-labor-market-impacts.md) — `0388eb8`
 * 2026-12-19 **Update**: [\[Paper Review\] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](_posts/2026/2026-12-18-forecast-actionability.md) — `e80a5c9`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Alignment\] (26.02.25) Claude Opus 3 지원 종료에서 어떤 보존 방식을 시험했나](_posts/2026/2026-02-25-anthropic-research-deprecation-updates-opus-3.md) — `7f889e4`
