@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="344" viewBox="0 0 700 344" role="img" aria-labelledby="title desc">
+  <title id="title">채점 시점으로 알 수 있는 정답</title>
+  <desc id="desc">2021년에 엘리자베스 2세가 100세가 될지 물었다고 가정합니다. 2025년에 이미 채점할 수 있는 질문이라면 2026년에야 가능한 예는 정답에서 제외됩니다.</desc>
+  <rect width="700" height="344" rx="14" fill="#142c41"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" fill="#fff">
+    <text x="34" y="52" font-size="28" font-weight="700">엘리자베스 2세는 100세가 될까요?</text>
+    <path d="M78 135 H380" stroke="#69decc" stroke-width="4"/>
+    <path d="M380 135 H617" stroke="#99b3c9" stroke-dasharray="7 7" stroke-width="3"/>
+    <g text-anchor="middle" font-weight="700" font-size="25">
+      <text x="78" y="112">2021</text>
+      <text x="380" y="112" fill="#69decc">2025</text>
+      <text x="617" y="112">2026</text>
+    </g>
+    <circle cx="78" cy="135" r="7" fill="#69decc"/>
+    <circle cx="380" cy="135" r="11" fill="#69decc"/>
+    <circle cx="617" cy="135" r="8" stroke="#bed3e1" stroke-width="3" fill="#142c41"/>
+    <g text-anchor="middle" font-size="23">
+      <text x="78" y="180">질문 작성</text>
+      <text x="380" y="180" fill="#69decc" font-weight="700">채점 가능</text>
+      <text x="617" y="180">100세 생일</text>
+    </g>
+    <rect x="24" y="210" width="652" height="112" rx="10" fill="#203f58"/>
+    <g font-size="23">
+      <text x="50" y="254" font-weight="700">예</text>
+      <text x="175" y="254">2026년 생일이 와야 확정할 수 있습니다.</text>
+      <text x="50" y="297" fill="#69decc" font-weight="700">아니요</text>
+      <text x="175" y="297" fill="#69decc">생일 전에 사망하면 바로 확정됩니다.</text>
+    </g>
+  </g>
+</svg>
