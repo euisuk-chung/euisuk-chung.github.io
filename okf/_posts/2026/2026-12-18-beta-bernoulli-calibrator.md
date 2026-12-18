@@ -59,6 +59,16 @@ visual_sources:
     license: "CC BY 4.0"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/eDJ-4wM2Uvk"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=eDJ-4wM2Uvk">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 다음 달에 신제품을 출시할 수 있을지 두 팀에 물어봤다고 해 보겠습니다. 첫 팀의 다섯 명은 모두 70%라고 답했습니다. 다른 팀의 답은 40%, 50%, 70%, 90%, 100%였습니다. **두 팀 모두 평균은 70%입니다.** 어느 쪽 회의에 참석해 사람들 이야기를 더 들어 보고 싶으신가요?
