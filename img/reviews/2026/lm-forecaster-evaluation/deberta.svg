@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="380" viewBox="0 0 700 380" role="img" aria-labelledby="title desc">
+  <title id="title">뉴스에서 만든 4지선다 문항의 정답률</title>
+  <desc id="desc">무작위 선택의 정답률은 25퍼센트입니다. 외부 검색을 쓰지 않은 DeBERTa 분류기는 Dai 등의 문항에서 최대 80퍼센트, 연구진이 다시 만든 문항에서 55퍼센트를 기록했습니다.</desc>
+  <rect width="700" height="380" fill="#f4f7fb" rx="16"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" fill="#162f48">
+    <text x="37" y="48" font-size="27" font-weight="700">뉴스로 만든 4지선다 문항의 정답률</text>
+    <path d="M40 78V308 M195 78V308 M350 78V308 M505 78V308 M660 78V308" stroke="#d3e0ed" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <g font-size="22" font-weight="600">
+      <text x="40" y="103">무작위 선택</text>
+      <text x="40" y="183">DeBERTa · Dai 등의 공개 문항</text>
+      <text x="40" y="263">DeBERTa · 연구진이 다시 만든 문항</text>
+    </g>
+    <rect x="40" y="115" width="155" height="26" fill="#75869b" rx="4"/>
+    <rect x="40" y="195" width="496" height="26" fill="#046d69" rx="4"/>
+    <rect x="40" y="275" width="341" height="26" fill="#3463a7" rx="4"/>
+    <g font-weight="700" font-size="24">
+      <text x="209" y="137">25%</text>
+      <text x="549" y="217" fill="#046d69">최대 80%</text>
+      <text x="395" y="297" fill="#3463a7">55%</text>
+    </g>
+    <path d="M40 319H660" stroke="#849bb0" stroke-width="2"/>
+    <g text-anchor="middle" fill="#435a71" font-size="20">
+      <text x="40" y="351">0</text>
+      <text x="195" y="351">25</text>
+      <text x="350" y="351">50</text>
+      <text x="505" y="351">75</text>
+      <text x="660" y="351">100%</text>
+    </g>
+  </g>
+</svg>
