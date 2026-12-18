@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/457) — 검토 대기 · PR #457 · `c1e9daa`
+* 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/457) — 병합 완료 · PR #457 · `c1e9daa`
 * 2026-12-18 **Review**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/456) — 병합 완료 · PR #456 · `f35fde0`
 * 2026-12-18 **Review**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/455) — 병합 완료 · PR #455 · `ab8b33b`
 * 2026-12-18 **Review**: [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/454) — 병합 완료 · PR #454 · `f94139b`
@@ -315,6 +315,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Update**: [\[Anthropic\]\[Engineering\] (26.01.21) 모델이 채용 과제를 잘 풀면 어떤 능력을 다시 측정해야 할까](_posts/2026/2026-01-21-anthropic-research-ai-resistant-technical-evaluations.md) — `debc798`
+* 2026-12-18 **Update**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](_posts/2026/2026-12-18-anyjev-paper-review.md) — `d1e92cb`
 * 2026-12-18 **Creation**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](_posts/2026/2026-12-18-forecasting-tournament.md) — `dfdde2f`
 * 2026-12-18 **Creation**: [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](_posts/2026/2026-12-18-bayesian-linguistic-forecaster.md) — `ae22016`
 * 2026-12-18 **Creation**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](_posts/2026/2026-12-18-geopolitical-elicitation.md) — `21192f1`
