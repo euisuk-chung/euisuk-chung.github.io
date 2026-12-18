@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/484) — 검토 대기 · BLF가 검색할 때마다 근거와 확률을 갱신하는 과정을 따라가며, 다섯 시행의 집계와 출처별 보정이 예측 점수에 미친 영향을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](2026/2026-12-19-nod-repo-review.md) - Nod의 모의 메일함과 Gmail 승인 테스트를 따라가며 서버가 발송 권한을 판단하고 중복 클릭과 실행 결과가 불확실한 상황을 처리하는 과정을 살펴봅니다.
