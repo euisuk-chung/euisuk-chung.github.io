@@ -55,6 +55,16 @@ visual_sources:
     caption: "Qwen2.5-7B의 미세 조정 5회 평균 KL 발산. Chen 외, NeurIPS 2025, 표 1의 수치로 리뷰어가 작성했습니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/DsW0HvU4Uwg"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=DsW0HvU4Uwg">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 뉴스 요약문 두 편을 다섯 명에게 보여 주고 1점부터 5점까지 점수를 매겨 달라고 해 볼까요? 첫 요약에는 모두 3점을 줬습니다. 두 번째에는 세 명이 3점, 한 명이 1점, 나머지 한 명이 5점을 줬습니다. **평균도 가장 많이 나온 점수도 3점입니다.** 두 번째 요약을 두고 정반대의 평가가 나왔다는 사실은 어느 숫자에서도 드러나지 않습니다.
