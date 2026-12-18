@@ -24,6 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-18 **Review**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/447) — 검토 대기 · PR #447 · `2b0363d`
+* 2026-12-18 **Review**: [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/446) — 검토 대기 · PR #446 · `3d80a99`
+* 2026-12-18 **Review**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/445) — 검토 대기 · PR #445 · `caebacf`
 * 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/437) — 병합 완료 · PR #437 · `908022b`
 * 2026-12-18 **Review**: [\[Repo Review\] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/436) — 병합 완료 · PR #436 · `f3ded0e`
 * 2026-12-18 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/427) — 병합 완료 · PR #427 · `dce07d1`

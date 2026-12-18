@@ -1,5 +1,13 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/447) — 검토 대기 · Aurora가 글과 시계열 이미지로 과거 구간의 가중치와 미래 파형을 정하는 과정을 살펴보고, 다섯 벤치마크에서 제로샷 예측 성능을 비교합니다.
+* [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/446) — 검토 대기 · 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.
+* [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/445) — 검토 대기 · δ-Adapter가 기존 시계열 예측기의 가중치를 고정한 채 입출력을 보정하는 원리와 예측 길이별 오차, 두 가지 예측 구간의 포함률을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](2026/2026-12-18-anyjev-repo-review.md) - AnyJev가 보기의 위치별 로그 확률을 선택지별로 합치는 과정을 따라가며 배치 보정과 조기 종료가 분류 결과에 미치는 영향을 살펴봅니다.
