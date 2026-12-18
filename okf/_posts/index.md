@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Model Review\] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/480) — 검토 대기 · GPT-Live-1.2가 말을 하면서 화면 변화를 반영하는 방식과 영상 안전 응답률 93.8%의 의미를 실제 경고가 작동하는 조건과 함께 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](2026/2026-12-18-lm-forecaster-evaluation.md) - 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.
