@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344" role="img" aria-labelledby="title desc">
+<title id="title">평균도 최빈값도 3점인 두 평가</title>
+<desc id="desc">왼쪽은 5명 모두 3점, 오른쪽은 1점과 5점이 1명씩이고 3점은 3명입니다. 점 하나가 평가 한 건입니다.</desc>
+<rect width="720" height="344" rx="15" fill="#f4f7fb"/>
+<g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="23" fill="#1c3652" text-anchor="middle">
+  <text x="360" y="43" font-size="28" font-weight="700">평균 3점 · 가장 많은 표를 받은 점수도 3점</text>
+  <path stroke="#bccad9" stroke-width="2" d="M360 75V313 M36 236H322 M398 236H684"/>
+  <g fill="#036d69">
+    <circle cx="179" cy="216" r="12"/><circle cx="179" cy="186" r="12"/><circle cx="179" cy="156" r="12"/><circle cx="179" cy="126" r="12"/><circle cx="179" cy="96" r="12"/>
+  </g>
+  <g fill="#3859ac">
+    <circle cx="425" cy="216" r="12"/><circle cx="541" cy="216" r="12"/><circle cx="541" cy="186" r="12"/><circle cx="541" cy="156" r="12"/><circle cx="657" cy="216" r="12"/>
+  </g>
+  <g font-size="21">
+    <text x="63" y="264">1점</text><text x="121" y="264">2점</text><text x="179" y="264">3점</text><text x="237" y="264">4점</text><text x="295" y="264">5점</text>
+    <text x="425" y="264">1점</text><text x="483" y="264">2점</text><text x="541" y="264">3점</text><text x="599" y="264">4점</text><text x="657" y="264">5점</text>
+  </g>
+  <text x="179" y="311" fill="#036d69" font-weight="700">전원 3점</text>
+  <text x="541" y="311" fill="#3859ac" font-weight="700">3점 3명, 양 끝에 1명씩</text>
+</g>
+</svg>

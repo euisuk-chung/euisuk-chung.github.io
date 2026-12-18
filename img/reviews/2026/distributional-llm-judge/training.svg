@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="408" viewBox="0 0 720 408" role="img" aria-labelledby="title desc">
+<title id="title">분포 정렬 학습의 두 단계</title>
+<desc id="desc">첫 단계에서는 모델 출력을 고정하고 사람의 투표 비율 근처에서 KL 발산이 커지는 분포를 찾습니다. 다음 단계에서는 이 분포와 원래 최빈 라벨을 고정해 혼합 손실이 작아지도록 모델을 갱신합니다.</desc>
+<rect width="720" height="408" fill="#142b42" rx="16"/>
+<g font-family="'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif" fill="white" font-size="22">
+  <text x="33" y="47" font-size="27" font-weight="700">1   모델을 고정하고 목표 분포를 바꿉니다</text>
+  <rect x="32" y="71" width="655" height="109" rx="10" fill="#204057"/>
+  <g text-anchor="middle" font-weight="700" fill="#81efdc">
+    <text x="175" y="113">사람의 투표 비율</text>
+    <text x="535" y="113">교란한 분포</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="175" y="150">허용 반경 안에서 탐색</text>
+    <text x="535" y="150">모델과의 KL 발산 증가</text>
+  </g>
+  <path d="M321 122H382 M371 110L384 122 371 134" fill="none" stroke="#84ecda" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+  <text x="33" y="233" font-size="27" font-weight="700">2   목표를 고정하고 모델을 갱신합니다</text>
+  <rect x="32" y="257" width="655" height="121" rx="10" fill="#204057"/>
+  <g text-anchor="middle">
+    <text x="185" y="305" fill="#81efdc" font-weight="700">교란한 분포 → KL 발산</text>
+    <text x="185" y="345" fill="#ffda90" font-weight="700">원래 최빈값 → 교차 엔트로피</text>
+    <text x="551" y="304" font-weight="700">혼합 손실 감소</text>
+    <text x="551" y="344">모델 파라미터 조정</text>
+  </g>
+  <path d="M343 298H363V336H343 M363 317H405 M394 305L407 317 394 329" fill="none" stroke="#cbd9ea" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+</g>
+</svg>

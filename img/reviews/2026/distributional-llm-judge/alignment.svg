@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410" role="img" aria-labelledby="title desc">
+<title id="title">Qwen2.5-7B의 KL 발산</title>
+<desc id="desc">네 과제에서 모두 분포 정렬의 KL 발산이 단일 라벨 정렬보다 작습니다. 점은 다섯 번 미세 조정한 결과의 평균입니다.</desc>
+<rect width="720" height="410" rx="15" fill="#f4f7fb"/>
+<g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="22" fill="#172e48">
+<text x="32" y="44" font-size="26" font-weight="700">Qwen2.5-7B · KL 발산이 작을수록 사람과 유사</text>
+<circle cx="210" cy="85" r="8" fill="#036d69"/><text x="230" y="92">분포 정렬</text>
+<rect x="411" y="77" width="16" height="16" fill="#4564b5"/><text x="439" y="92">단일 라벨 정렬</text>
+
+<path d="M170 117V352" stroke="#d8e0eb" stroke-width="2"/><text x="170" y="384" text-anchor="middle" font-size="20">0.0</text>
+<path d="M272 117V352" stroke="#d8e0eb" stroke-width="2"/><text x="272" y="384" text-anchor="middle" font-size="20">0.2</text>
+<path d="M374 117V352" stroke="#d8e0eb" stroke-width="2"/><text x="374" y="384" text-anchor="middle" font-size="20">0.4</text>
+<path d="M476 117V352" stroke="#d8e0eb" stroke-width="2"/><text x="476" y="384" text-anchor="middle" font-size="20">0.6</text>
+<path d="M578 117V352" stroke="#d8e0eb" stroke-width="2"/><text x="578" y="384" text-anchor="middle" font-size="20">0.8</text>
+<path d="M680 117V352" stroke="#d8e0eb" stroke-width="2"/><text x="680" y="384" text-anchor="middle" font-size="20">1.0</text>
+<text x="140" y="153" text-anchor="end" font-weight="600">SNLI</text>
+ <path d="M287.3 145H476.0" stroke="#afc0d8" stroke-width="5"/>
+ <circle cx="287.3" cy="145" r="9" fill="#036d69"/>
+ <text x="269.3" y="153" fill="#036d69" text-anchor="end" font-weight="700">0.23</text>
+ <rect x="468.0" y="137" width="16" height="16" fill="#4564b5"/>
+ <text x="494.0" y="153" fill="#3859ac" font-weight="700">0.60</text>
+<text x="140" y="213" text-anchor="end" font-weight="600">MNLI</text>
+ <path d="M287.3 205H496.4" stroke="#afc0d8" stroke-width="5"/>
+ <circle cx="287.3" cy="205" r="9" fill="#036d69"/>
+ <text x="269.3" y="213" fill="#036d69" text-anchor="end" font-weight="700">0.23</text>
+ <rect x="488.4" y="197" width="16" height="16" fill="#4564b5"/>
+ <text x="514.4" y="213" fill="#3859ac" font-weight="700">0.64</text>
+<text x="140" y="273" text-anchor="end" font-weight="600">SummEval</text>
+ <path d="M440.29999999999995 265H542.3" stroke="#afc0d8" stroke-width="5"/>
+ <circle cx="440.29999999999995" cy="265" r="9" fill="#036d69"/>
+ <text x="422.29999999999995" y="273" fill="#036d69" text-anchor="end" font-weight="700">0.53</text>
+ <rect x="534.3" y="257" width="16" height="16" fill="#4564b5"/>
+ <text x="560.3" y="273" fill="#3859ac" font-weight="700">0.73</text>
+<text x="140" y="333" text-anchor="end" font-weight="600">MT-Bench</text>
+ <path d="M516.8 325H588.2" stroke="#afc0d8" stroke-width="5"/>
+ <circle cx="516.8" cy="325" r="9" fill="#036d69"/>
+ <text x="498.79999999999995" y="333" fill="#036d69" text-anchor="end" font-weight="700">0.68</text>
+ <rect x="580.2" y="317" width="16" height="16" fill="#4564b5"/>
+ <text x="606.2" y="333" fill="#3859ac" font-weight="700">0.82</text>
+</g></svg>
