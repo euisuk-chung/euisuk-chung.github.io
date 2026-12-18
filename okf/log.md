@@ -24,10 +24,10 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-18 **Review**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/449) — 검토 대기 · PR #449 · `3064257`
-* 2026-12-18 **Review**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/447) — 검토 대기 · PR #447 · `2b0363d`
-* 2026-12-18 **Review**: [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/446) — 검토 대기 · PR #446 · `3d80a99`
-* 2026-12-18 **Review**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/445) — 검토 대기 · PR #445 · `caebacf`
+* 2026-12-18 **Review**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/449) — 병합 완료 · PR #449 · `3064257`
+* 2026-12-18 **Review**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/447) — 병합 완료 · PR #447 · `2b0363d`
+* 2026-12-18 **Review**: [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/446) — 병합 완료 · PR #446 · `3d80a99`
+* 2026-12-18 **Review**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/445) — 병합 완료 · PR #445 · `caebacf`
 * 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/437) — 병합 완료 · PR #437 · `908022b`
 * 2026-12-18 **Review**: [\[Repo Review\] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/436) — 병합 완료 · PR #436 · `f3ded0e`
 * 2026-12-18 **Review**: [\[Paper Review\] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/427) — 병합 완료 · PR #427 · `dce07d1`
@@ -308,6 +308,11 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Creation**: [\[ICML 2026\] 비 올 확률 70%, 야외 공연을 취소할까? — AI 예측 워크숍 84편 읽기](_posts/2026/2026-12-18-icml-forecasting-workshop.md) — `4fffa71`
+* 2026-12-18 **Creation**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](_posts/2026/2026-12-18-distributional-llm-judge.md) — `0a10986`
+* 2026-12-18 **Creation**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](_posts/2026/2026-12-18-aurora-multimodal-forecasting.md) — `68d8f27`
+* 2026-12-18 **Creation**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](_posts/2026/2026-12-18-forecast-post-processing.md) — `9df4a32`
+* 2026-12-18 **Creation**: [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](_posts/2026/2026-12-18-lm-forecaster-evaluation.md) — `c14055f`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.01.16) 모의 네트워크 보안 평가에서 왜 반복 시험이 중요할까](_posts/2026/2026-01-16-anthropic-research-cyber-toolkits-update.md) — `0d55653`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Science\] (26.01.15) 과학자가 AI로 줄인 작업 시간은 어떻게 검증할까](_posts/2026/2026-01-15-anthropic-research-accelerating-scientific-research.md) — `a855e64`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Economics\] (26.01.15) AI 경제 지표에 과업의 난도와 위임 정도를 넣는 이유](_posts/2026/2026-01-15-anthropic-research-economic-index-primitives.md) — `a660e71`
