@@ -3,9 +3,9 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
-* [\[Paper Review\] EvolveCast — 새 소식을 들은 AI는 왜 전망을 조금만 바꿀까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/453) — 검토 대기 · 질문과 뉴스 1,613쌍을 활용한 EvolveCast 실험에서 언어 모델과 사람이 전망을 고치는 방향과 폭, 질문 형식에 따라 달라지는 일치율을 살펴봅니다.
-* [\[Paper Review\] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/452) — 검토 대기 · 구매 점수와 쿠폰 발송 효과의 차이를 따라가며 예측 결과에 어떤 정보를 더해야 실제 결정의 손실이 줄어드는지 살펴봅니다.
-* [\[Paper Review\] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/451) — 검토 대기 · 한 번의 사건 결과로는 알기 어려운 확률의 불확실성을 사람들의 예측으로 학습하는 방법과 언어 모델의 예측 오차가 줄어든 조건을 살펴봅니다.
+* [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/456) — 검토 대기 · 같은 국가 지표를 두고 언어 모델에 상승 확률과 예상 점수를 각각 물었을 때 두 국가 집단의 전망이 어떻게 달라지는지 살펴봅니다.
+* [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/455) — 검토 대기 · 상위권 AI들의 전망이 갈리는 질문에 점수를 주는 예측 대회의 설계와 로그 점수 계산법을 살펴보고, 기존 대회와의 차이를 문항 형식별로 비교합니다.
+* [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/454) — 검토 대기 · BLF가 검색할 때마다 근거와 확률을 갱신하는 과정을 따라가며, 다섯 시행의 집계와 출처별 보정이 예측 점수에 미친 영향을 살펴봅니다.
 <!-- okf-review-index:end -->
 
 ## 2026
@@ -13,7 +13,10 @@
 * [[Paper Review] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](2026/2026-12-18-lm-forecaster-evaluation.md) - 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.
 * [[ICML 2026] 비 올 확률 70%, 야외 공연을 취소할까? — AI 예측 워크숍 84편 읽기](2026/2026-12-18-icml-forecasting-workshop.md) - ICML 2026 AI 예측 워크숍 구두 발표 5편을 살펴보고, 채택 논문 84편을 판단의 불확실성부터 예측시장과 시계열 응용까지 주제별로 정리합니다.
 * [[Paper Review] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](2026/2026-12-18-forecast-post-processing.md) - δ-Adapter가 기존 시계열 예측기의 가중치를 고정한 채 입출력을 보정하는 원리와 예측 길이별 오차, 두 가지 예측 구간의 포함률을 살펴봅니다.
+* [[Paper Review] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](2026/2026-12-18-forecast-actionability.md) - 구매 점수와 쿠폰 발송 효과의 차이를 따라가며 예측 결과에 어떤 정보를 더해야 실제 결정의 손실이 줄어드는지 살펴봅니다.
+* [[Paper Review] EvolveCast — 새 소식을 들은 AI는 왜 전망을 조금만 바꿀까?](2026/2026-12-18-evolvecast.md) - 질문과 뉴스 1,613쌍을 활용한 EvolveCast 실험에서 언어 모델과 사람이 전망을 고치는 방향과 폭, 질문 형식에 따라 달라지는 일치율을 살펴봅니다.
 * [[Paper Review] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](2026/2026-12-18-distributional-llm-judge.md) - 사람의 평점 분포를 언어 모델에 학습시키는 방법을 살펴보고, 최빈 응답 정확도가 같아도 평가자 간 의견 차이를 포착하는 능력이 어떻게 달라지는지 비교합니다.
+* [[Paper Review] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](2026/2026-12-18-beta-bernoulli-calibrator.md) - 한 번의 사건 결과로는 알기 어려운 확률의 불확실성을 사람들의 예측으로 학습하는 방법과 언어 모델의 예측 오차가 줄어든 조건을 살펴봅니다.
 * [[Paper Review] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](2026/2026-12-18-aurora-multimodal-forecasting.md) - Aurora가 글과 시계열 이미지로 과거 구간의 가중치와 미래 파형을 정하는 과정을 살펴보고, 다섯 벤치마크에서 제로샷 예측 성능을 비교합니다.
 * [[Repo Review] AnyJev로 보는 객관식 분류 — 네 팀이 한 표씩 받았는데 왜 기술지원팀이 이길까요?](2026/2026-12-18-anyjev-repo-review.md) - AnyJev가 보기의 위치별 로그 확률을 선택지별로 합치는 과정을 따라가며 배치 보정과 조기 종료가 분류 결과에 미치는 영향을 살펴봅니다.
 * [[Paper Review] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](2026/2026-12-18-anyjev-paper-review.md) - 언어 모델이 선택지 순서에 따라 답을 바꾸는 이유를 살피고, 순환 배치와 확률 보정, 조기 종료가 정확도와 처리량에 미치는 영향을 비교합니다.
