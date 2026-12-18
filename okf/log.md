@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-19 **Review**: [\[Paper Review\] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/475) — 검토 대기 · PR #475 · `6065fb4`
 * 2026-12-19 **Review**: [\[Paper Review\] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/472) — 병합 완료 · PR #472 · `c730c6b`
 * 2026-12-18 **Review**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/470) — 병합 완료 · PR #470 · `b6c2738`
 * 2026-12-18 **Review**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/467) — 병합 완료 · PR #467 · `1f1b47e`
