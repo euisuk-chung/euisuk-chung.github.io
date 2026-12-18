@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-11-18T17:12:33.285Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-codingskills/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-ai-assistance-coding-skills/"
 ---
@@ -24,10 +25,8 @@ redirect_from:
 
 ## 구현 뒤에 바로 본 퀴즈
 
-두 집단은 Trio를 사용해 기능 두 개를 구현한 뒤 퀴즈를 풀었습니다. 연구진은 코드 읽기, 디버깅, 개념 이해에 비중을 뒀습니다. AI 지원 그룹은 대조군보다 이해도 점수가 17% 낮았습니다. 과제는 AI 지원 그룹이 조금 더 빨리 마쳤으나, 완료 시간 차이는 통계적으로 유의하지 않았습니다.
+두 집단은 Trio를 사용해 기능 두 개를 구현한 뒤 퀴즈를 풀었습니다. 연구진은 코드 읽기, 디버깅, 개념 이해에 비중을 뒀습니다. 앤스로픽 블로그 본문에 나온 퀴즈 평균 점수는 AI를 쓴 그룹이 50%, 직접 코드를 작성한 그룹이 67%로 17%포인트 차이입니다. 다만 논문에서는 27점 만점에 평균 4.15점 차이로 보고했습니다. 백분율로 환산하면 약 15.4%포인트입니다. 두 자료 모두 AI를 쓴 그룹의 점수가 통계적으로 유의하게 낮았고, 디버깅 문항에서 차이가 가장 컸습니다. 과제는 AI 지원 그룹이 조금 더 빨리 마쳤으나, 완료 시간 차이는 통계적으로 유의하지 않았습니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/AI-assistance-coding-skills) · [논문 5.2.2절](https://arxiv.org/pdf/2601.20245v3#page=9))
 
 ## AI에 무엇을 요청했는가
 
 AI 그룹 안에서도 코드 생성을 많이 맡긴 방식과 개념을 질문하거나 후속 설명을 요청한 방식의 결과가 달랐습니다. 이해도 점수가 높았던 참가자 중에는 자신이 작성한 코드를 확인하기 위해 AI를 사용한 경우가 있었습니다. 이 하위 패턴은 참가자의 실제 행동을 비교한 관찰 결과입니다. 실험이 무작위로 배정한 조건은 AI에 접근할 수 있는지 여부였습니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/AI-assistance-coding-skills)
