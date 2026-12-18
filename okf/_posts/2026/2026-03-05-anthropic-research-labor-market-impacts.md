@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-11-13T17:02:43.422Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-labor/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-labor-market-impacts/"
 ---
@@ -26,6 +27,4 @@ redirect_from:
 
 ## 실업과 새 채용은 다른 지표입니다
 
-조사에서 노출이 큰 직업군의 실업률이 2022년 말 이후 체계적으로 증가했다는 근거는 확인되지 않았습니다. 일부 높은 노출 직업에서 젊은 노동자의 신규 채용이 느려졌을 가능성은 관찰됐지만 근거는 제한적이었습니다. 초기 신호를 해석할 때는 기존 재직자의 상태와 새 진입자의 기회를 구분하고, 경기와 산업 구조 같은 조건을 함께 살펴야 합니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/labor-market-impacts)
+조사에서 노출이 큰 직업군의 실업률이 2022년 말 이후 체계적으로 증가했다는 근거는 확인되지 않았습니다. 일부 높은 노출 직업에서 젊은 노동자의 신규 채용이 느려졌을 가능성은 관찰됐지만 근거는 제한적이었습니다. 초기 신호를 해석할 때는 기존 재직자의 상태와 새 진입자의 기회를 구분하고, 경기와 산업 구조 같은 조건을 함께 살펴야 합니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/labor-market-impacts))
