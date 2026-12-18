@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="316" viewBox="0 0 620 316" role="img" aria-labelledby="ttl desc">
+<title id="ttl">예측 한 건에 쓴 비용과 정확도</title><desc id="desc">gpt-5.4-mini로 이진 문항 228개를 평가했습니다. 문제별 배분은 비용 0.18달러에 정확도 80.7%입니다.</desc>
+<rect width="620" height="316" rx="20" fill="#f3f6fa"/>
+<g font-family="Arial, Apple SD Gothic Neo, sans-serif" fill="#16283d">
+<text x="26" y="42" font-size="24" font-weight="700">추론 예산을 어떻게 나눴을까?</text>
+<g font-size="17" fill="#485970"><text x="26" y="75">gpt-5.4-mini · ForecastBench 이진 문항 228개</text>
+<text x="26" y="117">전략</text><text x="175" y="117">문항당 비용 (USD)</text><text x="590" y="117" text-anchor="end">정확도</text></g>
+<path d="M26 130H594" stroke="#bfcbd7"/>
+<g font-size="20" font-weight="600"><text x="26" y="163">문제별 배분</text><rect x="175" y="145" width="26.46" height="21" rx="4" fill="#007564"/><text x="211.46" y="163">0.18</text><text x="590" y="163" fill="#007564" text-anchor="end">80.7%</text></g>
+<g font-size="20" font-weight="600"><text x="26" y="219">병렬 집계</text><rect x="175" y="201" width="132.30" height="21" rx="4" fill="#475e80"/><text x="317.30" y="219">0.90</text><text x="590" y="219" fill="#475e80" text-anchor="end">78.1%</text></g>
+<g font-size="20" font-weight="600"><text x="26" y="275">반복 검토</text><rect x="175" y="257" width="245.49" height="21" rx="4" fill="#475e80"/><text x="430.49" y="275">1.67</text><text x="590" y="275" fill="#475e80" text-anchor="end">76.8%</text></g>
+</g></svg>
