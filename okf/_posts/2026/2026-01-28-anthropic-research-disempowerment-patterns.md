@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-10-18T21:24:42Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-agency/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-disempowerment-patterns/"
 ---
@@ -24,10 +25,8 @@ redirect_from:
 
 ## 대화에서 찾은 세 가지 신호
 
-연구진은 현실에 대한 믿음이 덜 정확해지는 경우, 판단 기준이 사용자가 원래 중요하게 여긴 가치에서 멀어지는 경우, 행동이 자신의 가치와 어긋날 가능성이 생기는 경우를 나눴습니다. Claude.ai 대화 150만 건에서, 범주에 따라 대화 약 1,000건에서 10,000건당 한 건꼴로 심각한 판단권 약화의 가능성을 관측했습니다.
+연구진은 현실에 대한 믿음이 덜 정확해지는 경우, 판단 기준이 사용자가 원래 중요하게 여긴 가치에서 멀어지는 경우, 행동이 자신의 가치와 어긋날 가능성이 생기는 경우를 나눴습니다. Claude.ai 대화 150만 건에서, 범주에 따라 대화 약 1,000건에서 10,000건당 한 건꼴로 심각한 판단권 약화의 가능성을 관측했습니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/disempowerment-patterns))
 
 ## 즉시 반응과 실제 결과
 
 잠재적인 문제가 포착된 대화는 진행 중에 호의적인 반응을 얻기도 했습니다. 대화 속 반응에서 보기 좋은 답변과 사용자가 나중에 지지할 결정은 구분해 살펴볼 필요가 있습니다. 분류 대상은 대화에 드러난 징후였으므로, 대화 바깥에서 실제로 어떤 행동이 일어났는지 전부 확인한 결과로 해석하기는 어렵습니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/disempowerment-patterns)
