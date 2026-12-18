@@ -50,6 +50,16 @@ visual_sources:
     caption: "TimeMMD의 분야별 제로샷 MSE 감소율. Wu 외, 표 1과 표 12의 평균값에서 리뷰어가 계산한 Sundial 대비 감소율."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/MeQzDBhLE7E"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=MeQzDBhLE7E">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 매달 비슷한 시기에 수요가 치솟는 두 시계열을 처음 100개월까지만 본다고 해 보겠습니다. 두 수열 모두 완만하게 상승하면서 봉우리가 조금씩 높아집니다. 이후에도 비슷하게 움직일까요? 논문 부록의 실제 사례에서 관광 시계열은 한동안 크게 치솟았다가 다시 낮아지고, 다른 월별 시계열은 규칙적인 봉우리를 유지하면서 꾸준히 상승합니다. 과거의 모양만 보고 두 경우를 구별하기가 쉽지 않습니다. (출처: [부록 C.1, 그림 10](https://proceedings.iclr.cc/paper_files/paper/2026/file/a8e18adf6489fd3a27417d128660eaa9-Paper-Conference.pdf#page=30))
