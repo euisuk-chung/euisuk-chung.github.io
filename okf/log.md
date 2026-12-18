@@ -320,6 +320,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Anthropic\]\[Uncategorized\] (26.02.23) AI 활용 능력은 대화에서 어떤 행동으로 나타날까](_posts/2026/2026-02-23-anthropic-research-ai-fluency-index.md) — `b8c199e`
 * 2026-12-19 **Update**: [\[Paper Review\] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](_posts/2026/2026-12-18-beta-bernoulli-calibrator.md) — `7abae83`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Alignment\] (26.02.23) AI 비서가 사람 같은 인물로 답하는 이유에 관한 가설](_posts/2026/2026-02-23-anthropic-research-persona-selection-model.md) — `faf8c3c`
 * 2026-12-18 **Update**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](_posts/2026/2026-12-18-distributional-llm-judge.md) — `ca03d2d`
