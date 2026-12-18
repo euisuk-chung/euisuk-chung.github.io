@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 408" role="img" aria-label="실시간 대화에서 직접 응답하거나 추론과 도구 사용을 위임하는 과정">
+<rect width="780" height="408" rx="22" fill="#f2f6fa"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle" font-size="23" fill="#132d44">
+<rect x="144" y="22" width="492" height="58" rx="14" fill="#d9e7f6"/>
+<text x="390" y="59">목소리 + 카메라나 화면의 영상 프레임</text>
+<path d="M390 80v33M390 217v26H200v34M390 243H580v34" stroke="#456680" stroke-width="3" fill="none"/>
+<path d="M381 106h18l-9 12zM191 270h18l-9 12zM571 270h18l-9 12z" fill="#456680"/>
+<rect x="144" y="120" width="492" height="98" rx="14" fill="#15344c"/>
+<text x="390" y="159" fill="white" font-size="28" font-weight="bold">GPT-Live-1.2 프런트엔드</text>
+<text x="390" y="195" fill="#ceebff">말하면서도 계속 듣고 봅니다</text>
+<rect x="25" y="284" width="350" height="102" rx="14" fill="#d8eee7"/><rect x="405" y="284" width="350" height="102" rx="14" fill="#e4e2fa"/>
+<text x="200" y="325" font-weight="bold" fill="#12554b" font-size="26">직접 응답</text>
+<text x="200" y="362">장면에 맞춰 설명 수정</text>
+<text x="580" y="325" font-weight="bold" fill="#453589" font-size="26">백엔드에 위임</text>
+<text x="580" y="362">추가 추론이나 도구 사용</text>
+</g></svg>
