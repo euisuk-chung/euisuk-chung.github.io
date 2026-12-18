@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-10-09T17:00:17Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-diff/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-diff-tool/"
 ---
@@ -26,6 +27,4 @@ redirect_from:
 
 ## 차이의 목록은 새로운 시험을 만드는 단서입니다
 
-모델의 숫자 표현을 맞춰 볼 때는 같은 개념을 서로 다른 좌표에서 나타낼 수 있다는 문제를 해결해야 합니다. 비교로 발견한 내부 차이는 어느 질문에서 어떤 출력 차이가 생길지 조사하는 출발점입니다. 발견한 패턴이 실제 배포에서 달라진 행동을 설명하는지는 별도로 시험해야 합니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/diff-tool)
+모델의 숫자 표현을 맞춰 볼 때는 같은 개념을 서로 다른 좌표에서 나타낼 수 있다는 문제를 해결해야 합니다. 비교로 발견한 내부 차이는 어느 질문에서 어떤 출력 차이가 생길지 조사하는 출발점입니다. 발견한 패턴이 실제 배포에서 달라진 행동을 설명하는지는 별도로 시험해야 합니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/diff-tool))
