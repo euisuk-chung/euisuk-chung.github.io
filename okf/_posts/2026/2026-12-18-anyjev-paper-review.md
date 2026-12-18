@@ -72,6 +72,16 @@ visual_sources:
     caption: "실행한 블록 비율과 전체 깊이 판정의 일치율. Jiamu Zhang 외, Figure 5, PDF 19쪽. CC BY 4.0, 원본 영역 발췌, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Ur7-13zwNCI"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Ur7-13zwNCI">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “카드를 잃어버렸어요”라는 문의를 받은 상담 시스템이 담당 부서를 고른다고 가정해 보겠습니다. 목록을 ‘환불, 잔액, 카드’에서 ‘카드, 잔액, 환불’로 바꿔도 같은 부서로 연결되기를 기대합니다. 그런데 저자들이 은행 업무 20가지를 구분하는 실험에서 선택지 순서만 뒤집었을 때, 11개 언어 모델은 평균 **32.8%**의 문항에서 답을 바꿨습니다. (출처: [표 1](https://arxiv.org/html/2610.00831v1#S7.T1))
