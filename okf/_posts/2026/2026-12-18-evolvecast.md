@@ -52,6 +52,16 @@ visual_sources:
     license: "CC BY 4.0"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/rfC8fX_d6bs"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=rfC8fX_d6bs">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 어제까지는 신제품이 올해 안에 나올 확률을 55%로 봤습니다. 오늘 회사 대표가 연내 대형 발표를 예고했습니다. 다시 물어보니 언어 모델은 60%로, 사람들은 70%로 전망을 올렸습니다. “출시될까요?”라고만 물으면 어제도 오늘도 양쪽 다 “예”입니다. **새 소식에 얼마나 마음이 바뀌었는지** 물어야 비로소 5%포인트와 15%포인트의 차이가 보입니다. 논문 그림 1에 나온 가상의 출시 사례입니다. (출처: [그림 1](https://openreview.net/pdf?id=8YeXiIc44s#page=2))
