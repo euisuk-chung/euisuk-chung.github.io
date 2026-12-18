@@ -308,6 +308,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Update**: [\[Anthropic\]\[Interpretability\] (26.01.19) AI 비서의 말투와 행동이 흔들릴 때 내부에서 무엇이 바뀌나](_posts/2026/2026-01-19-anthropic-research-assistant-axis.md) — `4cac834`
 * 2026-12-18 **Creation**: [\[ICML 2026\] 비 올 확률 70%, 야외 공연을 취소할까? — AI 예측 워크숍 84편 읽기](_posts/2026/2026-12-18-icml-forecasting-workshop.md) — `4fffa71`
 * 2026-12-18 **Creation**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](_posts/2026/2026-12-18-distributional-llm-judge.md) — `0a10986`
 * 2026-12-18 **Creation**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](_posts/2026/2026-12-18-aurora-multimodal-forecasting.md) — `68d8f27`
