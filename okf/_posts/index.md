@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/470) — 검토 대기 · 사람의 평점 분포를 언어 모델에 학습시키는 방법을 살펴보고, 최빈 응답 정확도가 같아도 평가자 간 의견 차이를 포착하는 능력이 어떻게 달라지는지 비교합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](2026/2026-12-18-lm-forecaster-evaluation.md) - 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.

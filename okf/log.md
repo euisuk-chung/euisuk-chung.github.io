@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-18 **Review**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/470) — 검토 대기 · PR #470 · `b6c2738`
 * 2026-12-18 **Review**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/467) — 병합 완료 · PR #467 · `1f1b47e`
 * 2026-12-18 **Review**: [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/464) — 병합 완료 · PR #464 · `5948450`
 * 2026-12-18 **Review**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/461) — 병합 완료 · PR #461 · `9902b92`
