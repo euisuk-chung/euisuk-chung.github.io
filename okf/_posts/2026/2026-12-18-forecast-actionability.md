@@ -51,6 +51,16 @@ visual_sources:
     caption: "연락 비용에 따른 구매 이력의 가치. Srinivas Raghav V C·Aditya Sri Ram Barnala, 그림 4, PDF 5쪽. CC BY 4.0, 원문 발췌, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/F1XyPE2kCc4"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=F1XyPE2kCc4">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 두 고객이 이번 주 안에 물건을 살 가능성이 같다고 합니다. 한 사람은 쿠폰이 없어도 살 생각이고, 다른 사람은 쿠폰을 받아야 지갑을 엽니다. 쿠폰이 한 장 남았다면 누구에게 보내시겠어요?
