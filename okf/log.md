@@ -304,6 +304,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Creation**: [\[Anthropic\]\[Economics\] (26.01.15) AI 경제 지표에 과업의 난도와 위임 정도를 넣는 이유](_posts/2026/2026-01-15-anthropic-research-economic-index-primitives.md) — `a660e71`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Economics\] (26.01.15) 대화 데이터를 경제 지표로 읽기 위해 무엇을 더 물었나](_posts/2026/2026-01-15-anthropic-research-anthropic-economic-index-january-2026-report.md) — `53b21dd`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Frontier Red Team\] (26.01.14) 예상 출력 대신 항상 지켜야 할 성질로 코드 검사하기](_posts/2026/2026-01-14-anthropic-research-property-based-testing.md) — `889306f`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Engineering\] (26.01.09) 에이전트 평가에서 대화와 실제 결과를 함께 보는 법](_posts/2026/2026-01-09-anthropic-research-demystifying-evals-for-ai-agents.md) — `820a842`
