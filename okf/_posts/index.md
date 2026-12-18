@@ -1,5 +1,13 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] EvolveCast — 새 소식을 들은 AI는 왜 전망을 조금만 바꿀까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/453) — 검토 대기 · 질문과 뉴스 1,613쌍을 활용한 EvolveCast 실험에서 언어 모델과 사람이 전망을 고치는 방향과 폭, 질문 형식에 따라 달라지는 일치율을 살펴봅니다.
+* [\[Paper Review\] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/452) — 검토 대기 · 구매 점수와 쿠폰 발송 효과의 차이를 따라가며 예측 결과에 어떤 정보를 더해야 실제 결정의 손실이 줄어드는지 살펴봅니다.
+* [\[Paper Review\] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/451) — 검토 대기 · 한 번의 사건 결과로는 알기 어려운 확률의 불확실성을 사람들의 예측으로 학습하는 방법과 언어 모델의 예측 오차가 줄어든 조건을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](2026/2026-12-18-lm-forecaster-evaluation.md) - 채점일과 검색 순위에서 미래 정보가 새어 나가는 경로를 짚고, 뉴스 문항 분류 실험과 동전 모형으로 언어 모델의 예측 점수와 실전 능력이 달라지는 조건을 살펴봅니다.

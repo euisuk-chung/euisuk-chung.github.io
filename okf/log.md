@@ -24,6 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-18 **Review**: [\[Paper Review\] EvolveCast — 새 소식을 들은 AI는 왜 전망을 조금만 바꿀까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/453) — 검토 대기 · PR #453 · `48ecfee`
+* 2026-12-18 **Review**: [\[Paper Review\] 구매 확률이 같은 두 고객, 남은 쿠폰 한 장은 누구에게 보낼까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/452) — 검토 대기 · PR #452 · `e870501`
+* 2026-12-18 **Review**: [\[Paper Review\] Beta-Bernoulli Calibrator — 같은 70%라도 얼마나 믿을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/451) — 검토 대기 · PR #451 · `37a6992`
 * 2026-12-18 **Review**: [\[Paper Review\] Distributional LLM-as-a-Judge — 평균 3점 뒤에 숨은 평가자의 의견 차이](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/449) — 병합 완료 · PR #449 · `3064257`
 * 2026-12-18 **Review**: [\[Paper Review\] Aurora: Towards Universal Generative Multimodal Time Series Forecasting](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/447) — 병합 완료 · PR #447 · `2b0363d`
 * 2026-12-18 **Review**: [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/446) — 병합 완료 · PR #446 · `3d80a99`
