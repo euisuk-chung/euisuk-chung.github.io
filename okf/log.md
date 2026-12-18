@@ -316,6 +316,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.02.05) AI가 찾아낸 오픈소스 결함을 검증과 패치로 연결하기](_posts/2026/2026-02-05-anthropic-research-zero-days.md) — `c9c9bdc`
 * 2026-12-18 **Update**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](_posts/2026/2026-12-18-forecast-post-processing.md) — `054c65a`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Societal Impacts\] (26.01.29) AI와 짠 코드를 직접 설명할 수 있을까](_posts/2026/2026-01-29-anthropic-research-ai-assistance-coding-skills.md) — `222c53d`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Alignment\] (26.01.28) AI 조언이 스스로 내릴 판단에 영향을 주는 순간](_posts/2026/2026-01-28-anthropic-research-disempowerment-patterns.md) — `ddc352b`
