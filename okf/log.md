@@ -317,6 +317,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Update**: [\[Anthropic\]\[Engineering\] (26.02.05) 코딩 에이전트 점수는 실행 환경에 얼마나 민감할까](_posts/2026/2026-02-05-anthropic-research-infrastructure-noise.md) — `8bb8d6e`
 * 2026-12-18 **Creation**: [\[Anthropic\]\[Science\] (26.12.17) 상어의 코에서 찾은 단서로 읽는 Claude Conjectures](_posts/2026/2026-12-17-anthropic-research-conjectures.md) — `642981d`
 * 2026-12-18 **Update**: [\[Paper Review\] Pitfalls in Evaluating Language Model Forecasters — 채점할 수 있다는 사실이 정답을 알려 준다면?](_posts/2026/2026-12-18-lm-forecaster-evaluation.md) — `cc3bcb0`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Engineering\] (26.02.05) Claude 16개가 병렬로 만든 C 컴파일러는 어디까지 작동했나](_posts/2026/2026-02-05-anthropic-research-building-c-compiler.md) — `bd52659`
