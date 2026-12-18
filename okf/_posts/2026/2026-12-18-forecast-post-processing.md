@@ -50,6 +50,16 @@ visual_sources:
     caption: "Exchange에서 DistPred의 예측 길이별 오차 감소량. Liang 외, ICLR 2026 학회본 표 8의 원본과 보정 후 오차 차이를 리뷰어가 계산하고 도식화했습니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/e76klRqJk_c"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=e76klRqJk_c">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 환율 예측이 자꾸 빗나간다면, 모델에 입력하는 과거 환율을 조금 조정하는 편이 나을까요, 모델이 내놓은 예측값을 고치는 편이 나을까요? ICLR 2026에서 Daojun Liang 등은 같은 예측기 DistPred에 두 방법을 따로 적용했습니다. 환율 데이터에서 **입력 보정은 720일 예측의 오차를 0.809에서 0.653으로 줄였지만, 96일 예측에서는 0.084에서 0.088로 늘렸습니다.** 평균만 보면 놓치기 쉬운 차이입니다. (출처: [부록 C.6, 표 8](https://proceedings.iclr.cc/paper_files/paper/2026/file/6f7d90b1198fec96defd80b5ebd5bc81-Paper-Conference.pdf#page=26))
