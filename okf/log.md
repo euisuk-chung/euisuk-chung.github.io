@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-18 **Review**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/461) — 검토 대기 · PR #461 · `9902b92`
+* 2026-12-18 **Review**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/461) — 병합 완료 · PR #461 · `9902b92`
 * 2026-12-18 **Review**: [\[Paper Review\] AnyJev Technical Report — 선택지 순서를 뒤집으면 왜 답이 바뀔까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/457) — 병합 완료 · PR #457 · `c1e9daa`
 * 2026-12-18 **Review**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/456) — 병합 완료 · PR #456 · `f35fde0`
 * 2026-12-18 **Review**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/455) — 병합 완료 · PR #455 · `ab8b33b`
@@ -316,6 +316,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-18 **Update**: [\[Paper Review\] The Forecast After the Forecast: A Post-Processing Shift in Time Series — 시계열 예측기를 고정하고 오차를 줄이는 δ-Adapter](_posts/2026/2026-12-18-forecast-post-processing.md) — `054c65a`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Societal Impacts\] (26.01.29) AI와 짠 코드를 직접 설명할 수 있을까](_posts/2026/2026-01-29-anthropic-research-ai-assistance-coding-skills.md) — `222c53d`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Alignment\] (26.01.28) AI 조언이 스스로 내릴 판단에 영향을 주는 순간](_posts/2026/2026-01-28-anthropic-research-disempowerment-patterns.md) — `ddc352b`
 * 2026-12-18 **Update**: [\[Anthropic\]\[Engineering\] (26.01.21) 모델이 채용 과제를 잘 풀면 어떤 능력을 다시 측정해야 할까](_posts/2026/2026-01-21-anthropic-research-ai-resistant-technical-evaluations.md) — `debc798`
