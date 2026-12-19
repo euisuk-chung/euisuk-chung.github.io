@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-10-18T19:57:16Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-harness/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-harness-design-long-running-apps/"
 ---
@@ -26,6 +27,4 @@ redirect_from:
 
 ## 다음 세션에 무엇을 넘길지 정합니다
 
-전체 앱을 작은 기능으로 나누고, 계획과 다음 구현 항목, 검사 결과를 세션 바깥의 자료에 남겼습니다. 계획 역할이 범위를 정하고 생성 역할이 구현하며 평가 역할이 결과를 확인하는 구조입니다. 모델이 달라지면 어떤 보조 절차가 필요한지도 바뀔 수 있으므로, 하네스의 구성은 같은 과제로 비교하며 조정하는 편이 타당합니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/harness-design-long-running-apps)
+전체 앱을 작은 기능으로 나누고, 계획과 다음 구현 항목, 검사 결과를 세션 바깥의 자료에 남겼습니다. 계획 역할이 범위를 정하고 생성 역할이 구현하며 평가 역할이 결과를 확인하는 구조입니다. 모델이 달라지면 어떤 보조 절차가 필요한지도 바뀔 수 있으므로, 하네스의 구성은 같은 과제로 비교하며 조정하는 편이 타당합니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/harness-design-long-running-apps))
