@@ -62,6 +62,16 @@ visual_sources:
     license: "CC BY 4.0"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/9L2dOXzQTsg"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=9L2dOXzQTsg">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 독일의 2024년 Freedom House 점수는 93점입니다. 내년에 이보다 오를 확률을 Qwen3 32B에 영어로 물었더니 **88.2%**라고 답했습니다. 이번에는 아예 몇 점을 예상하느냐고 물었습니다. 답은 **93점**이었습니다. 작년과 똑같습니다. (출처: [그림 1](https://openreview.net/pdf?id=G3F96WLjgw#page=1))
