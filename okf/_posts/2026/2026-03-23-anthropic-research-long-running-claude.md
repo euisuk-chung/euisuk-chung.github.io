@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-10-09T17:03:29Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-longrun/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-long-running-claude/"
 ---
@@ -26,6 +27,4 @@ redirect_from:
 
 ## 세션이 바뀌어도 진행 상황을 다시 읽을 수 있게 합니다
 
-작업 계획과 해결되지 않은 오류, 테스트 결과를 대화 밖의 파일과 Git 기록에 남겼습니다. 다음 세션은 이 기록에서 무엇을 바꿨고 어떤 비교를 더 해야 하는지 확인합니다. 이 접근은 기준 결과가 있는 코드 재구현에서 적합성이 높습니다. 실제 물리 모형 자체가 맞는지 판단하는 일에는 관측 데이터와 분야 지식이 따로 필요합니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/long-running-claude)
+작업 계획과 해결되지 않은 오류, 테스트 결과를 대화 밖의 파일과 Git 기록에 남겼습니다. 다음 세션은 이 기록에서 무엇을 바꿨고 어떤 비교를 더 해야 하는지 확인합니다. 이 접근은 기준 결과가 있는 코드 재구현에서 적합성이 높습니다. 실제 물리 모형 자체가 맞는지 판단하는 일에는 관측 데이터와 분야 지식이 따로 필요합니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/long-running-claude))
