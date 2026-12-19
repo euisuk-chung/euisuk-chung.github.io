@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-19 **Review**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/497) — 검토 대기 · PR #497 · `0f29113`
+* 2026-12-19 **Review**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/497) — 병합 완료 · PR #497 · `0f29113`
 * 2026-12-19 **Review**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/494) — 병합 완료 · PR #494 · `b8ff612`
 * 2026-12-19 **Review**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/491) — 병합 완료 · PR #491 · `1341e48`
 * 2026-12-19 **Review**: [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/484) — 병합 완료 · PR #484 · `5a74157`
@@ -329,6 +329,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](_posts/2026/2026-12-18-geopolitical-elicitation.md) — `a56bee1`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.04.07) Mythos Preview 보안 평가가 배포 판단에 반영된 이유](_posts/2026/2026-04-07-anthropic-research-mythos-preview.md) — `0b223b0`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Interpretability\] (26.04.02) 언어 모델의 감정 관련 표현은 행동에 어떻게 관여할까](_posts/2026/2026-04-02-anthropic-research-emotion-concepts-function.md) — `3388ea5`
 * 2026-12-19 **Update**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](_posts/2026/2026-12-18-forecasting-tournament.md) — `3529173`

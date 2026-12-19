@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/497) — 검토 대기 · 같은 국가 지표를 두고 언어 모델에 상승 확률과 예상 점수를 각각 물었을 때 두 국가 집단의 전망이 어떻게 달라지는지 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](2026/2026-12-19-nod-repo-review.md) - Nod의 모의 메일함과 Gmail 승인 테스트를 따라가며 서버가 발송 권한을 판단하고 중복 클릭과 실행 결과가 불확실한 상황을 처리하는 과정을 살펴봅니다.
