@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/515) — 검토 대기 · Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](2026/2026-12-19-nod-repo-review.md) - Nod의 모의 메일함과 Gmail 승인 테스트를 따라가며 서버가 발송 권한을 판단하고 중복 클릭과 실행 결과가 불확실한 상황을 처리하는 과정을 살펴봅니다.
