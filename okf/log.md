@@ -329,6 +329,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Anthropic\]\[Economics\] (26.04.22) AI로 시간을 아낀 사람들은 일자리도 더 걱정했나](_posts/2026/2026-04-22-anthropic-research-81k-economics.md) — `46d3bf3`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Alignment\] (26.04.14) 더 약한 모델이 강한 모델을 가르치는 방법을 자동으로 찾다](_posts/2026/2026-04-14-anthropic-research-automated-alignment-researchers.md) — `43fdf0d`
 * 2026-12-19 **Creation**: [\[Anthropic\]\[Uncategorized\] (26.12.17) FlashProve는 AI 답변에서 무엇을 검증할까](_posts/2026/2026-12-17-anthropic-research-progress-on-flashprove.md) — `36f5599`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.04.09) 신뢰할 수 있는 에이전트를 제품에서는 어떻게 구현할까](_posts/2026/2026-04-09-anthropic-research-trustworthy-agents.md) — `a289b7a`
