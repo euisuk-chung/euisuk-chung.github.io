@@ -23,6 +23,7 @@
 * [[Model Review] Gemini Live Duplex 1 — “네”에는 계속 말하고 “잠깐만요”에는 멈추는 법](2026/2026-12-17-gemini-live-duplex-1-model-review.md) - Gemini Live Duplex 1이 말하는 동안에도 소리와 화면을 받아들이는 방식과 맞장구, 끼어들기, 화면 이해를 나눠 보는 이유를 살펴봅니다.
 * [[Model Review] Gemini Live 1 — 전화로 예약을 바꿀 때, 목소리보다 먼저 확인할 숫자](2026/2026-12-17-gemini-live-1-model-review.md) - Gemini Live 1의 음성 에이전트가 여러 단계의 요청을 어떻게 처리하는지 살펴보고 대화 선호도와 과제 완료율을 비교합니다.
 * [[Paper Review] CaRAMeL — 로봇은 아까 본 자판기의 위치를 왜 대답하지 못했을까?](2026/2026-12-17-caramel-paper-review.md) - 로봇이 자판기를 본 장소와 시각을 어떻게 기억하는지 따라가며, 영상과 문장을 압축해도 위치 기록을 보존하는 방법과 무응답이 평가 점수에 미치는 영향을 살펴봅니다.
+* [[Anthropic][Uncategorized] (26.12.17) FlashProve는 AI 답변에서 무엇을 검증할까](2026/2026-12-17-anthropic-research-progress-on-flashprove.md) - 앤스로픽의 FlashProve가 모델과 답변의 일관성을 어떻게 확인하는지 살펴보고, 긴 대화에서 증명 비용이 늘어나는 이유를 분석한다.
 * [[Anthropic][Science] (26.12.17) 상어의 코에서 찾은 단서로 읽는 Claude Conjectures](2026/2026-12-17-anthropic-research-conjectures.md) - 상어의 후각 수용체 후보를 사례로 Claude와 연구진이 공개한 추정의 근거와 검증 범위를 살펴본다.
 * [[Repo Review] MoLT — 프롬프트는 두 번 읽고 새 토큰은 한 번만 읽는 법](2026/2026-12-16-molt-repo-review.md) - MoLT-KV가 프롬프트를 두 번 읽고 새 토큰은 한 번씩 처리하는 과정을 따라가며, 이전 토큰과 현재 층의 정보를 어디서 읽고 언제 캐시에 쓰는지 살펴봅니다.
 * [[Model Review] Lyria 4 — 후렴 가사 한 줄만 바꾸면, 멜로디는 그대로 남을까?](2026/2026-12-16-lyria-4-model-review.md) - Lyria 4가 후렴 한 줄과 악기 한 파트를 고치는 방식을 살펴보고, 전작과의 청취 비교로 알 수 있는 범위와 제품별 입력 제약을 짚습니다.
