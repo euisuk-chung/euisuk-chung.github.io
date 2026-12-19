@@ -329,6 +329,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-20 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.06.03) AI 악용 사례를 위협 분류 체계로 정리하는 이유](_posts/2026/2026-06-03-anthropic-research-attack-navigator.md) — `fd5025b`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Economics\] (26.05.27) 사회과학자의 코딩 에이전트 도입은 어디까지 왔나](_posts/2026/2026-05-27-anthropic-research-coding-agents-social-sciences.md) — `7128477`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Engineering\] (26.05.25) Claude가 접근하고 바꿀 수 있는 범위를 어떻게 제한하나](_posts/2026/2026-05-25-anthropic-research-how-we-contain-claude.md) — `dab075e`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.05.22) AI의 보안 위험을 비교하려면 어떤 평가가 필요한가](_posts/2026/2026-05-22-anthropic-research-exploit-evals.md) — `c6a9dab`
