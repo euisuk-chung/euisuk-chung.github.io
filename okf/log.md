@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-19 **Review**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/491) — 검토 대기 · PR #491 · `1341e48`
 * 2026-12-19 **Review**: [\[Paper Review\] 같은 질문에 28%와 83%, BLF는 어떤 근거로 예측을 바꿨을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/484) — 병합 완료 · PR #484 · `5a74157`
 * 2026-12-19 **Review**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/482) — 병합 완료 · PR #482 · `1327277`
 * 2026-12-19 **Review**: [\[Repo Review\] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/481) — 병합 완료 · PR #481 · `5948b6c`
