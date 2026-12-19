@@ -55,6 +55,16 @@ visual_sources:
     caption: "단일 에이전트에서 프로토콜 기반 위임까지 여섯 가지 구조. Paul Barbaste 외, Figure 6, PDF 41쪽. CC BY 4.0, 원본 영역 발췌, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/IeVLvp14flo"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=IeVLvp14flo">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “이 함수에서 잘못된 조건문 한 줄만 고쳐 주세요.” 모델이 바꿀 줄을 정확하게 짚어 주면 일이 끝날까요? 파일에 똑같은 줄이 두 군데 있을 수도 있고, 모델이 읽은 뒤 누군가 들여쓰기를 고쳤을 수도 있습니다. 수정을 거절하고 다시 읽을지, 주변 문맥을 보고 위치를 좁힐지, 다른 모델을 한 번 더 부를지에 따라 같은 답을 받아도 디스크에 남는 결과가 달라집니다.
