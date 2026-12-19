@@ -329,6 +329,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-20 **Update**: [\[Anthropic\]\[Interpretability\] (26.05.07) 모델 내부 활성값을 자연어로 설명하는 방법](_posts/2026/2026-05-07-anthropic-research-natural-language-autoencoders.md) — `0241751`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Alignment\] (26.05.07) 개방형 정렬 평가 도구 Petri의 운영 주체가 바뀌다](_posts/2026/2026-05-07-anthropic-research-donating-open-source-petri.md) — `8f479ac`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Societal Impacts\] (26.04.30) Claude에게 개인적인 조언을 물은 대화에서 나타난 과도한 동조](_posts/2026/2026-04-30-anthropic-research-claude-personal-guidance.md) — `6d78669`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Science\] (26.04.29) 실제 생명과학 자료에서 정답을 검증하는 벤치마크](_posts/2026/2026-04-29-anthropic-research-evaluating-claude-for-bioinformatics-with-biomysterybench.md) — `5cad6c6`
