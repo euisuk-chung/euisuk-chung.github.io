@@ -3,6 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Repo Review\] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/516) — 검토 대기 · Waku Agent의 약속 잡기 예시를 따라가며 비서가 선호를 저장하고 검색해 일정에 반영하는 과정과 테스트가 실제로 확인하는 범위를 살펴봅니다.
 * [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/515) — 검토 대기 · Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
 <!-- okf-review-index:end -->
 

@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-20 **Review**: [\[Repo Review\] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/516) — 검토 대기 · PR #516 · `8e366d3`
 * 2026-12-20 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/515) — 검토 대기 · PR #515 · `6c685cc`
 * 2026-12-19 **Review**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/497) — 병합 완료 · PR #497 · `0f29113`
 * 2026-12-19 **Review**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/494) — 병합 완료 · PR #494 · `b8ff612`
