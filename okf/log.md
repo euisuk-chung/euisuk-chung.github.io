@@ -24,8 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-20 **Review**: [\[Repo Review\] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/516) — 검토 대기 · PR #516 · `8e366d3`
-* 2026-12-20 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/515) — 검토 대기 · PR #515 · `6c685cc`
+* 2026-12-20 **Review**: [\[Paper Review\] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/517) — 검토 대기 · PR #517 · `ba21436`
+* 2026-12-20 **Review**: [\[Repo Review\] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/516) — 병합 완료 · PR #516 · `8e366d3`
+* 2026-12-20 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/515) — 병합 완료 · PR #515 · `6c685cc`
 * 2026-12-19 **Review**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/497) — 병합 완료 · PR #497 · `0f29113`
 * 2026-12-19 **Review**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/494) — 병합 완료 · PR #494 · `b8ff612`
 * 2026-12-19 **Review**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/491) — 병합 완료 · PR #491 · `1341e48`
@@ -331,6 +332,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-20 **Creation**: [\[Repo Review\] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](_posts/2026/2026-12-20-waku-agent-repo-review.md) — `de478af`
+* 2026-12-20 **Creation**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](_posts/2026/2026-12-20-gemini-helium.md) — `b2921f9`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Science\] (26.06.05) NMR 스펙트럼에서 분자 구조를 거꾸로 추정할 수 있을까](_posts/2026/2026-06-05-anthropic-research-making-claude-a-chemist.md) — `f633c2d`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.06.03) AI 악용 사례를 위협 분류 체계로 정리하는 이유](_posts/2026/2026-06-03-anthropic-research-attack-navigator.md) — `fd5025b`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Economics\] (26.05.27) 사회과학자의 코딩 에이전트 도입은 어디까지 왔나](_posts/2026/2026-05-27-anthropic-research-coding-agents-social-sciences.md) — `7128477`

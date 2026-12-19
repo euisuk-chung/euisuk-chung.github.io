@@ -3,12 +3,13 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
-* [\[Repo Review\] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/516) — 검토 대기 · Waku Agent의 약속 잡기 예시를 따라가며 비서가 선호를 저장하고 검색해 일정에 반영하는 과정과 테스트가 실제로 확인하는 범위를 살펴봅니다.
-* [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/515) — 검토 대기 · Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
+* [\[Paper Review\] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/517) — 검토 대기 · 미로와 주방 시뮬레이터의 코드를 읽은 에이전트가 행동 규칙을 직접 작성하는 과정과 시행착오를 줄인 조건, 연속 제어에서의 한계를 살펴봅니다.
 <!-- okf-review-index:end -->
 
 ## 2026
 
+* [[Repo Review] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](2026/2026-12-20-waku-agent-repo-review.md) - Waku Agent의 약속 잡기 예시를 따라가며 비서가 선호를 저장하고 검색해 일정에 반영하는 과정과 테스트가 실제로 확인하는 범위를 살펴봅니다.
+* [[Model Review] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](2026/2026-12-20-gemini-helium.md) - Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
 * [[Repo Review] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](2026/2026-12-19-nod-repo-review.md) - Nod의 모의 메일함과 Gmail 승인 테스트를 따라가며 서버가 발송 권한을 판단하고 중복 클릭과 실행 결과가 불확실한 상황을 처리하는 과정을 살펴봅니다.
 * [[Paper Review] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](2026/2026-12-19-harness-engineering-eleven-agents.md) - 코딩 에이전트 11개 시스템의 실행 루프와 편집 도구, 권한 검사, 기억과 위임 방식을 비교하고 하네스가 플랫폼으로 바뀌는 과정을 살펴봅니다.
 * [[Model Review] GPT-Live-1.2 — 말하는 도중에 화면이 바뀌면, 제때 알려 줄까?](2026/2026-12-19-gpt-live-1-2.md) - GPT-Live-1.2가 말을 하면서 화면 변화를 반영하는 방식과 영상 안전 응답률 93.8%의 의미를 실제 경고가 작동하는 조건과 함께 살펴봅니다.
