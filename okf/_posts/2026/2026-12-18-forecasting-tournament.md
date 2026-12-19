@@ -53,6 +53,16 @@ visual_sources:
     license: "CC BY 4.0"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/dsiKkkBxPKw"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=dsiKkkBxPKw">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 “금요일 금 현물 가격이 5,000달러를 넘을까요?” 두 AI가 똑같이 50%라고 답했습니다. 어느 가격대에 얼마씩 확률을 걸었는지도 물어봅니다. 한쪽은 5,000달러 근처에 몰아줬고, 다른 쪽은 크게 오르거나 크게 내릴 거라며 양쪽으로 나눠 줬습니다. 두 번째 질문을 하고 나서야 **두 AI가 금요일을 전혀 다르게 상상하고 있었다**는 걸 알게 됩니다. 논문의 금값 예시와 그림 1을 연결해 본 상황입니다. (출처: [3.1절](https://openreview.net/pdf?id=sla6EBQBNA#page=2), [그림 1](https://openreview.net/pdf?id=sla6EBQBNA#page=3))
