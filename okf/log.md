@@ -327,6 +327,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Anthropic\]\[Engineering\] (26.03.25) Claude Code 자동 모드에서 실행 전 검사는 어떻게 작동하나](_posts/2026/2026-03-25-anthropic-research-claude-code-auto-mode.md) — `6f7e95a`
 * 2026-12-19 **Update**: [\[Paper Review\] 하네스 엔지니어링 — 코딩 에이전트가 한 줄을 고치기까지, 11개 시스템을 들여다보다](_posts/2026/2026-12-19-harness-engineering-eleven-agents.md) — `34f82d9`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Economics\] (26.03.24) Claude를 오래 써 온 사람의 작업 방식은 어떻게 다른가](_posts/2026/2026-03-24-anthropic-research-economic-index-march-2026-report.md) — `ec0d696`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Engineering\] (26.03.24) 오래 실행되는 앱 제작 에이전트를 어떻게 검증할까](_posts/2026/2026-03-24-anthropic-research-harness-design-long-running-apps.md) — `de048dc`
