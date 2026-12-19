@@ -16,6 +16,7 @@ sources:
     last_modified: "2026-10-09T01:43:43Z"
 status: "stable"
 year: "2026"
+image: "/img/reviews/2026/anthropic-research-sciblog/cover.jpg"
 redirect_from:
   - "/2026/12/12/anthropic-research-introducing-anthropic-science/"
 ---
@@ -26,6 +27,4 @@ redirect_from:
 
 ## 계산의 가속과 결과의 신뢰성을 같이 봅니다
 
-모델이 실행을 앞당길 때 연구자의 역할이 문제 선택과 결과 확인으로 옮겨갈 수 있습니다. 앤스로픽은 모델이 특정 업무에 강해도 틀린 결과를 제시하거나 사용자의 판단에 과하게 맞추는 문제가 남는다는 점을 언급했습니다. 블로그 개설 글은 이런 기회와 검증 문제를 함께 다루겠다는 소개입니다.
-
-[Anthropic Research 원문](https://www.anthropic.com/research/introducing-anthropic-science)
+모델이 실행을 앞당길 때 연구자의 역할이 문제 선택과 결과 확인으로 옮겨갈 수 있습니다. 앤스로픽은 모델이 특정 업무에 강해도 틀린 결과를 제시하거나 사용자의 판단에 과하게 맞추는 문제가 남는다는 점을 언급했습니다. 블로그 개설 글은 이런 기회와 검증 문제를 함께 다루겠다는 소개입니다. (출처: [Anthropic Research 원문](https://www.anthropic.com/research/introducing-anthropic-science))
