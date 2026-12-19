@@ -328,6 +328,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Anthropic\]\[Interpretability\] (26.04.02) 언어 모델의 감정 관련 표현은 행동에 어떻게 관여할까](_posts/2026/2026-04-02-anthropic-research-emotion-concepts-function.md) — `3388ea5`
 * 2026-12-19 **Update**: [\[Paper Review\] AI 예측 대회에서 출제자에게 상금을 걸면 어떤 질문이 나올까?](_posts/2026/2026-12-18-forecasting-tournament.md) — `3529173`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Economics\] (26.03.31) 호주에서는 Claude를 어떤 일에 얼마나 사용했나](_posts/2026/2026-03-31-anthropic-research-how-australia-uses-claude.md) — `2a3f312`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Engineering\] (26.03.25) Claude Code 자동 모드에서 실행 전 검사는 어떻게 작동하나](_posts/2026/2026-03-25-anthropic-research-claude-code-auto-mode.md) — `6f7e95a`
