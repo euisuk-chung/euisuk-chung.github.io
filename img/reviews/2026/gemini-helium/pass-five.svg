@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="292" viewBox="0 0 820 292" role="img" aria-label="다섯 번 모두 성공해야 통과하는 평가 예시"><rect width="820" height="292" rx="20" fill="#f2f6fa"/><g font-family="Apple SD Gothic Neo,Arial,sans-serif" text-anchor="middle" fill="#112744" font-size="24" font-weight="bold">
+<text x="177" y="55">1회</text>
+<text x="270" y="55">2회</text>
+<text x="363" y="55">3회</text>
+<text x="456" y="55">4회</text>
+<text x="549" y="55">5회</text>
+<text x="76" y="122">과제 A</text>
+<rect x="138" y="81" width="78" height="64" rx="12" fill="#00665d"/><text x="177" y="122" fill="#fff">통과</text>
+<rect x="231" y="81" width="78" height="64" rx="12" fill="#00665d"/><text x="270" y="122" fill="#fff">통과</text>
+<rect x="324" y="81" width="78" height="64" rx="12" fill="#00665d"/><text x="363" y="122" fill="#fff">통과</text>
+<rect x="417" y="81" width="78" height="64" rx="12" fill="#00665d"/><text x="456" y="122" fill="#fff">통과</text>
+<rect x="510" y="81" width="78" height="64" rx="12" fill="#00665d"/><text x="549" y="122" fill="#fff">통과</text>
+<text x="710" y="122">5/5 · 포함</text>
+<text x="76" y="218">과제 B</text>
+<rect x="138" y="177" width="78" height="64" rx="12" fill="#00665d"/><text x="177" y="218" fill="#fff">통과</text>
+<rect x="231" y="177" width="78" height="64" rx="12" fill="#00665d"/><text x="270" y="218" fill="#fff">통과</text>
+<rect x="324" y="177" width="78" height="64" rx="12" fill="#ac3d21"/><text x="363" y="218" fill="#fff">실패</text>
+<rect x="417" y="177" width="78" height="64" rx="12" fill="#00665d"/><text x="456" y="218" fill="#fff">통과</text>
+<rect x="510" y="177" width="78" height="64" rx="12" fill="#00665d"/><text x="549" y="218" fill="#fff">통과</text>
+<text x="710" y="218">4/5 · 제외</text>
+</g></svg>
