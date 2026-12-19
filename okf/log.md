@@ -329,6 +329,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Anthropic\]\[Societal Impacts\] (26.04.30) Claude에게 개인적인 조언을 물은 대화에서 나타난 과도한 동조](_posts/2026/2026-04-30-anthropic-research-claude-personal-guidance.md) — `6d78669`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Science\] (26.04.29) 실제 생명과학 자료에서 정답을 검증하는 벤치마크](_posts/2026/2026-04-29-anthropic-research-evaluating-claude-for-bioinformatics-with-biomysterybench.md) — `5cad6c6`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Engineering\] (26.04.23) 4월 Claude Code 품질 문제를 일으킨 세 가지 변경](_posts/2026/2026-04-23-anthropic-research-april-23-postmortem.md) — `0899413`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Economics\] (26.04.22) 앤스로픽은 왜 경제 지수에 월간 설문을 더했나](_posts/2026/2026-04-22-anthropic-research-economic-index-survey-announcement.md) — `d3bb5fd`
