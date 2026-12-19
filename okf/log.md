@@ -329,6 +329,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-19 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.04.09) 신뢰할 수 있는 에이전트를 제품에서는 어떻게 구현할까](_posts/2026/2026-04-09-anthropic-research-trustworthy-agents.md) — `a289b7a`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Engineering\] (26.04.08) Managed Agents는 모델 세션과 실행 환경을 어떻게 분리했나](_posts/2026/2026-04-08-anthropic-research-managed-agents.md) — `92a8563`
 * 2026-12-19 **Update**: [\[Paper Review\] LLM에 ‘오를까요?’와 ‘몇 점일까요?’를 물었더니 지정학 전망이 뒤집혔다](_posts/2026/2026-12-18-geopolitical-elicitation.md) — `a56bee1`
 * 2026-12-19 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.04.07) Mythos Preview 보안 평가가 배포 판단에 반영된 이유](_posts/2026/2026-04-07-anthropic-research-mythos-preview.md) — `0b223b0`
