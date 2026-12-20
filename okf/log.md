@@ -332,6 +332,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-20 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.06.18) 로봇 개 실험에서 빨라진 작업과 남은 어려움](_posts/2026/2026-06-18-anthropic-research-project-fetch-phase-two.md) — `4ec91ee`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Economics\] (26.06.16) 코딩 에이전트와 사람은 어떤 결정을 나눠 했나](_posts/2026/2026-06-16-anthropic-research-claude-code-expertise.md) — `6f9bc07`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Uncategorized\] (26.06.12) 미국 응답자들은 AI에 무엇을 기대하고 걱정했나](_posts/2026/2026-06-12-anthropic-research-anthropic-public-record.md) — `f9e8565`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Science\] (26.06.08) 생명과학 데이터 수집에서 재현성이 중요한 이유](_posts/2026/2026-06-08-anthropic-research-agents-in-biology.md) — `6a458ec`
