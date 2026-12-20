@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560" role="img" aria-labelledby="title desc">
+  <title id="title">동료의 파일을 읽는 조건과 오답 집계</title>
+  <desc id="desc">Qwen3.5-9B 여덟 에이전트가 한 문제를 푼다. 읽기 계획에 따라 파일을 확인하고 의견을 남기거나 자기 풀이를 계속한다. 종료 후 최종 답으로 28쌍을 분류한다.</desc>
+  <rect width="640" height="560" rx="18" fill="#f6f7fa"/>
+  <g fill="none" stroke="#43536d" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M320 87V115 M311 105L320 115L329 105 M320 191V215H164V240 M155 230L164 240L173 230 M320 215H476V240 M467 230L476 240L485 230 M164 330V352H476V330 M320 352V373 M311 363L320 373L329 363 M320 443V465 M311 455L320 465L329 455"/>
+  </g>
+  <rect x="26" y="18" width="588" height="69" rx="12" fill="#182f49"/>
+  <rect x="26" y="117" width="588" height="74" rx="12" fill="#dce8f8"/>
+  <rect x="26" y="242" width="277" height="88" rx="12" fill="#e8e9ee"/>
+  <rect x="337" y="242" width="277" height="88" rx="12" fill="#cdeee8"/>
+  <rect x="26" y="375" width="588" height="68" rx="12" fill="#dce8f8"/>
+  <rect x="26" y="467" width="588" height="75" rx="12" fill="#065b59"/>
+  <g text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="25" fill="#182f49" font-weight="bold">
+    <text x="320" y="62" fill="white">수학 한 문제 · Qwen3.5-9B 8개</text>
+    <text x="320" y="148">RandomLooks.plan</text>
+    <text x="320" y="177" font-size="22" font-weight="normal">자기 풀이 사이에 누구의 파일을 읽을까?</text>
+    <text x="164" y="278">읽기 생략</text>
+    <text x="164" y="310" font-size="22" font-weight="normal">계획 또는 파일 없음</text>
+    <text x="476" y="278" fill="#065b59">동료 파일 열람</text>
+    <text x="476" y="310" font-size="22" font-weight="normal">추가 차례에 의견 작성</text>
+    <text x="320" y="405">각자 풀이를 이어가고 종료 후 채점</text>
+    <text x="320" y="431" font-size="21" font-weight="normal">episodes.jsonl · 최종 답 8개</text>
+    <text x="320" y="500" fill="white">make_tables.py · 28쌍 분류</text>
+    <text x="320" y="529" font-size="22" fill="white" font-weight="normal">25문제 합산 → 조건별 700쌍</text>
+  </g>
+</svg>
