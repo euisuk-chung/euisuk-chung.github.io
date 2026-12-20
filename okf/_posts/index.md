@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Model Review\] Gemini Titanium — 다운로드를 막으면 보안 패치는 성공일까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/540) — 검토 대기 · Gemini Titanium이 보안 패치 시험에서 기록한 77.1%의 의미를 채점 방식과 접근 권한, 간접 프롬프트 주입 평가를 통해 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](2026/2026-12-20-waku-agent-repo-review.md) - Waku Agent의 약속 잡기 예시를 따라가며 비서가 선호를 저장하고 검색해 일정에 반영하는 과정과 테스트가 실제로 확인하는 범위를 살펴봅니다.
