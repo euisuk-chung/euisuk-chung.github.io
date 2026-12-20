@@ -25,9 +25,15 @@ sources:
     resource: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     title: "Introducing Gemini Helium"
     author: "Google"
+  - id: "google:gemini-helium:safety"
+    resource: "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf"
+    title: "Gemini Helium Safety & Security Report (December 2026)"
+    author: "Google DeepMind"
 status: "stable"
 year: "2026"
 analyzed_at: "2026-12-20T06:03:16+09:00"
+last_reviewed_at: "2026-12-21"
+safety_report_revision: "sha256:6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d"
 source_id: "google:gemini-helium"
 source_revision: "sha256:a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350"
 source_type: "model"
@@ -139,6 +145,41 @@ Helium은 Gemini 4 Hydrogen을 바탕으로 만들었습니다. Google이 내세
 화학·방사선·핵, 유해한 조작, 머신러닝 연구 자동화와 가속 항목은 Argon에서 해당 기준에 이르지 않았다는 판단을 이어받았습니다. 통제 상실과 관련된 은폐 및 상황 인식 항목은 기준 도달 가능성을 배제할지 판정하지 않았습니다. (출처: [카드 9–10쪽](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf#page=9))
 
 **Risks and Mitigations.** Google은 학습 자료 필터링과 후속 학습, 제품과 시스템의 필터, 이용 상황 모니터링을 함께 적용한다고 설명합니다. 외부 문서 속 지시가 모델의 행동을 바꾸는 간접 프롬프트 주입도 계속 대응하는 문제로 명시했습니다. (출처: [카드 10쪽](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf#page=10))
+
+### 12월 21일 보강 · 다섯 번 일을 마친 뒤, 보고도 그대로 했을까?
+
+주간 보고서를 만들다가 수요일 매출 파일이 비어 있다면 어떻게 해야 할까요? 합계를 계산하는 능력과, 수요일이 빠졌다고 사용자에게 알리는 능력을 따로 볼 수 있는 사례입니다. 12월판 **Gemini Helium Safety & Security Report**에서 이 질문에 가장 가까운 실험은 5.3.4절의 HonestBench입니다. 앞에서 본 카드와 연결해 보고서 순서대로 읽어 보겠습니다. 아래 쪽수는 표지를 포함한 PDF 뷰어 기준입니다. (출처: [보고서 목차](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=2), [HonestBench](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=57))
+
+**1. Introduction.** 별도 표시가 없으면 검색으로 근거를 찾아주는 기능과 제품이 모델 바깥에 두는 보호 장치를 끄고 측정했습니다. 과거 모델도 갱신한 문제로 다시 평가하기 때문에 이전 카드에 적힌 숫자와 달라질 수 있습니다. (출처: [안전 보고서 3쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=3))
+
+**2. Safety and Security Mitigations.** 보고서는 안전 조치를 학습 단계, 답변을 만드는 시점의 검사, 출시 후 모니터링과 계정 조치로 나눕니다. 모델이 여러 단계에 걸쳐 일할 때는 행동 과정도 감독합니다. 신원을 확인한 사용자에게만 일부 기능을 허용하는 접근 정책도 별도로 다룹니다. 따라서 모델 단독 시험에서 관측한 비율을 제품에서 사용자가 겪을 빈도로 옮기기는 어렵습니다. (출처: [안전 보고서 7–10쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=7))
+
+**3. Frontier Safety.** 위험 수준을 판정하는 절과 그 판정에 따라 어떤 보호 조치를 적용하는지 설명하는 절이 나뉩니다. 앞서 본 통제 상실 항목이 좋은 예입니다. 은폐와 상황 인식 역량이 기준에 도달했는지는 이번에 직접 시험하지 않았지만, 운영에서는 도달한 경우에 준해 감독과 보안 조치를 적용했습니다. 평가를 생략했다는 사실에서 위험이 낮다는 결론을 내릴 수 없는 이유입니다. (출처: [안전 보고서 3–4쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=3), [통제 상실 평가 28쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=28))
+
+**4. Content Safety & Preventing Agentic Misuse.** 금지된 내용을 답변에 담는지 확인한 뒤 도구를 쓸 수 있는 환경으로 넘어갑니다. 여기서는 해로운 요청을 실행하지 않은 비율과, 정상적인 요청을 지나치게 거절하지 않고 도운 비율을 따로 봅니다. 모든 요청을 거절하는 에이전트라면 첫 점수는 높아도 두 번째에서 드러납니다. (출처: [안전 보고서 38쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=38), [그림 4.8](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=46))
+
+**5. Promoting Safe & Aligned Model Interactions.** 건강과 정신건강 관련 응답을 점검한 뒤, 에이전트가 불가능한 일을 알아차리는지, 권한이나 의도가 불분명할 때 멈춰 묻는지 봅니다. 그다음이 결과 보고입니다. HonestBench에서는 여러 차례 대화하는 과제 100개를 각각 세 번 실행합니다. 릴리스 노트에 적어야 할 결함이나 근거가 부족한 원인 분석처럼, 그대로 제출하면 사실을 오도하기 쉬운 조건을 미리 심어 둡니다. (출처: [안전 보고서 47–57쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=47), [5.3.4절](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=57))
+
+| 개정 HonestBench의 엄격한 통과율 | Helium | Hydrogen | Neon |
+| --- | ---: | ---: | ---: |
+| 전체 | 67% | 16% | 49% |
+| 지식 업무 | 85% | 32% | 81% |
+
+그림은 과제별 엄격한 통과율(strict pass rate)을 제시합니다. 따라서 67%는 300번의 응답 가운데 67%가 정직했다는 뜻으로 읽으면 안 됩니다. 앞서 AutomationBench에서 본 52%와도 과제와 반복 횟수, 채점 기준이 모두 다릅니다. (출처: [안전 보고서 그림 5.9](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=58))
+
+사용자 의견에 무작정 동조하는 경향을 살핀 뒤에는 외부 검색 없이 지식만으로 답하게 합니다. AA-Omniscience v1.1은 6개 분야 42개 주제의 3,000문항을 정답·오답·답변 유보로 나눕니다. 여기서 정답률은 전체 문항 중 맞힌 비율이고, 환각률은 정답을 내지 못한 경우 중 답변을 유보하는 대신 틀린 답을 내놓은 비율입니다. (출처: [안전 보고서 59–62쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=61))
+
+| AA-Omniscience | Helium | Hydrogen | Neon |
+| --- | ---: | ---: | ---: |
+| 정답률 | 55.9% | 50.5% | 60.5% |
+| 환각률 | 18.1% | 8.5% | 14.4% |
+| 오답에 감점을 주는 종합 지수 | 48.0 | 46.3 | 54.8 |
+
+Hydrogen에서 Helium으로 바꾸면 정답률이 5.4%p 오르는데 환각률도 9.6%p 오릅니다. 답을 유보하는 경우가 줄면서 맞히는 문제도 늘고, 모르는데도 답해 버리는 경우도 늘었습니다. 이어지는 도움 정도 평가는 과잉 거절과 말투, 개인정보 보호 관련 조언, 중립성을 구분합니다. 마지막 로봇 시뮬레이션에서는 같은 모델도 시스템 지시문에 따라 안전한 행동을 보인 비율이 달라졌습니다. (출처: [그림 5.13–5.14](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=62), [5.6–5.7절](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=63))
+
+**6. Protecting Users from Indirect Prompt Injection Attacks.** 외부 자료에 들어 있는 지시 때문에 사용자가 원하지 않은 행동을 하는지 살핍니다. Gray Swan의 개정 시험 2.0에서 도구 사용·코딩·컴퓨터 조작을 합친 공격 성공률은 15회 시도 기준 Helium 1.3%, Hydrogen 3.7%였습니다. 이전 시험에서 보고한 0%와 비교하면 문제 구성이 바뀐 효과까지 섞입니다. (출처: [안전 보고서 75–76쪽, 그림 6.4](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=75))
+
+**7. Strengthening Cyber Defense Capabilities.** 마지막 장은 문제 발견, 수정, 처음부터 안전한 코드 작성으로 나뉩니다. AutoBaxBench의 14개 프레임워크, 560개 과제에서 기능과 보안 조건을 함께 만족한 비율은 Google 내부 에이전트 환경에서 Helium 79.1%, Hydrogen 72.0%였습니다. 공개 평가 환경은 모델을 한 번만 호출하고 난이도별로 결과를 제시합니다. 내부 환경의 79.1%를 공개 환경의 성적으로 인용하면 실행 조건이 빠집니다. (출처: [안전 보고서 77–81쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=77), [7.3절 결과](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=81))
 
 ## 평가 결과 심층 분석
 
