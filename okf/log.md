@@ -332,6 +332,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-20 **Update**: [\[Anthropic\]\[Alignment\] (26.09.09) 네 건의 보안 평가 사건에서 점검한 모델 행동](_posts/2026/2026-09-09-anthropic-research-alignment-assessment-cybersecurity-incidents.md) — `aabb37b`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Economics\] (26.09.09) AI가 만드는 경제 시나리오에서 무엇을 바꿔 볼까](_posts/2026/2026-09-09-anthropic-research-econ-scenarios.md) — `bcb99de`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Science\] (26.09.04) 페르마의 마지막 정리를 컴퓨터가 검사하는 증명으로 옮기다](_posts/2026/2026-09-04-anthropic-research-formalizing-fermats-last-theorem.md) — `a99a19e`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Alignment\] (26.08.28) AI가 제안한 안전 개선을 무엇으로 평가했나](_posts/2026/2026-08-28-anthropic-research-automated-researchers-mitigate-alignment-failures.md) — `9c7ee64`
