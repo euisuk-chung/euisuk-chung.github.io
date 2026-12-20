@@ -333,6 +333,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[Anthropic\]\[Engineering\] (26.10.13) 하루 3만 건의 변경을 처리한 소스 관리 설계](_posts/2026/2026-10-13-anthropic-research-redesigning-source-control.md) — `8ee0c14`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Alignment\] (26.10.09) 평가와 사내 사용에서 관찰된 의도 밖의 AI 행동](_posts/2026/2026-10-09-anthropic-research-investigating-unintended-model-actions.md) — `1f8c708`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.10.08) 관측이 비어 있던 하늘을 자외선 지도로 채우다](_posts/2026/2026-10-08-anthropic-research-the-missing-map-of-the-sky.md) — `8b3f225`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.10.01) AI가 잘 풀 수 있는 과학 문제를 고르는 법](_posts/2026/2026-10-01-anthropic-research-claude-shaped-science.md) — `7c7b958`
