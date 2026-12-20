@@ -332,6 +332,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-20 **Update**: [\[Anthropic\]\[Societal Impacts\] (26.08.26) 외부 연구자는 Claude 이용 데이터를 어떻게 연구했나](_posts/2026/2026-08-26-anthropic-research-enabling-independent-research.md) — `fb8b889`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Science\] (26.08.18) 단백질 후보 평가와 화학 데이터 분석에서 Claude를 시험하다](_posts/2026/2026-08-18-anthropic-research-claude-accelerates-protein-design.md) — `c11e745`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Economics\] (26.08.12) 직업 재훈련은 취업과 소득을 얼마나 높였나](_posts/2026/2026-08-12-anthropic-research-reviewing-the-evidence-on-worker-retraining-programs.md) — `4fb51fb`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Science\] (26.08.10) 리만 제타 함수 영점의 하한은 어떻게 달라졌나](_posts/2026/2026-08-10-anthropic-research-riemann-zeta.md) — `2830bde`
