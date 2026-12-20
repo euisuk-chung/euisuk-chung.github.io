@@ -337,6 +337,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[Anthropic\]\[Economics\] (26.10.16) 앤스로픽 안에서 일과 채용은 어떻게 바뀌었나](_posts/2026/2026-10-16-anthropic-research-employment-at-anthropic.md) — `257a7e1`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Economics\] (26.10.16) AI를 쓰는 환경은 미래 전망을 어떻게 바꿀까](_posts/2026/2026-10-16-anthropic-research-expectations-for-the-future.md) — `353ee42`
 * 2026-12-21 **Creation**: [\[Model Review\] EmbeddingGemma for Biomedicine — 진료 기록 검색에서 98.49와 95.00은 무엇을 셌을까?](_posts/2026/2026-12-21-embeddinggemma-biomed.md) — `fec4ff4`
 * 2026-12-21 **Update**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](_posts/2026/2026-12-20-gemini-helium.md) — `8e35d82`
