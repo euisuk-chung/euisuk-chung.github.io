@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="402" viewBox="0 0 860 402" role="img" aria-labelledby="heading">
+<title id="heading">같은 환자의 기록 검색과 답변 평가</title>
+<rect width="860" height="402" fill="#f6f8fc" rx="18"/>
+<g font-family="Apple SD Gothic Neo,Malgun Gothic,sans-serif" text-anchor="middle" font-size="23" fill="#162c4c">
+<rect x="30" y="26" width="800" height="154" rx="15" fill="#deefec"/>
+<text x="430" y="66" fill="#075e54" font-weight="bold">EmbeddingGemma for Biomedicine</text>
+<text x="172" y="114">질문 벡터</text><text x="172" y="150">환자 기록별 벡터</text>
+<path d="M286 107H309V143H286 M309 125H347l-9 -8m9 8 -9 8" stroke="#075e54" stroke-width="3" fill="none"/>
+<text x="430" y="132">유사도 비교</text>
+<path d="M514 125H572l-9 -8m9 8 -9 8" stroke="#075e54" stroke-width="3" fill="none"/>
+<text x="691" y="114">상위 5건</text><text x="691" y="150" font-weight="bold" fill="#075e54">Recall@5  98.49</text>
+<path d="M691 180V242l-9 -9m9 9 9 -9" fill="none" stroke="#526080" stroke-width="3"/>
+<text x="545" y="218" font-size="21">질문과 검색한 기록 전달</text>
+<rect x="30" y="248" width="800" height="128" rx="15" fill="#e1e7fb"/>
+<text x="430" y="292" font-weight="bold" fill="#334ba2">MedGemma 2</text>
+<text x="195" y="345">근거 읽기</text><text x="430" y="345">답변 생성</text><text x="691" y="345" fill="#334ba2" font-weight="bold">정확도 95.00%</text>
+<path d="M286 337H347l-9 -8m9 8 -9 8 M514 337H572l-9 -8m9 8 -9 8" stroke="#334ba2" stroke-width="3" fill="none"/>
+</g></svg>
