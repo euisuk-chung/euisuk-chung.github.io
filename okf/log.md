@@ -332,6 +332,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-20 **Update**: [\[Anthropic\]\[Interpretability\] (26.07.06) 언어 모델 내부의 공용 작업 공간 J-space](_posts/2026/2026-07-06-anthropic-research-global-workspace.md) — `6c6ab5f`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.06.18) 로봇 개 실험에서 빨라진 작업과 남은 어려움](_posts/2026/2026-06-18-anthropic-research-project-fetch-phase-two.md) — `583dfce`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Economics\] (26.06.26) Claude 이용을 시간대와 결과물로 나눠 보면](_posts/2026/2026-06-26-anthropic-research-economic-index-june-2026-report.md) — `583dfce`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.06.18) 로봇 개 실험에서 빨라진 작업과 남은 어려움](_posts/2026/2026-06-18-anthropic-research-project-fetch-phase-two.md) — `4ec91ee`
