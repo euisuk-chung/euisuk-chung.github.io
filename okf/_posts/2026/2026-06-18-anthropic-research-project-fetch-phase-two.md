@@ -31,7 +31,7 @@ redirect_from:
 
 후속 실험에서는 연구자가 로봇에 노트북을 연결하고 첫 지시를 입력했습니다. 명령을 실행하거나 다음 과제로 넘어갈 때도 연구자가 승인했습니다. 그 사이에 어떤 방법을 쓸지 고르고 코드를 쓰는 일은 Claude Code에서 실행한 Opus 4.7이 맡았습니다. 연구진은 과제별로 세 번씩 시간을 쟀습니다. (출처: [실험 설정과 연구자의 역할](https://www.anthropic.com/research/project-fetch-phase-two#what-did-we-do))
 
-[첫 실험을 정리한 글](/2025/11/12/anthropic-research-project-fetch-robot-dog/)에서는 두 팀이 모두 끝낸 여섯 과제를 비교했습니다. 이번에는 사람이 실물 조종기를 쓰는 과제를 뺐고, 모델이 만든 조종 프로그램으로 연구자가 직접 공을 옮기는 시간도 재지 않았습니다. 그러고 나니 세 참가자이 모두 마친 과제는 카메라 연결, 라이다 연결, 조종 프로그램 작성, 로봇의 위치와 이동 경로 표시까지 네 가지였습니다. (출처: [첫 실험의 기록](https://www.anthropic.com/research/project-fetch-robot-dog#results) · [후속 비교에 포함한 과제](https://www.anthropic.com/research/project-fetch-phase-two#where-did-claude-excel))
+[첫 실험을 정리한 글](/2025/11/12/anthropic-research-project-fetch-robot-dog/)에서는 두 팀이 모두 끝낸 여섯 과제를 비교했습니다. 이번에는 사람이 실물 조종기를 쓰는 과제를 뺐고, 모델이 만든 조종 프로그램으로 연구자가 직접 공을 옮기는 시간도 재지 않았습니다. 그러고 나니 두 팀과 모델이 모두 마친 과제는 카메라 연결, 라이다 연결, 조종 프로그램 작성, 로봇의 위치와 이동 경로 표시까지 네 가지였습니다. (출처: [첫 실험의 기록](https://www.anthropic.com/research/project-fetch-robot-dog#results) · [후속 비교에 포함한 과제](https://www.anthropic.com/research/project-fetch-phase-two#where-did-claude-excel))
 
 ![공통 과제 네 가지에 Claude 미사용 팀은 361분, 사용 팀은 181분, Opus 4.7은 평균 9분 35초가 걸렸다](/img/reviews/2026/anthropic-research-fetchphase/four.png)
 
