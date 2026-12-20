@@ -1,5 +1,14 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/555) — 검토 대기 · 에이전트 100개를 독립적으로 돌리거나 한 팀에 모으거나 10개 팀으로 나눴을 때, 채점 가능한 과제의 최고점이 달라지는 이유를 살펴봅니다.
+* [\[Repo Review\] 에이전트 8개가 모두 875라고 답했다. 정답은 59였다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/554) — 검토 대기 · 수학 문제를 푼 에이전트 8개의 파일 열람 기록과 최종 답을 대조해, 정답률과 같은 오답을 낸 쌍의 비율이 함께 오른 실험을 살펴봅니다.
+* [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/553) — 검토 대기 · Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
+* [\[Model Review\] EmbeddingGemma for Biomedicine — 진료 기록 검색에서 98.49와 95.00은 무엇을 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/552) — 검토 대기 · 의료 영상과 문헌을 한 공간에서 검색하는 모델의 크기와 차원 축소 효과를 살펴보고, 같은 환자의 기록을 찾는 점수와 답변 정확도를 구분합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[트렌드] AI가 10배 빨라져도 출시는 왜 다음 주일까 — 엘라드 길의 2027년 전망 24가지](2026/2026-12-21-elad-gil-ai-2027.md) - 엘라드 길이 전망한 2027년의 변화 24가지를 따라가며 AI 역량과 현장 도입의 시차가 기업 조직, 과학 연구와 개인의 선택에 미칠 영향을 살펴봅니다.
