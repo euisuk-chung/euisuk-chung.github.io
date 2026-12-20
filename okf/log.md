@@ -27,7 +27,7 @@
 * 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/555) — 병합 완료 · PR #555 · `20b2d3f`
 * 2026-12-21 **Review**: [\[Repo Review\] 에이전트 8개가 모두 875라고 답했다. 정답은 59였다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/554) — 병합 완료 · PR #554 · `a43ca8f`
 * 2026-12-21 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/553) — 병합 완료 · PR #553 · `992ce27`
-* 2026-12-21 **Review**: [\[Model Review\] EmbeddingGemma for Biomedicine — 진료 기록 검색에서 98.49와 95.00은 무엇을 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/552) — 검토 대기 · PR #552 · `95ce91d`
+* 2026-12-21 **Review**: [\[Model Review\] EmbeddingGemma for Biomedicine — 진료 기록 검색에서 98.49와 95.00은 무엇을 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/552) — 병합 완료 · PR #552 · `95ce91d`
 * 2026-12-20 **Review**: [\[Model Review\] Gemini Titanium — 다운로드를 막으면 보안 패치는 성공일까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/540) — 병합 완료 · PR #540 · `1835073`
 * 2026-12-20 **Review**: [\[Paper Review\] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/517) — 병합 완료 · PR #517 · `ba21436`
 * 2026-12-20 **Review**: [\[Repo Review\] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/516) — 병합 완료 · PR #516 · `8e366d3`
@@ -337,6 +337,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Creation**: [\[Model Review\] EmbeddingGemma for Biomedicine — 진료 기록 검색에서 98.49와 95.00은 무엇을 셌을까?](_posts/2026/2026-12-21-embeddinggemma-biomed.md) — `fec4ff4`
 * 2026-12-21 **Update**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](_posts/2026/2026-12-20-gemini-helium.md) — `8e35d82`
 * 2026-12-21 **Creation**: [\[Repo Review\] 에이전트 8개가 모두 875라고 답했다. 정답은 59였다](_posts/2026/2026-12-21-agent-management-science-results.md) — `833488a`
 * 2026-12-21 **Creation**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](_posts/2026/2026-12-21-parallel-agent-teams.md) — `4032dc2`
