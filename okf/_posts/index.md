@@ -4,6 +4,7 @@
 
 * [[Repo Review] Waku Agent — 알렉스가 오전을 좋아한다고 했더니, 9시 회의는 누가 잡았을까?](2026/2026-12-20-waku-agent-repo-review.md) - Waku Agent의 약속 잡기 예시를 따라가며 비서가 선호를 저장하고 검색해 일정에 반영하는 과정과 테스트가 실제로 확인하는 범위를 살펴봅니다.
 * [[Paper Review] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](2026/2026-12-20-readable-world-model-policy.md) - 미로와 주방 시뮬레이터의 코드를 읽은 에이전트가 행동 규칙을 직접 작성하는 과정과 시행착오를 줄인 조건, 연속 제어에서의 한계를 살펴봅니다.
+* [[개념] Anthropic의 새 프로그래밍 언어 Rattle — 장바구니에서 우유가 사라지지 않음을 증명하기](2026/2026-12-20-rattle-language-guide.md) - 장바구니 예제로 Rattle의 requires와 ensures를 읽고, 함수가 약속한 동작을 증명하는 과정과 x86-64 Linux 실행 파일 검증의 범위를 살펴봅니다.
 * [[Model Review] Gemini Titanium — 다운로드를 막으면 보안 패치는 성공일까?](2026/2026-12-20-gemini-titanium.md) - Gemini Titanium이 보안 패치 시험에서 기록한 77.1%의 의미를 채점 방식과 접근 권한, 간접 프롬프트 주입 평가를 통해 살펴봅니다.
 * [[Model Review] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](2026/2026-12-20-gemini-helium.md) - Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
 * [[Repo Review] Nod — 메일 요약을 부탁했는데, AI가 청구서를 보내려 한다면?](2026/2026-12-19-nod-repo-review.md) - Nod의 모의 메일함과 Gmail 승인 테스트를 따라가며 서버가 발송 권한을 판단하고 중복 클릭과 실행 결과가 불확실한 상황을 처리하는 과정을 살펴봅니다.
