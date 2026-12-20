@@ -333,6 +333,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[Anthropic\]\[Uncategorized\] (26.09.23) 미확인 효소 시스템의 발견을 어떻게 해석할까](_posts/2026/2026-09-23-anthropic-research-claude-discovers-novel-enzyme-system.md) — `415386b`
 * 2026-12-21 **Creation**: [\[트렌드\] AI가 10배 빨라져도 출시는 왜 다음 주일까 — 엘라드 길의 2027년 전망 24가지](_posts/2026/2026-12-21-elad-gil-ai-2027.md) — `8d917e7`
 * 2026-12-20 **Creation**: [\[개념\] Anthropic의 새 프로그래밍 언어 Rattle — 장바구니에서 우유가 사라지지 않음을 증명하기](_posts/2026/2026-12-20-rattle-language-guide.md) — `0ab8781`
 * 2026-12-20 **Update**: [\[Anthropic\]\[Science\] (26.09.17) 생체분자 모형에서 계산 시간과 메모리를 어떻게 읽을까](_posts/2026/2026-09-17-anthropic-research-claude-uplifts-biomolecular-modeling.md) — `e65d10f`
