@@ -53,7 +53,7 @@ Google이 12월 17일 공개한 **EmbeddingGemma for Biomedicine**이 맡는 일
 
 자료가 100만 건이라면 각 자료를 한 번씩 벡터로 만들어 색인에 넣습니다. 질문이 들어올 때마다 질문만 벡터로 바꾸고 방향이 비슷한 자료를 찾습니다. 벡터의 길이를 1로 맞추면 두 벡터의 같은 자리끼리 곱해서 더한 값이 코사인 유사도입니다. 이 값이 큰 순서대로 다섯 건을 꺼내는 것이 아래 예입니다.
 
-![질문과 기록을 각각 벡터로 바꾸고 가까운 기록 다섯 개를 검색한 뒤 별도 생성 모델이 답을 만드는 과정](/img/reviews/2026/embeddinggemma-biomed/retrieval.svg)
+![질문과 기록을 각각 벡터로 바꾸고 가까운 기록 다섯 개를 검색한 뒤 별도 생성 모델이 답을 만드는 과정]({{ '/img/reviews/2026/embeddinggemma-biomed/retrieval.svg' | relative_url }})
 
 검색기는 근거를 고르고 생성기는 그 근거로 답합니다. (출처: [모델 카드의 EHRQA 평가](https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card#key_performance_metrics)를 바탕으로 재구성)
 {: .caption}
