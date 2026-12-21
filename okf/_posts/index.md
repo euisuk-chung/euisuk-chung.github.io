@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/566) — 검토 대기 · 에이전트 100개를 독립적으로 돌리거나 한 팀에 모으거나 10개 팀으로 나눴을 때, 채점 가능한 과제의 최고점이 달라지는 이유를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](2026/2026-12-21-parallel-agent-teams.md) - 에이전트 100개를 독립적으로 돌리거나 한 팀에 모으거나 10개 팀으로 나눴을 때, 채점 가능한 과제의 최고점이 달라지는 이유를 살펴봅니다.
