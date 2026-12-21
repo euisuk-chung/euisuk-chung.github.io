@@ -339,6 +339,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-22 **Update**: [\[Anthropic\]\[Engineering\] (26.11.25) Messages API를 Rust로 옮길 때 무엇으로 동작을 검증했나](_posts/2026/2026-11-25-anthropic-research-migrating-api-to-rust.md) — `63b5608`
 * 2026-12-22 **Update**: [\[Anthropic\]\[Economics\] (26.11.23) 기업은 AI에 맞춰 일을 어떻게 다시 나눌까](_posts/2026/2026-11-23-anthropic-research-working-with-ai.md) — `35b2802`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.11.17) Claude가 푼 블랙홀 물리학의 두 문제](_posts/2026/2026-11-17-anthropic-research-claude-black-hole-physics.md) — `25f1c23`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.11.16) 취약점 공개 기한을 줄인 앤스로픽의 새 기준](_posts/2026/2026-11-16-anthropic-research-coordinated-vulnerability-disclosure-timelines.md) — `881a3bf`
