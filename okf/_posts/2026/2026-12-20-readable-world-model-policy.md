@@ -63,6 +63,16 @@ visual_sources:
     caption: "미로 생성 규칙으로 미관찰 칸을 해석하는 방법. Zhang 외, Figure 10, PDF 16쪽, CC0 1.0, 원본 영역 발췌, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/NkxqBxtG3KM"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=NkxqBxtG3KM">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 미로에서 문을 하나 발견했습니다. 아직 가 보지 않은 벽 쪽에도 문이 있을까요? 미로를 만든 코드에 ‘이 벽에는 통로를 딱 하나 뚫는다’고 적혀 있다면, 굳이 그쪽까지 걸어가 보지 않아도 됩니다.
