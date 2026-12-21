@@ -337,6 +337,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[Anthropic\]\[Alignment\] (26.10.23) 영국 AISI 보안 평가에서 드러난 권한 경계 문제](_posts/2026/2026-10-23-anthropic-research-alignment-assessment-ukaisi.md) — `6ee8cae`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.10.20) 전갈 독소에 결합하는 후보를 시험한 결과](_posts/2026/2026-10-20-anthropic-research-claude-scorpion-toxin-binder-design.md) — `49658fc`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.10.16) Claude는 양자 회로의 비용을 어떻게 줄였나](_posts/2026/2026-10-16-anthropic-research-designing-efficient-quantum-circuits.md) — `6921a8f`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Economics\] (26.10.16) 일반 대중과 앤스로픽 직원의 AI 전망은 얼마나 다를까](_posts/2026/2026-10-16-anthropic-research-ai-expectations-gap.md) — `1db5fdc`
