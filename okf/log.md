@@ -337,6 +337,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.11.02) 응답이 약속한 AI 모델에서 나왔음을 증명할 수 있을까](_posts/2026/2026-11-02-anthropic-research-provable-inference.md) — `9c0480c`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Alignment\] (26.10.27) AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까](_posts/2026/2026-10-27-anthropic-research-agents-judgment-calls.md) — `eab2cdb`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.10.27) 신약 개발의 어떤 과정에 Claude가 쓰였나](_posts/2026/2026-10-27-anthropic-research-early-progress-drug-development.md) — `089cdaa`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Alignment\] (26.10.23) 영국 AISI 보안 평가에서 드러난 권한 경계 문제](_posts/2026/2026-10-23-anthropic-research-alignment-assessment-ukaisi.md) — `6ee8cae`
