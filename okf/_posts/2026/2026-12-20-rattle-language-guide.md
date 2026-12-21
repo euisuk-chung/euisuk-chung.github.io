@@ -33,6 +33,16 @@ visual_sources:
     caption: "길이가 3인 세 목록 중 원래 상품과 순서를 모두 지킨 결과는 첫 번째뿐입니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/JY_5ijCvK7M"
+    title="개념 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=JY_5ijCvK7M">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 장바구니에 사과와 우유가 들어 있습니다. 여기에 빵을 하나 담고 나서 상품이 세 개가 됐는지 확인하는 테스트를 짰습니다. 테스트는 통과했습니다.
 
 그런데 장바구니를 열어 보니 **사과, 사과, 빵**이 들어 있습니다. 우유는 어디로 갔을까요?
