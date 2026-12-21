@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" role="img" aria-labelledby="title desc">
+  <title id="title">Run에서 복사할 프롬프트를 고르는 두 단계</title>
+  <desc id="desc">App은 공개본과 버전을 대조합니다. RunDialog는 실행 환경과 입력에 따라 기본 형식을 정합니다. 링크형과 전체형 모두 사용자가 복사해 외부 채팅에 붙여 넣습니다.</desc>
+  <rect width="600" height="500" rx="18" fill="#f4f7fb"/>
+  <g fill="none" stroke="#49627c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 56V82m-7-8 7 8 7-8 M300 143V167m-7-8 7 8 7-8"/>
+    <path d="M300 231V250H157v20m-7-8 7 8 7-8 M300 250H443v20m-7-8 7 8 7-8"/>
+    <path d="M157 358v16h286v-16M300 374v19m-7-8 7 8 7-8"/>
+  </g>
+  <g font-family="Apple SD Gothic Neo, Noto Sans CJK KR, Malgun Gothic, sans-serif" font-size="24" text-anchor="middle" fill="#142f49">
+    <rect x="36" y="12" width="528" height="49" rx="12" fill="#213c59"/>
+    <text x="300" y="45" font-weight="700" fill="white">Run · 작업 절차 + 입력값 + 실행 환경</text>
+    <rect x="36" y="88" width="528" height="55" rx="12" fill="#dbe7f4"/>
+    <text x="300" y="124">① App · 공개본 링크를 쓸 수 있나?</text>
+    <rect x="36" y="174" width="528" height="57" rx="12" fill="#dbe7f4"/>
+    <text x="300" y="211">② RunDialog · 어떤 형식을 먼저 보여줄까?</text>
+    <rect x="22" y="276" width="270" height="82" rx="12" fill="#ccf1e6"/>
+    <text x="157" y="309" fill="#005748" font-weight="700">링크형</text>
+    <text x="157" y="341" fill="#005748">README 주소 + 입력</text>
+    <rect x="308" y="276" width="270" height="82" rx="12" fill="#fce5cc"/>
+    <text x="443" y="309" fill="#853812" font-weight="700">전체형</text>
+    <text x="443" y="341" fill="#853812">규칙 + 단계 + 입력</text>
+    <rect x="36" y="399" width="528" height="46" rx="12" fill="#213c59"/>
+    <text x="300" y="430" font-weight="700" fill="white">선택한 프롬프트 복사</text>
+    <text x="300" y="481">사용자가 외부 채팅에 붙여 넣기</text>
+  </g>
+</svg>
