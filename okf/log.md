@@ -339,6 +339,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.11.17) Claude가 푼 블랙홀 물리학의 두 문제](_posts/2026/2026-11-17-anthropic-research-claude-black-hole-physics.md) — `25f1c23`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.11.16) 취약점 공개 기한을 줄인 앤스로픽의 새 기준](_posts/2026/2026-11-16-anthropic-research-coordinated-vulnerability-disclosure-timelines.md) — `881a3bf`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Engineering\] (26.11.13) AI 안전성 평가를 어떻게 설계하고 검증할까](_posts/2026/2026-11-13-anthropic-research-building-strong-safety-evaluations.md) — `1f0180a`
 * 2026-12-21 **Update**: [\[개념\] Anthropic의 새 프로그래밍 언어 Rattle — 장바구니에서 우유가 사라지지 않음을 증명하기](_posts/2026/2026-12-20-rattle-language-guide.md) — `8255b13`
