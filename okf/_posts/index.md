@@ -1,5 +1,14 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/584) — 검토 대기 · 학습 중 어텐션과 MLP를 골라 덜어 낸 트랜스포머가 처음부터 비슷한 추론 비용에 맞춰 만든 얕은 모델과 어떻게 달라지는지, 학습량과 추론 비용을 맞춰 비교합니다.
+* [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/583) — 검토 대기 · Agent Systems Builder의 단편 소설과 회의록 예제로, 공개본과의 버전 비교가 프롬프트 형식을 어떻게 결정하고 검토가 실패하면 어디로 돌아가는지 살펴봅니다.
+* [\[Model Review\] Claude Opus 5.6과 Sonnet 5.6 — 업무를 다섯 번 맡겼을 때와 결과물을 고를 때](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/582) — 검토 대기 · 업무 자동화에서는 Opus 5.6이, 산출물 선호 평가에서는 Sonnet 5.6이 앞선 이유를 두 시험의 채점 방식으로 풀어봅니다.
+* [\[Model Review\] GPT-Ada — 신고받은 오답을 고치면 환각도 줄었을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/581) — 검토 대기 · 사용자가 오류를 신고한 대화 1,000건에서 GPT-Ada의 응답을 두 채점기가 어떻게 다르게 평가했는지 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](2026/2026-12-21-parallel-agent-teams.md) - 에이전트 100개를 독립적으로 돌리거나 한 팀에 모으거나 10개 팀으로 나눴을 때, 채점 가능한 과제의 최고점이 달라지는 이유를 살펴봅니다.
