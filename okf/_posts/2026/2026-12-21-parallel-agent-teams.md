@@ -54,6 +54,16 @@ visual_sources:
     caption: "같은 총 작업 시간에서의 그래프 분류 점수와 분포. Wang 외, Figure 8, PDF 8쪽, CC BY 4.0, 영역 발췌, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Bo9Vw-9hxZg"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Bo9Vw-9hxZg">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 GPU에서 실행할 코드를 최적화하는 일을 AI 에이전트 100개에 맡겼다고 해 보겠습니다. 한 에이전트가 두 배 빠른 방법을 찾아냈습니다. 이 소식을 나머지 99개에도 바로 알려 주시겠어요?
