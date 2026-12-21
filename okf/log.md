@@ -339,6 +339,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[개념\] Anthropic의 새 프로그래밍 언어 Rattle — 장바구니에서 우유가 사라지지 않음을 증명하기](_posts/2026/2026-12-20-rattle-language-guide.md) — `8255b13`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.11.09) Claude가 설계한 전자 기기 세 가지는 어떻게 만들어졌나](_posts/2026/2026-11-09-anthropic-research-claude-electronics-design.md) — `1f59bf0`
 * 2026-12-21 **Update**: [\[Paper Review\] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](_posts/2026/2026-12-20-readable-world-model-policy.md) — `d084c34`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Engineering\] (26.11.06) 에이전트의 메모리에서 무엇을 남기고 무엇을 고칠까](_posts/2026/2026-11-06-anthropic-research-components-of-agent-memory.md) — `2a84126`
