@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/566) — 검토 대기 · PR #566 · `34a1796`
+* 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/566) — 병합 완료 · PR #566 · `34a1796`
 * 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/555) — 병합 완료 · PR #555 · `20b2d3f`
 * 2026-12-21 **Review**: [\[Repo Review\] 에이전트 8개가 모두 875라고 답했다. 정답은 59였다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/554) — 병합 완료 · PR #554 · `a43ca8f`
 * 2026-12-21 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/553) — 병합 완료 · PR #553 · `992ce27`
@@ -338,6 +338,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-21 **Update**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](_posts/2026/2026-12-21-parallel-agent-teams.md) — `3333a6c`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Science\] (26.11.04) 원핵세포에서 발견된 볼트 입자의 구조](_posts/2026/2026-11-04-anthropic-research-investigating-vault-particles-with-claude.md) — `fe3a667`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Frontier Red Team\] (26.11.02) 응답이 약속한 AI 모델에서 나왔음을 증명할 수 있을까](_posts/2026/2026-11-02-anthropic-research-provable-inference.md) — `9c0480c`
 * 2026-12-21 **Update**: [\[Anthropic\]\[Alignment\] (26.10.27) AI 에이전트의 선호는 전문가 판단을 얼마나 바꿀까](_posts/2026/2026-10-27-anthropic-research-agents-judgment-calls.md) — `eab2cdb`
