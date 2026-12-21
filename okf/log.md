@@ -24,10 +24,10 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/584) — 검토 대기 · PR #584 · `90e9afe`
-* 2026-12-22 **Review**: [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/583) — 검토 대기 · PR #583 · `e253a4c`
-* 2026-12-22 **Review**: [\[Model Review\] Claude Opus 5.6과 Sonnet 5.6 — 업무를 다섯 번 맡겼을 때와 결과물을 고를 때](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/582) — 검토 대기 · PR #582 · `fa06d8e`
-* 2026-12-22 **Review**: [\[Model Review\] GPT-Ada — 신고받은 오답을 고치면 환각도 줄었을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/581) — 검토 대기 · PR #581 · `57f8531`
+* 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/584) — 병합 완료 · PR #584 · `90e9afe`
+* 2026-12-22 **Review**: [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/583) — 병합 완료 · PR #583 · `e253a4c`
+* 2026-12-22 **Review**: [\[Model Review\] Claude Opus 5.6과 Sonnet 5.6 — 업무를 다섯 번 맡겼을 때와 결과물을 고를 때](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/582) — 병합 완료 · PR #582 · `fa06d8e`
+* 2026-12-22 **Review**: [\[Model Review\] GPT-Ada — 신고받은 오답을 고치면 환각도 줄었을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/581) — 병합 완료 · PR #581 · `57f8531`
 * 2026-12-21 **Review**: [\[Paper Review\] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/570) — 병합 완료 · PR #570 · `6f65f2a`
 * 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/566) — 병합 완료 · PR #566 · `34a1796`
 * 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/555) — 병합 완료 · PR #555 · `20b2d3f`
@@ -343,6 +343,10 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-22 **Creation**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](_posts/2026/2026-12-22-model-carving.md) — `5a55141`
+* 2026-12-22 **Creation**: [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](_posts/2026/2026-12-22-agent-systems-builder.md) — `86bc70d`
+* 2026-12-22 **Creation**: [\[Model Review\] Claude Opus 5.6과 Sonnet 5.6 — 업무를 다섯 번 맡겼을 때와 결과물을 고를 때](_posts/2026/2026-12-22-claude-opus-sonnet-5-6.md) — `1b5a8d5`
+* 2026-12-22 **Creation**: [\[Model Review\] GPT-Ada — 신고받은 오답을 고치면 환각도 줄었을까?](_posts/2026/2026-12-22-gpt-ada.md) — `4e3646f`
 * 2026-12-22 **Update**: [\[Anthropic\]\[Uncategorized\] (26.12.04) 사전학습 손실로 AI 개발 속도를 조절할 수 있을까](_posts/2026/2026-12-04-anthropic-research-measuring-capabilities-pacing-frontier.md) — `4b4751a`
 * 2026-12-22 **Update**: [\[Anthropic\]\[Uncategorized\] (26.12.03) 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까](_posts/2026/2026-12-03-anthropic-research-2026-midterms.md) — `b96afd3`
 * 2026-12-22 **Update**: [\[Anthropic\]\[Societal Impacts\] (26.12.02) AI를 쓰는 시간과 쓰는 방식, 무엇이 삶의 만족도와 연결됐나](_posts/2026/2026-12-02-anthropic-research-wellbeing-ai-use.md) — `f4cbcea`
