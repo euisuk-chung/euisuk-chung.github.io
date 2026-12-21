@@ -339,6 +339,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-22 **Update**: [\[Anthropic\]\[Uncategorized\] (26.12.04) 사전학습 손실로 AI 개발 속도를 조절할 수 있을까](_posts/2026/2026-12-04-anthropic-research-measuring-capabilities-pacing-frontier.md) — `4b4751a`
 * 2026-12-22 **Update**: [\[Anthropic\]\[Uncategorized\] (26.12.03) 미국 중간선거 때 Claude에는 어떤 질문이 들어왔을까](_posts/2026/2026-12-03-anthropic-research-2026-midterms.md) — `b96afd3`
 * 2026-12-22 **Update**: [\[Anthropic\]\[Societal Impacts\] (26.12.02) AI를 쓰는 시간과 쓰는 방식, 무엇이 삶의 만족도와 연결됐나](_posts/2026/2026-12-02-anthropic-research-wellbeing-ai-use.md) — `f4cbcea`
 * 2026-12-22 **Update**: [\[Anthropic\]\[Engineering\] (26.11.25) Messages API를 Rust로 옮길 때 무엇으로 동작을 검증했나](_posts/2026/2026-11-25-anthropic-research-migrating-api-to-rust.md) — `63b5608`
