@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-21 **Review**: [\[Paper Review\] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/570) — 검토 대기 · PR #570 · `6f65f2a`
 * 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/566) — 병합 완료 · PR #566 · `34a1796`
 * 2026-12-21 **Review**: [\[Paper Review\] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/555) — 병합 완료 · PR #555 · `20b2d3f`
 * 2026-12-21 **Review**: [\[Repo Review\] 에이전트 8개가 모두 875라고 답했다. 정답은 59였다](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/554) — 병합 완료 · PR #554 · `a43ca8f`

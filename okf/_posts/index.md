@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] 미로의 코드를 읽으면 강화학습 없이도 길을 찾을 수 있을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/570) — 검토 대기 · 미로와 주방 시뮬레이터의 코드를 읽은 에이전트가 행동 규칙을 직접 작성하는 과정과 시행착오를 줄인 조건, 연속 제어에서의 한계를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] AI 에이전트 100개를 한 팀으로 묶을까, 10개 팀으로 나눌까?](2026/2026-12-21-parallel-agent-teams.md) - 에이전트 100개를 독립적으로 돌리거나 한 팀에 모으거나 10개 팀으로 나눴을 때, 채점 가능한 과제의 최고점이 달라지는 이유를 살펴봅니다.
