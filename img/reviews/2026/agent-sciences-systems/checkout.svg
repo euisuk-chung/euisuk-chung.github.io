@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="458" viewBox="0 0 550 458" role="img" aria-labelledby="title desc">
+  <title id="title">할인 규칙을 검토하는 세 단계</title>
+  <desc id="desc">영수증 네 장으로 제안을 확정합니다. 메인 세션이 계산대 표에서 한 행만 조회하면 마지막 에이전트가 원래 영수증과 제안, 조회 결과를 함께 보고 최종 식을 고릅니다.</desc>
+  <rect width="550" height="458" rx="16" fill="#f4f7fa"/>
+  <defs>
+    <marker id="tip" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4 0 8Z" fill="#465b77"/></marker>
+  </defs>
+  <g fill="none" stroke="#465b77" stroke-width="2.5" marker-end="url(#tip)">
+    <path d="M163 53V82"/>
+    <path d="M163 162V203"/>
+    <path d="M163 280V336"/>
+    <path d="M350 242H315"/>
+    <path d="M309 123H518V333"/>
+  </g>
+  <g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle" font-size="22" fill="#183149">
+    <rect x="24" y="13" width="278" height="40" rx="20" fill="#dfe8f1"/>
+    <text x="163" y="41" font-weight="bold">매장 기록 · 영수증 4장</text>
+    <rect x="19" y="86" width="290" height="76" rx="10" fill="#203d61"/>
+    <text x="164" y="116" font-weight="bold" fill="#fff">1. 제안 · propose</text>
+    <text x="164" y="145" fill="#eff4ff">식과 바꿀 조건을 확정</text>
+    <rect x="19" y="206" width="290" height="76" rx="10" fill="#08665f"/>
+    <text x="164" y="237" font-weight="bold" fill="#fff">2. 조회 · observe</text>
+    <text x="164" y="266" fill="#e6ffff">메인 세션에서 한 행 확인</text>
+    <rect x="350" y="221" width="148" height="44" rx="8" fill="#cef0e9" stroke="#318e83"/>
+    <text x="424" y="251" fill="#07524c" font-weight="bold">계산대 표</text>
+    <rect x="318" y="148" width="195" height="38" fill="#f4f7fa"/>
+    <text x="411" y="175" font-size="21">매장 기록과 제안</text>
+    <text x="182" y="318" text-anchor="start" fill="#08665f" font-weight="bold">조회 결과 1건</text>
+    <rect x="19" y="339" width="512" height="100" rx="12" fill="#fff" stroke="#91a5bc" stroke-width="2"/>
+    <text x="275" y="371" font-weight="bold">3. 최종 선택 · install</text>
+    <text x="275" y="411" font-size="23" fill="#943825" font-weight="bold">반례 있음  /  처음 제안한 식 유지</text>
+  </g>
+</svg>
