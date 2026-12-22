@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/585) — 검토 대기 · 학습 중 어텐션과 MLP를 골라 덜어 낸 트랜스포머가 처음부터 비슷한 추론 비용에 맞춰 만든 얕은 모델과 어떻게 달라지는지, 학습량과 추론 비용을 맞춰 비교합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](2026/2026-12-22-model-carving.md) - 학습 중 어텐션과 MLP를 골라 덜어 낸 트랜스포머가 처음부터 비슷한 추론 비용에 맞춰 만든 얕은 모델과 어떻게 달라지는지, 학습량과 추론 비용을 맞춰 비교합니다.
