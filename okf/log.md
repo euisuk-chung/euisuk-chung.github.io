@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/585) — 검토 대기 · PR #585 · `fcb816e`
 * 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/584) — 병합 완료 · PR #584 · `90e9afe`
 * 2026-12-22 **Review**: [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/583) — 병합 완료 · PR #583 · `e253a4c`
 * 2026-12-22 **Review**: [\[Model Review\] Claude Opus 5.6과 Sonnet 5.6 — 업무를 다섯 번 맡겼을 때와 결과물을 고를 때](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/582) — 병합 완료 · PR #582 · `fa06d8e`
