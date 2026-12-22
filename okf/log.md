@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-23 **Review**: [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/588) — 검토 대기 · PR #588 · `21e116d`
+* 2026-12-23 **Review**: [\[Model Review\] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/587) — 검토 대기 · PR #587 · `a882d86`
 * 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/585) — 병합 완료 · PR #585 · `fcb816e`
 * 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/584) — 병합 완료 · PR #584 · `90e9afe`
 * 2026-12-22 **Review**: [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/583) — 병합 완료 · PR #583 · `e253a4c`
