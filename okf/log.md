@@ -344,6 +344,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-22 **Creation**: [\[Anthropic\]\[Uncategorized\] (26.12.21) AI가 실험을 맡으면 연구자는 무엇을 결정할까](_posts/2026/2026-12-21-anthropic-research-ai-changing-ai-research.md) — `8cfe9db`
+* 2026-12-22 **Creation**: [\[Anthropic\]\[Alignment\] (26.12.21) Claude의 정렬 평가는 어떤 실수를 놓칠까](_posts/2026/2026-12-21-anthropic-research-aligning-claude.md) — `8cfe9db`
 * 2026-12-22 **Update**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](_posts/2026/2026-12-22-model-carving.md) — `f315606`
 * 2026-12-22 **Creation**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](_posts/2026/2026-12-22-model-carving.md) — `5a55141`
 * 2026-12-22 **Creation**: [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](_posts/2026/2026-12-22-agent-systems-builder.md) — `86bc70d`
