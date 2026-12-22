@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="377" viewBox="0 0 720 377" role="img" aria-labelledby="t d">
+<title id="t">여행 사진 열일곱 장을 메모하는 두 방법</title>
+<desc id="d">멕시칸 페튜니아 다섯 장, 천인국 네 장, 참새 두 종 각각 네 장. 요약만 한 경우 두 꽃 사진 매수를 한 장과 두 장으로 잘못 셌고, 사진마다 기록한 경우 각각 다섯 장과 네 장으로 맞혔다.</desc>
+<defs>
+<g id="photo"><rect width="31" height="38" rx="5" fill="currentColor"/><path d="M4 31l7-12 5 6 5-10 6 16z" fill="#fff" opacity=".9"/><circle cx="10" cy="10" r="3" fill="#fff"/></g>
+<g id="four"><use href="#photo"/><use href="#photo" x="36"/><use href="#photo" x="72"/><use href="#photo" x="108"/></g>
+</defs>
+<rect width="720" height="377" fill="#f5f8fb" rx="18"/>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" fill="#173451" text-anchor="middle">
+<text x="360" y="46" font-size="29" font-weight="700">꽃 사진을 각각 몇 장씩 보냈을까?</text>
+<g transform="translate(0 73)">
+<g color="#7b52a1"><use href="#four" x="28"/><use href="#photo" x="172"/></g>
+<use href="#four" x="225" color="#bf670b"/><use href="#four" x="390" color="#647e99"/><use href="#four" x="553" color="#36506b"/>
+</g>
+<g font-size="22"><text x="115" y="145">페튜니아 5장</text><text x="295" y="145">천인국 4장</text><text x="460" y="145">참새 A 4장</text><text x="622" y="145">참새 B 4장</text></g>
+<rect x="20" y="175" width="680" height="78" rx="12" fill="#e3eaf3"/><rect x="20" y="270" width="680" height="78" rx="12" fill="#ccece6"/>
+<g font-weight="700" font-size="25"><text x="67" y="223">E0</text><text x="67" y="318">E4</text><text x="261" y="223">여행 요약만 저장</text><text x="261" y="318">사진마다 기록 추가</text><text x="552" y="223">1장과 2장으로 응답</text><text x="552" y="318" fill="#03574b">5장과 4장으로 응답</text></g>
+</g></svg>
