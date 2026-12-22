@@ -1,15 +1,10 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/589) — 검토 대기 · 여행 사진을 몇 장 보냈는지 잊은 AI 비서의 사례로, MemRSI가 답변 오류를 과거의 메모 작업까지 추적해 강화학습 보상을 나누는 규칙을 어떻게 바꿨는지 살펴봅니다.
-* [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/588) — 검토 대기 · Agent Systems의 할인 예제 두 편을 따라가며, 어떤 영수증을 보여 주느냐에 따라 반례가 드러나는 과정과 그 반례가 최종 선택에 미친 영향을 살펴봅니다.
-* [\[Model Review\] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/587) — 검토 대기 · GPT-6.2 Cyber가 허용된 일을 끝까지 해내는 능력과 경고를 보고 멈추는 판단력을 어떻게 따로 평가했는지 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Paper Review] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](2026/2026-12-23-memrsi.md) - 여행 사진을 몇 장 보냈는지 잊은 AI 비서의 사례로, MemRSI가 답변 오류를 과거의 메모 작업까지 추적해 강화학습 보상을 나누는 규칙을 어떻게 바꿨는지 살펴봅니다.
+* [[Model Review] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](2026/2026-12-23-gpt-6-2-cyber.md) - GPT-6.2 Cyber가 허용된 일을 끝까지 해내는 능력과 경고를 보고 멈추는 판단력을 어떻게 따로 평가했는지 살펴봅니다.
+* [[Repo Review] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](2026/2026-12-23-agent-sciences-systems.md) - Agent Systems의 할인 예제 두 편을 따라가며, 어떤 영수증을 보여 주느냐에 따라 반례가 드러나는 과정과 그 반례가 최종 선택에 미친 영향을 살펴봅니다.
 * [[Paper Review] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](2026/2026-12-22-model-carving.md) - 학습 중 어텐션과 MLP를 골라 덜어 낸 트랜스포머가 처음부터 비슷한 추론 비용에 맞춰 만든 얕은 모델과 어떻게 달라지는지, 학습량과 추론 비용을 맞춰 비교합니다.
 * [[Model Review] GPT-Ada — 신고받은 오답을 고치면 환각도 줄었을까?](2026/2026-12-22-gpt-ada.md) - 사용자가 오류를 신고한 대화 1,000건에서 GPT-Ada의 응답을 두 채점기가 어떻게 다르게 평가했는지 살펴봅니다.
 * [[Model Review] Claude Opus 5.6과 Sonnet 5.6 — 업무를 다섯 번 맡겼을 때와 결과물을 고를 때](2026/2026-12-22-claude-opus-sonnet-5-6.md) - 업무 자동화에서는 Opus 5.6이, 산출물 선호 평가에서는 Sonnet 5.6이 앞선 이유를 두 시험의 채점 방식으로 풀어봅니다.

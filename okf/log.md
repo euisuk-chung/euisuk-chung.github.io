@@ -24,9 +24,9 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-23 **Review**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/589) — 검토 대기 · PR #589 · `e6cbc9e`
-* 2026-12-23 **Review**: [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/588) — 검토 대기 · PR #588 · `21e116d`
-* 2026-12-23 **Review**: [\[Model Review\] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/587) — 검토 대기 · PR #587 · `a882d86`
+* 2026-12-23 **Review**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/589) — 병합 완료 · PR #589 · `e6cbc9e`
+* 2026-12-23 **Review**: [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/588) — 병합 완료 · PR #588 · `21e116d`
+* 2026-12-23 **Review**: [\[Model Review\] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/587) — 병합 완료 · PR #587 · `a882d86`
 * 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/585) — 병합 완료 · PR #585 · `fcb816e`
 * 2026-12-22 **Review**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/584) — 병합 완료 · PR #584 · `90e9afe`
 * 2026-12-22 **Review**: [\[Repo Review\] Agent Systems Builder로 소설 쓰기, 네 단계가 어떻게 세 줄에 담길까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/583) — 병합 완료 · PR #583 · `e253a4c`
@@ -347,6 +347,9 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-23 **Creation**: [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](_posts/2026/2026-12-23-agent-sciences-systems.md) — `da0f0f2`
+* 2026-12-23 **Creation**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](_posts/2026/2026-12-23-memrsi.md) — `8dd83f7`
+* 2026-12-23 **Creation**: [\[Model Review\] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](_posts/2026/2026-12-23-gpt-6-2-cyber.md) — `124376e`
 * 2026-12-22 **Creation**: [\[Anthropic\]\[Uncategorized\] (26.12.21) AI가 실험을 맡으면 연구자는 무엇을 결정할까](_posts/2026/2026-12-21-anthropic-research-ai-changing-ai-research.md) — `8cfe9db`
 * 2026-12-22 **Creation**: [\[Anthropic\]\[Alignment\] (26.12.21) Claude의 정렬 평가는 어떤 실수를 놓칠까](_posts/2026/2026-12-21-anthropic-research-aligning-claude.md) — `8cfe9db`
 * 2026-12-22 **Update**: [\[Paper Review\] Model Carving — 트랜스포머를 21층으로 줄일까, 남길 연산을 모델이 고르게 할까?](_posts/2026/2026-12-22-model-carving.md) — `f315606`
