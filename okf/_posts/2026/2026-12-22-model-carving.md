@@ -58,6 +58,16 @@ visual_sources:
     caption: "표준형과 반복형에서 남은 연산과 층 사이의 연결. Zheng·Sharma, Figure 7, PDF 13쪽, CC BY 4.0, 영역 발췌, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/enQaVpfPzrQ"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=enQaVpfPzrQ">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 트랜스포머 32층을 학습시킬 예산이 있습니다. 그런데 서비스를 운영하려면 토큰 하나를 만들 때 드는 계산을 3분의 1쯤 줄여야 합니다. 처음부터 21층으로 만들면 어떨까요? 한 층마다 앞선 단어를 참조하는 어텐션과 각 위치의 정보를 가공하는 신경망인 MLP를 한 번씩 실행하니, 두 연산을 합쳐 64번 하던 일을 42번으로 줄일 수 있습니다.
