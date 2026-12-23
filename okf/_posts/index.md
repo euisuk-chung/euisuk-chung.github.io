@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/591) — 검토 대기 · 여행 사진을 몇 장 보냈는지 잊은 AI 비서의 사례로, MemRSI가 답변 오류를 과거의 메모 작업까지 추적해 강화학습 보상을 나누는 규칙을 어떻게 바꿨는지 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Report Review] Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR](2026/2026-12-23-metr-anthropic-alignment-assessment.md) - 서버 응답에서 32초 차이를 찾고도 통과시킨 AI 채점자 사례를 따라가며 METR이 관찰한 행동과 인간의 통제에 관한 위험 판단을 구분해 읽습니다.

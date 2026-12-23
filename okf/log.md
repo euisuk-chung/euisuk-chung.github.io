@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-23 **Review**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/591) — 검토 대기 · PR #591 · `f529619`
 * 2026-12-23 **Review**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/589) — 병합 완료 · PR #589 · `e6cbc9e`
 * 2026-12-23 **Review**: [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/588) — 병합 완료 · PR #588 · `21e116d`
 * 2026-12-23 **Review**: [\[Model Review\] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/587) — 병합 완료 · PR #587 · `a882d86`
