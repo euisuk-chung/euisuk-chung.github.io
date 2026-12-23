@@ -1,6 +1,6 @@
 ---
 type: "Blog Post"
-title: "[Anthropic][Science] (26.12.22) 암흑물질 탐색 실험에서 Claude가 바꾼 설계와 놓친 조건"
+title: "[Anthropic][Science] (26.12.22) Claude가 놓친 암흑물질 검출기의 설계 조건"
 description: "버클리 연구팀이 액시온 검출기를 설계하며 Claude의 시뮬레이션 코드를 검증한 과정과 부품 간격 하나가 예상 비용을 바꾼 이유를 살펴봅니다."
 date: "2026-12-22"
 tags:
