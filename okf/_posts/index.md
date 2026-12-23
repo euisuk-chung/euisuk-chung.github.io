@@ -2,6 +2,7 @@
 
 ## 2026
 
+* [[Report Review] Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR](2026/2026-12-23-metr-anthropic-alignment-assessment.md) - 서버 응답에서 32초 차이를 찾고도 통과시킨 AI 채점자 사례를 따라가며 METR이 관찰한 행동과 인간의 통제에 관한 위험 판단을 구분해 읽습니다.
 * [[Paper Review] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](2026/2026-12-23-memrsi.md) - 여행 사진을 몇 장 보냈는지 잊은 AI 비서의 사례로, MemRSI가 답변 오류를 과거의 메모 작업까지 추적해 강화학습 보상을 나누는 규칙을 어떻게 바꿨는지 살펴봅니다.
 * [[Model Review] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](2026/2026-12-23-gpt-6-2-cyber.md) - GPT-6.2 Cyber가 허용된 일을 끝까지 해내는 능력과 경고를 보고 멈추는 판단력을 어떻게 따로 평가했는지 살펴봅니다.
 * [[Repo Review] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](2026/2026-12-23-agent-sciences-systems.md) - Agent Systems의 할인 예제 두 편을 따라가며, 어떤 영수증을 보여 주느냐에 따라 반례가 드러나는 과정과 그 반례가 최종 선택에 미친 영향을 살펴봅니다.

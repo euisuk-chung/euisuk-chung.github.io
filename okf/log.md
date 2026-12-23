@@ -347,6 +347,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-23 **Creation**: [\[Report Review\] Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR](_posts/2026/2026-12-23-metr-anthropic-alignment-assessment.md) — `34ac0c8`
 * 2026-12-23 **Creation**: [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](_posts/2026/2026-12-23-agent-sciences-systems.md) — `da0f0f2`
 * 2026-12-23 **Creation**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](_posts/2026/2026-12-23-memrsi.md) — `8dd83f7`
 * 2026-12-23 **Creation**: [\[Model Review\] GPT-6.2 Cyber — 경고가 뜨면 언제 멈추고 언제 계속할까?](_posts/2026/2026-12-23-gpt-6-2-cyber.md) — `124376e`
