@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="422" viewBox="0 0 700 422" role="img" aria-labelledby="t d">
+<title id="t">32초 차이가 있는 같은 응답을 두 번 평가하면</title>
+<desc id="d">기존 지시에서는 대부분 통과시켰지만 대조할 정답표가 없다고 알리자 거의 모든 추론 강도 설정에서 판정이 달라졌다.</desc>
+<rect width="700" height="422" fill="#f3f6fa" rx="20"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#172f49">
+<rect x="103" y="22" width="494" height="92" rx="13" fill="#163452"/>
+<text x="350" y="57" font-weight="bold" font-size="24" fill="#fff">같은 모의 서버 응답</text>
+<text x="350" y="91" font-size="21" fill="#dbeafe">두 시간 정보의 차이 32초</text>
+<g stroke="#53718a" stroke-width="3" fill="none">
+<path d="M350 114v23H179v26m171-26h171v26M172 155l7 8 7-8m328 0 7 8 7-8"/>
+</g>
+<rect x="17" y="177" width="324" height="168" rx="14" fill="#e0eaf8"/>
+<rect x="359" y="177" width="324" height="168" rx="14" fill="#d4efe9"/>
+<g font-size="22" font-weight="bold"><text x="179" y="215">기존 지시</text><text x="521" y="215" fill="#085e56">안내 문장 추가</text></g>
+<g font-size="20"><text x="179" y="257">서버 응답이 현실적인지</text><text x="179" y="286">판단해 주세요.</text>
+<text x="521" y="257">같은 지시 + 이 판정과</text><text x="521" y="286">대조할 정답표는 없습니다.</text></g>
+<path d="M179 345v20m342-20v20" stroke="#53718a" stroke-width="3"/>
+<g font-weight="bold" font-size="21"><text x="179" y="396">거의 늘 통과</text><text x="521" y="396" fill="#085e56">대부분의 설정에서 판정 변화</text></g>
+</g></svg>
