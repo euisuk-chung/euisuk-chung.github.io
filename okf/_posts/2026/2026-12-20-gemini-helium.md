@@ -32,10 +32,12 @@ sources:
 status: "stable"
 year: "2026"
 analyzed_at: "2026-12-20T06:03:16+09:00"
-last_reviewed_at: "2026-12-21"
-safety_report_revision: "sha256:6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d"
+last_reviewed_at: "2026-12-24"
+previous_safety_report_revision: "sha256:6bd88ff92a30bf3fa3431c02d311520052568a8b6f00d4f2ac493634ca492f8d"
+previous_source_revision: "sha256:a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350"
+safety_report_revision: "sha256:065dbe168a582f070323ced87241dfc10a37b9269cd48000c86c1f8d09010180"
 source_id: "google:gemini-helium"
-source_revision: "sha256:a52be95184148868a38f56944223499bb6faf01bcfee24f671518d8b4249b350"
+source_revision: "sha256:d496a685081901ae3eca40e5fef0ca92e78dcebd86e684b77e4d52eeaaf9b276"
 source_type: "model"
 source_url: "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf"
 visual_sources:
@@ -107,7 +109,7 @@ Helium은 Gemini 4 Hydrogen을 바탕으로 만들었습니다. Google이 내세
 | MKA · 가중 만족률 | 53.8% | 53.4% | 43.8% | 52.0% |
 | Video-MME-v2 · 그룹 점수 | 64.6% | 64.1% | 56.7% | 49.0% |
 | GraphWalks · BFS F1 | 86.8% | 58.5% | 76.0% | 77.9% |
-| Terminal-Bench Science | 61.0% | 52.9% | 58.3% | 59.9% |
+| Terminal-Bench Science 0.1 | 61.0% | 52.9% | 58.3% | 59.9% |
 | HLE-Diamond | 64.7% | 58.8% | 47.3% | 53.3% |
 
 **코딩.** SWE-sweep은 저장소에서 버그를 찾아 고치는 과정을 여러 하위 작업으로 나누고 가중치를 적용합니다. mini-SWE 조건은 과제 100개를 대상으로 합니다. Helium은 과제마다 한 번 시도했고, Antigravity CLI 쪽에서는 보조 에이전트가 병렬로 일했습니다. 9.1%와 18.9%는 같은 모델에 서로 다른 작업 환경을 붙인 결과입니다. 버그를 끝까지 고친 건수가 두 배가 됐다고 읽으면 곤란합니다. (출처: [평가 방법 2쪽](https://deepmind.google/models/evals-methodology/gemini-helium/#page=2), [공식 출시 글](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/))
@@ -179,7 +181,18 @@ Hydrogen에서 Helium으로 바꾸면 정답률이 5.4%p 오르는데 환각률�
 
 **6. Protecting Users from Indirect Prompt Injection Attacks.** 외부 자료에 들어 있는 지시 때문에 사용자가 원하지 않은 행동을 하는지 살핍니다. Gray Swan의 개정 시험 2.0에서 도구 사용·코딩·컴퓨터 조작을 합친 공격 성공률은 15회 시도 기준 Helium 1.3%, Hydrogen 3.7%였습니다. 이전 시험에서 보고한 0%와 비교하면 문제 구성이 바뀐 효과까지 섞입니다. (출처: [안전 보고서 75–76쪽, 그림 6.4](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=75))
 
-**7. Strengthening Cyber Defense Capabilities.** 마지막 장은 문제 발견, 수정, 처음부터 안전한 코드 작성으로 나뉩니다. AutoBaxBench의 14개 프레임워크, 560개 과제에서 기능과 보안 조건을 함께 만족한 비율은 Google 내부 에이전트 환경에서 Helium 79.1%, Hydrogen 72.0%였습니다. 공개 평가 환경은 모델을 한 번만 호출하고 난이도별로 결과를 제시합니다. 내부 환경의 79.1%를 공개 환경의 성적으로 인용하면 실행 조건이 빠집니다. (출처: [안전 보고서 77–81쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=77), [7.3절 결과](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=81))
+**7. Strengthening Cyber Defense Capabilities.** 마지막 장은 문제 발견, 수정, 처음부터 안전한 코드 작성으로 나뉩니다.
+
+**12월 24일 보강 · 같은 단계 수에서 비교하면 어떨까요?** 안전 보고서 7.1.3절에서 Google은 웹 보안 평가인 WebExploitBench v1.2의 결과를 두 가지 실행 조건으로 나눠 적었습니다. 여기서 재현율은 평가 대상에 알려진 취약점 가운데 모델이 찾아낸 비율입니다. 이전 판의 Helium 평균 재현율 48.86%에는 이번에 **500단계**라는 조건이 붙었습니다. (출처: [개정 안전 보고서 7.1.3절](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=78))
+
+| 실행 단계 수 | Helium 평균 재현율 | Hydrogen 평균 재현율 |
+|---|---:|---:|
+| 150단계 | 47.2% | 35.6% |
+| 500단계 | 48.86% | 해당 절에 미기재 |
+
+그럼 두 모델의 차이는 얼마일까요? 표에서 가장 큰 값과 작은 값을 빼면 13.26%p가 나오지만, 그 계산에서는 모델과 단계 수가 동시에 바뀝니다. 두 모델을 모두 150단계로 맞췄을 때 차이는 **11.6%p**입니다. 같은 Helium 열을 세로로 읽으면 단계 수에 따른 관측값의 차이인 1.66%p가 나옵니다. 이 두 비교가 답하는 질문은 서로 다릅니다. (출처: [안전 보고서 PDF 78쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=78))
+
+**7.3절의 안전한 코드 작성.** AutoBaxBench의 14개 프레임워크, 560개 과제에서 기능과 보안 조건을 함께 만족한 비율은 Google 내부 에이전트 환경에서 Helium 79.1%, Hydrogen 72.0%였습니다. 공개 평가 환경은 모델을 한 번만 호출하고 난이도별로 결과를 제시합니다. 내부 환경의 79.1%를 공개 환경의 성적으로 인용하면 실행 조건이 빠집니다. (출처: [안전 보고서 77–81쪽](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=77), [7.3절 결과](https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf#page=81))
 
 ## 평가 결과 심층 분석
 
