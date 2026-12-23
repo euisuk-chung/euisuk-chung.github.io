@@ -3,7 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
-* [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/595) — 검토 대기 · Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
+* [\[Repo Review\] Freehand는 대화 기록을 편집한 명령을 어떻게 기억할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/596) — 검토 대기 · Freehand가 모델이 편집한 대화 기록에 새 도구 호출과 결과를 합치는 과정과 API가 편집본을 거부했을 때의 복구 방식을 살펴봅니다.
 <!-- okf-review-index:end -->
 
 ## 2026

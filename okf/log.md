@@ -24,7 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-24 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/595) — 검토 대기 · PR #595 · `2ba60e0`
+* 2026-12-24 **Review**: [\[Repo Review\] Freehand는 대화 기록을 편집한 명령을 어떻게 기억할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/596) — 검토 대기 · PR #596 · `7309a05`
+* 2026-12-24 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/595) — 병합 완료 · PR #595 · `2ba60e0`
 * 2026-12-23 **Review**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/591) — 병합 완료 · PR #591 · `f529619`
 * 2026-12-23 **Review**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/589) — 병합 완료 · PR #589 · `e6cbc9e`
 * 2026-12-23 **Review**: [\[Repo Review\] 반례를 찾고도 왜 같은 답을 냈을까? Agent Systems의 영수증 실험](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/588) — 병합 완료 · PR #588 · `21e116d`
@@ -349,6 +350,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-24 **Update**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](_posts/2026/2026-12-20-gemini-helium.md) — `6b41872`
 * 2026-12-23 **Creation**: [\[Anthropic\]\[Science\] (26.12.22) Claude가 놓친 암흑물질 검출기의 설계 조건](_posts/2026/2026-12-22-anthropic-research-will-claude-discover-dark-matter.md) — `91f7fe8`
 * 2026-12-23 **Creation**: [\[CS329Z Notes\] 1강 — AI 에이전트는 다음 행동을 어떻게 고를까](_posts/2026/2026-12-23-cs329z-01.md) — `328027e`
 * 2026-12-23 **Creation**: [\[CS329Z Notes\] 2강 — LLM이 읽는 문맥과 출력 형식 설계하기](_posts/2026/2026-12-23-cs329z-02.md) — `328027e`
