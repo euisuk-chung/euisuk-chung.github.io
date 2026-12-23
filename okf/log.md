@@ -348,6 +348,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-23 **Creation**: [\[Anthropic\]\[Science\] (26.12.22) Claude가 놓친 암흑물질 검출기의 설계 조건](_posts/2026/2026-12-22-anthropic-research-will-claude-discover-dark-matter.md) — `91f7fe8`
 * 2026-12-23 **Creation**: [\[CS329Z Notes\] 1강 — AI 에이전트는 다음 행동을 어떻게 고를까](_posts/2026/2026-12-23-cs329z-01.md) — `328027e`
 * 2026-12-23 **Creation**: [\[CS329Z Notes\] 2강 — LLM이 읽는 문맥과 출력 형식 설계하기](_posts/2026/2026-12-23-cs329z-02.md) — `328027e`
 * 2026-12-23 **Creation**: [\[CS329Z Notes\] 3강 — RAG가 정답이 있는 문서를 놓치는 이유](_posts/2026/2026-12-23-cs329z-03.md) — `328027e`
