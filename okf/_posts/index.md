@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/595) — 검토 대기 · Gemini Helium의 업무 자동화 점수 52%가 무엇을 세는지, 코딩 도구와 추론 설정에 따라 비교 결과가 어떻게 달라지는지 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Report Review] Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR](2026/2026-12-23-metr-anthropic-control-assessment.md) - METR이 Anthropic의 사내 감시 체계에 넣은 모의 기록 1,642건을 따라가며 최초 경보 568건 중 사람이 추가 조사가 필요하다고 판단한 사례가 5건에 그친 이유를 살펴봅니다.
