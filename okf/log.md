@@ -348,6 +348,25 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 1강 — AI 에이전트는 다음 행동을 어떻게 고를까](_posts/2026/2026-12-23-cs329z-01.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 2강 — LLM이 읽는 문맥과 출력 형식 설계하기](_posts/2026/2026-12-23-cs329z-02.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 3강 — RAG가 정답이 있는 문서를 놓치는 이유](_posts/2026/2026-12-23-cs329z-03.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 4강 — 함수 호출과 MCP로 도구 연결하기](_posts/2026/2026-12-23-cs329z-04.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 5강 — DSPy와 LangGraph로 예약 절차 설계하기](_posts/2026/2026-12-23-cs329z-05.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 6강 — ReAct부터 ReWOO까지, 계획을 언제 바꿀까](_posts/2026/2026-12-23-cs329z-06.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 7강 — 에이전트의 네 가지 기억과 망각](_posts/2026/2026-12-23-cs329z-07.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 8강 — 멀티 에이전트가 일을 더 늘리는 순간](_posts/2026/2026-12-23-cs329z-08.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 9강 — 프롬프트를 고칠까, 가중치를 학습할까](_posts/2026/2026-12-23-cs329z-09.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 특강 · Terminal-Bench — Terminal-Bench에서 완료를 증명하는 법](_posts/2026/2026-12-23-cs329z-09a.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 10강 — 에이전트 학습 데이터에는 무엇이 들어갈까](_posts/2026/2026-12-23-cs329z-10.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 11강 — 수많은 실행 기록에서 배울 사례 고르기](_posts/2026/2026-12-23-cs329z-11.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 12강 — 에이전트 평가 문제를 만드는 네 가지 요소](_posts/2026/2026-12-23-cs329z-12.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 대담 · Andrew Ng — Andrew Ng와의 대담에서 배운 오류 분석](_posts/2026/2026-12-23-cs329z-12a.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 13강 — LLM 심사위원과 반복 성공률 읽기](_posts/2026/2026-12-23-cs329z-13.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 특강 · SWE-bench — SWE-bench는 GitHub 이슈를 어떻게 시험 문제로 바꿨나](_posts/2026/2026-12-23-cs329z-13a.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 14강 — 도구를 쓰는 에이전트의 안전 경계](_posts/2026/2026-12-23-cs329z-14.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 15강 — 코딩 에이전트가 버그를 찾아 패치를 검증하는 과정](_posts/2026/2026-12-23-cs329z-15.md) — `328027e`
+* 2026-12-23 **Creation**: [\[CS329Z Notes\] 16강 — 먼저 제안하는 에이전트는 언제 기다려야 할까](_posts/2026/2026-12-23-cs329z-16.md) — `328027e`
 * 2026-12-23 **Creation**: [\[Report Review\] Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR](_posts/2026/2026-12-23-metr-anthropic-control-assessment.md) — `f040637`
 * 2026-12-23 **Update**: [\[Paper Review\] MemRSI — AI 비서는 꽃 이름을 기억하면서 사진은 왜 한 장만 셌을까?](_posts/2026/2026-12-23-memrsi.md) — `1bb9cc4`
 * 2026-12-23 **Creation**: [\[Report Review\] Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR](_posts/2026/2026-12-23-metr-anthropic-alignment-assessment.md) — `34ac0c8`
