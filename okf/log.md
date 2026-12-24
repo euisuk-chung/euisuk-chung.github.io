@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-25 **Review**: [\[Repo Review\] Platonic Reasoning — 물리 시뮬레이션을 읽은 AI가 언어 모델에 건네는 다섯 문장](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/602) — 검토 대기 · PR #602 · `252f970`
+* 2026-12-25 **Review**: [\[Paper Review\] LifeVal — AI 비서가 내 사정을 안다면, 이사 예약도 맡길 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/601) — 검토 대기 · PR #601 · `a7b82b9`
 * 2026-12-25 **Review**: [\[Model Review\] OpenAI Sound — 대본을 검사한 뒤에도 소리를 다시 듣는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/600) — 검토 대기 · PR #600 · `1c3a1ce`
 * 2026-12-24 **Review**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/598) — 병합 완료 · PR #598 · `310c58b`
 * 2026-12-24 **Review**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/597) — 병합 완료 · PR #597 · `4398705`

@@ -3,6 +3,8 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Repo Review\] Platonic Reasoning — 물리 시뮬레이션을 읽은 AI가 언어 모델에 건네는 다섯 문장](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/602) — 검토 대기 · Platonic Reasoning이 물리 시뮬레이션 네 시점의 격자 값을 설명 다섯 개로 옮기고 언어 모델에 질문하는 과정을 추적합니다.
+* [\[Paper Review\] LifeVal — AI 비서가 내 사정을 안다면, 이사 예약도 맡길 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/601) — 검토 대기 · LifeVal의 이사 예약 사례와 169개 생활 과제를 통해 AI 비서가 개인의 사정을 반영해 일을 마쳤는지, 과거 대화를 활용했는지 각각 어떻게 확인하는지 살펴봅니다.
 * [\[Model Review\] OpenAI Sound — 대본을 검사한 뒤에도 소리를 다시 듣는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/600) — 검토 대기 · OpenAI Sound의 두 단계 검사가 대사와 말투, 효과음에서 각각 무엇을 확인하는지 살펴보고, 차단율 98.7%와 오디오 워터마크의 의미를 구분합니다.
 <!-- okf-review-index:end -->
 
