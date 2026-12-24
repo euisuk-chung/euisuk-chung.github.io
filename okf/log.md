@@ -352,6 +352,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-24 **Creation**: [\[Anthropic\]\[Science\] (26.12.23) Lean으로 증명한 명제는 원문과 같을까](_posts/2026/2026-12-23-anthropic-research-tools-for-a-golden-library.md) — `b349962`
 * 2026-12-24 **Update**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](_posts/2026/2026-12-24-always-on-agents.md) — `e9b3839`
 * 2026-12-24 **Creation**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](_posts/2026/2026-12-24-always-on-agents.md) — `e6defe3`
 * 2026-12-24 **Creation**: [\[Repo Review\] Freehand는 대화 기록을 편집한 명령을 어떻게 기억할까요?](_posts/2026/2026-12-24-microsoft-freehand.md) — `a12abe9`
