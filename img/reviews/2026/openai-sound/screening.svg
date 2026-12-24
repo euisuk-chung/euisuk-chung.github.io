@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="402" viewBox="0 0 780 402" role="img" aria-labelledby="t d">
+ <title id="t">Sound가 두 번 확인하는 것</title>
+ <desc id="d">요청에 담긴 대사와 연출 지시를 먼저 검사하고, 생성 후에는 들리는 목소리와 효과음을 검사한다. 두 단계 중 한 곳에서라도 차단되면 전달되지 않는다.</desc>
+ <rect width="780" height="402" rx="20" fill="#f1f5f9"/>
+ <g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle" fill="#142e42">
+ <g font-size="23" font-weight="700">
+  <text x="146" y="49">생성 전</text><text x="634" y="49">전달 전</text>
+ </g>
+ <g fill="#fff" stroke="#bdd0db" stroke-width="2">
+  <rect x="20" y="68" width="252" height="158" rx="12"/><rect x="508" y="68" width="252" height="158" rx="12"/>
+ </g>
+ <g font-size="27" font-weight="700" fill="#006c69"><text x="146" y="111">입력 검사</text><text x="634" y="111">출력 검사</text></g>
+ <g font-size="23"><text x="146" y="158">대본에 적힌 말</text><text x="146" y="192">목소리·효과음 지시</text><text x="634" y="158">실제 말투와 속도</text><text x="634" y="192">함께 들리는 소리</text></g>
+ <g stroke="#006c69" stroke-width="3"><path d="M272 148H312M468 148H503"/><path d="M301 140l11 8-11 8m191-16 11 8-11 8" fill="none"/></g>
+ <rect x="316" y="111" width="150" height="74" rx="12" fill="#006c69"/>
+ <text x="391" y="156" fill="white" font-size="23" font-weight="700">소리 생성</text>
+ <g fill="none" stroke="#b04424" stroke-width="3"><path d="M146 226V267H634V226M390 267v34m-9-10 9 10 9-10"/></g>
+ <rect x="112" y="306" rx="14" width="556" height="68" fill="#fce6db"/>
+ <text x="390" y="349" fill="#902f16" font-size="24" font-weight="700">어느 한쪽에서라도 차단하면 전달 중지</text>
+ </g>
+</svg>
