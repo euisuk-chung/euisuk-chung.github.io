@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="472" viewBox="0 0 448 472" role="img" aria-labelledby="title desc">
+  <title id="title">물리 시뮬레이션에서 답변까지</title>
+  <desc id="desc">Walrus가 네 시점의 입력을 읽습니다. 100쌍으로 맞춘 리지 회귀를 거쳐 1,266개 설명 중 다섯 개를 고릅니다. 대화 API에는 유사도 값을 빼고 순서대로 나열한 설명과 질문을 보냅니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#465c74"/>
+    </marker>
+  </defs>
+  <rect width="448" height="472" fill="#f6f8fc" rx="19"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle" font-size="20" fill="#142e47">
+    <text x="224" y="32" font-weight="bold">네 시점의 격자 값 + 물리량 이름·경계 조건</text>
+    <path d="M224 41v20M224 135v21M224 230v21M224 325v39" stroke="#465c74" stroke-width="2.5" marker-end="url(#arrow)" fill="none"/>
+    <rect x="24" y="63" width="400" height="72" rx="12" stroke="#7da4cd" fill="#e3efff"/>
+    <text x="224" y="91" font-weight="bold">Walrus · embed()</text>
+    <text x="224" y="119">마지막 시점의 공간 평균 → 1,408차원</text>
+    <rect x="24" y="158" width="400" height="72" rx="12" stroke="#7da4cd" fill="#e3efff"/>
+    <text x="224" y="186" font-weight="bold">RidgeMap · map()</text>
+    <text x="224" y="214">100쌍으로 맞춘 변환 → 텍스트 384차원</text>
+    <rect x="24" y="253" width="400" height="72" rx="12" stroke="#59a997" fill="#d9f2e9"/>
+    <text x="224" y="281" font-weight="bold">설명 검색 · hypotheses()</text>
+    <text x="224" y="309">1,266개 중 유사도 상위 5개 선택</text>
+    <path d="M16 345h181m54 0h181" fill="none" stroke="#607186" stroke-dasharray="5 5"/>
+    <rect x="24" y="366" width="400" height="72" rx="12" stroke="#dca254" fill="#ffefcf"/>
+    <text x="224" y="394" font-weight="bold">대화 API · ask()</text>
+    <text x="224" y="422">순서대로 나열한 설명 + 질문과 지시문</text>
+    <text x="224" y="464" font-weight="bold">↓ 답변</text>
+  </g>
+</svg>
