@@ -47,6 +47,16 @@ visual_sources:
     caption: "상태 축적과 사용, 관리와 복구로 이어지는 수명 주기. Ding 외, v1, CC BY 4.0, 그림 영역만 크롭, 번역 없음."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/hR1gtJP94PM"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=hR1gtJP94PM">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 AI 비서에게 청구지 주소를 지워 달라고 요청했다고 가정해 보겠습니다. 다음 대화에서 비서는 저장된 주소가 없다고 답합니다. 이 답변만으로는 처음부터 주소를 저장하지 않았는지, 원본만 지우고 요약에는 남겨 뒀는지, 삭제 요청을 기록하고 관련 사본까지 지웠는지 알기 어렵습니다. 세 경우를 구분하려면 **답변을 만들기까지 각 기록이 어떻게 바뀌었는지** 살펴봐야 합니다. 논문 9장의 예시가 던지는 질문입니다. (출처: [9.2~9.3절, 청구 정보 삭제 사례](https://arxiv.org/pdf/2606.30306v1#page=83))
