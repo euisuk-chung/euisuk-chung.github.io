@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Model Review\] OpenAI Sound — 대본을 검사한 뒤에도 소리를 다시 듣는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/600) — 검토 대기 · OpenAI Sound의 두 단계 검사가 대사와 말투, 효과음에서 각각 무엇을 확인하는지 살펴보고, 차단율 98.7%와 오디오 워터마크의 의미를 구분합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Freehand는 대화 기록을 편집한 명령을 어떻게 기억할까요?](2026/2026-12-24-microsoft-freehand.md) - Freehand가 모델이 편집한 대화 기록에 새 도구 호출과 결과를 합치는 과정과 API가 편집본을 거부했을 때의 복구 방식을 살펴봅니다.
