@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/598) — 검토 대기 · 문헌 435편과 AOEP-v0 실험을 통해 AI 에이전트가 이전 대화의 정보를 기억하고 권한 철회와 삭제 요청을 처리하는 능력을 어떻게 구분해 평가하는지 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] Freehand는 대화 기록을 편집한 명령을 어떻게 기억할까요?](2026/2026-12-24-microsoft-freehand.md) - Freehand가 모델이 편집한 대화 기록에 새 도구 호출과 결과를 합치는 과정과 API가 편집본을 거부했을 때의 복구 방식을 살펴봅니다.
