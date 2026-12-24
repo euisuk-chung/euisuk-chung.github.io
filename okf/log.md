@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-24 **Review**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/598) — 검토 대기 · PR #598 · `310c58b`
 * 2026-12-24 **Review**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/597) — 병합 완료 · PR #597 · `4398705`
 * 2026-12-24 **Review**: [\[Repo Review\] Freehand는 대화 기록을 편집한 명령을 어떻게 기억할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/596) — 병합 완료 · PR #596 · `7309a05`
 * 2026-12-24 **Review**: [\[Model Review\] Gemini Helium — 업무 자동화 점수 52%, 다섯 번 맡겨도 될까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/595) — 병합 완료 · PR #595 · `2ba60e0`
