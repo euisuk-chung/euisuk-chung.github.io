@@ -25,7 +25,7 @@
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
 * 2026-12-25 **Review**: [\[Repo Review\] Platonic Reasoning — 물리 시뮬레이션을 읽은 AI가 언어 모델에 건네는 다섯 문장](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/602) — 병합 완료 · PR #602 · `252f970`
-* 2026-12-25 **Review**: [\[Paper Review\] LifeVal — AI 비서가 내 사정을 안다면, 이사 예약도 맡길 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/601) — 검토 대기 · PR #601 · `a7b82b9`
+* 2026-12-25 **Review**: [\[Paper Review\] LifeVal — AI 비서가 내 사정을 안다면, 이사 예약도 맡길 수 있을까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/601) — 병합 완료 · PR #601 · `a7b82b9`
 * 2026-12-25 **Review**: [\[Model Review\] OpenAI Sound — 대본을 검사한 뒤에도 소리를 다시 듣는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/600) — 병합 완료 · PR #600 · `1c3a1ce`
 * 2026-12-24 **Review**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/598) — 병합 완료 · PR #598 · `310c58b`
 * 2026-12-24 **Review**: [\[Paper Review\] Always-On Agents — AI 비서가 주소를 잊었다는 걸 어떻게 확인할까요?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/597) — 병합 완료 · PR #597 · `4398705`
@@ -355,6 +355,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-25 **Creation**: [\[Paper Review\] LifeVal — AI 비서가 내 사정을 안다면, 이사 예약도 맡길 수 있을까요?](_posts/2026/2026-12-25-lifeval.md) — `bb8f648`
 * 2026-12-25 **Creation**: [\[Repo Review\] Platonic Reasoning — 물리 시뮬레이션을 읽은 AI가 언어 모델에 건네는 다섯 문장](_posts/2026/2026-12-25-galilai-group-platonic-reasoning.md) — `83b5a29`
 * 2026-12-25 **Creation**: [\[Model Review\] OpenAI Sound — 대본을 검사한 뒤에도 소리를 다시 듣는 이유](_posts/2026/2026-12-25-openai-sound.md) — `78b4747`
 * 2026-12-24 **Creation**: [\[Anthropic\]\[Science\] (26.12.23) Lean으로 증명한 명제는 원문과 같을까](_posts/2026/2026-12-23-anthropic-research-tools-for-a-golden-library.md) — `b349962`
