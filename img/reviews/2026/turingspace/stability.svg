@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" aria-labelledby="name desc"><title id="name">배치가 달라져도 풀 수 있을까?</title><desc id="desc">위의 두 행은 사람, 아래 두 행은 GPT-6 Astra의 성공률입니다.</desc>
+<rect width="720" height="368" rx="16" fill="#f2f6f9"/><g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" fill="#162f47">
+<text x="26" y="46" font-size="31" font-weight="bold">배치가 달라져도 풀 수 있을까?</text>
+<path d="M246.0 92v202" stroke="#bed0df" stroke-dasharray="4 4"/><text x="246.0" y="82" text-anchor="middle" font-size="21" fill="#486278">0%</text>
+<path d="M421.0 92v202" stroke="#bed0df" stroke-dasharray="4 4"/><text x="421.0" y="82" text-anchor="middle" font-size="21" fill="#486278">50%</text>
+<path d="M596.0 92v202" stroke="#bed0df" stroke-dasharray="4 4"/><text x="596.0" y="82" text-anchor="middle" font-size="21" fill="#486278">100%</text>
+<text x="26" y="128" font-size="26">사람 · 평균</text><rect x="246" y="106" width="329.35" height="26" rx="4" fill="#225fa1"/><text x="694" y="128" text-anchor="end" font-size="27" font-weight="bold">94.1%</text>
+<text x="26" y="179" font-size="26">사람 · 모두 성공</text><rect x="246" y="157" width="296.80" height="26" rx="4" fill="#225fa1"/><text x="694" y="179" text-anchor="end" font-size="27" font-weight="bold">84.8%</text>
+<text x="26" y="230" font-size="26">Astra · 평균</text><rect x="246" y="208" width="259.35" height="26" rx="4" fill="#087665"/><text x="694" y="230" text-anchor="end" font-size="27" font-weight="bold">74.1%</text>
+<text x="26" y="281" font-size="26">Astra · 모두 성공</text><rect x="246" y="259" width="204.40" height="26" rx="4" fill="#087665"/><text x="694" y="281" text-anchor="end" font-size="27" font-weight="bold">58.4%</text>
+<path d="M26 309h668" stroke="#bed0df"/><text x="26" y="345" font-size="23" fill="#36526c">평균은 375회 기준, 모두 성공은 125개 유형 기준</text></g></svg>
