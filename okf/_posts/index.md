@@ -1,5 +1,12 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] Ontology Anything — 근거 없는 사실이 0건인데 관계 정밀도는 왜 61.5%일까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/605) — 검토 대기 · Ontology Anything이 일정 파일과 주문서에서 관계를 찾고 근거를 기록하는 과정을 따라가며, 근거 없는 사실이 0건인데도 관계 정밀도가 61.5%인 이유를 살펴봅니다.
+* [\[Paper Review\] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/604) — 검토 대기 · 같은 공간 퍼즐을 세 가지 배치로 바꿔 풀게 한 TuringSpace 실험에서 모델이 정답을 계산하고도 처음 고른 오답으로 되돌아간 까닭을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Model Review] OpenAI Sound — 대본을 검사한 뒤에도 소리를 다시 듣는 이유](2026/2026-12-25-openai-sound.md) - OpenAI Sound의 두 단계 검사가 대사와 말투, 효과음에서 각각 무엇을 확인하는지 살펴보고, 차단율 98.7%와 오디오 워터마크의 의미를 구분합니다.
