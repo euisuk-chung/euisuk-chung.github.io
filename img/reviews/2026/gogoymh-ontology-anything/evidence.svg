@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="506" viewBox="0 0 620 506" role="img" aria-labelledby="title desc">
+<title id="title">일정과 문장의 근거가 그래프에 들어가는 과정</title>
+<desc id="desc">왼쪽 일정은 속성 줄을 읽어 관계를 만들고, 오른쪽 문장은 모델이 제안한 관계의 인용문과 양끝 이름을 확인한다. 근거가 부족하면 보류한다. 허용된 관계와 출처는 중간 표현에 모인다.</desc>
+<rect width="620" height="506" rx="22" fill="#f4f6fa"/>
+<g fill="none" stroke="#486280" stroke-width="3">
+<path d="M160 90v36m300-36v36M160 211v119m300-119v36M460 322v23H160v-15m150 15v32"/>
+<path d="M152 116 l8 9 8-9 M452 116 l8 9 8-9 M452 238 l8 9 8-9 M302 367 l8 9 8-9"/>
+</g>
+<g font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle" font-size="23" fill="#152c47">
+<rect x="20" y="18" width="280" height="72" rx="12" fill="#13685e"/>
+<rect x="320" y="18" width="280" height="72" rx="12" fill="#345299"/>
+<g fill="white" font-weight="700" font-size="26"><text x="160" y="63">일정 파일 · ICS</text><text x="460" y="63">일반 문장 · 모델 추출</text></g>
+<rect x="20" y="128" width="280" height="83" rx="12" fill="#d6eee9"/>
+<text x="160" y="162" font-weight="700">속성별로 관계 생성</text><text x="160" y="193">주최자 · 장소 · 참석자</text>
+<rect x="320" y="128" width="280" height="83" rx="12" fill="#dfe8ff"/>
+<text x="460" y="162" font-weight="700">인용문 위치 확인</text><text x="460" y="193">양쪽 이름과 문맥 대조</text>
+<text x="176" y="266" fill="#13685e" text-anchor="start">줄 번호</text><text x="176" y="296" fill="#13685e" text-anchor="start">원문 발췌</text>
+<rect x="320" y="250" width="280" height="72" rx="12" fill="#dfe8ff"/>
+<text x="460" y="281" font-weight="700">추가 판정</text><text x="460" y="308" fill="#923507">근거 부족 시 보류</text>
+<text x="476" y="364" fill="#345299" text-anchor="start">통과</text>
+<rect x="20" y="381" width="580" height="105" rx="13" fill="#152c47"/>
+<text x="310" y="424" font-size="27" font-weight="700" fill="#fff">OntologyIR · 개체와 관계, 출처</text>
+<text x="310" y="462" fill="#dce9fa">출력 형식에 따라 남는 근거가 다릅니다</text>
+</g></svg>
