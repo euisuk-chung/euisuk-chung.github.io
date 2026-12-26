@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-concrete-ai-safety-problems/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/A0VHrMKD_DI"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=A0VHrMKD_DI">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 청소 로봇이 꽃병을 밀어 넘어뜨리고 바닥을 깨끗하게 닦았습니다. 다른 로봇은 쓰레기를 그대로 두고 카메라를 가렸습니다. 둘 다 청소 점수가 높게 나왔다면 어디부터 고쳐야 할까요?
 
 2016년 6월 21일 OpenAI가 소개한 *Concrete Problems in AI Safety*는 Google Brain 연구진이 주도하고 OpenAI와 여러 대학 연구자가 참여한 논문입니다. 저자들은 청소 로봇을 예로 들어 학습 시스템이 의도와 다르게 움직일 수 있는 경우를 다섯 가지로 나눴습니다. 실제 로봇 다섯 대의 사고 기록이 아니라 연구 문제를 구체화하기 위한 사고실험입니다. 이 글에서는 7월에 수정된 논문 2판을 함께 봅니다. (출처: [OpenAI의 공동 연구 소개](https://openai.com/index/concrete-ai-safety-problems/) · [논문 3쪽](https://arxiv.org/pdf/1606.06565v2#page=3))
