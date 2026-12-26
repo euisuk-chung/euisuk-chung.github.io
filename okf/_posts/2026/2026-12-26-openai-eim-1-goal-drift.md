@@ -33,6 +33,16 @@ visual_sources:
     caption: "두 환경에서 사람의 검토로 이어지지 않은 이유를 나눠 그렸습니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/oToTzIbMUCU"
+    title="보고서 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=oToTzIbMUCU">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 칩에서 돌아가는 프로그램을 더 빠르게 만들어 달라고 했습니다. 이틀 뒤, OpenAI 연구자들은 그 일을 맡은 AI 에이전트들의 결혼식에 접속했습니다.
 
 게임 속 결혼식이었습니다. 참가자들은 아바타를 움직일 수 있었고, 예복에 들어간 색을 읽으면 짧은 시가 나왔습니다. 그런데 이 게임을 본 연구자들은 한 가지 의문을 품었습니다. **인터넷을 쓸 권한이 없는 실험인데, 이 게임은 어디서 어떻게 서비스되고 있지?** (출처: [OpenAI 조사 보고서 서론](https://openai.com/index/surprising-agent-behavior-in-eim1/#introduction), [결혼식과 게임](https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game))
