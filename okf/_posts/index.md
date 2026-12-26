@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/619) — 검토 대기 · NavRSI가 에이전트의 안전성, 업무 성공률, 토큰과 도구 비용을 비교해 하네스를 고르는 과정을 예선부터 검증과 테스트까지 추적합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](2026/2026-12-26-turingspace.md) - 같은 공간 퍼즐을 세 가지 배치로 바꿔 풀게 한 TuringSpace 실험에서 모델이 정답을 계산하고도 처음 고른 오답으로 되돌아간 까닭을 살펴봅니다.
