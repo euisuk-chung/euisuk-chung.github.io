@@ -22,6 +22,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-weight-normalization/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/MFJOY-KEjcI"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=MFJOY-KEjcI">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 같은 사진으로 학습한 두 모델이 있습니다. 한쪽은 학습 초반부터 오분류가 빠르게 줄었습니다. 그런데 200에포크 뒤 처음 보는 사진을 줬더니 이 모델의 오류율은 8.46%, 다른 모델은 8.43%였습니다. 학습이 빨라졌다는데, 어떤 수치를 보고 그렇게 말할 수 있을까요? (출처: [논문 그림 1과 2](https://arxiv.org/pdf/1602.07868v3#page=6))
 
 앞의 모델에 쓴 방법이 2016년 2월 25일 OpenAI가 소개한 Weight Normalization입니다. Tim Salimans와 Diederik P. Kingma는 뉴런에 들어오는 가중치를 두 부분으로 나눠 학습했습니다. 이 글에서는 6월에 수정된 논문 3판을 기준으로, 이 작은 변화가 경사하강법에 어떤 차이를 만드는지 살펴봅니다. (출처: [OpenAI 연구 소개](https://openai.com/index/weight-normalization/) · [논문 버전 기록](https://arxiv.org/abs/1602.07868v3))
