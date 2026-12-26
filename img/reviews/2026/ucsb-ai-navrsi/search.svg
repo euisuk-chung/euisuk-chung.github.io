@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="664" viewBox="0 0 720 664" role="img" aria-labelledby="title desc">
+  <title id="title">AgentDyn 예제에서 NavRSI가 다음 후보를 고르는 순서</title>
+  <desc id="desc">초기 후보 네 개의 기록에서 개선 방향 두 개를 고릅니다. 코딩 에이전트가 NavSkill을 갱신하고 방향마다 세 개씩 제안합니다. 예선에서 각각 최대 한 개를 골라 전체 탐색 세트로 평가하고 결과를 다음 라운드에 남깁니다. 종료 후 검증을 거친 후보를 동결하고 테스트합니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#45627c"/></marker>
+  </defs>
+  <rect width="720" height="664" rx="22" fill="#f3f7fc"/>
+  <g fill="none" stroke="#45627c" stroke-width="3.5" marker-end="url(#arrow)">
+    <path d="M335 75V108"/>
+    <path d="M335 210V228H176V247"/>
+    <path d="M335 210V228H494V247"/>
+    <path d="M176 361V383H335V400"/>
+    <path d="M494 361V383H335V400"/>
+    <path d="M335 498V540"/>
+    <path d="M632 448H682V152H632"/>
+  </g>
+  <g font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" text-anchor="middle" font-size="25" fill="#16314b">
+    <rect x="38" y="17" width="594" height="58" rx="13" fill="#17334f"/>
+    <text x="335" y="55" fill="white" font-weight="700">AgentDyn · 초기 하네스 4개 평가</text>
+    <rect x="38" y="110" width="594" height="100" rx="13" fill="#e3edff" stroke="#89aae4"/>
+    <text x="335" y="149" font-weight="700" fill="#144991">기존 후보에서 개선 방향 두 개 선택</text>
+    <text x="335" y="186">코딩 에이전트가 NavSkill 갱신 후 제안</text>
+    <rect x="38" y="249" width="276" height="112" rx="13" fill="#fff" stroke="#89aae4"/>
+    <rect x="356" y="249" width="276" height="112" rx="13" fill="#fff" stroke="#89aae4"/>
+    <g font-weight="700" fill="#144991">
+      <text x="176" y="293">슬롯 1 · 변형 3개</text>
+      <text x="494" y="293">슬롯 2 · 변형 3개</text>
+    </g>
+    <text x="176" y="332">예선 → 최대 1개</text>
+    <text x="494" y="332">예선 → 최대 1개</text>
+    <rect x="38" y="402" width="594" height="96" rx="13" fill="#d9f5ef" stroke="#72b9ad"/>
+    <text x="335" y="440" font-weight="700" fill="#09564f">전체 탐색 세트로 재평가</text>
+    <text x="335" y="476">기록과 토큰 사용량 저장</text>
+    <rect x="657" y="235" width="50" height="120" rx="10" fill="#f3f7fc"/>
+    <text x="682" y="266" font-size="22"><tspan x="682">반</tspan><tspan x="682" dy="26">복</tspan><tspan x="682" dy="34">↑</tspan></text>
+    <rect x="38" y="542" width="594" height="103" rx="13" fill="#17334f"/>
+    <text x="335" y="583" font-weight="700" fill="white">탐색 종료 후 검증 세트로 재선정</text>
+    <text x="335" y="621" fill="white">freeze · 후보 동결 → test · 최종 평가</text>
+  </g>
+</svg>
