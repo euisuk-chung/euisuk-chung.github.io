@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-adversarial-training-methods-for-semi-supervised-text-classification/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/blXlZYNmbEk"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=blXlZYNmbEk">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 “이 영화는 좋았다”에서 ‘좋았다’를 ‘싫었다’로 바꾸면 정답도 바뀝니다. 영화 리뷰 분류기가 두 문장을 보고 서로 다른 답을 냈다고 해서 문제가 있다고 하긴 어렵죠. 그렇다면 의미를 뒤집을 단어를 직접 고르지 않고도 분류기가 작은 변화에 얼마나 민감한지 알아볼 수 있을까요?
 
 2016년 5월 OpenAI가 소개한 연구에서는 문장을 신경망에 입력하는 과정을 한 단계 더 따라갑니다. 단어를 숫자 벡터로 바꾼 직후에 작은 변화를 줍니다. 당시 발표와 수정 시점을 구분하기 위해, 아래 식과 실험 수치는 2021년 11월에 수정된 논문 4판을 기준으로 읽었습니다. (출처: [OpenAI 연구 소개](https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification/) · [논문 버전 기록](https://arxiv.org/abs/1605.07725v4))
