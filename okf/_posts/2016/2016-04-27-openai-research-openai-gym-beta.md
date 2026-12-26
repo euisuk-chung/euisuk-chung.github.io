@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-openai-gym-beta/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/eYK6h3l3Ia4"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=eYK6h3l3Ia4">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 두 에이전트가 수레 위의 막대를 똑같이 오래 세워 뒀다고 해보겠습니다. 한쪽은 연습을 조금만 하고도 균형을 잡았고, 다른 쪽은 그보다 훨씬 많은 시행착오를 거쳤습니다. 마지막 시범 영상만 보고 두 알고리즘의 성능이 같다고 해도 될까요?
 
 2016년 4월 27일 OpenAI가 공개한 Gym 베타에는 아타리 게임과 로봇 시뮬레이션처럼 서로 다른 환경에서 강화학습 알고리즘을 시험하고 결과를 공유하는 기능이 있었습니다. 같은 해 6월에 나온 논문을 함께 읽어 보면, 당시 연구진이 서로 다른 실험에서 무엇을 맞추려고 했는지 알 수 있습니다. (출처: [OpenAI Gym 베타 발표](https://openai.com/index/openai-gym-beta/) · [OpenAI Gym 논문](https://arxiv.org/abs/1606.01540v1))
