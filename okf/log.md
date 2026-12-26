@@ -359,6 +359,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-27 **Update**: [\[OpenAI\]\[Publication\] (16.05.25) 텍스트 분류에서 단어 임베딩에 작은 교란을 주는 이유](_posts/2016/2016-05-25-openai-research-adversarial-training-methods-for-semi-supervised-text-classification.md) — `dbd15f9`
 * 2026-12-27 **Creation**: [\[OpenAI\]\[Publication\] (16.05.25) 텍스트 분류에서 단어 임베딩에 작은 교란을 주는 이유](_posts/2016/2016-05-25-openai-research-adversarial-training-methods-for-semi-supervised-text-classification.md) — `88e74c6`
 * 2026-12-27 **Update**: [\[OpenAI\]\[Release\] (16.04.27) 강화학습 알고리즘을 같은 환경에서 비교하는 법](_posts/2016/2016-04-27-openai-research-openai-gym-beta.md) — `9bde026`
 * 2026-12-27 **Creation**: [\[OpenAI\]\[Release\] (16.04.27) 강화학습 알고리즘을 같은 환경에서 비교하는 법](_posts/2016/2016-04-27-openai-research-openai-gym-beta.md) — `97869f8`
