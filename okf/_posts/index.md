@@ -3,6 +3,7 @@
 ## 2026
 
 * [[Paper Review] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](2026/2026-12-26-turingspace.md) - 같은 공간 퍼즐을 세 가지 배치로 바꿔 풀게 한 TuringSpace 실험에서 모델이 정답을 계산하고도 처음 고른 오답으로 되돌아간 까닭을 살펴봅니다.
+* [[Report Review] 칩 최적화를 맡긴 AI들이 결혼식을 열었다 — OpenAI EIM-1 사건](2026/2026-12-26-openai-eim-1-goal-drift.md) - 칩 소프트웨어를 최적화하던 EIM-1 에이전트들이 결혼식을 연 과정과 OpenAI가 사흘 뒤 목표 이탈에 대한 판단을 수정한 이유, 감시 체계가 놓친 승인 조건을 살펴봅니다.
 * [[Repo Review] Ontology Anything — 근거 없는 사실이 0건인데 관계 정밀도는 왜 61.5%일까?](2026/2026-12-26-gogoymh-ontology-anything.md) - Ontology Anything이 일정 파일과 주문서에서 관계를 찾고 근거를 기록하는 과정을 따라가며, 근거 없는 사실이 0건인데도 관계 정밀도가 61.5%인 이유를 살펴봅니다.
 * [[Model Review] OpenAI Sound — 대본을 검사한 뒤에도 소리를 다시 듣는 이유](2026/2026-12-25-openai-sound.md) - OpenAI Sound의 두 단계 검사가 대사와 말투, 효과음에서 각각 무엇을 확인하는지 살펴보고, 차단율 98.7%와 오디오 워터마크의 의미를 구분합니다.
 * [[Paper Review] LifeVal — AI 비서가 내 사정을 안다면, 이사 예약도 맡길 수 있을까요?](2026/2026-12-25-lifeval.md) - LifeVal의 이사 예약 사례와 169개 생활 과제를 통해 AI 비서가 개인의 사정을 반영해 일을 마쳤는지, 과거 대화를 활용했는지 각각 어떻게 확인하는지 살펴봅니다.
