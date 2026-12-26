@@ -791,4 +791,5 @@
 
 ## 2016
 
+* [[OpenAI][Release] (16.04.27) 강화학습 알고리즘을 같은 환경에서 비교하는 법](2016/2016-04-27-openai-research-openai-gym-beta.md) - OpenAI Gym의 2016년 인터페이스를 따라가며 최종 보상과 학습에 필요한 경험을 따로 비교하는 방법을 살펴봅니다.
 * [[OpenAI][Publication] (16.02.25) 가중치의 크기와 방향을 나누면 학습이 왜 빨라질까](2016/2016-02-25-openai-research-weight-normalization.md) - 가중치의 크기와 방향을 따로 학습할 때 경사가 어떻게 달라지는지 계산하고 CIFAR-10과 게임 실험에서 수렴 속도와 최종 성능을 구분해 봅니다.
