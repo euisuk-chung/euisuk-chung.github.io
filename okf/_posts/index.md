@@ -3,6 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/620) — 검토 대기 · 토큰 하나에 전문가 24개를 동원할 때 라우터를 네 개로 나누면 어떤 차이가 생기는지, GMoE의 언어 모델 실험과 GPU 통신량으로 살펴봅니다.
 * [\[Repo Review\] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/619) — 검토 대기 · NavRSI가 에이전트의 안전성, 업무 성공률, 토큰과 도구 비용을 비교해 하네스를 고르는 과정을 예선부터 검증과 테스트까지 추적합니다.
 <!-- okf-review-index:end -->
 
