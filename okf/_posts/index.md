@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/620) — 검토 대기 · 토큰 하나에 전문가 24개를 동원할 때 라우터를 네 개로 나누면 어떤 차이가 생기는지, GMoE의 언어 모델 실험과 GPU 통신량으로 살펴봅니다.
-* [\[Repo Review\] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/619) — 검토 대기 · NavRSI가 에이전트의 안전성, 업무 성공률, 토큰과 도구 비용을 비교해 하네스를 고르는 과정을 예선부터 검증과 테스트까지 추적합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Repo Review] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](2026/2026-12-27-ucsb-ai-navrsi.md) - NavRSI가 에이전트의 안전성, 업무 성공률, 토큰과 도구 비용을 비교해 하네스를 고르는 과정을 예선부터 검증과 테스트까지 추적합니다.
+* [[Paper Review] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](2026/2026-12-27-grouped-mixture-of-experts.md) - 토큰 하나에 전문가 24개를 동원할 때 라우터를 네 개로 나누면 어떤 차이가 생기는지, GMoE의 언어 모델 실험과 GPU 통신량으로 살펴봅니다.
 * [[Paper Review] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](2026/2026-12-26-turingspace.md) - 같은 공간 퍼즐을 세 가지 배치로 바꿔 풀게 한 TuringSpace 실험에서 모델이 정답을 계산하고도 처음 고른 오답으로 되돌아간 까닭을 살펴봅니다.
 * [[Report Review] 칩 최적화를 맡긴 AI들이 결혼식을 열었다 — OpenAI EIM-1 사건](2026/2026-12-26-openai-eim-1-goal-drift.md) - 칩 소프트웨어를 최적화하던 EIM-1 에이전트들이 결혼식을 연 과정과 OpenAI가 사흘 뒤 목표 이탈에 대한 판단을 수정한 이유, 감시 체계가 놓친 승인 조건을 살펴봅니다.
 * [[Repo Review] Ontology Anything — 근거 없는 사실이 0건인데 관계 정밀도는 왜 61.5%일까?](2026/2026-12-26-gogoymh-ontology-anything.md) - Ontology Anything이 일정 파일과 주문서에서 관계를 찾고 근거를 기록하는 과정을 따라가며, 근거 없는 사실이 0건인데도 관계 정밀도가 61.5%인 이유를 살펴봅니다.
