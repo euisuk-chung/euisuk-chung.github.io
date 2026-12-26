@@ -57,6 +57,16 @@ visual_sources:
     caption: "실패 293건에서 처음 내린 판단을 의심하고 수정하기까지의 단계별 도달률. Ding 외 v1 그림 5a의 수치로 작성."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/G3Mlx8yfQrY"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=G3Mlx8yfQrY">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 빨간 상자가 층층이 쌓인 블록 위에서 화살표를 따라 네 칸 움직입니다. 발밑이 비면 아래로 떨어집니다. 마지막에 상자가 놓일 칸은 어디일까요?
