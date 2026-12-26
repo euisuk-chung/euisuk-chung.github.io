@@ -15,6 +15,7 @@ Blog posts (concepts of kind Blog Post, Paper Review, …) and the tag vocabular
 * [2023](_posts/2023/) - posts published in 2023
 * [2022](_posts/2022/) - posts published in 2022
 * [2021](_posts/2021/) - posts published in 2021
+* [2016](_posts/2016/) - posts published in 2016
 
 # Tags
 

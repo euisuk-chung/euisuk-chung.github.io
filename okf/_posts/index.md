@@ -788,3 +788,7 @@
 * [[Paper Review] Transferring Inductive Bias Through Knowledge Distillation - (1/3)](2021/2021-08-15-[Paper Review] Transferring Inductive Bias Through Knowledge Distillation - (1_3).md) - Knowledge Distillation의 Teacher-Student 구조와 지식 유형, 증류 방식 분류를 정리하고, KD로 Inductive Bias를 전달할 수 있는지 검증하려는 논문의 문제의식과 두 실험 시나리오를 소개합니다.
 * [[글또 6기] 글쓰는 개발자 모임에 참가하게 되었습니다!](2021/2021-07-26-[글또 6기] 글쓰는 개발자 모임에 참가하게 되었습니다!.md) - 글쓰는 개발자 모임 글또 6기 참가 소감과 지원 동기를 밝히고, 개발 환경 셋업 팁, 알고리즘 공부, 논문 리뷰 등 앞으로 블로그에서 다룰 주제 계획을 소개합니다.
 * [[딥러닝][개념정리] Inductive Bias란?](2021/2021-06-06-[딥러닝][개념정리] Inductive Bias란_.md) - Bias-Variance 분해에서 출발해 Inductive Bias의 정의와 Translation Invariance 등 대표 예시, 딥러닝 레이어별 관계 귀납 편향과 샘플 효율성 간의 trade-off를 정리합니다.
+
+## 2016
+
+* [[OpenAI][Publication] (16.02.25) 가중치의 크기와 방향을 나누면 학습이 왜 빨라질까](2016/2016-02-25-openai-research-weight-normalization.md) - 가중치의 크기와 방향을 따로 학습할 때 경사가 어떻게 달라지는지 계산하고 CIFAR-10과 게임 실험에서 수렴 속도와 최종 성능을 구분해 봅니다.

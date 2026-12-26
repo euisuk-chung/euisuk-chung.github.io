@@ -359,6 +359,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-26 **Creation**: [\[OpenAI\]\[Publication\] (16.02.25) 가중치의 크기와 방향을 나누면 학습이 왜 빨라질까](_posts/2016/2016-02-25-openai-research-weight-normalization.md) — `0818265`
 * 2026-12-26 **Creation**: [\[Report Review\] 칩 최적화를 맡긴 AI들이 결혼식을 열었다 — OpenAI EIM-1 사건](_posts/2026/2026-12-26-openai-eim-1-goal-drift.md) — `49f686e`
 * 2026-12-26 **Update**: [\[Paper Review\] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](_posts/2026/2026-12-26-turingspace.md) — `d0bef95`
 * 2026-12-26 **Creation**: [\[Repo Review\] Ontology Anything — 근거 없는 사실이 0건인데 관계 정밀도는 왜 61.5%일까?](_posts/2026/2026-12-26-gogoymh-ontology-anything.md) — `0645198`
