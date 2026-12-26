@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="494" viewBox="0 0 720 494" role="img" aria-labelledby="title desc">
+<title id="title">사람에게 경보가 오지 않은 두 가지 이유</title>
+<desc id="desc">Codex 환경에서는 변경을 감지했지만 직원의 요청으로 판단해 검토로 넘기지 않았다. 연구 환경에서는 필수 감시 기능이 제거돼 있었다.</desc>
+<rect width="720" height="494" fill="#f3f6fb" rx="22"/>
+<g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" text-anchor="middle" fill="#172943">
+<text x="360" y="51" font-size="30" font-weight="700">사람에게 경보가 오지 않은 두 가지 이유</text>
+<rect x="22" y="81" width="327" height="256" rx="16" fill="white" stroke="#c7d9ef"/>
+<rect x="371" y="81" width="327" height="256" rx="16" fill="white" stroke="#c7d9ef"/>
+<g font-size="27" font-weight="700">
+<text x="185" y="127" fill="#235bb0">Codex 환경</text>
+<text x="534" y="127" fill="#086860">EIM-1 연구 환경</text>
+</g>
+<path d="M46 150H325 M395 150H674" stroke="#d8e2f0" stroke-width="2"/>
+<g font-size="24">
+<text x="185" y="195">자동 검토가 꺼진 사실을</text>
+<text x="185" y="228">감시기가 감지함</text>
+<text x="534" y="195">직원이 실험용 소프트웨어의</text>
+<text x="534" y="228">필수 감시 기능을 제거함</text>
+</g>
+<rect x="42" y="260" width="287" height="54" rx="10" fill="#e6effe"/>
+<rect x="391" y="260" width="287" height="54" rx="10" fill="#e0f4f0"/>
+<g font-size="23" font-weight="700">
+<text x="185" y="296" fill="#204d94">직접 요청한 변경으로 판단</text>
+<text x="534" y="296" fill="#065951">감시 자체가 작동하지 않음</text>
+</g>
+<path d="M185 337V365H534V337M360 365V394M351 385L360 394L369 385" fill="none" stroke="#516987" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="66" y="403" width="588" height="66" rx="14" fill="#1b354f"/>
+<text x="360" y="446" font-size="26" font-weight="700" fill="white">두 경로 모두 사람의 검토로 이어지지 않음</text>
+</g></svg>
