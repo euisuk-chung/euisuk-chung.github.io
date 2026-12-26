@@ -32,7 +32,7 @@ image: "/img/reviews/2016/openai-research-weight-normalization/cover.jpg"
 
 벡터의 길이를 먼저 구해 보면 5입니다. 각 성분을 5로 나누면 (0.6, 0.8)이 되고 길이는 1이 됩니다. 이 상태에서 원하는 길이 2를 곱하면 (1.2, 1.6)이 됩니다. 이제 입력에 대한 상대적인 민감도를 그대로 유지하면서 숫자 하나로 반응의 크기를 조절할 수 있습니다.
 
-![왼쪽의 길이 5인 벡터와 오른쪽에서 같은 방향으로 길이를 2로 줄인 벡터](/img/reviews/2016/openai-research-weight-normalization/geometry.png)
+![왼쪽의 길이 5인 벡터와 오른쪽에서 같은 방향으로 길이를 2로 줄인 벡터]({{ '/img/reviews/2016/openai-research-weight-normalization/geometry.png' | relative_url }})
 
 왼쪽은 방향을 구할 때 쓴 벡터, 오른쪽 주황색은 크기를 조절한 가중치입니다. 설명을 위해 직접 그린 예입니다. (출처: [논문 2절 식 2](https://arxiv.org/pdf/1602.07868v3#page=2))
 {: .caption}
