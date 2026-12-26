@@ -791,6 +791,7 @@
 
 ## 2016
 
+* [[OpenAI][Publication] (16.06.21) 청소 로봇이 꽃병을 깨면 안 된다는 걸 어떻게 가르칠까](2016/2016-06-21-openai-research-concrete-ai-safety-problems.md) - 청소 로봇이 일으키는 사고를 다섯 가지로 나눠 보상 설계와 감독, 탐색의 차이를 살펴봅니다.
 * [[OpenAI][Publication] (16.06.16) 생성 모델은 데이터의 어떤 특징을 배울까](2016/2016-06-16-openai-research-generative-models.md) - 생성 모델이 이미지 분포를 학습하는 세 가지 방법을 비교하고 GAN의 다양성을 평가한 실험을 살펴봅니다.
 * [[OpenAI][Publication] (16.05.25) 텍스트 분류에서 단어 임베딩에 작은 교란을 주는 이유](2016/2016-05-25-openai-research-adversarial-training-methods-for-semi-supervised-text-classification.md) - 영화 리뷰의 임베딩에서 교란 방향을 고르는 두 방법을 비교하고 정답이 없는 데이터가 학습에 어떻게 쓰이는지 설명합니다.
 * [[OpenAI][Release] (16.04.27) 강화학습 알고리즘을 같은 환경에서 비교하는 법](2016/2016-04-27-openai-research-openai-gym-beta.md) - OpenAI Gym의 2016년 인터페이스를 따라가며 최종 보상과 학습에 필요한 경험을 따로 비교하는 방법을 살펴봅니다.
