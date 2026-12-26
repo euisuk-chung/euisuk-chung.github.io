@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/606) — 검토 대기 · 같은 공간 퍼즐을 세 가지 배치로 바꿔 풀게 한 TuringSpace 실험에서 모델이 정답을 계산하고도 처음 고른 오답으로 되돌아간 까닭을 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Paper Review] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](2026/2026-12-26-turingspace.md) - 같은 공간 퍼즐을 세 가지 배치로 바꿔 풀게 한 TuringSpace 실험에서 모델이 정답을 계산하고도 처음 고른 오답으로 되돌아간 까닭을 살펴봅니다.
