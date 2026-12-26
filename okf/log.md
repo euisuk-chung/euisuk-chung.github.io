@@ -359,6 +359,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-27 **Update**: [\[OpenAI\]\[Publication\] (16.06.16) 생성 모델은 데이터의 어떤 특징을 배울까](_posts/2016/2016-06-16-openai-research-generative-models.md) — `a5f6b24`
+* 2026-12-27 **Update**: [\[Report Review\] 칩 최적화를 맡긴 AI들이 결혼식을 열었다 — OpenAI EIM-1 사건](_posts/2026/2026-12-26-openai-eim-1-goal-drift.md) — `d66e225`
 * 2026-12-27 **Creation**: [\[OpenAI\]\[Publication\] (16.06.16) 생성 모델은 데이터의 어떤 특징을 배울까](_posts/2016/2016-06-16-openai-research-generative-models.md) — `55816c8`
 * 2026-12-27 **Update**: [\[OpenAI\]\[Publication\] (16.05.25) 텍스트 분류에서 단어 임베딩에 작은 교란을 주는 이유](_posts/2016/2016-05-25-openai-research-adversarial-training-methods-for-semi-supervised-text-classification.md) — `dbd15f9`
 * 2026-12-27 **Creation**: [\[OpenAI\]\[Publication\] (16.05.25) 텍스트 분류에서 단어 임베딩에 작은 교란을 주는 이유](_posts/2016/2016-05-25-openai-research-adversarial-training-methods-for-semi-supervised-text-classification.md) — `88e74c6`
