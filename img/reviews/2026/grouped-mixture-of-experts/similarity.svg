@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="415" viewBox="0 0 720 415" role="img" aria-label="그룹마다 토큰을 비슷하게 처리할까?">
+<title>그룹마다 토큰을 비슷하게 처리할까?</title>
+<g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="0" y="0" width="720" height="415" fill="#f5f8fc" rx="18"/>
+<text x="360" y="43" fill="#142a43" font-size="27" font-weight="600" text-anchor="middle">그룹마다 토큰을 비슷하게 처리할까?</text>
+<text x="360" y="80" fill="#465975" font-size="21" font-weight="500" text-anchor="middle">그룹 간 유사도(선형 CKA)  ·  1에 가까울수록 유사</text>
+<text x="32" y="141" fill="#142a43" font-size="22" font-weight="600" text-anchor="start">그룹 입력</text>
+<rect x="196" y="120" width="394" height="24" fill="#dfe6ef" rx="5"/>
+<rect x="196" y="120" width="321.5" height="24" fill="#4143a7" rx="5"/>
+<text x="680" y="141" fill="#4143a7" font-size="26" font-weight="700" text-anchor="end">0.816</text>
+<text x="32" y="213" fill="#142a43" font-size="22" font-weight="600" text-anchor="start">라우팅 가중치</text>
+<rect x="196" y="192" width="394" height="24" fill="#dfe6ef" rx="5"/>
+<rect x="196" y="192" width="143.81" height="24" fill="#3a68b8" rx="5"/>
+<text x="680" y="213" fill="#3a68b8" font-size="26" font-weight="700" text-anchor="end">0.365</text>
+<text x="32" y="285" fill="#142a43" font-size="22" font-weight="600" text-anchor="start">그룹 출력</text>
+<rect x="196" y="264" width="394" height="24" fill="#dfe6ef" rx="5"/>
+<rect x="196" y="264" width="36.25" height="24" fill="#006b62" rx="5"/>
+<text x="680" y="285" fill="#006b62" font-size="26" font-weight="700" text-anchor="end">0.092</text>
+<text x="196" y="318" fill="#465975" font-size="19" font-weight="600" text-anchor="middle">0</text>
+<text x="393" y="318" fill="#465975" font-size="19" font-weight="600" text-anchor="middle">0.5</text>
+<text x="590" y="318" fill="#465975" font-size="19" font-weight="600" text-anchor="middle">1</text>
+<rect x="20" y="339" width="680" height="58" fill="white" rx="12"/>
+<text x="360" y="376" fill="#142a43" font-size="21" font-weight="600" text-anchor="middle">GMoE-69B  ·  검증 토큰 5만 개  ·  네 그룹의 여섯 쌍 비교</text>
+</g>
+</svg>
