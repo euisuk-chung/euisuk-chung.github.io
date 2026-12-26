@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-generative-models/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/i28y1a2d4lU"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=i28y1a2d4lU">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 침실 사진을 생성하는 모델이 있다고 해보죠. 침대 양옆에 협탁이 있고 벽에는 창문도 있습니다. 그럴듯한 한 장이 나왔습니다. 그런데 다른 숫자를 넣어도 계속 같은 침실이 나온다면, 이 모델이 침실 사진을 잘 배웠다고 할 수 있을까요?
 
 OpenAI가 2016년 6월에 쓴 글은 생성 모델에 임의의 값을 입력해 이미지를 만드는 장면에서 출발합니다. 한 장을 보고 완성도를 따져 보는 일과 여러 장을 모아 어떤 사진이 얼마나 자주 나오는지 살피는 일은 서로 다른 질문에 답합니다. 두 번째 질문까지 생각해야 생성 모델이 학습하는 대상인 **분포**가 보입니다. (출처: [OpenAI의 생성 모델 해설](https://openai.com/index/generative-models/))
