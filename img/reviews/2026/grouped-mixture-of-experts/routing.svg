@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="462" viewBox="0 0 720 462" role="img" aria-label="전문가 512개 중 24개를 고르는 두 방법">
+<title>전문가 512개 중 24개를 고르는 두 방법</title>
+<g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="0" y="0" width="720" height="462" fill="#f5f8fc" rx="18"/>
+<text x="360" y="40" fill="#142a43" font-size="27" font-weight="600" text-anchor="middle">전문가 512개 중 24개를 고르는 두 방법</text>
+<rect x="18" y="61" width="684" height="109" fill="white" rx="12"/>
+<text x="42" y="96" fill="#4143a7" font-size="22" font-weight="700" text-anchor="start">세분화 MoE</text>
+<text x="680" y="96" fill="#465975" font-size="21" font-weight="500" text-anchor="end">입력 폭 1,536  ·  중간 폭 96</text>
+<rect x="34" y="111" width="652" height="44" fill="#ececff" rx="12"/>
+<text x="360" y="141" fill="#4143a7" font-size="22" font-weight="600" text-anchor="middle">라우터 1개가 512개 중 24개 선택</text>
+<rect x="18" y="184" width="684" height="260" fill="white" rx="12"/>
+<text x="42" y="221" fill="#006b62" font-size="24" font-weight="700" text-anchor="start">GMoE</text>
+<text x="680" y="221" fill="#465975" font-size="21" font-weight="500" text-anchor="end">입력 폭 384  ·  중간 폭 384</text>
+<text x="360" y="263" fill="#142a43" font-size="22" font-weight="600" text-anchor="middle">토큰 하나를 투영하고 정규화한 뒤 네 갈래로 분할</text>
+<path d="M360 273v12 M113 300v-15H607v15 M278 285v15 M442 285v15 M113 369v14H607v-14 M278 383v-14 M442 383v-14 M360 383v12" stroke="#7992ae" stroke-width="3" fill="none"/>
+<rect x="35" y="300" width="156" height="69" fill="#dcf6f0" rx="12"/>
+<text x="113" y="327" fill="#006b62" font-size="20" font-weight="600" text-anchor="middle">라우터 0</text>
+<text x="113" y="356" fill="#006b62" font-size="21" font-weight="700" text-anchor="middle">128개 중 6개</text>
+<rect x="200" y="300" width="156" height="69" fill="#dcf6f0" rx="12"/>
+<text x="278" y="327" fill="#006b62" font-size="20" font-weight="600" text-anchor="middle">라우터 1</text>
+<text x="278" y="356" fill="#006b62" font-size="21" font-weight="700" text-anchor="middle">128개 중 6개</text>
+<rect x="364" y="300" width="156" height="69" fill="#dcf6f0" rx="12"/>
+<text x="442" y="327" fill="#006b62" font-size="20" font-weight="600" text-anchor="middle">라우터 2</text>
+<text x="442" y="356" fill="#006b62" font-size="21" font-weight="700" text-anchor="middle">128개 중 6개</text>
+<rect x="529" y="300" width="156" height="69" fill="#dcf6f0" rx="12"/>
+<text x="607" y="327" fill="#006b62" font-size="20" font-weight="600" text-anchor="middle">라우터 3</text>
+<text x="607" y="356" fill="#006b62" font-size="21" font-weight="700" text-anchor="middle">128개 중 6개</text>
+<text x="360" y="424" fill="#142a43" font-size="22" font-weight="600" text-anchor="middle">네 그룹의 출력을 이어 붙이고 다시 투영</text>
+</g>
+</svg>
