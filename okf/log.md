@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-27 **Review**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/621) — 검토 대기 · PR #621 · `80d4482`
 * 2026-12-27 **Review**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/620) — 병합 완료 · PR #620 · `7ffe33c`
 * 2026-12-27 **Review**: [\[Repo Review\] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/619) — 병합 완료 · PR #619 · `e2e7441`
 * 2026-12-26 **Review**: [\[Paper Review\] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/606) — 병합 완료 · PR #606 · `a594ff3`
