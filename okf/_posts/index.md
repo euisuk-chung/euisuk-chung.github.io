@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/627) — 검토 대기 · 가려진 영상의 특징을 맞히던 V-JEPA가 로봇의 행동에 따라 컵의 위치를 예측하고 목표 사진과 비교해 다음 동작을 고르는 월드 모델로 어떻게 발전했는지 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] V-JEPA — 자동차가 전진했을까, 후진했을까?](2026/2026-12-27-v-jepa.md) - I-JEPA가 사진에서 가린 부분을 맞히던 방법을 V-JEPA는 영상에서 어떻게 바꿨는지, 같은 자리를 끝까지 가리는 이유와 동작 인식 실험으로 살펴봅니다.
