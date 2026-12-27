@@ -63,6 +63,16 @@ visual_sources:
     caption: "같은 토큰을 보는 네 그룹의 유사도. Wang 외 v1 표 7의 수치로 작성."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Y0Ozz8TDDqk"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Y0Ozz8TDDqk">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 전문가가 512명 있고, 한 번에 24명에게 일을 맡길 수 있습니다. 한 사람이 512명을 쭉 보고 24명을 뽑으면 어떨까요? 네 사람이 각자 128명씩 맡아 여섯 명을 고르는 방법도 있습니다. 두 번째 방식에선 아무리 좋은 후보가 한쪽에 몰려 있어도 그쪽에서 일곱 번째 사람을 뽑을 수 없습니다. 얼핏 보면 꽤 불리한 조건입니다.
