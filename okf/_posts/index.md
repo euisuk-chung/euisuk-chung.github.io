@@ -3,6 +3,8 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Paper Review\] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/629) — 검토 대기 · V-JEPA 2로 읽은 영상에서 질문에 대한 답을 벡터로 예측하는 원리와, 자막 품질을 유지하면서 문장 생성 횟수를 줄인 실험을 살펴봅니다.
+* [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/628) — 검토 대기 · 빨간 자동차 사진과 X자 분포를 예로 들어 LeJEPA가 무작위 투영으로 표현 붕괴를 막는 원리를 살펴보고 은하 분류와 이미지 전이 실험을 비교합니다.
 * [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/627) — 검토 대기 · 가려진 영상의 특징을 맞히던 V-JEPA가 로봇의 행동에 따라 컵의 위치를 예측하고 목표 사진과 비교해 다음 동작을 고르는 월드 모델로 어떻게 발전했는지 살펴봅니다.
 <!-- okf-review-index:end -->
 

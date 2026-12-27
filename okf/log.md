@@ -24,6 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-27 **Review**: [\[Paper Review\] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/629) — 검토 대기 · PR #629 · `dd06c66`
+* 2026-12-27 **Review**: [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/628) — 검토 대기 · PR #628 · `f340b53`
 * 2026-12-27 **Review**: [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/627) — 검토 대기 · PR #627 · `bc821c7`
 * 2026-12-27 **Review**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/625) — 병합 완료 · PR #625 · `5d5a711`
 * 2026-12-27 **Review**: [\[Paper Review\] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/624) — 병합 완료 · PR #624 · `4c97cf6`
