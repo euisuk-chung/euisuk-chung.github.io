@@ -24,8 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-28 **Review**: [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/635) — 검토 대기 · PR #635 · `63be391`
-* 2026-12-28 **Review**: [\[Repo Review\] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/634) — 검토 대기 · PR #634 · `a168a9b`
+* 2026-12-28 **Review**: [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/635) — 병합 완료 · PR #635 · `63be391`
+* 2026-12-28 **Review**: [\[Repo Review\] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/634) — 병합 완료 · PR #634 · `a168a9b`
 * 2026-12-28 **Review**: [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/633) — 병합 완료 · PR #633 · `6dc2698`
 * 2026-12-28 **Review**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/632) — 병합 완료 · PR #632 · `bd06392`
 * 2026-12-28 **Review**: [\[Paper Review\] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/631) — 병합 완료 · PR #631 · `f64ccee`
@@ -374,6 +374,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-28 **Creation**: [\[Repo Review\] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](_posts/2026/2026-12-28-shanraisshan-claude-code-best-practice.md) — `1c816ad`
+* 2026-12-28 **Creation**: [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](_posts/2026/2026-12-28-freehand.md) — `a9ff6fa`
 * 2026-12-28 **Update**: [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](_posts/2026/2026-12-27-v-jepa-2.md) — `35da638`
 * 2026-12-28 **Update**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](_posts/2026/2026-12-27-v-jepa.md) — `7f473a4`
 * 2026-12-28 **Update**: [\[Paper Review\] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](_posts/2026/2026-12-27-i-jepa.md) — `efdd9f4`

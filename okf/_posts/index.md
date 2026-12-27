@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/635) — 검토 대기 · 같은 모델이 에이전트 하네스에 따라 달라지는 이유를 명령 대기 시간과 대화 기록 편집 사례로 살펴보고, 다섯 벤치마크에서 점수와 비용이 변한 조건을 비교합니다.
-* [\[Repo Review\] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/634) — 검토 대기 · Claude Code의 명령·에이전트·스킬이 두바이의 기온을 조회해 카드로 만드는 과정을 따라가며, 조회 실패와 알림 실패를 다르게 처리하는 이유를 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Repo Review] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](2026/2026-12-28-shanraisshan-claude-code-best-practice.md) - Claude Code의 명령·에이전트·스킬이 두바이의 기온을 조회해 카드로 만드는 과정을 따라가며, 조회 실패와 알림 실패를 다르게 처리하는 이유를 살펴봅니다.
+* [[Paper Review] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](2026/2026-12-28-freehand.md) - 같은 모델이 에이전트 하네스에 따라 달라지는 이유를 명령 대기 시간과 대화 기록 편집 사례로 살펴보고, 다섯 벤치마크에서 점수와 비용이 변한 조건을 비교합니다.
 * [[Paper Review] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](2026/2026-12-27-vl-jepa.md) - V-JEPA 2로 읽은 영상에서 질문에 대한 답을 벡터로 예측하는 원리와, 자막 품질을 유지하면서 문장 생성 횟수를 줄인 실험을 살펴봅니다.
 * [[Paper Review] V-JEPA — 자동차가 전진했을까, 후진했을까?](2026/2026-12-27-v-jepa.md) - I-JEPA가 사진에서 가린 부분을 맞히던 방법을 V-JEPA는 영상에서 어떻게 바꿨는지, 같은 자리를 끝까지 가리는 이유와 동작 인식 실험으로 살펴봅니다.
 * [[Paper Review] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](2026/2026-12-27-v-jepa-2.md) - 가려진 영상의 특징을 맞히던 V-JEPA가 로봇의 행동에 따라 컵의 위치를 예측하고 목표 사진과 비교해 다음 동작을 고르는 월드 모델로 어떻게 발전했는지 살펴봅니다.
