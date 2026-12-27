@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-28 **Review**: [\[Repo Review\] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/634) — 검토 대기 · PR #634 · `a168a9b`
 * 2026-12-28 **Review**: [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/633) — 병합 완료 · PR #633 · `6dc2698`
 * 2026-12-28 **Review**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/632) — 병합 완료 · PR #632 · `bd06392`
 * 2026-12-28 **Review**: [\[Paper Review\] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/631) — 병합 완료 · PR #631 · `f64ccee`
