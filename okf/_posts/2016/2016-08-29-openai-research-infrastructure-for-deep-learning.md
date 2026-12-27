@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-infrastructure-for-deep-learning/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Sgza6zR-HQM"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=Sgza6zR-HQM">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 GPU가 여덟 장 비어 있습니다. 한 서버에 네 장씩 필요한 학습 작업 두 개를 지금 시작할 수 있을까요?
 
 빈자리가 서버 두 대에 네 장씩 있다면 가능합니다. 그런데 네 대에 두 장씩 흩어져 있다면 두 작업 모두 기다려야 합니다. 서버 한 대 안에서 네 장을 같이 써야 한다는 조건 때문입니다. 설명을 위해 만든 예인데, 이때 클러스터 전체의 GPU 사용률만 보고 서버를 늘릴지 결정하면 어떤 일이 생길까요?
