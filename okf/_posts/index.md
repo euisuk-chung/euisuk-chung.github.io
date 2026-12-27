@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] JEPA — 앞차가 어디로 갈지 예측하려면 나뭇잎까지 그려야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/630) — 검토 대기 · 갈림길 앞차의 움직임을 예로 들어 얀 르쿤의 JEPA가 장면의 표현을 예측하는 방식과 H-JEPA가 그 예측을 장기 계획에 연결하는 구상을 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](2026/2026-12-27-vl-jepa.md) - V-JEPA 2로 읽은 영상에서 질문에 대한 답을 벡터로 예측하는 원리와, 자막 품질을 유지하면서 문장 생성 횟수를 줄인 실험을 살펴봅니다.
