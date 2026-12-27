@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="410" viewBox="0 0 740 410" role="img" aria-labelledby="title desc">
+  <title id="title">같은 클립으로 예측과 정답을 만드는 두 경로</title>
+  <desc id="desc">예측 경로는 보이는 토큰만 인코딩하고 가려진 위치를 받아 특징을 추정합니다. 정답 경로는 전체 토큰을 인코딩한 다음 가려진 위치의 특징을 고릅니다. 같은 위치끼리 차이를 구합니다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#617690"/></marker>
+  </defs>
+  <rect width="740" height="410" rx="18" fill="#f7f9fc"/>
+  <g font-family="Pretendard, Apple SD Gothic Neo, Noto Sans KR, sans-serif" text-anchor="middle" font-size="21" font-weight="700">
+    <g fill="#12584e">
+      <text x="370" y="40" font-size="23">예측 경로 · 인코더에 넣기 전에 고릅니다</text>
+      <g fill="#d4efe9"><rect x="20" y="58" width="150" height="90" rx="10"/><rect x="203" y="58" width="150" height="90" rx="10"/><rect x="386" y="58" width="178" height="90" rx="10"/><rect x="597" y="58" width="123" height="90" rx="10"/></g>
+      <text x="95" y="97">보이는 토큰<tspan x="95" dy="27">선택</tspan></text>
+      <text x="278" y="97">문맥<tspan x="278" dy="27">인코더</tspan></text>
+      <text x="475" y="97">예측기에 빈칸<tspan x="475" dy="27">좌표도 전달</tspan></text>
+      <text x="658" y="110">예측 벡터</text>
+    </g>
+    <g fill="#274e80">
+      <text x="370" y="207" font-size="23">정답 경로 · 인코더를 통과한 뒤에 고릅니다</text>
+      <g fill="#dae8fa"><rect x="20" y="225" width="150" height="90" rx="10"/><rect x="203" y="225" width="150" height="90" rx="10"/><rect x="386" y="225" width="178" height="90" rx="10"/><rect x="597" y="225" width="123" height="90" rx="10"/></g>
+      <text x="95" y="277">전체 토큰</text>
+      <text x="278" y="264">정답 인코더<tspan x="278" dy="27">(EMA)</tspan></text>
+      <text x="475" y="264">빈칸 위치의<tspan x="475" dy="27">특징 선택</tspan></text>
+      <text x="658" y="277">정답 벡터</text>
+    </g>
+    <g fill="none" stroke="#617690" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M174 103H199"/><path d="M357 103H382"/><path d="M568 103H593"/>
+      <path d="M174 270H199"/><path d="M357 270H382"/><path d="M568 270H593"/>
+    </g>
+    <rect x="20" y="339" width="700" height="53" rx="10" fill="#243a55"/>
+    <text x="370" y="373" fill="#fff">같은 위치의 두 벡터를 비교해 절대 오차를 구합니다</text>
+  </g>
+</svg>
