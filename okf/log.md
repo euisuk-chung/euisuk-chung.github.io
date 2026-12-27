@@ -362,6 +362,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-27 **Creation**: [\[OpenAI\]\[Conclusion\] (16.08.29) 딥러닝 연구를 위한 인프라](_posts/2016/2016-08-29-openai-research-infrastructure-for-deep-learning.md) — `cabee1e`
 * 2026-12-27 **Update**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](_posts/2026/2026-12-27-grouped-mixture-of-experts.md) — `333224a`
 * 2026-12-27 **Creation**: [\[Repo Review\] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](_posts/2026/2026-12-27-ucsb-ai-navrsi.md) — `a3a9bf3`
 * 2026-12-27 **Creation**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](_posts/2026/2026-12-27-grouped-mixture-of-experts.md) — `6e3b073`
