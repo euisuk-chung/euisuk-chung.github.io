@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="458" viewBox="0 0 720 458" role="img" aria-labelledby="ttl desc"><title id="ttl">모델별 Freehand의 점수 차이</title><desc id="desc">Terminal-Bench 4에서 Claude Sonnet과 GPT-6 Sol은 제작사 도구가, Claude Opus와 GPT-6-astra는 Freehand가 더 높은 점수를 기록했습니다.</desc><rect width="720" height="458" fill="#f5f8fa" rx="24"/><g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="28" y="45" fill="#172f45" text-anchor="start" font-size="30" font-weight="750">같은 하네스도 모델에 따라 바뀌는 효과</text>
+<text x="28" y="87" fill="#456074" text-anchor="start" font-size="24" font-weight="500">Terminal-Bench 4  ·  Freehand 점수 − 제작사 점수</text>
+<text x="403" y="141" fill="#a03e2a" text-anchor="end" font-size="25" font-weight="700">제작사 우위</text>
+<text x="473" y="141" fill="#06695d" text-anchor="start" font-size="25" font-weight="700">Freehand 우위</text>
+<text x="25" y="195" fill="#172f45" text-anchor="start" font-size="24" font-weight="600">Sonnet 5.5</text>
+<rect x="283.9" y="168" width="154.1" height="36" rx="5" fill="#a03e2a"/>
+<text x="273.9" y="195" fill="#a03e2a" text-anchor="end" font-size="25" font-weight="700">−6.7</text>
+<text x="25" y="252" fill="#172f45" text-anchor="start" font-size="24" font-weight="600">Opus 5.5</text>
+<rect x="438" y="225" width="161.0" height="36" rx="5" fill="#06695d"/>
+<text x="609.0" y="252" fill="#06695d" text-anchor="start" font-size="25" font-weight="700">+7.0</text>
+<text x="25" y="326" fill="#172f45" text-anchor="start" font-size="24" font-weight="600">GPT-6 Sol</text>
+<rect x="306.9" y="299" width="131.1" height="36" rx="5" fill="#a03e2a"/>
+<text x="296.9" y="326" fill="#a03e2a" text-anchor="end" font-size="25" font-weight="700">−5.7</text>
+<text x="25" y="383" fill="#172f45" text-anchor="start" font-size="24" font-weight="600">GPT-6-astra</text>
+<rect x="438" y="356" width="57.5" height="36" rx="5" fill="#06695d"/>
+<text x="505.5" y="383" fill="#06695d" text-anchor="start" font-size="25" font-weight="700">+2.5</text>
+<rect x="437" y="153" width="2" height="249" rx="0" fill="#456074"/>
+<rect x="24" y="282" width="672" height="2" rx="0" fill="#c8d6dd"/>
+<text x="438" y="433" fill="#456074" text-anchor="middle" font-size="24" font-weight="500">0</text>
+<text x="692" y="433" fill="#456074" text-anchor="end" font-size="23" font-weight="500">단위  %p</text>
+</g></svg>

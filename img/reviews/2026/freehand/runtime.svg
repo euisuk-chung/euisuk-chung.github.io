@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="490" viewBox="0 0 720 490" role="img" aria-labelledby="ttl desc"><title id="ttl">한 번의 실행에서 모델과 하네스의 역할</title><desc id="desc">모델이 작업 순서와 대기 시간, 기록 편집을 정하면 하네스가 결과와 사용량을 다음 입력에 반영합니다. 권한과 전체 예산은 실행 환경에 남습니다.</desc><rect width="720" height="490" fill="#f5f8fa" rx="24"/><g font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="30" y="46" fill="#172f45" text-anchor="start" font-size="31" font-weight="750">Freehand에서 누가 무엇을 정할까?</text>
+<rect x="28" y="70" width="664" height="64" rx="12" fill="#172f45"/>
+<text x="360" y="111" fill="#ffffff" text-anchor="middle" font-size="26" font-weight="600">실행 환경  ·  권한, 격리, 전체 예산 유지</text>
+<rect x="28" y="158" width="664" height="64" rx="12" fill="#dcebf3"/>
+<rect x="28" y="158" width="134" height="64" rx="12" fill="#135477"/>
+<text x="95" y="199" fill="white" text-anchor="middle" font-size="26" font-weight="700">모델</text>
+<text x="183" y="199" fill="#172f45" text-anchor="start" font-size="26" font-weight="500">다음 작업과 명령별 대기 시간 선택</text>
+<path d="M 85 224 h20 l-10 12 z" fill="#456074"/>
+<rect x="28" y="241" width="664" height="64" rx="12" fill="#d7eee8"/>
+<rect x="28" y="241" width="134" height="64" rx="12" fill="#06695d"/>
+<text x="95" y="282" fill="white" text-anchor="middle" font-size="26" font-weight="700">셸</text>
+<text x="183" y="282" fill="#172f45" text-anchor="start" font-size="26" font-weight="500">명령 실행, 필요하면 대화 기록 편집</text>
+<path d="M 85 307 h20 l-10 12 z" fill="#456074"/>
+<rect x="28" y="324" width="664" height="64" rx="12" fill="#dcebf3"/>
+<rect x="28" y="324" width="134" height="64" rx="12" fill="#135477"/>
+<text x="95" y="365" fill="white" text-anchor="middle" font-size="26" font-weight="700">하네스</text>
+<text x="183" y="365" fill="#172f45" text-anchor="start" font-size="26" font-weight="500">편집 확인 후 출력과 사용량 추가</text>
+<path d="M 85 390 h20 l-10 12 z" fill="#456074"/>
+<text x="31" y="452" fill="#06695d" text-anchor="start" font-size="26" font-weight="750">다음 턴</text>
+<text x="183" y="452" fill="#172f45" text-anchor="start" font-size="26" font-weight="500">새 입력을 보고 계속할지 결정</text>
+</g></svg>
