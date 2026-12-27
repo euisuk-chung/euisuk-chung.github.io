@@ -25,7 +25,7 @@
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
 * 2026-12-27 **Review**: [\[Paper Review\] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/629) — 검토 대기 · PR #629 · `dd06c66`
-* 2026-12-27 **Review**: [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/628) — 검토 대기 · PR #628 · `f340b53`
+* 2026-12-27 **Review**: [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/628) — 병합 완료 · PR #628 · `f340b53`
 * 2026-12-27 **Review**: [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/627) — 병합 완료 · PR #627 · `bc821c7`
 * 2026-12-27 **Review**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/625) — 병합 완료 · PR #625 · `5d5a711`
 * 2026-12-27 **Review**: [\[Paper Review\] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/624) — 병합 완료 · PR #624 · `4c97cf6`
@@ -368,6 +368,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-27 **Creation**: [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](_posts/2026/2026-12-27-lejepa.md) — `9dc7bfa`
 * 2026-12-27 **Creation**: [\[Paper Review\] V-JEPA 2 — 로봇은 어떻게 움직여 보기 전에 다음 행동을 고를까?](_posts/2026/2026-12-27-v-jepa-2.md) — `5f664f2`
 * 2026-12-27 **Creation**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](_posts/2026/2026-12-27-v-jepa.md) — `86af1c7`
 * 2026-12-27 **Update**: [\[OpenAI\]\[Conclusion\] (16.08.29) 딥러닝 연구를 위한 인프라](_posts/2016/2016-08-29-openai-research-infrastructure-for-deep-learning.md) — `3471315`
