@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="650" viewBox="0 0 656 650" role="img" aria-labelledby="title desc">
+  <title id="title">두바이 날씨 카드의 생성 조건</title>
+  <desc id="desc">명령이 단위를 확인하고 에이전트에 위임합니다. 조회 스킬이 Open-Meteo에서 기온과 단위를 읽습니다. 값이나 단위가 빠지면 실패를 알리고, 둘 다 있으면 명령이 출력 스킬을 호출합니다.</desc>
+  <rect width="656" height="650" fill="#f3f6fb" rx="24"/>
+  <g font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle" fill="#133251" font-size="26">
+    <rect x="28" y="24" width="600" height="90" rx="15" fill="#153450"/>
+    <g fill="#ffffff">
+      <text x="328" y="61" font-size="29" font-weight="700">/weather-orchestrator</text>
+      <text x="328" y="95">사용자에게 섭씨 또는 화씨를 묻습니다</text>
+    </g>
+    <path d="M328 114v29" stroke="#465d75" stroke-width="4"/>
+    <path d="M318 135h20l-10 13z" fill="#465d75"/>
+    <rect x="28" y="152" width="600" height="145" rx="15" fill="#fff" stroke="#91aac4" stroke-width="2"/>
+    <text x="328" y="191" font-weight="700" font-size="29">weather-agent</text>
+    <text x="328" y="227">조회 스킬 weather-fetcher 호출</text>
+    <rect x="50" y="241" width="556" height="43" rx="10" fill="#e0ebfa"/>
+    <text x="328" y="271" fill="#1a4c87">외부 API · Open-Meteo</text>
+    <path d="M328 297v28" stroke="#465d75" stroke-width="4"/>
+    <path d="M318 316h20l-10 13z" fill="#465d75"/>
+    <text x="328" y="365" font-weight="700" font-size="29">숫자와 단위가 모두 있나요?</text>
+    <path d="M328 382v15H145v37M328 397h116v37" fill="none" stroke="#465d75" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M135 426h20l-10 13zM434 426h20l-10 13z" fill="#465d75"/>
+    <rect x="28" y="444" width="216" height="180" rx="15" fill="#fce8df"/>
+    <g fill="#82381f">
+      <text x="136" y="488" font-size="28" font-weight="700">누락</text>
+      <text x="136" y="539">실패 보고</text>
+      <text x="136" y="579">카드 생성 중단</text>
+    </g>
+    <rect x="262" y="444" width="366" height="180" rx="15" fill="#d2f1ea"/>
+    <g fill="#075a4d">
+      <text x="445" y="483" font-weight="700">확인 후 명령으로 복귀</text>
+      <text x="445" y="522">weather-svg-creator</text>
+      <path d="M289 542h312" stroke="#68b5a4" stroke-width="2"/>
+      <text x="445" y="590" font-weight="700">weather.svg · output.md</text>
+    </g>
+  </g>
+</svg>
