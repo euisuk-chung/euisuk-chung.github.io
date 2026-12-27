@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="498" viewBox="0 0 760 498" role="img" aria-labelledby="t d">
+  <title id="t">갈림길에서 앞차가 갈 수 있는 두 방향</title>
+  <desc id="d">현재 관찰의 표현을 바탕으로 왼쪽과 오른쪽 두 경우의 표현을 예측한다. 실제 다음 관찰은 별도 인코더를 거쳐 두 예측과 비교된다.</desc>
+  <defs>
+    <marker id="arr" orient="auto" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4"><path d="M0 0L8 4L0 8Z" fill="#547184"/></marker>
+    <g id="road">
+      <path d="M-64 -40L0 10L64 -40M0 10V57" fill="none" stroke="#afc3cc" stroke-width="42" stroke-linejoin="round"/>
+      <path d="M-64 -40L0 10L64 -40M0 10V57" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="9 6"/>
+    </g>
+    <g id="car"><rect x="-11" y="-18" width="22" height="36" rx="6" fill="#ba4b20"/><rect x="-8" y="-10" width="16" height="9" rx="2" fill="#fff3dc"/></g>
+    <style>
+      text{font:500 24px 'Apple SD Gothic Neo','Noto Sans KR',sans-serif;fill:#18354a;text-anchor:middle}
+      .strong{font-weight:750}.green{font-weight:750;fill:#05675b}
+      .line{stroke:#547184;stroke-width:3;fill:none;marker-end:url(#arr)}
+    </style>
+  </defs>
+  <rect width="760" height="498" rx="22" fill="#f4f8fc"/>
+  <text x="146" y="42" class="strong">지금 본 장면 x</text>
+  <text x="614" y="42" class="strong">이후 관찰한 장면 y</text>
+  <g transform="translate(146 111)"><use href="#road"/><use href="#car" y="32"/></g>
+  <g transform="translate(614 111)"><use href="#road"/><use href="#car" transform="translate(-41 -22) rotate(-52)"/></g>
+  <path class="line" d="M146 173V200"/><path class="line" d="M614 173V200"/>
+  <rect x="30" y="206" width="232" height="84" rx="14" fill="#dbeaf8"/>
+  <rect x="498" y="206" width="232" height="84" rx="14" fill="#d9f2ec"/>
+  <text x="146" y="239" class="strong">현재 표현</text><text x="146" y="271">위치 · 방향 · 속도</text>
+  <text x="614" y="239" class="green">목표 표현</text><text x="614" y="271">왼쪽으로 진입</text>
+  <text x="380" y="86" class="strong">잠재변수 z</text><text x="380" y="119">좌 또는 우</text>
+  <path class="line" d="M380 134V214"/><path class="line" d="M263 248H308"/>
+  <rect x="314" y="220" width="132" height="56" rx="12" fill="#ffe4bf"/>
+  <text x="380" y="256" class="strong">예측기</text>
+  <path class="line" d="M380 277V313H245V342"/><path class="line" d="M614 291V342"/>
+  <rect x="30" y="348" width="430" height="124" rx="14" fill="#fff" stroke="#b6cbd8" stroke-width="2"/>
+  <text x="245" y="385" class="strong">두 경우의 예측 표현</text>
+  <text x="245" y="421" class="green">z = 0　왼쪽으로 진입</text>
+  <text x="245" y="456">z = 1　오른쪽으로 진입</text>
+  <path class="line" d="M461 410H493"/>
+  <rect x="498" y="348" width="232" height="124" rx="14" fill="#d9f2ec"/>
+  <text x="614" y="385" class="strong">오차 비교</text>
+  <text x="614" y="421">왼쪽 예측이</text>
+  <text x="614" y="456" class="green">더 가깝습니다</text>
+</svg>

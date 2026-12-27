@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="466" viewBox="0 0 760 466" role="img" aria-labelledby="t d">
+  <title id="t">출근 계획을 시간대별로 나눠 보기</title>
+  <desc id="d">상위 단계에서 정한 역에 도착한다는 조건이 하위 단계의 목표가 된다. 그 조건에 맞게 주변 상황을 보고 짧은 행동을 고른다.</desc>
+  <defs>
+    <marker id="m" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#577486"/></marker>
+    <style>
+      text{font:500 25px 'Apple SD Gothic Neo','Noto Sans KR',sans-serif;fill:#14344b;text-anchor:middle}
+      .head{font-weight:750;text-anchor:start}.key{font-weight:750;fill:#05675b}
+      path.step{stroke:#577486;stroke-width:3;fill:none;marker-end:url(#m)}
+    </style>
+  </defs>
+  <rect width="760" height="466" rx="22" fill="#f4f8fc"/>
+  <text class="head" x="34" y="47">상위 계획 · 출근까지의 경로</text>
+  <g fill="#dbeaf8">
+    <rect x="31" y="70" width="188" height="72" rx="15"/>
+    <rect x="286" y="70" width="188" height="72" rx="15" fill="#caeee6"/>
+    <rect x="541" y="70" width="188" height="72" rx="15"/>
+  </g>
+  <text x="125" y="115">집에서 출발</text><text x="380" y="115" class="key">역에 도착</text><text x="635" y="115">기차 타기</text>
+  <path class="step" d="M225 106H278"/><path class="step" d="M480 106H533"/>
+  <path class="step" d="M380 143V188"/>
+  <rect x="31" y="194" width="698" height="66" rx="14" fill="#fff" stroke="#73b9aa" stroke-width="2"/>
+  <text x="380" y="236" class="key">하위 목표 · 이 행동을 하면 역에 가까워질까?</text>
+  <path class="step" d="M380 262V300"/>
+  <text class="head" x="34" y="336">하위 계획 · 당장 운전할 때 필요한 조작</text>
+  <g fill="#ffe8ca">
+    <rect x="31" y="359" width="188" height="72" rx="15"/>
+    <rect x="286" y="359" width="188" height="72" rx="15"/>
+    <rect x="541" y="359" width="188" height="72" rx="15"/>
+  </g>
+  <text x="125" y="404">속도 줄이기</text><text x="380" y="404">핸들 돌리기</text><text x="635" y="404">차 세우기</text>
+  <path class="step" d="M225 395H278"/><path class="step" d="M480 395H533"/>
+</svg>
