@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/625) — 검토 대기 · I-JEPA가 사진에서 가린 부분을 맞히던 방법을 V-JEPA는 영상에서 어떻게 바꿨는지, 같은 자리를 끝까지 가리는 이유와 동작 인식 실험으로 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](2026/2026-12-27-ucsb-ai-navrsi.md) - NavRSI가 에이전트의 안전성, 업무 성공률, 토큰과 도구 비용을 비교해 하네스를 고르는 과정을 예선부터 검증과 테스트까지 추적합니다.
