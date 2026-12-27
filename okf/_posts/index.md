@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/632) — 검토 대기 · I-JEPA가 사진에서 가린 부분을 맞히던 방법을 V-JEPA는 영상에서 어떻게 바꿨는지, 같은 자리를 끝까지 가리는 이유와 동작 인식 실험으로 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](2026/2026-12-27-vl-jepa.md) - V-JEPA 2로 읽은 영상에서 질문에 대한 답을 벡터로 예측하는 원리와, 자막 품질을 유지하면서 문장 생성 횟수를 줄인 실험을 살펴봅니다.
