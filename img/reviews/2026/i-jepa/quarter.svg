@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="496" viewBox="0 0 720 496" role="img" aria-labelledby="title desc">
+  <title id="title">평균 문맥 비율이 같은 두 마스킹 방식</title>
+  <desc id="desc">8칸 곱하기 8칸의 설명용 그림. 보이는 조각 16칸이 왼쪽은 한쪽에 모이고 오른쪽은 여러 곳에 흩어진다. 원 논문 표 6의 1% 라벨 선형 평가 결과는 각각 15.5%, 54.2%다.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#fff" stroke-width="3"/></pattern>
+    <g id="overlay"><rect width="256" height="256" fill="url(#grid)"/><rect width="256" height="256" fill="none" stroke="#fff" stroke-width="3"/></g>
+  </defs>
+  <rect width="720" height="496" rx="18" fill="#f3f6fa"/>
+  <g font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" fill="#19324c" text-anchor="middle" font-size="23" font-weight="600">
+    <rect x="163" y="23" width="24" height="24" rx="4" fill="#087568"/><text x="268" y="43">남은 문맥</text>
+    <rect x="389" y="23" width="24" height="24" rx="4" fill="#c8d7e9"/><text x="494" y="43">예측 대상</text>
+    <g transform="translate(65 69)">
+      <rect width="256" height="256" fill="#c8d7e9"/><rect width="128" height="128" fill="#087568"/>
+      <use href="#overlay"/>
+      <g fill="none" stroke="#627f9d" stroke-width="2.5" stroke-dasharray="6 4"><rect x="129" y="1" width="126" height="126"/><rect x="1" y="129" width="126" height="126"/><rect x="129" y="129" width="126" height="126"/></g>
+    </g>
+    <g transform="translate(399 69)">
+      <rect width="256" height="256" fill="#087568"/>
+      <path d="M0 0H128V96H0ZM160 0H256V128H160ZM0 128H96V256H0ZM128 160H256V256H128Z" fill="#c8d7e9"/>
+      <use href="#overlay"/>
+      <g fill="none" stroke="#627f9d" stroke-width="2.5" stroke-dasharray="6 4"><rect x="1" y="1" width="126" height="94"/><rect x="161" y="1" width="94" height="126"/><rect x="1" y="129" width="94" height="126"/><rect x="129" y="161" width="126" height="94"/></g>
+    </g>
+    <text x="193" y="364">한 사분면을 봄</text><text x="527" y="364">네 블록 주변을 봄</text>
+    <g font-size="37" font-weight="700"><text x="193" y="415">15.5%</text><text x="527" y="415" fill="#00665a">54.2%</text></g>
+    <text x="360" y="465" font-size="21">ImageNet-1K 라벨 1% · 선형 평가 Top-1</text>
+  </g>
+</svg>
