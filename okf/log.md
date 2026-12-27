@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-27 **Review**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/625) — 검토 대기 · PR #625 · `5d5a711`
+* 2026-12-27 **Review**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/625) — 병합 완료 · PR #625 · `5d5a711`
 * 2026-12-27 **Review**: [\[Paper Review\] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/624) — 병합 완료 · PR #624 · `4c97cf6`
 * 2026-12-27 **Review**: [\[Paper Review\] JEPA — 앞차가 어디로 갈지 예측하려면 나뭇잎까지 그려야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/623) — 병합 완료 · PR #623 · `714ba42`
 * 2026-12-27 **Review**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/621) — 병합 완료 · PR #621 · `80d4482`
@@ -365,6 +365,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-27 **Creation**: [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](_posts/2026/2026-12-27-v-jepa.md) — `86af1c7`
+* 2026-12-27 **Update**: [\[OpenAI\]\[Conclusion\] (16.08.29) 딥러닝 연구를 위한 인프라](_posts/2016/2016-08-29-openai-research-infrastructure-for-deep-learning.md) — `3471315`
 * 2026-12-27 **Creation**: [\[Paper Review\] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](_posts/2026/2026-12-27-i-jepa.md) — `5ad3a8a`
 * 2026-12-27 **Creation**: [\[Paper Review\] JEPA — 앞차가 어디로 갈지 예측하려면 나뭇잎까지 그려야 할까?](_posts/2026/2026-12-27-jepa-world-model.md) — `24e2257`
 * 2026-12-27 **Creation**: [\[OpenAI\]\[Conclusion\] (16.08.29) 딥러닝 연구를 위한 인프라](_posts/2016/2016-08-29-openai-research-infrastructure-for-deep-learning.md) — `cabee1e`

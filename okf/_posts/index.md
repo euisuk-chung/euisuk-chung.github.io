@@ -1,13 +1,8 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] V-JEPA — 자동차가 전진했을까, 후진했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/625) — 검토 대기 · I-JEPA가 사진에서 가린 부분을 맞히던 방법을 V-JEPA는 영상에서 어떻게 바꿨는지, 같은 자리를 끝까지 가리는 이유와 동작 인식 실험으로 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Paper Review] V-JEPA — 자동차가 전진했을까, 후진했을까?](2026/2026-12-27-v-jepa.md) - I-JEPA가 사진에서 가린 부분을 맞히던 방법을 V-JEPA는 영상에서 어떻게 바꿨는지, 같은 자리를 끝까지 가리는 이유와 동작 인식 실험으로 살펴봅니다.
 * [[Repo Review] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](2026/2026-12-27-ucsb-ai-navrsi.md) - NavRSI가 에이전트의 안전성, 업무 성공률, 토큰과 도구 비용을 비교해 하네스를 고르는 과정을 예선부터 검증과 테스트까지 추적합니다.
 * [[Paper Review] JEPA — 앞차가 어디로 갈지 예측하려면 나뭇잎까지 그려야 할까?](2026/2026-12-27-jepa-world-model.md) - 갈림길 앞차의 움직임을 예로 들어 얀 르쿤의 JEPA가 장면의 표현을 예측하는 방식과 H-JEPA가 그 예측을 장기 계획에 연결하는 구상을 살펴봅니다.
 * [[Paper Review] I-JEPA — 자동차 지붕을 가리면 무엇을 맞혀야 할까?](2026/2026-12-27-i-jepa.md) - I-JEPA가 가린 지붕의 정답을 만드는 과정과 사진에서 같은 면적을 보여 줘도 분류 정확도가 달라지는 이유를 살펴봅니다.
