@@ -42,6 +42,16 @@ visual_sources:
     caption: "출근 계획에서 정한 역 도착이 운전 단계의 목표가 됩니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/gxf7ZkRX8f0"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=gxf7ZkRX8f0">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 갈림길 앞에서 영상을 멈췄습니다. 앞차가 왼쪽으로 갈지 오른쪽으로 갈지 아직 모르겠습니다. 그래도 몇 초 뒤 차가 있을 만한 곳은 대충 짚을 수 있습니다. 반면 길가 나무의 잎사귀가 그때 어느 쪽으로 얼마나 흔들릴지는 짐작하기 어렵습니다.
