@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-27 **Review**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/621) — 검토 대기 · PR #621 · `80d4482`
+* 2026-12-27 **Review**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/621) — 병합 완료 · PR #621 · `80d4482`
 * 2026-12-27 **Review**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/620) — 병합 완료 · PR #620 · `7ffe33c`
 * 2026-12-27 **Review**: [\[Repo Review\] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/619) — 병합 완료 · PR #619 · `e2e7441`
 * 2026-12-26 **Review**: [\[Paper Review\] TuringSpace — 정답을 계산하고도 왜 처음 찍은 칸을 골랐을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/606) — 병합 완료 · PR #606 · `a594ff3`
@@ -362,6 +362,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-27 **Update**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](_posts/2026/2026-12-27-grouped-mixture-of-experts.md) — `333224a`
 * 2026-12-27 **Creation**: [\[Repo Review\] NavRSI — 단위 테스트에서 업무 성공률 10%인 후보가 70%인 후보를 이긴 이유](_posts/2026/2026-12-27-ucsb-ai-navrsi.md) — `a3a9bf3`
 * 2026-12-27 **Creation**: [\[Paper Review\] Grouped Mixture-of-Experts — 전문가 24개를 한 번에 고를까, 네 그룹에서 6개씩 고를까?](_posts/2026/2026-12-27-grouped-mixture-of-experts.md) — `6e3b073`
 * 2026-12-27 **Update**: [\[OpenAI\]\[Publication\] (16.06.21) 청소 로봇이 꽃병을 깨면 안 된다는 걸 어떻게 가르칠까](_posts/2016/2016-06-21-openai-research-concrete-ai-safety-problems.md) — `e6f6485`
