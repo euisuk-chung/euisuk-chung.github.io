@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/636) — 검토 대기 · 빨간 자동차 사진과 X자 분포를 예로 들어 LeJEPA가 무작위 투영으로 표현 붕괴를 막는 원리를 살펴보고 은하 분류와 이미지 전이 실험을 비교합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](2026/2026-12-28-shanraisshan-claude-code-best-practice.md) - Claude Code의 명령·에이전트·스킬이 두바이의 기온을 조회해 카드로 만드는 과정을 따라가며, 조회 실패와 알림 실패를 다르게 처리하는 이유를 살펴봅니다.
