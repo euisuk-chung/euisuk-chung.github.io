@@ -1,11 +1,5 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/638) — 검토 대기 · 같은 모델이 에이전트 하네스에 따라 달라지는 이유를 명령 대기 시간과 대화 기록 편집 사례로 살펴보고, 다섯 벤치마크에서 점수와 비용이 변한 조건을 비교합니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
 * [[Repo Review] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](2026/2026-12-28-shanraisshan-claude-code-best-practice.md) - Claude Code의 명령·에이전트·스킬이 두바이의 기온을 조회해 카드로 만드는 과정을 따라가며, 조회 실패와 알림 실패를 다르게 처리하는 이유를 살펴봅니다.
