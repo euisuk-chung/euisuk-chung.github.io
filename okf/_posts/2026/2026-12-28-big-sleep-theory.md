@@ -44,6 +44,16 @@ visual_sources:
     caption: "같은 일을 두고 5월에 시작한 팀과 12월까지 기다린 팀의 완료 시간을 비교했습니다. 논문 그림 5의 가정을 바탕으로 재구성했습니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/-sGFwtjIftE"
+    title="개념 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=-sGFwtjIftE">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 드디어 미루는 데도 논문을 인용할 수 있게 됐습니다
 
 금요일 밤입니다. AI가 자꾸 표 한 칸을 잘못 읽어서 프롬프트에 예외 규칙을 두 줄 더 씁니다. 그랬더니 이번엔 멀쩡하던 옆 칸을 틀립니다. 주말을 꼬박 써서 겨우 해결했는데, 월요일에 나온 새 모델에 같은 파일을 넣었더니 아무 설명 없이도 잘 읽습니다.
