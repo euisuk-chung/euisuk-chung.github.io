@@ -3,6 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Paper Review\] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/648) — 검토 대기 · 사진과 시뮬레이션을 언어 모델에 연결하는 변환을 10쌍으로 맞추는 방법과, 모델이 물리계의 종류와 개별 구간의 변화를 얼마나 구별하는지 살펴봅니다.
 * [\[Repo Review\] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/647) — 검토 대기 · Fast Anything이 복사본에서 코드를 바꾸고 원본끼리 비교해 속도 개선을 판정하는 과정을 블렌더와 Zod의 실험 기록으로 살펴봅니다.
 <!-- okf-review-index:end -->
 
