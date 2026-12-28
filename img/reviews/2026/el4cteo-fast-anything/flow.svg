@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="458" viewBox="0 0 460 458" role="img" aria-labelledby="title desc"><title id="title">Fast Anything 4.0.1</title><desc id="desc">느린 명령을 분석하고 복사본에서 수정한 뒤, 동작과 시간을 검증해 사용자가 직접 적용할 수 있는 후보를 고릅니다.</desc><rect width="460" height="458" rx="19" fill="#f5f7fc"/><g font-family="system-ui, Apple SD Gothic Neo, sans-serif" fill="#162744">
+<text x="230" y="38" font-size="23" font-weight="720" text-anchor="middle" fill="#162744">입력  ·  반복할 명령과 프로젝트</text>
+<path d="M230 49v19m-6 -6l6 6 6 -6" fill="none" stroke="#526784" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="75" width="424" height="77" rx="12" fill="#e0e9fa"/>
+<text x="230" y="105" font-size="22" font-weight="750" text-anchor="middle" fill="#13477e">01   scan  /  plan</text>
+<text x="230" y="135" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">실행 기록에서 수정할 함수 선택</text>
+<path d="M230 155v19m-6 -6l6 6 6 -6" fill="none" stroke="#526784" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="178" width="424" height="77" rx="12" fill="#e0e9fa"/>
+<text x="230" y="208" font-size="22" font-weight="750" text-anchor="middle" fill="#13477e">02   edit</text>
+<text x="230" y="238" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">복사본에서 내장 규칙 또는 에이전트로 수정</text>
+<path d="M230 258v19m-6 -6l6 6 6 -6" fill="none" stroke="#526784" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="281" width="424" height="77" rx="12" fill="#d6f2ef"/>
+<text x="230" y="311" font-size="22" font-weight="750" text-anchor="middle" fill="#005c58">03   verify</text>
+<text x="230" y="341" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">패치 재적용 → 동작 확인 → 교차 측정</text>
+<path d="M230 361v19m-6 -6l6 6 6 -6" fill="none" stroke="#526784" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="18" y="384" width="424" height="56" rx="12" fill="#173557"/>
+<text x="230" y="419" font-size="22" font-weight="670" text-anchor="middle" fill="#ffffff">채택한 패치만  diff  검토 후  apply</text>
+</g></svg>
