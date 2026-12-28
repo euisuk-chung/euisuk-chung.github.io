@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-29 **Review**: [\[Paper Review\] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/648) — 검토 대기 · PR #648 · `7e6ddc4`
+* 2026-12-29 **Review**: [\[Paper Review\] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/648) — 병합 완료 · PR #648 · `7e6ddc4`
 * 2026-12-29 **Review**: [\[Repo Review\] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/647) — 병합 완료 · PR #647 · `3edfe95`
 * 2026-12-28 **Review**: [\[Repo Review\] Basalt — GPU 메모리에 다 못 올린 모델은 누가 계산할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/641) — 병합 완료 · PR #641 · `f3e20ee`
 * 2026-12-28 **Review**: [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/638) — 병합 완료 · PR #638 · `ee8624e`
@@ -380,6 +380,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-29 **Creation**: [\[Paper Review\] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](_posts/2026/2026-12-29-platonic-reasoning.md) — `a974cce`
 * 2026-12-29 **Creation**: [\[Repo Review\] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](_posts/2026/2026-12-29-el4cteo-fast-anything.md) — `953e789`
 * 2026-12-29 **Update**: [\[트렌드\] AI 공부할 시간에 잠이나 자라고? ‘대수면 이론’에 진짜 논문이 나왔다](_posts/2026/2026-12-28-big-sleep-theory.md) — `1edcf6e`
 * 2026-12-29 **Update**: [\[Post Review\] a16z Big Ideas 2027 — 만드는 일이 싸지면 무엇이 비싸질까?](_posts/2026/2026-12-28-a16z-big-ideas-2027.md) — `77aaf5b`
