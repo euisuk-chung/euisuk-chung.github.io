@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-28 **Review**: [\[Repo Review\] Basalt — GPU 메모리에 다 못 올린 모델은 누가 계산할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/641) — 검토 대기 · PR #641 · `f3e20ee`
+* 2026-12-28 **Review**: [\[Repo Review\] Basalt — GPU 메모리에 다 못 올린 모델은 누가 계산할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/641) — 병합 완료 · PR #641 · `f3e20ee`
 * 2026-12-28 **Review**: [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/638) — 병합 완료 · PR #638 · `ee8624e`
 * 2026-12-28 **Review**: [\[Paper Review\] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/637) — 병합 완료 · PR #637 · `6e2d572`
 * 2026-12-28 **Review**: [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/636) — 병합 완료 · PR #636 · `7550be2`
@@ -378,6 +378,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-28 **Creation**: [\[Repo Review\] Basalt — GPU 메모리에 다 못 올린 모델은 누가 계산할까?](_posts/2026/2026-12-28-jesdga95-basalt.md) — `9861954`
 * 2026-12-28 **Creation**: [\[Anthropic\]\[Product updates\] (23.12.06) 긴 문서에서 한 문장을 찾을 때 정확도가 27%에서 98%로 오른 이유](_posts/2023/2023-12-06-anthropic-research-claude-2-1-prompting.md) — `eb9f7ec`
 * 2026-12-28 **Creation**: [\[Anthropic\]\[Product updates\] (24.05.20) 프롬프트 생성기에 무엇을 알려줘야 할까](_posts/2024/2024-05-20-anthropic-research-prompt-generator.md) — `eb9f7ec`
 * 2026-12-28 **Creation**: [\[Anthropic\]\[Product updates\] (24.05.30) 클로드가 도구를 호출하면 실제로 누가 실행할까](_posts/2024/2024-05-30-anthropic-research-tool-use-ga.md) — `eb9f7ec`
