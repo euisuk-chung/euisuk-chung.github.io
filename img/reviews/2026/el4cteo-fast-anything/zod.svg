@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="508" height="436" viewBox="0 0 508 436" role="img" aria-labelledby="title desc"><title id="title">Zod 명령 전체 실행 시간</title><desc id="desc">원본, 원본 재측정, 수정본 각각의 열한 번 측정값과 중앙값입니다. 점 하나가 실행 한 번입니다.</desc><rect width="508" height="436" rx="19" fill="#f5f7fc"/><g font-family="system-ui, Apple SD Gothic Neo, sans-serif" fill="#162744">
+<text x="26" y="39" font-size="24" font-weight="750" text-anchor="start" fill="#162744">Zod 4.1.12  ·  명령 전체 실행 시간</text>
+<text x="26" y="72" font-size="21" font-weight="530" text-anchor="start" fill="#475877">점 1개 = 실행 1회     세로 막대 = 중앙값</text>
+<path d="M40.00 99 V388" stroke="#c4d1e2" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="40.0" y="418" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">0.6초</text>
+<path d="M147.00 99 V388" stroke="#c4d1e2" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="146.99999999999997" y="418" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">0.7초</text>
+<path d="M254.00 99 V388" stroke="#c4d1e2" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="254.00000000000009" y="418" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">0.8초</text>
+<path d="M361.00 99 V388" stroke="#c4d1e2" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="361.00000000000006" y="418" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">0.9초</text>
+<path d="M468.00 99 V388" stroke="#c4d1e2" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="468.0" y="418" font-size="20" font-weight="600" text-anchor="middle" fill="#162744">1.0초</text>
+<text x="54" y="115" font-size="22" font-weight="720" text-anchor="start" fill="#285eaa">원본   0.895초</text>
+<path d="M40 154H468" stroke="#c4d1e2" stroke-width="1.5"/>
+<circle cx="334.38" cy="154" r="4.2" fill="#285eaa"/>
+<circle cx="342.16" cy="141" r="4.2" fill="#285eaa"/>
+<circle cx="342.41" cy="167" r="4.2" fill="#285eaa"/>
+<circle cx="345.23" cy="128" r="4.2" fill="#285eaa"/>
+<circle cx="346.74" cy="180" r="4.2" fill="#285eaa"/>
+<circle cx="355.60" cy="154" r="4.2" fill="#285eaa"/>
+<circle cx="363.00" cy="141" r="4.2" fill="#285eaa"/>
+<circle cx="371.89" cy="154" r="4.2" fill="#285eaa"/>
+<circle cx="378.99" cy="141" r="4.2" fill="#285eaa"/>
+<circle cx="392.69" cy="154" r="4.2" fill="#285eaa"/>
+<circle cx="393.82" cy="141" r="4.2" fill="#285eaa"/>
+<path d="M355.60 128v52" stroke="#285eaa" stroke-width="3"/>
+<text x="54" y="221" font-size="22" font-weight="720" text-anchor="start" fill="#7441a2">원본 재측정   0.894초</text>
+<path d="M40 260H468" stroke="#c4d1e2" stroke-width="1.5"/>
+<circle cx="339.06" cy="260" r="4.2" fill="#7441a2"/>
+<circle cx="343.94" cy="247" r="4.2" fill="#7441a2"/>
+<circle cx="348.44" cy="273" r="4.2" fill="#7441a2"/>
+<circle cx="349.26" cy="234" r="4.2" fill="#7441a2"/>
+<circle cx="350.91" cy="286" r="4.2" fill="#7441a2"/>
+<circle cx="354.46" cy="260" r="4.2" fill="#7441a2"/>
+<circle cx="361.90" cy="247" r="4.2" fill="#7441a2"/>
+<circle cx="376.65" cy="260" r="4.2" fill="#7441a2"/>
+<circle cx="398.35" cy="260" r="4.2" fill="#7441a2"/>
+<circle cx="409.79" cy="247" r="4.2" fill="#7441a2"/>
+<circle cx="430.88" cy="260" r="4.2" fill="#7441a2"/>
+<path d="M354.46 234v52" stroke="#7441a2" stroke-width="3"/>
+<text x="54" y="327" font-size="22" font-weight="720" text-anchor="start" fill="#00746e">수정본   0.657초</text>
+<path d="M40 366H468" stroke="#c4d1e2" stroke-width="1.5"/>
+<circle cx="85.65" cy="366" r="4.2" fill="#00746e"/>
+<circle cx="86.24" cy="353" r="4.2" fill="#00746e"/>
+<circle cx="88.06" cy="379" r="4.2" fill="#00746e"/>
+<circle cx="90.96" cy="340" r="4.2" fill="#00746e"/>
+<circle cx="98.75" cy="366" r="4.2" fill="#00746e"/>
+<circle cx="101.22" cy="353" r="4.2" fill="#00746e"/>
+<circle cx="117.91" cy="366" r="4.2" fill="#00746e"/>
+<circle cx="118.13" cy="353" r="4.2" fill="#00746e"/>
+<circle cx="220.97" cy="366" r="4.2" fill="#00746e"/>
+<circle cx="231.18" cy="353" r="4.2" fill="#00746e"/>
+<circle cx="298.53" cy="366" r="4.2" fill="#00746e"/>
+<path d="M101.22 340v52" stroke="#00746e" stroke-width="3"/>
+</g></svg>
