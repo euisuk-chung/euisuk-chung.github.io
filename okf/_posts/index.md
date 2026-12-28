@@ -4,11 +4,11 @@
 ## 검토 중인 리뷰
 
 * [\[Paper Review\] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/648) — 검토 대기 · 사진과 시뮬레이션을 언어 모델에 연결하는 변환을 10쌍으로 맞추는 방법과, 모델이 물리계의 종류와 개별 구간의 변화를 얼마나 구별하는지 살펴봅니다.
-* [\[Repo Review\] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/647) — 검토 대기 · Fast Anything이 복사본에서 코드를 바꾸고 원본끼리 비교해 속도 개선을 판정하는 과정을 블렌더와 Zod의 실험 기록으로 살펴봅니다.
 <!-- okf-review-index:end -->
 
 ## 2026
 
+* [[Repo Review] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](2026/2026-12-29-el4cteo-fast-anything.md) - Fast Anything이 복사본에서 코드를 바꾸고 원본끼리 비교해 속도 개선을 판정하는 과정을 블렌더와 Zod의 실험 기록으로 살펴봅니다.
 * [[Repo Review] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](2026/2026-12-28-shanraisshan-claude-code-best-practice.md) - Claude Code의 명령·에이전트·스킬이 두바이의 기온을 조회해 카드로 만드는 과정을 따라가며, 조회 실패와 알림 실패를 다르게 처리하는 이유를 살펴봅니다.
 * [[Repo Review] Basalt — GPU 메모리에 다 못 올린 모델은 누가 계산할까?](2026/2026-12-28-jesdga95-basalt.md) - Basalt가 Qwen4의 전문가 가중치를 GPU로 옮길지 CPU에서 계산할지 결정하는 과정을 따라가고, 출력 유형에 따라 달라지는 생성 속도를 비교합니다.
 * [[Paper Review] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](2026/2026-12-28-freehand.md) - 같은 모델이 에이전트 하네스에 따라 달라지는 이유를 명령 대기 시간과 대화 기록 편집 사례로 살펴보고, 다섯 벤치마크에서 점수와 비용이 변한 조건을 비교합니다.
