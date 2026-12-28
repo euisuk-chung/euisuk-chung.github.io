@@ -377,6 +377,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-28 **Creation**: [\[OpenAI\]\[Publication\] (16.10.11) 역동역학 모델로 시뮬레이션에서 현실로 옮기기](_posts/2016/2016-10-11-openai-research-transfer-inverse-dynamics.md) — `34320c7`
 * 2026-12-28 **Update**: [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](_posts/2026/2026-12-28-freehand.md) — `cc3f20b`
 * 2026-12-28 **Update**: [\[Paper Review\] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](_posts/2026/2026-12-27-vl-jepa.md) — `b5268bf`
 * 2026-12-28 **Update**: [\[Paper Review\] LeJEPA — 모든 사진에 똑같은 답을 내놓으면 어떻게 막을까?](_posts/2026/2026-12-27-lejepa.md) — `a0380b4`

@@ -801,6 +801,7 @@
 
 ## 2016
 
+* [[OpenAI][Publication] (16.10.11) 역동역학 모델로 시뮬레이션에서 현실로 옮기기](2016/2016-10-11-openai-research-transfer-inverse-dynamics.md) - 탄성 줄을 단 로봇 팔의 궤적을 따라가며 시뮬레이터가 예측한 다음 관측값으로 실제 팔에 보낼 명령을 학습하는 방법을 살펴봅니다.
 * [[OpenAI][Conclusion] (16.08.29) 딥러닝 연구를 위한 인프라](2016/2016-08-29-openai-research-infrastructure-for-deep-learning.md) - 한 서버에 GPU 네 장이 필요한 작업을 예로 들어 2016년 OpenAI가 대기 중인 실험의 요청에 맞춰 서버를 늘리고 줄인 방식을 살펴봅니다.
 * [[OpenAI][Publication] (16.06.21) 청소 로봇이 꽃병을 깨면 안 된다는 걸 어떻게 가르칠까](2016/2016-06-21-openai-research-concrete-ai-safety-problems.md) - 청소 로봇이 일으키는 사고를 다섯 가지로 나눠 보상 설계와 감독, 탐색의 차이를 살펴봅니다.
 * [[OpenAI][Publication] (16.06.16) 생성 모델은 데이터의 어떤 특징을 배울까](2016/2016-06-16-openai-research-generative-models.md) - 생성 모델이 이미지 분포를 학습하는 세 가지 방법을 비교하고 GAN의 다양성을 평가한 실험을 살펴봅니다.
