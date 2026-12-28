@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="464" viewBox="0 0 820 464" role="img" aria-labelledby="title desc">
+<title id="title">늦게 시작한 팀이 먼저 끝나는 경우</title>
+<desc id="desc">논문 그림 5의 가상 프로젝트. 지금 시작한 팀은 열두 달이 걸리고, 기다린 팀은 일곱 달을 기다린 뒤 0.9개월 일해 총 7.9개월 만에 끝낸다.</desc>
+<style>
+text{font-family:"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-weight:600;font-size:25px;fill:#173348}
+.big{font-weight:800;font-size:31px}.note{font-size:21px;fill:#486277}.white{fill:white}.mid{text-anchor:middle}.teal{fill:#08665c}
+</style>
+<rect width="820" height="464" rx="24" fill="#f3f7fa"/>
+<text x="44" y="58" class="big">12개월짜리 일을 7개월 미루면?</text>
+<text x="44" y="97" class="note">시작할 때 선택한 모델을 끝까지 쓰는 가상 프로젝트</text>
+<text x="44" y="157">5월에 바로 시작</text>
+<text x="764" y="157" text-anchor="end">총 12개월</text>
+<rect x="44" y="174" width="720" height="55" rx="9" fill="#254765"/>
+<text x="404" y="210" class="white mid">작업 12개월</text>
+<text x="44" y="281">12월에 시작</text>
+<text x="764" y="281" class="teal" text-anchor="end">총 7.9개월</text>
+<rect x="44" y="298" width="474" height="55" rx="9" fill="#d3dfe9"/>
+<path d="M464 298H509Q518 298 518 307V344Q518 353 509 353H464Z" fill="#08786b"/>
+<text x="254" y="334" class="mid">대기 7개월</text>
+<path d="M491 356v19h24" fill="none" stroke="#08786b" stroke-width="3"/>
+<text x="528" y="384" class="teal">작업 0.9개월</text>
+<text x="44" y="433" class="note">가정 · 같은 성능의 AI 가격에 비례해 착수 전 작업량이 줄어듭니다.</text>
+</svg>
