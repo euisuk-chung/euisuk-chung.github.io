@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] Basalt — GPU 메모리에 다 못 올린 모델은 누가 계산할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/641) — 검토 대기 · Basalt가 Qwen4의 전문가 가중치를 GPU로 옮길지 CPU에서 계산할지 결정하는 과정을 따라가고, 출력 유형에 따라 달라지는 생성 속도를 비교합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](2026/2026-12-28-shanraisshan-claude-code-best-practice.md) - Claude Code의 명령·에이전트·스킬이 두바이의 기온을 조회해 카드로 만드는 과정을 따라가며, 조회 실패와 알림 실패를 다르게 처리하는 이유를 살펴봅니다.
