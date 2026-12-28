@@ -654,6 +654,8 @@
 * [[Graph] 2장. Graph Neural Networks](2024/2024-07-17-[Graph] 2장. Graph Neural Networks.md) - GNN의 그래프 필터링과 풀링 연산을 비교하고, 스펙트럴·공간 기반 필터(Cheby, GCN, GraphSAGE, GAT)와 평면·계층적 풀링, 노드·그래프 중심 프레임워크를 정리한다.
 * [[Graph] 1장. 그래프와 GNN](2024/2024-07-17-[Graph] 1장. 그래프와 GNN.md) - 그래프의 노드·에지 표현과 차수, 경로, 연결 성분, 중심성 지표를 정의하고 스펙트럴 그래프 이론, 그래프 푸리에 변환, 이질·이분·하이퍼그래프 등 복잡한 그래프 유형과 GNN 과업을 소개한다.
 * [Prophet을 활용한 시계열 예측🔭](2024/2024-07-12-Prophet을 활용한 시계열 예측🔭.md) - Facebook Prophet의 추세·계절성·휴일 효과 기능을 소개하고 파나마 전력 부하 데이터에 날씨 변수를 외생 회귀변수로 추가해 학습, 예측, Plotly·Matplotlib 시각화, MSE 평가까지 수행한다.
+* [[Anthropic][Product updates] (24.07.10) 하이쿠 파인튜닝으로 댓글 분류 정확도가 99.6%가 된 조건](2024/2024-07-10-anthropic-research-fine-tune-claude-3-haiku.md) - Claude 3 Haiku의 댓글 분류 실험에서 정확도와 토큰 사용량이 어떻게 달라졌는지 살펴봅니다.
+* [[Anthropic][Product updates] (24.07.09) 프롬프트 두 개를 같은 조건에서 비교하는 법](2024/2024-07-09-anthropic-research-evaluate-prompts.md) - 고객 문의 분류 사례로 테스트 세트를 구성하고 프롬프트 버전별 오류와 응답 품질을 비교합니다.
 * [[개념정리] 시계열 인과관계 분석: Granger Causality](2024/2024-07-06-[개념정리] 시계열 인과관계 분석_ Granger Causality.md) - 그랜저 인과관계의 정의와 F-검정 절차를 설명하고 statsmodels로 ADF 정상성 검정, 광고 예산과 매출 데이터의 인과 검정, VAR과 ARIMA 예측 성능 비교까지 실습한다.
 * [[개념정리] 상관관계 vs 인과관계](2024/2024-07-06-[개념정리] 상관관계 vs 인과관계.md) - 양·음·무상관의 유형과 인과관계의 시간 선후·일관성 조건을 정리하고, 방향 오해·숨겨진 제3 요인·우연의 일치 같은 흔한 오류와 A/B 테스트 등 구분 방법을 예시로 설명한다.
 * [[개념정리] 빈도주의(Frequentist) vs 베이지안(Bayesian)](2024/2024-07-04-[개념정리] 빈도주의(Frequentist) vs 베이지안(Bayesian).md) - 확률을 장기 빈도로 보는 빈도주의와 믿음의 갱신으로 보는 베이지안 관점을 대수의 법칙, MLE, 베이즈 정리 등 핵심 이론과 동전 던지기, A/B 테스트 예시로 비교한다.
@@ -668,12 +670,14 @@
 * [[Anthropic][Alignment] (24.06.08) Claude는 언제 내 말에 반대해야 할까?](2024/2024-06-08-anthropic-research-claude-character.md) - Claude 3의 성향 학습에서 연구자가 정한 기준이 합성 질문과 답변 순위를 거쳐 선호 모델의 학습 데이터가 되는 과정을 살펴본다.
 * [[꿀팁] Confluence 단축키📖 (북마크 추천!!)](2024/2024-05-31-[꿀팁] Confluence 단축키📖 (북마크 추천!!).md) - Confluence Cloud와 On-Premise 버전의 페이지 뷰 모드·편집 모드 단축키, 자동완성 문자, 블록 서식 단축키를 표로 비교 정리한 치트시트다.
 * [[개념] 신호처리 및 푸리에 변환](2024/2024-05-31-[개념] 신호처리 및 푸리에 변환.md) - 신호처리의 목적과 응용 분야를 소개한 뒤 푸리에 변환의 정의, 오일러 공식을 통한 실수부·허수부 해석, 진폭과 위상 계산, 역 푸리에 변환을 설명하고 NumPy FFT 예제로 확인한다.
+* [[Anthropic][Product updates] (24.05.30) 클로드가 도구를 호출하면 실제로 누가 실행할까](2024/2024-05-30-anthropic-research-tool-use-ga.md) - 회의 시간 조회와 예약을 구분해 도구를 선택하는 모델과 실행을 맡는 애플리케이션의 역할을 살펴봅니다.
 * [[꿀팁] Notion 단축키📖 (북마크 추천!!)](2024/2024-05-30-[꿀팁] Notion 단축키📖 (북마크 추천!!).md) - Notion의 Mac/Windows 키보드 단축키, Markdown 문법, 블록 편집과 이동, @·[[·+ 명령어와 슬래시 명령어를 표로 정리한 참고용 치트시트다.
 * [[Git] SSH로 GitHub Repository Clone하기 🔑](2024/2024-05-28-[Git] SSH로 GitHub Repository Clone하기 🔑.md) - ssh-keygen으로 RSA 키를 만들어 GitHub에 등록하고 SSH URL로 저장소를 클론하는 과정과 함께 PowerShell 경로 오류, ssh-agent와 ~/.ssh/config 설정의 차이를 설명한다.
 * [[Git] Credential Helper로 GitHub 인증하기 🔑](2024/2024-05-28-[Git] Credential Helper로 GitHub 인증하기 🔑.md) - Git Credential Helper의 cache, store, osxkeychain, wincred 방식으로 GitHub 인증 정보를 저장하고 삭제하는 git config 명령을 정리하며 개인 PC는 store, 공용 PC는 cache를 권한다.
 * [[꿀팁] Python으로 다양한 데이터 다루기](2024/2024-05-24-[꿀팁] Python으로 다양한 데이터 다루기.md) - CSV, Excel, JSON, YAML, 피클, SQLite, HDF5, MAT, XML, PPTX, PDF 등 13가지 파일 형식을 pandas, PIL, h5py, python-pptx, PyPDF2 등으로 읽고 저장하는 코드를 정리한다.
 * [[Anthropic][Interpretability] (24.05.23) 10달러를 어디에 쓸까? Claude가 금문교를 고른 이유](2024/2024-05-23-anthropic-research-golden-gate-claude.md) - Golden Gate Claude가 통행료를 추천한 사연을 따라가며 금문교 특징의 활성값을 바꾼 실험과 논문 속 네 가지 응답 비교를 살펴본다.
 * [[Anthropic][Interpretability] (24.05.21) 3,355만 개 중 한 토큰에 몇 개가 켜질까?](2024/2024-05-21-anthropic-research-mapping-mind-language-model.md) - Claude 3 Sonnet의 중간 층을 분석한 세 가지 특징 사전에서 토큰당 활성 특징 수와 미활성 비율을 비교하고 금문교와 샌프란시스코 사례를 살펴본다.
+* [[Anthropic][Product updates] (24.05.20) 프롬프트 생성기에 무엇을 알려줘야 할까](2024/2024-05-20-anthropic-research-prompt-generator.md) - 고객 문의를 분류하는 예시로 프롬프트 템플릿에서 지시문과 입력 변수, 출력 형식을 나누는 법을 설명합니다.
 * [[이탐] 통계 기반 이상탐지 알고리즘](2024/2024-05-14-[이탐] 통계 기반 이상탐지 알고리즘.md) - 가우시안 혼합 모델(GMM)과 PCA 재구성 오차를 이용한 통계 기반 이상탐지의 원리와 scikit-learn GaussianMixture, PCA의 매개변수·속성·메서드, 예제 코드를 정리한다.
 * [[이탐] 앙상블 기반 이상탐지 알고리즘](2024/2024-05-14-[이탐] 앙상블 기반 이상탐지 알고리즘.md) - 랜덤 분할 트리 앙상블로 이상치를 빠르게 고립시키고 경로 길이로 점수를 매기는 Isolation Forest의 원리와 scikit-learn IsolationForest의 매개변수, 속성, 메서드, 예제 코드를 정리한다.
 * [[이탐] 밀도 기반 이상탐지 알고리즘](2024/2024-05-14-[이탐] 밀도 기반 이상탐지 알고리즘.md) - 지역적 밀도 차이로 이상치를 찾는 DBSCAN과 LOF(Local Outlier Factor)의 원리와 적합한 데이터, scikit-learn 구현의 매개변수·속성·메서드와 예제 코드를 정리한다.
@@ -720,6 +724,7 @@
 ## 2023
 
 * [[Anthropic][Societal Impacts] (23.12.07) 나이만 바꿔도 AI의 판단이 달라질까?](2023/2023-12-07-anthropic-research-evaluating-and-mitigating-discrimination-in-language-model-decisions.md) - Claude 2.0에 가상의 의사결정 질문 70가지를 던진 연구를 통해 인구통계 정보가 답에 미친 영향과 프롬프트로 줄일 수 있었던 차이를 살펴봅니다.
+* [[Anthropic][Product updates] (23.12.06) 긴 문서에서 한 문장을 찾을 때 정확도가 27%에서 98%로 오른 이유](2023/2023-12-06-anthropic-research-claude-2-1-prompting.md) - Claude 2.1의 장문 검색 실험에서 근거를 먼저 인용하도록 답변의 첫 문장을 바꾼 효과와 한계를 살펴봅니다.
 * [[컨퍼][OpenAI] 2023 Techniques for Maximizing LLM Performance 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 Techniques for Maximizing LLM Performance 요약.md) - OpenAI DevDay 세션을 바탕으로 프롬프트 엔지니어링, RAG, 파인튜닝을 문맥 최적화와 모델 최적화 두 축으로 나누어 언제 무엇을 적용할지 판단하는 LLM 성능 최적화 여정을 정리한다.
 * [[컨퍼][OpenAI] 2023 DevDay Opening KeyNote 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 DevDay Opening KeyNote 요약.md) - OpenAI DevDay 오프닝 키노트의 GPT-4 Turbo, 맞춤형 챗봇을 만드는 GPTs와 GPT 스토어, Assistants API, 코드 인터프리터·병렬 함수 호출, 음성 인식·TTS API 발표 내용을 요약한다.
 * [[컨퍼][OpenAI] 2023 DevDay New Products: A Deep Dive 요약](2023/2023-11-29-[컨퍼][OpenAI] 2023 DevDay New Products_ A Deep Dive 요약.md) - OpenAI DevDay 세션에서 발표된 Assistants API의 스레드·Run·Steps 개념, 코드 인터프리터와 Retrieval 도구, JSON 모드와 병렬 함수 호출, 멀티모달·웹소켓 지원 계획을 정리한다.
