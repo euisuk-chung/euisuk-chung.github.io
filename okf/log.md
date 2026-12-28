@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2026-12-29 **Review**: [\[Repo Review\] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/647) — 검토 대기 · PR #647 · `3edfe95`
 * 2026-12-28 **Review**: [\[Repo Review\] Basalt — GPU 메모리에 다 못 올린 모델은 누가 계산할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/641) — 병합 완료 · PR #641 · `f3e20ee`
 * 2026-12-28 **Review**: [\[Paper Review\] Freehand — AI 에이전트는 왜 끝나지 않은 계산을 334번이나 확인했을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/638) — 병합 완료 · PR #638 · `ee8624e`
 * 2026-12-28 **Review**: [\[Paper Review\] VL-JEPA — 영상 속 답이 바뀔 때만 문장을 만든다면?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/637) — 병합 완료 · PR #637 · `6e2d572`
