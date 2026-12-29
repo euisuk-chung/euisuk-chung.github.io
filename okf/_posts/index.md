@@ -994,6 +994,7 @@
 
 ## 2016
 
+* [[OpenAI][Publication] (16.11.02) Neural GPU의 확장과 한계](2016/2016-11-02-openai-research-extensions-and-limitations-of-the-neural-gpu.md) - 100자리 덧셈을 맞힌 Neural GPU가 짧은 덧셈에서 틀리는 이유를 자리올림이 이어지는 길이로 살펴봅니다.
 * [[OpenAI][Publication] (16.10.18) 비공개 학습 데이터에서 지식을 전달하는 준지도학습](2016/2016-10-18-openai-research-private-training-data.md) - 손글씨 분류 모델이 교사 250명에게 라벨을 100개만 받아 어떻게 학습했는지, 질의 횟수와 정확도, 프라이버시 보장을 함께 비교합니다.
 * [[OpenAI][Publication] (16.10.11) 역동역학 모델로 시뮬레이션에서 현실로 옮기기](2016/2016-10-11-openai-research-transfer-inverse-dynamics.md) - 탄성 줄을 단 로봇 팔의 궤적을 따라가며 시뮬레이터가 예측한 다음 관측값으로 실제 팔에 보낼 명령을 학습하는 방법을 살펴봅니다.
 * [[OpenAI][Conclusion] (16.08.29) 딥러닝 연구를 위한 인프라](2016/2016-08-29-openai-research-infrastructure-for-deep-learning.md) - 한 서버에 GPU 네 장이 필요한 작업을 예로 들어 2016년 OpenAI가 대기 중인 실험의 요청에 맞춰 서버를 늘리고 줄인 방식을 살펴봅니다.
