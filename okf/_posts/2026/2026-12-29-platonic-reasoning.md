@@ -59,6 +59,16 @@ visual_sources:
     caption: "레일리–베나르 대류 사례에서 첫 검색 결과가 가리키는 레일리 수는 실제 값과 다릅니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/WFYgLaUuXM0"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=WFYgLaUuXM0">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 아래에서 데운 유체가 움직이는 모습을 시뮬레이션했습니다. 이때 대류의 세기를 좌우하는 레일리 수를 10분의 1로 낮추면 무늬는 어떻게 달라질까요? 논문 그림 2에서 언어 모델은 더 크고 규칙적인 대류 구조가 나타난다고 답합니다. 그런데 이 모델이 실제로 읽은 것은 **다른 시뮬레이션을 설명한 문장 다섯 개**와 질문뿐입니다. 누가 이 다섯 문장을 골랐을까요? (출처: [그림 2](https://arxiv.org/html/2611.41696v1#S1.F2))
