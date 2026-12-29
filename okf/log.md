@@ -24,8 +24,8 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2026-12-30 **Review**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/658) — 검토 대기 · PR #658 · `5dc766a`
-* 2026-12-30 **Review**: [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/657) — 검토 대기 · PR #657 · `f135bee`
+* 2026-12-30 **Review**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/658) — 병합 완료 · PR #658 · `5dc766a`
+* 2026-12-30 **Review**: [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/657) — 병합 완료 · PR #657 · `f135bee`
 * 2026-12-29 **Review**: [\[Paper Review\] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/649) — 병합 완료 · PR #649 · `8a4b0ba`
 * 2026-12-29 **Review**: [\[Paper Review\] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/648) — 병합 완료 · PR #648 · `7e6ddc4`
 * 2026-12-29 **Review**: [\[Repo Review\] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/647) — 병합 완료 · PR #647 · `3edfe95`
@@ -383,6 +383,8 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-30 **Creation**: [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](_posts/2026/2026-12-30-gogoymh-meta-ontology-lean.md) — `5a459eb`
+* 2026-12-30 **Creation**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](_posts/2026/2026-12-30-rlef.md) — `7d6e51b`
 * 2026-12-29 **Creation**: [\[OpenAI\]\[Publication\] (16.11.08) 손실을 허용하는 변분 오토인코더](_posts/2016/2016-11-08-openai-research-variational-lossy-autoencoder.md) — `eb5540e`
 * 2026-12-29 **Update**: [\[OpenAI\]\[Publication\] (16.11.02) Neural GPU의 확장과 한계](_posts/2016/2016-11-02-openai-research-extensions-and-limitations-of-the-neural-gpu.md) — `e3dd35e`
 * 2026-12-29 **Creation**: [\[OpenAI\]\[Publication\] (16.11.02) Neural GPU의 확장과 한계](_posts/2016/2016-11-02-openai-research-extensions-and-limitations-of-the-neural-gpu.md) — `9ca02d9`

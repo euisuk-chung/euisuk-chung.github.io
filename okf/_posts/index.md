@@ -1,14 +1,9 @@
 # Posts
 
-<!-- okf-review-index:start -->
-## 검토 중인 리뷰
-
-* [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/658) — 검토 대기 · 앱 설명으로 광고 후보를 찾는 검색기에서 행동 기록을 순위 보상으로 바꾸는 방법과 인기순이 재현율에서 앞서도 순위 평가에서는 뒤지는 이유를 살펴봅니다.
-* [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/657) — 검토 대기 · Meta Ontology Lean이 두 이미지 속성을 잇는 AI 제안에서 새 규칙을 찾아내고 한 방향만 남기는 과정과 Lean이 증명한 범위를 살펴봅니다.
-<!-- okf-review-index:end -->
-
 ## 2026
 
+* [[Paper Review] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](2026/2026-12-30-rlef.md) - 앱 설명으로 광고 후보를 찾는 검색기에서 행동 기록을 순위 보상으로 바꾸는 방법과 인기순이 재현율에서 앞서도 순위 평가에서는 뒤지는 이유를 살펴봅니다.
+* [[Repo Review] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](2026/2026-12-30-gogoymh-meta-ontology-lean.md) - Meta Ontology Lean이 두 이미지 속성을 잇는 AI 제안에서 새 규칙을 찾아내고 한 방향만 남기는 과정과 Lean이 증명한 범위를 살펴봅니다.
 * [[Paper Review] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](2026/2026-12-29-platonic-reasoning.md) - 사진과 시뮬레이션을 언어 모델에 연결하는 변환을 10쌍으로 맞추는 방법과, 모델이 물리계의 종류와 개별 구간의 변화를 얼마나 구별하는지 살펴봅니다.
 * [[Repo Review] Fast Anything — 코드가 빨라졌는지 확인하려고 원본끼리 비교하는 이유](2026/2026-12-29-el4cteo-fast-anything.md) - Fast Anything이 복사본에서 코드를 바꾸고 원본끼리 비교해 속도 개선을 판정하는 과정을 블렌더와 Zod의 실험 기록으로 살펴봅니다.
 * [[Repo Review] claude-code-best-practice — 날씨 카드 한 장에 왜 명령, 에이전트, 스킬이 다 필요할까?](2026/2026-12-28-shanraisshan-claude-code-best-practice.md) - Claude Code의 명령·에이전트·스킬이 두바이의 기온을 조회해 카드로 만드는 과정을 따라가며, 조회 실패와 알림 실패를 다르게 처리하는 이유를 살펴봅니다.
