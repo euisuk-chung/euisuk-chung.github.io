@@ -3,6 +3,7 @@
 <!-- okf-review-index:start -->
 ## 검토 중인 리뷰
 
+* [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/658) — 검토 대기 · 앱 설명으로 광고 후보를 찾는 검색기에서 행동 기록을 순위 보상으로 바꾸는 방법과 인기순이 재현율에서 앞서도 순위 평가에서는 뒤지는 이유를 살펴봅니다.
 * [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/657) — 검토 대기 · Meta Ontology Lean이 두 이미지 속성을 잇는 AI 제안에서 새 규칙을 찾아내고 한 방향만 남기는 과정과 Lean이 증명한 범위를 살펴봅니다.
 <!-- okf-review-index:end -->
 
