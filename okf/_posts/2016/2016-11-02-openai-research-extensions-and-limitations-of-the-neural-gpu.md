@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-extensions-and-limitations-of-the-neural-gpu/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/vDVoTXMf8u8"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=vDVoTXMf8u8">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 100자리 수 두 개를 더하는 모델이 있습니다. 임의로 문제를 내면 99% 넘게 맞힙니다. 그럼 이 모델에 19,999 더하기 1을 맡겨도 될까요?
 
 2016년 11월 2일 OpenAI가 소개한 Neural GPU 연구에서 에릭 프라이스와 동료들은 문제를 길게 만드는 방법을 바꿔 봤습니다. 입력 자릿수는 그대로 두고 **자리올림이 얼마나 멀리 가야 하는지**를 조절했습니다. 긴 숫자를 잘 다루던 모델도 이 조건에서는 자주 틀렸습니다. 본문의 실험 수치는 11월 4일 개정판을 기준으로 합니다. (출처: [OpenAI 원문](https://openai.com/index/extensions-and-limitations-of-the-neural-gpu/) · [Price 외, 논문 5절](https://arxiv.org/pdf/1611.00736v2#page=7))
