@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/657) — 검토 대기 · Meta Ontology Lean이 두 이미지 속성을 잇는 AI 제안에서 새 규칙을 찾아내고 한 방향만 남기는 과정과 Lean이 증명한 범위를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](2026/2026-12-29-platonic-reasoning.md) - 사진과 시뮬레이션을 언어 모델에 연결하는 변환을 10쌍으로 맞추는 방법과, 모델이 물리계의 종류와 개별 구간의 변화를 얼마나 구별하는지 살펴봅니다.
