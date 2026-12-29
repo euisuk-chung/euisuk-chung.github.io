@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-transfer-inverse-dynamics/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/YzhjHpmyMqc"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=YzhjHpmyMqc">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 로봇 팔 중간에 탄성 줄을 걸고 팔을 앞뒤로 흔들어 봅니다. 줄이 팽팽해지는 쪽으로 움직일 때와 줄이 당겨 주는 쪽으로 돌아올 때, 같은 크기의 명령을 보내면 팔이 같은 거리만큼 움직일까요?
 
 시뮬레이터에 줄이 없다면 그 안에서 잘 움직이던 팔도 실제로는 목표 궤적에서 벗어날 겁니다. 팔을 어디까지 움직일지는 이미 정해져 있습니다. 그렇다면 줄의 탄성부터 다시 측정해야 할까요? 2016년 OpenAI 연구팀은 시뮬레이터에서 **한 번 더 움직인 뒤에 보일 관측값**을 구하고, 실제 로봇이 그 값에 가까워지려면 어떤 명령을 보내야 할지 학습했습니다. (출처: [OpenAI 연구 소개](https://openai.com/index/transfer-from-simulation-to-real-world-through-learning-deep-inverse-dynamics-model/) · [Christiano 외, 논문 그림 1](https://arxiv.org/pdf/1610.03518v1#page=3))
