@@ -381,6 +381,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-29 **Update**: [\[OpenAI\]\[Publication\] (16.10.18) 비공개 학습 데이터에서 지식을 전달하는 준지도학습](_posts/2016/2016-10-18-openai-research-private-training-data.md) — `e83a92b`
 * 2026-12-29 **Creation**: [\[OpenAI\]\[Publication\] (16.10.18) 비공개 학습 데이터에서 지식을 전달하는 준지도학습](_posts/2016/2016-10-18-openai-research-private-training-data.md) — `6625f48`
 * 2026-12-29 **Update**: [\[OpenAI\]\[Publication\] (16.10.11) 역동역학 모델로 시뮬레이션에서 현실로 옮기기](_posts/2016/2016-10-11-openai-research-transfer-inverse-dynamics.md) — `682497b`
 * 2026-12-29 **Update**: [\[Anthropic\]\[Product updates\] (24.10.08) 응답을 내일까지 기다릴 수 있다면 API 비용은 어떻게 달라질까](_posts/2024/2024-10-08-anthropic-research-message-batches-api.md) — `85ea552`
