@@ -21,6 +21,16 @@ year: "2016"
 image: "/img/reviews/2016/openai-research-private-training-data/cover.jpg"
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/nys00oXic8g"
+    title="포스트 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=nys00oXic8g">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 손글씨 사진 100장에만 숫자를 적어 줬는데 분류 정확도가 98%라고 합니다. 그럼 나머지 사진은 치워도 될까요?
 
 OpenAI가 2016년 10월에 소개한 PATE(Private Aggregation of Teacher Ensembles) 실험에서 학생 모델은 손글씨를 **9,000장** 봤습니다. 그중 100장에 대해서만 교사 모델들이 답을 알려 줬습니다. 100이라는 숫자는 비공개 데이터로 훈련한 교사들에게 몇 번 물어봤는지를 뜻합니다. 실험 수치는 2017년 3월 3일에 개정한 논문을 기준으로 살펴보겠습니다. (출처: [OpenAI 원문](https://openai.com/index/semi-supervised-knowledge-transfer-for-deep-learning-from-private-training-data/) · [Papernot 외, 논문 그림 4](https://arxiv.org/pdf/1610.05755v4#page=9))
