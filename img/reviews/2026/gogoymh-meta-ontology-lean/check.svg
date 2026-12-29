@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="486" viewBox="0 0 540 486" role="img" aria-labelledby="title desc">
+  <title id="title">check demo가 보고서에 남기는 두 종류의 판단</title>
+  <desc id="desc">온톨로지와 매핑 제안을 읽고 두 속성을 같은 것으로 합칠 때 새 규칙이 생기는지 검사합니다. 보고서의 왼쪽 매핑 결과에는 한 방향만 남고, 오른쪽 항목에는 원래 제안이 초래하는 규칙의 증명이 기록됩니다.</desc>
+  <rect width="540" height="486" rx="20" fill="#f3f6fa"/>
+  <g fill="none" stroke="#415974" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M270 103V137m-7-7 7 7 7-7M270 239V260H138V285m-7-7 7 7 7-7M270 260H402V285m-7-7 7 7 7-7"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="22">
+    <rect x="16" y="14" width="508" height="91" rx="14" fill="#193452"/>
+    <text x="270" y="50" fill="#fff" font-weight="700">입력 · loadWorkspace</text>
+    <text x="270" y="83" fill="#e6f2ff">온톨로지와 제안  ‘depiction = image’</text>
+    <rect x="16" y="144" width="508" height="96" rx="14" stroke="#b4c7dc" stroke-width="2" fill="#fff"/>
+    <text x="270" y="183" font-weight="700" fill="#193452">규칙 비교 · analyze</text>
+    <text x="270" y="217" fill="#193452">합치면 image 값이 모두 CreativeWork가 됨</text>
+    <rect x="14" y="293" width="248" height="179" rx="14" fill="#d9f4eb" stroke="#7dcbb3"/>
+    <rect x="278" y="293" width="248" height="179" rx="14" fill="#e9e6fb" stroke="#b9b0eb"/>
+    <g fill="#075b4c">
+      <text x="138" y="331" font-weight="700">매핑 · mappings</text>
+      <path d="M34 348H242" stroke="#93cabc"/>
+      <text x="138" y="383" font-weight="700">depiction → image</text>
+      <text x="138" y="415">한 방향만 유지</text>
+      <text x="138" y="450" font-style="italic">execution check</text>
+    </g>
+    <g fill="#493988">
+      <text x="402" y="331" font-weight="700">근거 · items</text>
+      <path d="M298 348H506" stroke="#b9b0eb"/>
+      <text x="402" y="383" font-weight="700">원래 제안의 효과</text>
+      <text x="402" y="415">새 규칙을 증명</text>
+      <text x="402" y="450" font-style="italic">kernel proof</text>
+    </g>
+  </g>
+</svg>
