@@ -21,6 +21,11 @@ image: "/img/reviews/2024/anthropic-research-analysis-tool/cover.jpg"
 
 평균 구매액을 물었을 때 답이 달라지는 흔한 이유는 분모에 있습니다. 같은 사람이 세 번 결제했다면 주문은 세 건이고 고객은 한 명입니다.
 
+![계산기에서 나온 표의 숫자가 막대그래프로 이어지는 그림]({{site.baseurl}}/img/reviews/2024/anthropic-research-analysis-tool/cover.jpg)
+
+분석 도구는 CSV를 읽고 계산에 쓸 코드를 대화 안에서 실행했습니다. (출처: [Claude 원문](https://claude.com/resources/articles/analysis-tool))
+{: .caption}
+
 Claude.ai의 분석 도구는 대화 중에 JavaScript를 작성하고 실행합니다. CSV를 읽어 데이터를 정리하고 계산한 뒤 결과를 차트로 표현할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/analysis-tool))
 
 ## 평균값 옆에 두 숫자 남기기

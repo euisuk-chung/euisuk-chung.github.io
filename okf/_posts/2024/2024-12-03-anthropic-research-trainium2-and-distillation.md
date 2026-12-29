@@ -21,6 +21,11 @@ image: "/img/reviews/2024/anthropic-research-trainium2-and-distillation/cover.jp
 
 같은 질문을 더 빨리 처리하고 싶을 때 모델을 어디서 실행할지와 어떤 모델에 맡길지는 별개의 선택입니다.
 
+![달리는 추론 칩과 큰 모델에서 작은 모델로 지식을 옮기는 그림]({{site.baseurl}}/img/reviews/2024/anthropic-research-trainium2-and-distillation/cover.jpg)
+
+추론 최적화에는 Claude 3.5 Haiku를, 증류의 학생 모델로는 Claude 3 Haiku를 썼습니다. (출처: [Claude 원문](https://claude.com/resources/articles/trainium2-and-distillation))
+{: .caption}
+
 Anthropic은 AWS Trainium2에서 Claude 3.5 Haiku를 제공하면서 Amazon Bedrock의 모델 증류도 소개했습니다. 증류에서는 큰 모델이 특정 과제에 답한 사례를 작은 모델의 훈련에 활용합니다. (출처: [Claude 원문](https://claude.com/resources/articles/trainium2-and-distillation))
 
 ## 상담 라우팅을 바꾼다면

@@ -21,6 +21,11 @@ image: "/img/reviews/2024/anthropic-research-message-batches-api/cover.jpg"
 
 상담 중에는 답이 바로 필요하지만 문의 유형을 정리한 통계는 다음 날 받아도 됩니다. Anthropic은 이런 작업을 모아 비동기로 제출하는 Message Batches API를 내놨습니다.
 
+![시계 뒤로 한 묶음의 편지가 날아가는 그림]({{site.baseurl}}/img/reviews/2024/anthropic-research-message-batches-api/cover.jpg)
+
+2024년 10월 출시 당시 배치 처리 단가는 일반 호출의 절반이었습니다. (출처: [Claude 원문](https://claude.com/resources/articles/message-batches-api))
+{: .caption}
+
 출시 당시 한 묶음에 최대 1만 건을 담을 수 있었고 처리 기한은 24시간, 요금은 일반 요청의 절반이었습니다. 묶음 안의 요청마다 별도로 결과가 나옵니다. (출처: [Claude 원문](https://claude.com/resources/articles/message-batches-api))
 
 ## 실패한 상담만 골라 다시 보내기

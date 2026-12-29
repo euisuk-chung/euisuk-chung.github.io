@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-token-saving-updates/cover.jpg"
 
 도구를 자주 쓰는 대화에서는 사용자에게 보이는 마지막 한 줄이 전체 사용량의 작은 부분일 수 있습니다.
 
+![렌치로 쌓인 토큰을 조정하는 그림]({{site.baseurl}}/img/reviews/2025/anthropic-research-token-saving-updates/cover.jpg)
+
+도구 호출에 쓰인 출력 토큰의 감소율은 초기 사용자 평균 14%, 최대 70%였습니다. (출처: [Claude 원문](https://claude.com/resources/articles/token-saving-updates))
+{: .caption}
+
 Anthropic은 반복해서 읽는 입력을 재사용하는 프롬프트 캐싱과 도구 호출에 필요한 출력 토큰을 줄이는 방식을 함께 소개했습니다. 두 기능이 줄이는 비용은 각각 입력과 출력에서 발생합니다. (출처: [Claude 원문](https://claude.com/resources/articles/token-saving-updates))
 
 ## 사용량을 두 줄로 나눠 기록하기

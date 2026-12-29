@@ -22,6 +22,11 @@ image: "/img/reviews/2024/anthropic-research-prompt-improver/cover.jpg"
 
 문장 하나만 보고 어느 위키백과 문서에서 나온 문장인지 찾아낼 수 있을까요?
 
+![프롬프트 예시에 돋보기를 대고 연필로 체크한 그림]({{site.baseurl}}/img/reviews/2024/anthropic-research-prompt-improver/cover.jpg)
+
+제목을 맞히는 정확도와 요약 길이를 지키는 비율은 서로 다른 시험에서 측정했습니다. (출처: [Claude 원문](https://claude.com/resources/articles/prompt-improver))
+{: .caption}
+
 Anthropic은 문서와 제목 500쌍에서 문장을 뽑아 Claude 3 Haiku가 제목을 맞히도록 했습니다. 콘솔의 프롬프트 개선 도구를 적용하자 기존 지시 대비 정확도가 30% 올랐습니다. (출처: [Claude 원문](https://claude.com/resources/articles/prompt-improver))
 
 ## 요약 길이를 지킨 비율은 왜 따로 볼까
