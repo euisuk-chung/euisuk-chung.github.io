@@ -384,6 +384,11 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.05.07) 웹 검색 API를 쓸 때 질문 수와 검색 횟수가 달라지는 이유](_posts/2025/2025-05-07-anthropic-research-web-search-api.md) — `18f3973`
+* 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.05.22) 긴 작업을 이어 가는 에이전트에 파일과 캐시가 필요한 이유](_posts/2025/2025-05-22-anthropic-research-agent-capabilities-api.md) — `18f3973`
+* 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.06.18) Claude Code에서 원격 MCP로 Linear 이슈 읽기](_posts/2025/2025-06-18-anthropic-research-claude-code-remote-mcp.md) — `18f3973`
+* 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.06.23) Claude의 답변을 원문 문장까지 거슬러 올라가는 법](_posts/2025/2025-06-23-anthropic-research-introducing-citations-api.md) — `18f3973`
+* 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.06.25) Claude의 답변을 다시 쓸 수 있는 대화형 앱으로 만들기](_posts/2025/2025-06-25-anthropic-research-build-artifacts.md) — `18f3973`
 * 2026-12-30 **Update**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](_posts/2026/2026-12-30-rlef.md) — `af3ddd1`
 * 2026-12-30 **Creation**: [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](_posts/2026/2026-12-30-gogoymh-meta-ontology-lean.md) — `5a459eb`
 * 2026-12-30 **Creation**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](_posts/2026/2026-12-30-rlef.md) — `7d6e51b`
