@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="546" height="638" viewBox="0 0 546 638" role="img" aria-labelledby="t d">
+  <title id="t">두 브랜치에서 같은 관계를 넣으면</title>
+  <desc id="d">Alice가 세 명을 아는 상태에서 main과 feature에 각각 Bob을 추가합니다. 병합 엔진이 식별자별로 행을 비교합니다. 키가 있으면 네 행, 없으면 다섯 행입니다. 그래프의 버전 목록을 교체하면 main의 새 조회에 결과가 보입니다.</desc>
+  <rect width="546" height="638" rx="20" fill="#f4f7fa"/>
+  <g fill="none" stroke="#546b83" stroke-width="2.5">
+    <path d="M273 89V108H144V127M273 108H402V127M144 211V232H402V211M273 232V254M273 350V368H144V388M273 368H402V388M144 476V498H402V476M273 498V519"/>
+  </g>
+  <path fill="#546b83" d="M136 119h16l-8 11zM394 119h16l-8 11zM265 244h16l-8 11zM136 380h16l-8 11zM394 380h16l-8 11zM265 510h16l-8 11z"/>
+  <rect x="24" y="16" width="498" height="74" rx="13" fill="#203a53"/>
+  <rect x="24" y="130" width="240" height="82" rx="13" fill="#dce9fa"/>
+  <rect x="282" y="130" width="240" height="82" rx="13" fill="#dce9fa"/>
+  <rect x="24" y="255" width="498" height="95" rx="13" fill="#fff" stroke="#afbed0" stroke-width="2"/>
+  <rect x="24" y="391" width="240" height="86" rx="13" fill="#c8eee2"/>
+  <rect x="282" y="391" width="240" height="86" rx="13" fill="#ffe5bc"/>
+  <rect x="24" y="521" width="498" height="100" rx="13" fill="#203a53"/>
+  <g text-anchor="middle" font-family="Apple SD Gothic Neo,Malgun Gothic,Noto Sans KR,sans-serif" font-size="22" fill="#203a53">
+    <text x="273" y="46" fill="white" font-weight="700">분기 시점 · 관계 3건</text>
+    <text x="273" y="74" fill="white">Alice → Carol, Dave, Eve</text>
+    <text x="144" y="161" font-weight="700">main</text><text x="402" y="161" font-weight="700">feature</text>
+    <text x="144" y="193">Alice → Bob 추가</text><text x="402" y="193">Alice → Bob 추가</text>
+    <text x="273" y="292" font-weight="700">branch merge · feature → main</text>
+    <text x="273" y="326">merge.rs에서 관계 ID별로 세 버전 비교</text>
+    <text x="144" y="424" fill="#064f43">두 사람을 키로 지정</text>
+    <text x="144" y="458" fill="#064f43" font-weight="700">같은 ID · 총 4건</text>
+    <text x="402" y="424" fill="#77420b">키 지정 없음</text>
+    <text x="402" y="458" fill="#77420b" font-weight="700">다른 ID · 총 5건</text>
+    <text x="273" y="562" fill="white" font-weight="700">검증 후 main의 버전 목록 교체</text>
+    <text x="273" y="596" fill="white">새로 조회하면 두 경우 모두 친구는 4명</text>
+  </g>
+</svg>
