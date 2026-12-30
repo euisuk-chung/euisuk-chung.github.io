@@ -22,6 +22,11 @@ image: "/img/reviews/2025/anthropic-research-agent-capabilities-api/cover.jpg"
 
 보고서 한 건을 완성하려면 원본 파일을 여러 번 읽고 중간에 계산도 해야 합니다. 매번 같은 자료를 어떻게 전달할까요?
 
+![파일을 담은 폴더와 유효 시간을 나타내는 시계]({{site.baseurl}}/img/reviews/2025/anthropic-research-agent-capabilities-api/cover.jpg)
+
+Files API로 원본을 다시 참조할 수 있고, 프롬프트 캐시로 반복되는 입력을 재사용할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/agent-capabilities-api))
+{: .caption}
+
 Anthropic은 Files API로 파일을 다시 참조하고, 코드 실행 도구로 계산하며, MCP 커넥터로 외부 도구를 호출하는 방식을 소개했습니다. 프롬프트 캐시에는 기존 5분 외에 1시간 옵션도 추가했습니다. (출처: [Claude 원문](https://claude.com/resources/articles/agent-capabilities-api))
 
 ## 파일을 보관하는 시간과 입력을 재사용하는 시간

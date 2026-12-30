@@ -23,6 +23,11 @@ image: "/img/reviews/2025/anthropic-research-claude-code-remote-mcp/cover.jpg"
 
 이슈 본문을 터미널에 옮겨도 이후에 추가된 댓글은 복사한 내용에 들어 있지 않습니다.
 
+![터미널에서 케이블을 따라 연결된 업무 카드 세 장]({{site.baseurl}}/img/reviews/2025/anthropic-research-claude-code-remote-mcp/cover.jpg)
+
+원격 MCP 서버를 연결하면 Claude Code에서 Linear의 이슈와 프로젝트 상태를 조회할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/claude-code-remote-mcp))
+{: .caption}
+
 Claude Code의 원격 MCP 지원으로 Linear 같은 서비스의 서버에 직접 연결할 수 있게 됐습니다. 각 개발자가 도구 서버를 로컬에서 따로 실행할 필요가 줄어듭니다. (출처: [Claude 원문](https://claude.com/resources/articles/claude-code-remote-mcp))
 
 ## 구현을 시작하기 전에 확인할 항목

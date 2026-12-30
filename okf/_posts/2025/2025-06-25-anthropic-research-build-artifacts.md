@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-build-artifacts/cover.jpg"
 
 영어 단어 퀴즈를 한 번 풀고 나면 방금 틀린 단어로 다음 문제를 받고 싶어집니다.
 
+![그림이 담긴 단어 카드와 퀴즈 화면]({{site.baseurl}}/img/reviews/2025/anthropic-research-build-artifacts/cover.jpg)
+
+원문은 사용자가 주제를 고르면 새 단어 카드를 만드는 앱을 예로 듭니다. (출처: [Claude 원문](https://claude.com/resources/articles/build-artifacts))
+{: .caption}
+
 AI 기능을 넣은 Artifacts에서는 사용자가 화면에 입력한 내용을 바탕으로 앱 안에서 Claude를 호출할 수 있습니다. 만든 사람이 대화에서 썼던 지시를 매번 다시 전달할 필요가 없습니다. (출처: [Claude 원문](https://claude.com/resources/articles/build-artifacts))
 
 ## 퀴즈 앱에서 상태를 어디에 둘까
