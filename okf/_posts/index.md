@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/659) — 검토 대기 · 앱 설명으로 광고 후보를 찾는 검색기에서 행동 기록을 순위 보상으로 바꾸는 방법과 인기순이 재현율에서 앞서도 순위 평가에서는 뒤지는 이유를 살펴봅니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Paper Review] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](2026/2026-12-30-rlef.md) - 앱 설명으로 광고 후보를 찾는 검색기에서 행동 기록을 순위 보상으로 바꾸는 방법과 인기순이 재현율에서 앞서도 순위 평가에서는 뒤지는 이유를 살펴봅니다.
