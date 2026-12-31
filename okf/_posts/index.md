@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/664) — 검토 대기 · LOrE가 언어 모델에 탐색 방향을 고르고 위임하는 법을 가르치는 과정을 살펴보고, 실행 횟수를 유지한 채 질문의 다양성만 줄이면 성적이 어떻게 달라지는지 분석합니다.
+<!-- okf-review-index:end -->
+
 ## 2026
 
 * [[Repo Review] Omnigraph — 친구는 네 명인데 관계는 왜 다섯 건일까?](2026/2026-12-31-modernrelay-omnigraph.md) - 두 브랜치가 같은 관계를 추가한 사례로 Omnigraph에서 키가 병합 결과를 어떻게 바꾸고 그 결과가 언제 조회에 보이는지 살펴봅니다.
