@@ -50,7 +50,7 @@ Omnigraph는 사람처럼 개별 대상을 **노드**로, 두 사람을 잇는 �
 
 이제 `feature`에서 한 작업을 `main`으로 가져옵니다. 이 과정이 병합입니다.
 
-![두 브랜치에서 Alice가 Bob을 안다고 기록한 뒤 키 유무에 따라 총 네 건 또는 다섯 건을 저장하는 과정](/img/reviews/2026/modernrelay-omnigraph/merge.svg)
+![두 브랜치에서 Alice가 Bob을 안다고 기록한 뒤 키 유무에 따라 총 네 건 또는 다섯 건을 저장하는 과정]({{ '/img/reviews/2026/modernrelay-omnigraph/merge.svg' | relative_url }})
 
 같은 관계를 두 번 추가했을 때 키 선언에 따라 달라지는 병합 결과입니다. 리뷰어 작성, 분석 커밋 기준. (출처: [병합 테스트](https://github.com/ModernRelay/omnigraph/blob/f57abf60e7e3af1f8fa965ce3851fe6b8a9239a0/crates/omnigraph/tests/integration/branching.rs#L5485-L5577) · [버전 공개](https://github.com/ModernRelay/omnigraph/blob/f57abf60e7e3af1f8fa965ce3851fe6b8a9239a0/crates/omnigraph/src/exec/merge.rs#L6073-L6097))
 {: .caption}
