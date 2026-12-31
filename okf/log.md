@@ -25,7 +25,7 @@
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
 * 2026-12-31 **Review**: [\[Repo Review\] Omnigraph — 친구는 네 명인데 관계는 왜 다섯 건일까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/662) — 검토 대기 · PR #662 · `80c5bc6`
-* 2026-12-31 **Review**: [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/661) — 검토 대기 · PR #661 · `8ac9c10`
+* 2026-12-31 **Review**: [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/661) — 검토 대기 · PR #661 · `ebd7eb3`
 * 2026-12-30 **Review**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/659) — 병합 완료 · PR #659 · `81df586`
 * 2026-12-30 **Review**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/658) — 병합 완료 · PR #658 · `5dc766a`
 * 2026-12-30 **Review**: [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/657) — 병합 완료 · PR #657 · `f135bee`
