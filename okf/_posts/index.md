@@ -4,11 +4,11 @@
 ## 검토 중인 리뷰
 
 * [\[Repo Review\] Omnigraph — 친구는 네 명인데 관계는 왜 다섯 건일까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/662) — 검토 대기 · 두 브랜치가 같은 관계를 추가한 사례로 Omnigraph에서 키가 병합 결과를 어떻게 바꾸고 그 결과가 언제 조회에 보이는지 살펴봅니다.
-* [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/661) — 검토 대기 · 코딩 에이전트가 변경을 계획하고 실행하는 사례를 따라, 모델의 문제 해결 능력과 실제로 부여받는 권한을 분리하는 설계가 AI 안전 논의를 어떻게 바꾸는지 살펴봅니다.
 <!-- okf-review-index:end -->
 
 ## 2026
 
+* [[Paper Review] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](2026/2026-12-31-intelligence-as-a-resource.md) - 코딩 에이전트가 변경을 계획하고 실행하는 사례를 따라, 모델의 문제 해결 능력과 실제로 부여받는 권한을 분리하는 설계가 AI 안전 논의를 어떻게 바꾸는지 살펴봅니다.
 * [[Paper Review] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](2026/2026-12-30-rlef.md) - 앱 설명으로 광고 후보를 찾는 검색기에서 행동 기록을 순위 보상으로 바꾸는 방법과 인기순이 재현율에서 앞서도 순위 평가에서는 뒤지는 이유를 살펴봅니다.
 * [[Repo Review] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](2026/2026-12-30-gogoymh-meta-ontology-lean.md) - Meta Ontology Lean이 두 이미지 속성을 잇는 AI 제안에서 새 규칙을 찾아내고 한 방향만 남기는 과정과 Lean이 증명한 범위를 살펴봅니다.
 * [[Paper Review] Platonic Reasoning — 언어 모델은 설명 다섯 개로 시뮬레이션을 어디까지 읽을까?](2026/2026-12-29-platonic-reasoning.md) - 사진과 시뮬레이션을 언어 모델에 연결하는 변환을 10쌍으로 맞추는 방법과, 모델이 물리계의 종류와 개별 구간의 변화를 얼마나 구별하는지 살펴봅니다.

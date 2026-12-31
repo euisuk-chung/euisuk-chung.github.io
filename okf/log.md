@@ -25,7 +25,7 @@
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
 * 2026-12-31 **Review**: [\[Repo Review\] Omnigraph — 친구는 네 명인데 관계는 왜 다섯 건일까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/662) — 검토 대기 · PR #662 · `80c5bc6`
-* 2026-12-31 **Review**: [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/661) — 검토 대기 · PR #661 · `ebd7eb3`
+* 2026-12-31 **Review**: [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/661) — 병합 완료 · PR #661 · `ebd7eb3`
 * 2026-12-30 **Review**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/659) — 병합 완료 · PR #659 · `81df586`
 * 2026-12-30 **Review**: [\[Paper Review\] RLEF — 앱 설명을 쓰는 언어 모델을 광고 검색 순위로 학습시키는 법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/658) — 병합 완료 · PR #658 · `5dc766a`
 * 2026-12-30 **Review**: [\[Repo Review\] Meta Ontology Lean — 두 이미지 속성을 한 방향으로만 연결한 이유](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/657) — 병합 완료 · PR #657 · `f135bee`
@@ -386,6 +386,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-31 **Creation**: [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](_posts/2026/2026-12-31-intelligence-as-a-resource.md) — `fb5b17a`
 * 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.05.07) 웹 검색 API를 쓸 때 질문 수와 검색 횟수가 달라지는 이유](_posts/2025/2025-05-07-anthropic-research-web-search-api.md) — `18f3973`
 * 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.05.22) 긴 작업을 이어 가는 에이전트에 파일과 캐시가 필요한 이유](_posts/2025/2025-05-22-anthropic-research-agent-capabilities-api.md) — `18f3973`
 * 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.06.18) Claude Code에서 원격 MCP로 Linear 이슈 읽기](_posts/2025/2025-06-18-anthropic-research-claude-code-remote-mcp.md) — `18f3973`
