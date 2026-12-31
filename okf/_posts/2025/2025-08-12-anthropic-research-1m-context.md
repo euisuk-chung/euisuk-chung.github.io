@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-1m-context/cover.jpg"
 
 여러 모듈을 함께 바꿀 때 한 파일씩 보여주면 모듈 사이의 약속이 빠지기 쉽습니다.
 
+![여러 장의 자료를 한곳에 모으는 파일 상자]({{site.baseurl}}/img/reviews/2025/anthropic-research-1m-context/cover.jpg)
+
+Claude Sonnet 4의 100만 토큰 컨텍스트에는 소스 파일과 테스트, 설계 문서를 함께 담아 의존 관계를 살펴볼 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/1m-context))
+{: .caption}
+
 Claude Sonnet 4의 100만 토큰 컨텍스트는 기존 20만 토큰의 다섯 배입니다. 긴 코드나 문서 묶음을 한 요청에 포함할 여지가 늘었습니다. (출처: [Claude 원문](https://claude.com/resources/articles/1m-context))
 
 ## 오래된 명세도 함께 넣었다면
