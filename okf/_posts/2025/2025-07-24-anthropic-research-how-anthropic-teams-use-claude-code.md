@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-how-anthropic-teams-use-claude-code
 
 처음 보는 서비스의 오류를 맡으면 스택 트레이스가 가리키는 위치부터 낯섭니다.
 
+![모니터의 빨간 급등 구간을 확대하는 돋보기]({{site.baseurl}}/img/reviews/2025/anthropic-research-how-anthropic-teams-use-claude-code/cover.jpg)
+
+데이터 인프라팀은 대시보드 화면을 바탕으로 조사를 이어가 파드에 할당할 IP 주소가 바닥났음을 확인했습니다. (출처: [Claude 원문](https://claude.com/resources/articles/how-anthropic-teams-use-claude-code))
+{: .caption}
+
 Anthropic의 여러 팀은 Claude Code를 코드 탐색과 장애 조사에 활용합니다. 오류 메시지에서 시작해 호출 경로를 따라가고 관련 파일을 찾는 과정이 대표적입니다. (출처: [Claude 원문](https://claude.com/resources/articles/how-anthropic-teams-use-claude-code))
 
 ## 관찰한 사실을 먼저 고정하기

@@ -22,6 +22,11 @@ image: "/img/reviews/2025/anthropic-research-scaling-agentic-coding-across-your-
 
 개발자 한 명이 기능을 빨리 완성해도 리뷰 대기열이 길어지면 배포일은 그대로입니다.
 
+![모니터를 함께 살펴보는 개발자 세 명]({{site.baseurl}}/img/reviews/2025/anthropic-research-scaling-agentic-coding-across-your-organization/cover.jpg)
+
+도입 가이드는 파일럿에 참여한 개발자가 다음 팀의 멘토가 되어 실제 작업 방식을 공유하도록 권합니다. (출처: [Claude 원문](https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization))
+{: .caption}
+
 Anthropic의 조직 도입 가이드는 팀의 실제 개발 절차에 에이전트를 넣고 성능 분석처럼 목적이 분명한 작업으로 활용 범위를 넓혀 갑니다. (출처: [Claude 원문](https://claude.com/resources/guides/scaling-agentic-coding-across-your-organization))
 
 ## 처음 한 팀에서 기록할 시간

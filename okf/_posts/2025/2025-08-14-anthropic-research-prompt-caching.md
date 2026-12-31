@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-prompt-caching/cover.jpg"
 
 긴 매뉴얼을 매번 넣는데 사용량 기록에는 캐시를 읽은 흔적이 없을 수 있습니다. 질문을 어느 위치에 넣었는지 살펴볼 때입니다.
 
+![두 문서 중 한 줄을 빨간색으로 강조한 돋보기]({{site.baseurl}}/img/reviews/2025/anthropic-research-prompt-caching/cover.jpg)
+
+프롬프트 캐싱을 쓰면 긴 문서를 두고 여러 질문을 할 때 반복되는 입력의 처리 결과를 재사용할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/prompt-caching))
+{: .caption}
+
 프롬프트 캐싱은 요청의 앞부분이 일치할 때 이미 처리한 입력을 재사용합니다. 고정된 지시문과 매뉴얼 앞에 매번 바뀌는 시각을 넣으면 시작부터 내용이 달라집니다. (출처: [Claude 원문](https://claude.com/resources/articles/prompt-caching))
 
 ## 순서만 바꿔 보는 실험

@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-automate-security-reviews-with-clau
 
 코드 변경이 작아도 영향을 받는 사용자는 많을 수 있습니다. 공용 다운로드 기능에 필드를 하나 추가하는 경우가 그렇습니다.
 
+![코드 검토 문서 옆에 체크 표시가 있는 방패]({{site.baseurl}}/img/reviews/2025/anthropic-research-automate-security-reviews-with-claude-code/cover.jpg)
+
+GitHub Actions 연동을 설정하면 새 풀 리퀘스트에서 검토가 필요한 코드 옆에 의견이 남습니다. (출처: [Claude 원문](https://claude.com/resources/articles/automate-security-reviews-with-claude-code))
+{: .caption}
+
 Anthropic은 Claude Code에서 보안 검토를 실행하고 GitHub Actions를 이용해 변경된 코드 가까이에 검토 의견을 남기는 방법을 소개했습니다. (출처: [Claude 원문](https://claude.com/resources/articles/automate-security-reviews-with-claude-code))
 
 ## 검토자가 판단할 수 있는 댓글
