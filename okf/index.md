@@ -9,6 +9,7 @@ Blog posts (concepts of kind Blog Post, Paper Review, …) and the tag vocabular
 # Posts
 
 * [All posts by year](_posts/index.md) - chronological listing
+* [2027](_posts/2027/) - posts published in 2027
 * [2026](_posts/2026/) - posts published in 2026
 * [2025](_posts/2025/) - posts published in 2025
 * [2024](_posts/2024/) - posts published in 2024
