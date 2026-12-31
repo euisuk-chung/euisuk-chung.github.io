@@ -386,6 +386,11 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2026-12-31 **Update**: [\[Anthropic\]\[Best practices\] (25.07.24) Anthropic 팀들은 장애 조사에 Claude Code를 어떻게 쓸까](_posts/2025/2025-07-24-anthropic-research-how-anthropic-teams-use-claude-code.md) — `5412e6a`
+* 2026-12-31 **Update**: [\[Anthropic\]\[Product updates\] (25.08.06) 풀 리퀘스트에 보안 검토 의견을 남기는 Claude Code](_posts/2025/2025-08-06-anthropic-research-automate-security-reviews-with-claude-code.md) — `5412e6a`
+* 2026-12-31 **Update**: [\[Anthropic\]\[Product updates\] (25.08.12) Claude Sonnet 4의 100만 토큰에 어떤 자료를 넣을까](_posts/2025/2025-08-12-anthropic-research-1m-context.md) — `5412e6a`
+* 2026-12-31 **Update**: [\[Anthropic\]\[Product updates\] (25.08.14) 프롬프트 캐시가 같은 문서인데도 빗나가는 이유](_posts/2025/2025-08-14-anthropic-research-prompt-caching.md) — `5412e6a`
+* 2026-12-31 **Update**: [\[Anthropic\]\[Guides\] (25.09.10) 코딩 에이전트를 팀에 도입할 때 어디서부터 넓힐까](_posts/2025/2025-09-10-anthropic-research-scaling-agentic-coding-across-your-organization.md) — `5412e6a`
 * 2026-12-31 **Creation**: [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](_posts/2026/2026-12-31-intelligence-as-a-resource.md) — `fb5b17a`
 * 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.05.07) 웹 검색 API를 쓸 때 질문 수와 검색 횟수가 달라지는 이유](_posts/2025/2025-05-07-anthropic-research-web-search-api.md) — `18f3973`
 * 2026-12-30 **Update**: [\[Anthropic\]\[Product updates\] (25.05.22) 긴 작업을 이어 가는 에이전트에 파일과 캐시가 필요한 이유](_posts/2025/2025-05-22-anthropic-research-agent-capabilities-api.md) — `18f3973`
