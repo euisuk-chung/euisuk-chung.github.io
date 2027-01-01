@@ -22,6 +22,11 @@ image: "/img/reviews/2025/anthropic-research-building-agents-with-the-claude-age
 
 메일 제목에 ‘청구서’가 있어도 정작 금액과 지급일은 첨부 PDF에 들어 있는 경우가 많습니다.
 
+![편지 봉투에서 꺼낸 첨부 문서의 표를 확대하는 돋보기]({{site.baseurl}}/img/reviews/2025/anthropic-research-building-agents-with-the-claude-agent-sdk/cover.jpg)
+
+메일 에이전트는 첨부 PDF를 텍스트로 변환해 본문에 없는 정보를 찾을 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk))
+{: .caption}
+
 Claude Agent SDK 소개 글은 에이전트가 필요한 맥락을 모으고 도구로 작업한 뒤 결과를 확인하는 과정을 메일 처리 사례로 설명합니다. (출처: [Claude 원문](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk))
 
 ## 메일 한 통으로 끝까지 시험하기

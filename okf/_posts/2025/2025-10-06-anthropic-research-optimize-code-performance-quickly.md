@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-optimize-code-performance-quickly/c
 
 주문 한 건을 볼 때는 빠른데 목록을 열면 느려지는 서비스가 있습니다.
 
+![목록의 각 행에서 데이터베이스로 향하는 화살표]({{site.baseurl}}/img/reviews/2025/anthropic-research-optimize-code-performance-quickly/cover.jpg)
+
+주문 100건을 한 번에 읽고 주문마다 고객을 한 번씩 더 조회하면 쿼리는 총 101회입니다. (출처: [Claude 원문](https://claude.com/resources/articles/optimize-code-performance-quickly))
+{: .caption}
+
 Anthropic의 성능 개선 가이드는 프로파일러 출력과 코드를 함께 살펴보도록 권합니다. 대표적인 N+1 문제는 목록을 한 번 조회한 뒤 각 행의 연관 데이터를 다시 조회할 때 생깁니다. (출처: [Claude 원문](https://claude.com/resources/articles/optimize-code-performance-quickly))
 
 ## 20개에서 100개로 늘려 보기
