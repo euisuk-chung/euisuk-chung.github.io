@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/665) — 검토 대기 · LOrE가 언어 모델에 탐색 방향을 고르고 위임하는 법을 가르치는 과정을 살펴보고, 실행 횟수를 유지한 채 질문의 다양성만 줄이면 성적이 어떻게 달라지는지 분석합니다.
+<!-- okf-review-index:end -->
+
 ## 2027
 
 * [[Paper Review] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](2027/2027-01-01-lore-exploration.md) - LOrE가 언어 모델에 탐색 방향을 고르고 위임하는 법을 가르치는 과정을 살펴보고, 실행 횟수를 유지한 채 질문의 다양성만 줄이면 성적이 어떻게 달라지는지 분석합니다.

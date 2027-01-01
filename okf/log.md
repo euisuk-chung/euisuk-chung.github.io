@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2027-01-01 **Review**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/665) — 검토 대기 · PR #665 · `ca7acff`
 * 2027-01-01 **Review**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/664) — 병합 완료 · PR #664 · `37c824d`
 * 2026-12-31 **Review**: [\[Repo Review\] Omnigraph — 친구는 네 명인데 관계는 왜 다섯 건일까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/662) — 병합 완료 · PR #662 · `762553c`
 * 2026-12-31 **Review**: [\[Paper Review\] Intelligence as a Resource — 코드를 더 잘 짜는 AI에게 배포 권한까지 줘야 할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/661) — 병합 완료 · PR #661 · `ebd7eb3`
