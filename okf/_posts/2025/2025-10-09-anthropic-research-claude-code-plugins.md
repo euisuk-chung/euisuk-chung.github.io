@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-claude-code-plugins/cover.jpg"
 
 새 팀원이 리뷰 명령을 복사했는데 그 명령이 부르는 도구가 없으면 설치부터 다시 해야 합니다.
 
+![퍼즐 조각과 플러그가 담긴 상자]({{site.baseurl}}/img/reviews/2025/anthropic-research-claude-code-plugins/cover.jpg)
+
+Claude Code 플러그인으로 명령과 에이전트, MCP 서버 설정, 훅을 필요한 조합으로 묶어 공유할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/claude-code-plugins))
+{: .caption}
+
 Claude Code 플러그인은 슬래시 명령, 에이전트, MCP 서버와 훅을 필요한 조합으로 묶어 배포하는 방법입니다. (출처: [Claude 원문](https://claude.com/resources/articles/claude-code-plugins))
 
 ## 깨끗한 환경에서 해볼 일

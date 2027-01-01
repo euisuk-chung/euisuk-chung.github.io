@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-context-management/cover.jpg"
 
 검색을 반복하면 이미 읽은 페이지와 긴 로그가 대화의 대부분을 차지합니다.
 
+![긴 출력 기록을 지우는 지우개와 따로 남겨 둔 메모]({{site.baseurl}}/img/reviews/2025/anthropic-research-context-management/cover.jpg)
+
+컨텍스트에서 오래된 도구 결과를 걷어 내고 다음 작업에 필요한 단서는 메모리에 보관할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/context-management))
+{: .caption}
+
 Anthropic은 오래된 도구 결과를 컨텍스트에서 걷어 내는 context editing과 다음 대화에서도 필요한 내용을 기록하는 memory 도구를 함께 소개했습니다. (출처: [Claude 원문](https://claude.com/resources/articles/context-management))
 
 ## 지우기 전에 남길 한 줄

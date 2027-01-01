@@ -22,6 +22,11 @@ image: "/img/reviews/2025/anthropic-research-financial-services-guide-to-buildin
 
 운용 보고서의 숫자 하나를 확인하려면 여러 시스템에 흩어진 자료를 같은 기준일로 맞춰야 합니다.
 
+![두 금융 보고서의 기준일을 돋보기로 대조하는 분석가]({{site.baseurl}}/img/reviews/2025/anthropic-research-financial-services-guide-to-building-autonomous-ai-agents/cover.jpg)
+
+여러 시스템에서 가격을 모을 때는 거래일과 원천 자료의 갱신 시각을 함께 남겨야 나중에 차이를 설명할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents))
+{: .caption}
+
 Anthropic의 금융 서비스 가이드는 노르웨이 국부펀드를 운용하는 NBIM 사례를 통해 업무량이 늘어날 때 자료 수집과 분석을 어떻게 확장하는지 설명합니다. (출처: [Claude 원문](https://claude.com/resources/guides/financial-services-guide-to-building-autonomous-ai-agents))
 
 ## 숫자가 다를 때 원본으로 돌아가기
