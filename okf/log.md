@@ -388,6 +388,11 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2027-01-01 **Update**: [\[Anthropic\]\[Guides\] (25.09.23) 금융 자료를 여러 시스템에서 모을 때 남겨야 할 기록](_posts/2025/2025-09-23-anthropic-research-financial-services-guide-to-building-autonomous-ai-agents.md) — `0ec0bdc`
+* 2027-01-01 **Update**: [\[Anthropic\]\[Best practices\] (25.09.29) Claude Agent SDK로 첨부 파일까지 읽는 업무 만들기](_posts/2025/2025-09-29-anthropic-research-building-agents-with-the-claude-agent-sdk.md) — `0ec0bdc`
+* 2027-01-01 **Update**: [\[Anthropic\]\[Product updates\] (25.09.29) 오래된 도구 결과를 지워도 작업을 이어 가려면](_posts/2025/2025-09-29-anthropic-research-context-management.md) — `0ec0bdc`
+* 2027-01-01 **Update**: [\[Anthropic\]\[Best practices\] (25.10.06) 목록 화면이 느릴 때 쿼리 횟수부터 세어 보기](_posts/2025/2025-10-06-anthropic-research-optimize-code-performance-quickly.md) — `0ec0bdc`
+* 2027-01-01 **Update**: [\[Anthropic\]\[Product updates\] (25.10.09) 동료에게 Claude Code 설정을 플러그인 하나로 전달하기](_posts/2025/2025-10-09-anthropic-research-claude-code-plugins.md) — `0ec0bdc`
 * 2027-01-01 **Update**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](_posts/2027/2027-01-01-lore-exploration.md) — `e9c8409`
 * 2027-01-01 **Creation**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](_posts/2027/2027-01-01-lore-exploration.md) — `aad9cf4`
 * 2027-01-01 **Creation**: [\[Repo Review\] Omnigraph — 친구는 네 명인데 관계는 왜 다섯 건일까?](_posts/2026/2026-12-31-modernrelay-omnigraph.md) — `5016527`
