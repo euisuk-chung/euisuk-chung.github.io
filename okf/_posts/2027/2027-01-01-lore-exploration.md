@@ -58,6 +58,16 @@ visual_sources:
     caption: "탐색 재개 시점별로 힌트가 없을 때와 있을 때의 잘못된 접근 포기율을 비교합니다."
 ---
 
+<!-- paper-video:start -->
+<div style="position: relative; width: 100%; padding-top: 56.25%; margin-bottom: 1rem;">
+  <iframe src="https://www.youtube-nocookie.com/embed/bd7_qNlQne4"
+    title="논문 리뷰 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+<p><a href="https://www.youtube.com/watch?v=bd7_qNlQne4">YouTube에서 영상 보기</a></p>
+<!-- paper-video:end -->
+
 ## 논문 개요와 전체 구조
 
 수학 문제를 풀다 같은 식을 세 번 검산했는데도 답이 나오지 않는다면, 네 번째 검산에 시간을 써야 할까요? Ian Wu와 동료들은 언어 모델이 답을 찾지 못했을 때 얼마나 자주 새 방법을 시도하는지 조사했습니다. 매개변수가 약 90억 개인 Qwen3.5-9B가 이론 전산학 문제를 풀다가 충분한 점수를 얻지 못한 추론 기록 32개를 각각 토큰 수가 같은 여덟 구간으로 나눴습니다. 새 접근을 시도하는 데 쓴 비중은 첫 구간에서 58%였지만 마지막에는 5% 미만으로 떨어졌습니다. 저자들은 이 현상을 **탐색 수축**(exploration contraction)이라고 부릅니다. (출처: [그림 2](https://arxiv.org/pdf/2612.13552v1#page=5) · [부록 D](https://arxiv.org/pdf/2612.13552v1#page=40))
