@@ -22,6 +22,11 @@ image: "/img/reviews/2025/anthropic-research-skills-product/cover.jpg"
 
 견적서 양식이 바뀌면 각자 저장해 둔 지시문도 일일이 고쳐야 할까요?
 
+![화살표로 연결한 두 버전의 스킬 폴더]({{site.baseurl}}/img/reviews/2025/anthropic-research-skills-product/cover.jpg)
+
+Claude Console에서는 새 스킬 버전을 만들고 확인한 뒤 업그레이드할 수 있습니다. (출처: [Claude 원문](https://claude.com/resources/articles/skills))
+{: .caption}
+
 Anthropic은 작업 지침과 스크립트, 참고 자료를 한 폴더로 묶는 Agent Skills를 출시했습니다. 발표 당시 Team과 Enterprise에서는 관리자가 조직 단위로 먼저 활성화해야 했습니다. 개발자는 Claude Console에서 스킬 버전을 만들고 확인하거나 업그레이드할 수 있었습니다. (출처: [Claude 원문](https://claude.com/resources/articles/skills))
 
 ## 견적서 스킬 버전을 올리기 전에

@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-integrate-apis-seamlessly/cover.jpg
 
 요청을 보낸 쪽에서 답을 못 받았다고 서버의 작업까지 취소된 것은 아닙니다.
 
+![시계 앞에 똑같은 주문 상자 두 개가 놓인 모습]({{site.baseurl}}/img/reviews/2025/anthropic-research-integrate-apis-seamlessly/cover.jpg)
+
+시간 초과 뒤에 주문 요청을 다시 보낼 때는 서버가 같은 주문을 어떻게 구별하는지 확인해야 합니다. (출처: [Claude 원문](https://claude.com/resources/articles/integrate-apis-seamlessly))
+{: .caption}
+
 Anthropic의 API 연동 가이드는 정상 응답을 구현하는 단계에서 인증 만료와 요청 제한, 시간 초과에 대한 동작도 함께 설계하라고 제안합니다. (출처: [Claude 원문](https://claude.com/resources/articles/integrate-apis-seamlessly))
 
 ## 주문이 두 번 생기지 않게 하려면

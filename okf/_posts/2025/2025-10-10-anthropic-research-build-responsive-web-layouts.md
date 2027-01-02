@@ -21,6 +21,11 @@ image: "/img/reviews/2025/anthropic-research-build-responsive-web-layouts/cover.
 
 데스크톱과 휴대폰 미리보기는 멀쩡해도 두 화면 사이에서 카드가 잘릴 수 있습니다.
 
+![태블릿 화면 오른쪽으로 카드가 튀어나온 모습]({{site.baseurl}}/img/reviews/2025/anthropic-research-build-responsive-web-layouts/cover.jpg)
+
+원문 예제에서 화면 폭이 768픽셀에 이르면 카드가 두 열로 바뀌고 좌우 여백도 두 배로 늘어납니다. (출처: [Claude 원문](https://claude.com/resources/articles/build-responsive-web-layouts))
+{: .caption}
+
 Anthropic은 Grid와 Flexbox, 미디어 쿼리가 화면 폭에 따라 어떻게 조합되는지 Claude와 살펴보는 방법을 소개합니다. (출처: [Claude 원문](https://claude.com/resources/articles/build-responsive-web-layouts))
 
 ## 768픽셀 양쪽에서 비교하기
