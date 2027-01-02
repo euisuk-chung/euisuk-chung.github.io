@@ -24,6 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
+* 2027-01-02 **Review**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/668) — 검토 대기 · PR #668 · `46304de`
 * 2027-01-02 **Review**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/667) — 병합 완료 · PR #667 · `17d8e19`
 * 2027-01-01 **Review**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/665) — 병합 완료 · PR #665 · `ca7acff`
 * 2027-01-01 **Review**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/664) — 병합 완료 · PR #664 · `37c824d`

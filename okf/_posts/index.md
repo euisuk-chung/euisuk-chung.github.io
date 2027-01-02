@@ -1,5 +1,11 @@
 # Posts
 
+<!-- okf-review-index:start -->
+## 검토 중인 리뷰
+
+* [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/668) — 검토 대기 · NavRSI가 파레토 전선과 과거의 실행 기록을 이용해 에이전트 하네스를 고치는 과정을 살펴보고, 과제 성공률과 안전성, 실행 비용이 어떻게 달라졌는지 분석합니다.
+<!-- okf-review-index:end -->
+
 ## 2027
 
 * [[Paper Review] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](2027/2027-01-02-navrsi.md) - NavRSI가 파레토 전선과 과거의 실행 기록을 이용해 에이전트 하네스를 고치는 과정을 살펴보고, 과제 성공률과 안전성, 실행 비용이 어떻게 달라졌는지 분석합니다.
