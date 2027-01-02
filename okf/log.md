@@ -24,7 +24,7 @@
 <!-- okf-metadata:start -->
 ## 리뷰 작성 및 콘텐츠 변경 기록
 
-* 2027-01-02 **Review**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/668) — 검토 대기 · PR #668 · `46304de`
+* 2027-01-02 **Review**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/668) — 병합 완료 · PR #668 · `46304de`
 * 2027-01-02 **Review**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/667) — 병합 완료 · PR #667 · `17d8e19`
 * 2027-01-01 **Review**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/665) — 병합 완료 · PR #665 · `ca7acff`
 * 2027-01-01 **Review**: [\[Paper Review\] Training Language Models to Orchestrate Their Own Exploration — 여러 번 풀 기회가 있다면 무엇을 다르게 시도할까?](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/664) — 병합 완료 · PR #664 · `37c824d`
@@ -390,6 +390,7 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2027-01-02 **Update**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](_posts/2027/2027-01-02-navrsi.md) — `8fe3359`
 * 2027-01-02 **Creation**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](_posts/2027/2027-01-02-navrsi.md) — `b58ff4d`
 * 2027-01-01 **Update**: [\[Anthropic\]\[Guides\] (25.09.23) 금융 자료를 여러 시스템에서 모을 때 남겨야 할 기록](_posts/2025/2025-09-23-anthropic-research-financial-services-guide-to-building-autonomous-ai-agents.md) — `0ec0bdc`
 * 2027-01-01 **Update**: [\[Anthropic\]\[Best practices\] (25.09.29) Claude Agent SDK로 첨부 파일까지 읽는 업무 만들기](_posts/2025/2025-09-29-anthropic-research-building-agents-with-the-claude-agent-sdk.md) — `0ec0bdc`
