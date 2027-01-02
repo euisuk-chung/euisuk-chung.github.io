@@ -390,6 +390,11 @@
 * 2026-09-11 **Review**: [\[Repo Review\] Superpowers 코드 리뷰: 코딩 에이전트의 개발 절차를 스킬과 파일로 구성하는 방법](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/4) — 병합 완료 · PR #4 · `0a69c78`
 * 2026-09-10 **Review**: [\[Repo Review\] llmfit 코드 리뷰: 내 하드웨어에 맞는 로컬 LLM을 어떻게 추천할까](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/3) — 병합 완료 · PR #3 · `184c1ae`
 * 2026-09-10 **Review**: [\[Paper Review\] Show-Harness 논문 리뷰: 의미 기반 행동 인터페이스로 VLM과 로봇을 연결하기](https://github.com/euisuk-chung/euisuk-chung.github.io/pull/2) — 병합 완료 · PR #2 · `2e038f5`
+* 2027-01-02 **Update**: [\[Anthropic\]\[Best practices\] (25.10.10) 반응형 화면이 태블릿에서만 깨질 때](_posts/2025/2025-10-10-anthropic-research-build-responsive-web-layouts.md) — `9e50dd3`
+* 2027-01-02 **Update**: [\[Anthropic\]\[Product updates\] (25.10.16) 팀에서 Claude 스킬을 켜고 새 버전을 검토하는 방법](_posts/2025/2025-10-16-anthropic-research-skills.md) — `9e50dd3`
+* 2027-01-02 **Update**: [\[Anthropic\]\[Best practices\] (25.10.27) API 호출이 시간 초과로 끝났을 때 다시 보내도 될까](_posts/2025/2025-10-27-anthropic-research-integrate-apis-seamlessly.md) — `9e50dd3`
+* 2027-01-02 **Update**: [\[Anthropic\]\[Best practices\] (25.10.28) 페이지를 넘길 때 사라지는 항목으로 버그 재현하기](_posts/2025/2025-10-28-anthropic-research-fix-software-bugs-faster-with-claude.md) — `9e50dd3`
+* 2027-01-02 **Update**: [\[Anthropic\]\[Best practices\] (25.10.30) 의료·연구 업무에서 AI가 절약했다는 시간을 읽는 법](_posts/2025/2025-10-30-anthropic-research-building-ai-agents-in-healthcare-and-life-sciences.md) — `9e50dd3`
 * 2027-01-02 **Update**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](_posts/2027/2027-01-02-navrsi.md) — `8fe3359`
 * 2027-01-02 **Creation**: [\[Paper Review\] NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses — 에이전트가 다음에 고칠 코드는 어떻게 정할까?](_posts/2027/2027-01-02-navrsi.md) — `b58ff4d`
 * 2027-01-01 **Update**: [\[Anthropic\]\[Guides\] (25.09.23) 금융 자료를 여러 시스템에서 모을 때 남겨야 할 기록](_posts/2025/2025-09-23-anthropic-research-financial-services-guide-to-building-autonomous-ai-agents.md) — `0ec0bdc`
